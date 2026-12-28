@@ -37,7 +37,7 @@ Mahalliy talabni alohida [Yandex Wordstat](/blog/yandex-wordstat/) orqali tekshi
 
 ## Level Marketing tajribasi: ro‘yxat emas, qaror muhim
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha. Ishni 6 bosqichda olib boramiz: brief, strategiya, kontent, ishga tushirish, optimizatsiya, hisobot. So‘rovlar ro‘yxati strategiya bosqichida kerak, ammo o‘zi natija bermaydi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 200 dan ortiq loyiha. Ishni 6 bosqichda olib boramiz: brief, strategiya, kontent, ishga tushirish, optimizatsiya, hisobot. So‘rovlar ro‘yxati strategiya bosqichida kerak, ammo o‘zi natija bermaydi.
 
 Meta reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi nisha bo‘yicha keskin farq qiladi: tibbiyotda 0,49 dollar, ko‘chmas mulk va qurilishda 2,02 dollar (bu qidiruv emas, lid-forma reklamasi). Shuning uchun so‘rov chastotasini daromad deb o‘qimang: talab, narx va sotuv jarayoni birga ko‘riladi. Qaysi so‘rovlar siz uchun birinchi ekanini muhokama qilmoqchi bo‘lsangiz, [bepul audit so‘rang](/ariza/).
 

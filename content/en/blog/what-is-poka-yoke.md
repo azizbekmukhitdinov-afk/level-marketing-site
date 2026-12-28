@@ -67,7 +67,7 @@ Count before and after. Illustrative example: 40 wrong shipments a month at 35,0
 
 ## From Level Marketing's experience: mistake-proofing advertising
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects. The costliest ad errors are often small: a wrong phone number, a dead link, an unanswered enquiry. We advise a short checklist before each launch: was a test enquiry sent, does the number answer, where do leads land.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 200 projects. The costliest ad errors are often small: a wrong phone number, a dead link, an unanswered enquiry. We advise a short checklist before each launch: was a test enquiry sent, does the number answer, where do leads land.
 
 Build response time into the process too: our own benchmark is replying to a lead within 30 minutes, and the AI assistant in our CRM reminds about enquiries with no call. That is detection-type protection. We can check the weak links in your chain in a [free audit](/en/request/).
 

@@ -57,7 +57,7 @@ Illustrative: a Tashkent furniture shop has 40 referring domains. Twelve are loc
 
 ## From Level Marketing's experience: links do not replace advertising
 
-We are a marketing agency in Tashkent and mostly work on advertising, social media and video, with more than 25 specialists and over 50 projects behind us. We do not claim SEO link figures of our own. Our practical advice is different: do not wait for visitors from links alone, because they accumulate over months.
+We are a marketing agency in Tashkent and mostly work on advertising, social media and video, with more than 25 specialists and over 200 projects behind us. We do not claim SEO link figures of our own. Our practical advice is different: do not wait for visitors from links alone, because they accumulate over months.
 
 If you need enquiries quickly, advertising with lead forms works separately, while over the long term useful content and a recognised brand attract links naturally. Once a brand is known, people start naming the company themselves. We can look at your site and advertising plan together in a [free audit](/en/request/) and decide where to begin. When an enquiry arrives, we suggest answering within 30 minutes.
 

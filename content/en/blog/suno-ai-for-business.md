@@ -64,7 +64,7 @@ Illustrative example: a small business needs 5 jingles or background tracks a ye
 
 ## From Level Marketing's experience: music and video results
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), 30+ brands, 50+ projects and more than $700,000 of ad budgets managed in Meta accounts. We make Reels in 48 hours, so music has to be settled quickly and safely.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), 30+ brands, 200+ projects and more than $700,000 of ad budgets managed in Meta accounts. We make Reels in 48 hours, so music has to be settled quickly and safely.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead. The conclusions from that work are about the first seconds of the script and video length, not about music: what holds a viewer is the first line and the picture, not the melody. So do not spend extra time on music: keep it below the voice, do not let it cover speech, and match the rhythm to the cuts.
 

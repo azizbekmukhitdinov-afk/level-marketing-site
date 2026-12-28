@@ -91,7 +91,7 @@ If an hour of a teacher's time is valued at 40,000 soums, that is about 800,000 
 
 ## From Level Marketing's experience: from an enquiry to the first lesson
 
-We are a marketing agency in Tashkent: 3 years old, 25+ specialists (target, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. In education we have 25+ projects.
+We are a marketing agency in Tashkent: 3 years old, 25+ specialists (target, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta ad accounts. In education we have 25+ projects.
 
 Across our ad accounts (lead-form ads, all periods to November 2026), education received about $146,000 of spend and about 92,000 leads, an average lead cost of $1.59.
 

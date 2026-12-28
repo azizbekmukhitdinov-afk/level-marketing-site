@@ -45,7 +45,7 @@ A permanent change with an employee (position, pay, workplace) is made by a writ
 
 ## From Level Marketing's experience: changes in service contracts
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects in 3 years. Work runs in six steps from brief to report, and budgets and content volume change over time. Each month we compare plan with actual in person at the client's office.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects in 3 years. Work runs in six steps from brief to report, and budgets and content volume change over time. Each month we compare plan with actual in person at the client's office.
 
 Our advice: if the plan changes, do not leave it only in a chat. Put the new volume, budget and dates into a one-page agreement; it saves both sides from "we said something else" next month. To review your marketing plan together, [request a free audit](/en/request/).
 

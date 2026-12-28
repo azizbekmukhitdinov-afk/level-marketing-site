@@ -37,7 +37,7 @@ Under the [terms](https://www.tumblr.com/policy/en/terms-of-service) the minimum
 
 ## From Level Marketing's experience: where your audience is
 
-Level Marketing is a marketing agency in Tashkent with 3 years of work, more than 30 brands and over 50 projects. We studied about 3,000 of our own ad videos, comparing hook rate, hold rate and lead cost. Reels are produced in 48 hours.
+Level Marketing is a marketing agency in Tashkent with 3 years of work, more than 30 brands and over 200 projects. We studied about 3,000 of our own ad videos, comparing hook rate, hold rate and lead cost. Reels are produced in 48 hours.
 
 Our advice: for a local customer use your main channels first and test Tumblr as an extra showcase for creative work. When material from one shooting day is adapted for several platforms, the extra channel costs little. To learn which channel brings you enquiries, [request a free audit](/en/request/).
 

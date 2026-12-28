@@ -64,7 +64,7 @@ Creator’da 600 kreditning barchasi Avatar 6 Turbo’ga ketsa, 30 daqiqa chiqad
 
 ## Level Marketing tajribasi: obunani qachon olish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Obunadan oldin maslahatimiz: bir oylik video ro‘yxatini yozing va har birining uzunligini qo‘ying. Ro‘yxat bo‘lmasa, yillik tarifga shoshilmang.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Obunadan oldin maslahatimiz: bir oylik video ro‘yxatini yozing va har birining uzunligini qo‘ying. Ro‘yxat bo‘lmasa, yillik tarifga shoshilmang.
 
 Tajriba uchun tartib: birinchi oyda oylik to‘lov oling, har bir videoga ketgan kredit, sarflangan vaqt va natijani yozib boring. Oy oxirida shu jadvalga qarab qaror qiling: kredit yarmidan ko‘pi qolgan bo‘lsa, obuna hozircha ortiqcha; yetmay qolsa, avval nima ko‘p yeganini toping.
 

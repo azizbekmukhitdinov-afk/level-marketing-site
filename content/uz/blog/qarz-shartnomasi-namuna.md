@@ -68,7 +68,7 @@ Foizsiz qarzni qarz oluvchi muddatidan oldin qaytarishi mumkin (735-modda).
 
 ## Level Marketing tajribasi: biznesda pul oqimini oldindan ko‘rish
 
-Level Marketing — Toshkentdagi agentlik, 50 dan ortiq loyiha tajribasiga ega. Biz moliyaviy maslahat bermaymiz, ammo marketing byudjetini rejalashda bir odatni tavsiya qilamiz: reklamaga ketadigan har bir summani kutilayotgan murojaat soni bilan bog‘lang va uni oyma-oy fakt bilan solishtiring. Bizda hisobot mijoz ofisida shaxsan taqdim etiladi, shu yerda reja va natija yonma-yon qo‘yiladi.
+Level Marketing — Toshkentdagi agentlik, 200 dan ortiq loyiha tajribasiga ega. Biz moliyaviy maslahat bermaymiz, ammo marketing byudjetini rejalashda bir odatni tavsiya qilamiz: reklamaga ketadigan har bir summani kutilayotgan murojaat soni bilan bog‘lang va uni oyma-oy fakt bilan solishtiring. Bizda hisobot mijoz ofisida shaxsan taqdim etiladi, shu yerda reja va natija yonma-yon qo‘yiladi.
 
 Qarz olib reklamaga sarflashdan oldin ayniqsa ehtiyot bo‘ling: reklama kabinetlaridagi ariza narxi sotuv emas, sohadan sohaga keskin farq qiladi. Masalan, klinikalarda o‘rtacha 0,49 dollar, mebelda 4,39 dollar. Sotuvga aylanish ulushini o‘z raqamlaringizdan hisoblang. Marketing rejangizni ko‘rib chiqishni istasangiz, [bepul auditga yoziling](/ariza/).
 

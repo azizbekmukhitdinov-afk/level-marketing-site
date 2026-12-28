@@ -43,7 +43,7 @@ Suhbat qanday olib borilishini [Logistika xizmatlari uchun sotuv skripti: yuk va
 
 ## Level Marketing tajribasi: B2B murojaatlari
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha ustida ishlaganmiz. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarish yo‘nalishida lid formasi orqali bitta ariza o‘rtacha $1.89: viloyatlarda $1.33, Toshkentda $2.18. B2B’da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyiha ustida ishlaganmiz. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarish yo‘nalishida lid formasi orqali bitta ariza o‘rtacha $1.89: viloyatlarda $1.33, Toshkentda $2.18. B2B’da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi.
 
 Logistika uchun bu shuni anglatadi: murojaat telefon orqali ham keladi, demak CRM qo‘ng‘iroqni yozib qo‘yishi va javobsiz chaqiruvni eslatishi kerak. Faqat forma to‘ldirgan arizalar bilan cheklanib qolmang. Ulgurji biznesning onlayn yo‘lga chiqishini [TEH keysi](/blog/keys-teh-elektr-asboblar/)da ko‘rishingiz mumkin. Reklamadan sotuvgacha bo‘lgan yo‘lingizni tekshirib chiqish uchun [bepul auditga murojaat qiling](/ariza/).
 

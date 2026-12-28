@@ -91,7 +91,7 @@ One more rule: don't leave the agent unattended. If it jumps to an unexpected pa
 
 ## From Level Marketing's experience: where we use AI and where we stop
 
-Level Marketing is a marketing agency in Tashkent: 3 years in the market, more than 50 projects, over $700,000 of ad budgets managed, and 25+ specialists on the team.
+Level Marketing is a marketing agency in Tashkent: 3 years in the market, more than 200 projects, over $700,000 of ad budgets managed, and 25+ specialists on the team.
 
 Our approach to AI agents is simple: use them for speed, don't hand over responsibility. Our six-step process (brief, strategy, content, launch, optimisation, report) has a person confirming the result at every stage. We have a rule to answer a client's lead within 30 minutes: speed matters there, so writing the draft can go to AI, but an employee presses send.
 

@@ -75,7 +75,7 @@ Bosma taklifnomaga QR kod qo‘shsangiz, mehmon xaritani bir bosishda ochadi. [I
 
 ## Level Marketing tajribasi: tadbir, taklif va tezlik
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha, 25 dan ortiq mutaxassis va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Restoran, oziq-ovqat va mehmonxona sohasida 10 dan ortiq biznes bilan ishlaganmiz. Ishimiz olti bosqichda quriladi: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Taklifnoma uchun ham tartib shu: avval tadbir maqsadi va mehmonlar ro‘yxati, keyin matn va dizayn, oxirida yuborish va javoblarni sanash.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 200 dan ortiq loyiha, 25 dan ortiq mutaxassis va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Restoran, oziq-ovqat va mehmonxona sohasida 10 dan ortiq biznes bilan ishlaganmiz. Ishimiz olti bosqichda quriladi: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Taklifnoma uchun ham tartib shu: avval tadbir maqsadi va mehmonlar ro‘yxati, keyin matn va dizayn, oxirida yuborish va javoblarni sanash.
 
 Taklifnoma mavzusiga bog‘liq bo‘lgan faktlar va ulardan kelib chiqadigan qoidalar:
 

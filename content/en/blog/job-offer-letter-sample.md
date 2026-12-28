@@ -47,7 +47,7 @@ The offer does not replace the employment contract: hiring is formalised by an o
 
 ## From Level Marketing's experience: write the promise down
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists in targeting, SMM, video and analytics, and over 50 projects in 3 years. The same rule suits advertising and hiring: what is promised should be written down and then delivered.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists in targeting, SMM, video and analytics, and over 200 projects in 3 years. The same rule suits advertising and hiring: what is promised should be written down and then delivered.
 
 Our specialists' bonus depends on whether the client renews, so it is tied to results. We advise not writing "there will be a bonus" but stating its condition in one sentence. Clear rules start in the job ad: if the pay advertised changes at the interview, trust is lost. If you would like us to review your vacancy advertising, [request a free audit](/en/request/).
 

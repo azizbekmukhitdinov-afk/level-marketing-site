@@ -56,7 +56,7 @@ Avval bozorni toraytiring: «ovqatlanish» emas, «ofislarga nonushta». Keyin h
 
 ## Level Marketing tajribasi: kuchlar reklama narxida ko‘rinadi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyiha qilganmiz. Reklama kabinetlarimizdagi o‘rtacha ko‘rsatkichlar tarmoqlar bir xil emasligini eslatadi: lid narxi klinika va tibbiyotda $0,49, B2B va ishlab chiqarishda $1,89, mebelda $4,39 atrofida. Bu Meta lid formasi ko‘rsatkichlari, sotuv emas, va ular raqobatni to‘liq o‘lchamaydi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyiha qilganmiz. Reklama kabinetlarimizdagi o‘rtacha ko‘rsatkichlar tarmoqlar bir xil emasligini eslatadi: lid narxi klinika va tibbiyotda $0,49, B2B va ishlab chiqarishda $1,89, mebelda $4,39 atrofida. Bu Meta lid formasi ko‘rsatkichlari, sotuv emas, va ular raqobatni to‘liq o‘lchamaydi.
 
 Maslahatimiz: besh kuchni qog‘ozda baholagach, uni reklama bilan sinang. Ikki xil taklifni kichik byudjetda ko‘rsating va odamlar qaysi argumentga javob berayotganini kuzating. Xaridor kuchi yuqori bo‘lsa, faqat chegirma haqidagi e’lon raqobatchiga ergashishga aylanadi, shuning uchun [unikal savdo taklifi](/blog/unikal-savdo-taklifi/) ustida ishlang.
 

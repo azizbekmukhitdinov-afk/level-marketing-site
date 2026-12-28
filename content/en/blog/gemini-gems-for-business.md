@@ -98,7 +98,7 @@ Upload the plan from [New employee onboarding: a day 1, week 1 and month 1 plan]
 
 ## From Level Marketing's experience: a good instruction gives a fast answer
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed. Our rule is to reply to a lead within 30 minutes, and we produce Reels in 48 hours. Speed like this is possible only when the rules are written down; the same is true for an assistant's instruction, which spares a person from starting from zero each time.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed. Our rule is to reply to a lead within 30 minutes, and we produce Reels in 48 hours. Speed like this is possible only when the rules are written down; the same is true for an assistant's instruction, which spares a person from starting from zero each time.
 
 An assistant with its own instruction works on the same principle. We transcribed about 3,000 of our own ad videos and compared hook and hold rates with lead cost. One conclusion: good results come not from a "talented performer" but from a repeatable rule, and a rule is written down exactly as an instruction.
 

@@ -47,7 +47,7 @@ Many small businesses do not need desktop software. A phone photo plus a price a
 
 ## From Level Marketing's experience: test the offer first
 
-Our agency has worked in Tashkent for three years; founder Aziz Mukhitdinov has six years in marketing, and more than 25 specialists in targeting, SMM, video and analytics have delivered over 50 projects.
+Our agency has worked in Tashkent for three years; founder Aziz Mukhitdinov has six years in marketing, and more than 25 specialists in targeting, SMM, video and analytics have delivered over 200 projects.
 
 Across our ad accounts the average lead cost in electronics and tool stores is about $0.39, and in education about $1.59. In cheap and expensive niches alike, testing the offer pays off more than switching editors: change the price, the promo condition or the hero shot and see which brings enquiries. We suggest making two banners for one product, one from a Canva template and one from a plain phone photo, then comparing results. For an assessment of your advertising, [request a free audit](/en/request/).
 

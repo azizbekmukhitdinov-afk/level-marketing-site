@@ -49,7 +49,7 @@ Stories’dagi kunlarni hikoya sifatida tuzish uchun [Storis hayoti nima: Storie
 
 ## Level Marketing tajribasi: bepul birinchi qadam lidni arzonlashtiradi
 
-Level Marketing — Toshkentdagi 3 yillik agentlik, portfelimizda 50 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha hisobda ta’lim sohasida (25 dan ortiq loyiha) lid-forma bo‘yicha bitta lid $1,59 ga tushgan; Toshkentda $1,27, viloyatlarda $2,13. Til maktablarida esa odatda $2–4. Bu reklama raqami, sotuv emas.
+Level Marketing — Toshkentdagi 3 yillik agentlik, portfelimizda 200 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha hisobda ta’lim sohasida (25 dan ortiq loyiha) lid-forma bo‘yicha bitta lid $1,59 ga tushgan; Toshkentda $1,27, viloyatlarda $2,13. Til maktablarida esa odatda $2–4. Bu reklama raqami, sotuv emas.
 
 Amaliy kuzatuvimiz: bepul birinchi qadam — sinov darsi yoki master-klass — lidni bir necha barobar arzonlashtiradi. Shuning uchun progrevni «hoziroq sotib oling» bilan emas, past to‘siqli qadam bilan boshlashni maslahat beramiz. Onlayn kurs auditoriyasini yig‘ish bo‘yicha [Onlayn kurslar keysi: Telegram'da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/) sahifasini ham ko‘ring.
 

@@ -41,7 +41,7 @@ Yuridik shaxslarning mol-mulk solig‘i va yer solig‘i bo‘yicha imtiyozlarga
 
 ## Level Marketing tajribasi: imtiyozga qurilgan reja
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, portfelimizda 50 dan ortiq loyiha bor. Ular orasida huquqiy, buxgalteriya va biznes xizmatlari yo‘nalishida 5 dan ortiq korxona bilan ishlaganmiz. Bu yo‘nalish bo‘yicha ishonchli lid narxi statistikamiz yo‘q, shuning uchun raqam aytmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, portfelimizda 200 dan ortiq loyiha bor. Ular orasida huquqiy, buxgalteriya va biznes xizmatlari yo‘nalishida 5 dan ortiq korxona bilan ishlaganmiz. Bu yo‘nalish bo‘yicha ishonchli lid narxi statistikamiz yo‘q, shuning uchun raqam aytmaymiz.
 
 Ish tartibimiz 6 qadamdan iborat: brif va boshlang‘ich nuqta, reja–fakt ko‘rinishidagi strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Imtiyoz mavzusida birinchi qadam muhim: soliq tejami reklama byudjetiga qo‘shilsa, uning qachongacha amal qilishini yozib qo‘ying.
 

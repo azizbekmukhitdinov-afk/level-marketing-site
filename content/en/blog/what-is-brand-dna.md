@@ -63,7 +63,7 @@ DNA like this filters ideas quickly: an "evening bread discount" fits, while "fr
 
 ## From Level Marketing's experience: advertising tests the DNA
 
-Level Marketing is a marketing agency in Tashkent, three years old, trusted by more than 30 brands, with over 50 projects. Work follows six steps: brief and point A, strategy, content, launch, optimisation, report and point B. We advise settling questions about the brand's essence in the brief and strategy stages: without that, content may sound different every time.
+Level Marketing is a marketing agency in Tashkent, three years old, trusted by more than 30 brands, with over 200 projects. Work follows six steps: brief and point A, strategy, content, launch, optimisation, report and point B. We advise settling questions about the brand's essence in the brief and strategy stages: without that, content may sound different every time.
 
 We studied about 3,000 of our own ad videos and our rules for hooks come from that work. If a promise fits in one short sentence, it is easy to turn it into a hook.
 

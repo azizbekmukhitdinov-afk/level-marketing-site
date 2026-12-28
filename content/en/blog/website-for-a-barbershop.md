@@ -63,7 +63,7 @@ The general rules are in [local SEO](/en/blog/local-seo/).
 
 ## From Level Marketing's experience: a barbershop site and the path to a booking
 
-Level Marketing is a marketing agency in Tashkent: 3 years on the market, 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets managed in Meta ad accounts. We have no separate cost-per-lead figure for barbershops, so we give none.
+Level Marketing is a marketing agency in Tashkent: 3 years on the market, 25+ specialists (targeting, SMM, video, analytics), 200+ projects and more than $700,000 of ad budgets managed in Meta ad accounts. We have no separate cost-per-lead figure for barbershops, so we give none.
 
 Three takeaways from our general practice for a site:
 

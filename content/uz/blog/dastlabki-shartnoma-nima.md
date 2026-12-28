@@ -56,7 +56,7 @@ Shartli misol: qahvaxona egasi qurilayotgan savdo markazida 40 m² joyni band qi
 
 ## Level Marketing tajribasi: avval shartlar, keyin reklama
 
-Yangi loyihani ishga tushirishdan oldin kelishuv va moliyani aniqlash marketing uchun ham foydali. Biz 3 yillik Toshkent agentlikmiz, 50 dan ortiq loyiha olib borganmiz. Ishimiz brif va boshlang‘ich nuqtani aniqlashdan boshlanadi, keyin strategiya reja va fakt bo‘yicha yoziladi, so‘ng kontent va ishga tushirish keladi. Reklama kabinetlarimiz bo‘yicha ko‘chmas mulk va qurilish loyihalarida lid narxi o‘rtacha $2,02, butun mamlakat bo‘yicha $1,29, viloyatlarda $2,75. Bu savdo narxi emas, faqat ariza narxi, ammo budjetni rejalashda boshlang‘ich mo‘ljal beradi.
+Yangi loyihani ishga tushirishdan oldin kelishuv va moliyani aniqlash marketing uchun ham foydali. Biz 3 yillik Toshkent agentlikmiz, 200 dan ortiq loyiha olib borganmiz. Ishimiz brif va boshlang‘ich nuqtani aniqlashdan boshlanadi, keyin strategiya reja va fakt bo‘yicha yoziladi, so‘ng kontent va ishga tushirish keladi. Reklama kabinetlarimiz bo‘yicha ko‘chmas mulk va qurilish loyihalarida lid narxi o‘rtacha $2,02, butun mamlakat bo‘yicha $1,29, viloyatlarda $2,75. Bu savdo narxi emas, faqat ariza narxi, ammo budjetni rejalashda boshlang‘ich mo‘ljal beradi.
 
 Maslahat: asosiy shartnoma sanasi noaniq bo‘lsa, ommaviy reklamani kechiktiring va avval kichik sinov qiling. Ko‘chmas mulk loyihasi bo‘yicha [bepul auditga ariza](/ariza/) yuboring. Misol sifatida [Global Avenue keysi](/blog/keys-global-avenue/) bor.
 

@@ -66,7 +66,7 @@ Qayta yozish usullarini [rerayt promptlari](/blog/rerayt-uchun-neyroset/) to‘p
 
 ## Level Marketing tajribasi: hook va ovoz mijozdan keladi
 
-Biz — Toshkentdagi marketing agentlikmiz; 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz va 6 bosqichli jarayonimizda kontent strategiyadan keyin keladi. O‘z reklama videolarimizdan 3 000 ga yaqinini yozib chiqib, hook, ushlab turish va lid narxini taqqoslaganmiz — birinchi soniyalar va video uzunligi haqidagi qoidalarimiz shundan.
+Biz — Toshkentdagi marketing agentlikmiz; 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qilganmiz va 6 bosqichli jarayonimizda kontent strategiyadan keyin keladi. O‘z reklama videolarimizdan 3 000 ga yaqinini yozib chiqib, hook, ushlab turish va lid narxini taqqoslaganmiz — birinchi soniyalar va video uzunligi haqidagi qoidalarimiz shundan.
 
 Maslahatimiz: AI matnini tahrirlashdan oldin savdo bo‘limidan uchta haqiqiy iborani oling: mijoz nimadan xavotirda, nimani so‘raydi, nima uchun keyinga suradi. Shu uch ibora kirishga qo‘yilsa, matn darhol tirik eshitiladi. Ta’lim sohasida bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha barobar arzonlashtirgani kabi, matnda ham aniq birinchi qadam taklif qiling.
 

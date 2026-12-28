@@ -55,7 +55,7 @@ Muhimi son emas, takrorlash: qiyin masalani 3 kundan keyin yordamsiz qayta yechi
 
 ## Level Marketing tajribasi: mashq va natijani o‘lchash
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Biz 3 000 ga yaqin o‘z reklama videomizni o‘rganib, boshidagi e’tibor, tomosha davomiyligi va lid narxini solishtirganmiz. Fikr emas, raqam bilan ishlash odati shundan.
+Level Marketing Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Biz 3 000 ga yaqin o‘z reklama videomizni o‘rganib, boshidagi e’tibor, tomosha davomiyligi va lid narxini solishtirganmiz. Fikr emas, raqam bilan ishlash odati shundan.
 
 Dasturlash mashqiga ham xuddi shu yondashuvni maslahat beramiz: necha masala yechdingiz emas, qaysi turda qoqilayotganingizni yozib boring. Har hafta natijani ko‘rib, keyingi haftaning mavzusini shu yozuvdan tanlang. Dasturchi yoki reklama bo‘yicha mutaxassis yollayotgan bo‘lsangiz ham, bitta test topshiriq va aniq mezon suhbatni osonlashtiradi. Reklamangiz qaysi bosqichda oqsayotganini raqamlar bilan ko‘rish uchun [bepul auditga yoziling](/ariza/). Raqam yozib borilsa, qaysi mashq foyda berayotgani taxmin emas, ko‘rinib turgan fakt bo‘ladi.
 

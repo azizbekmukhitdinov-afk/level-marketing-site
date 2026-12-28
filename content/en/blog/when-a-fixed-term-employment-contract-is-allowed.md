@@ -55,7 +55,7 @@ If no reason exists or none is stated, the contract may be treated as open-ended
 
 ## From Level Marketing's experience: describe the work before the term
 
-We are a marketing agency in Tashkent with more than 25 specialists and over 50 projects behind us. When projects pile up or a season starts, a business needs extra hands, though not always a permanent position.
+We are a marketing agency in Tashkent with more than 25 specialists and over 200 projects behind us. When projects pile up or a season starts, a business needs extra hands, though not always a permanent position.
 
 This is practical advice, not a legal rule. Before hiring, write on one page what result you need, by what date, and how you will know the job is over. If there is a clear end point, check whether a fixed-term ground applies; if the task never ends, plan a permanent role. We split our own work into six steps and compare plan with actual in the strategy, a habit that shows which tasks are one-off and which repeat. Marketing does not have to become a full-time post for every task: compare the options in [Agency, freelancer or in-house marketer](/en/blog/agency-freelancer-or-in-house/).
 

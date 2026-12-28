@@ -53,7 +53,7 @@ Oddiy yechimlar bepul ko‘rinadi, to‘liq bosqichlar va qo‘shimcha vositalar
 
 ## Level Marketing tajribasi: hisobni bosqichlab ko‘rsatish ishonch beradi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qildik. Biz matematika o‘qitmaymiz, lekin raqamni tushuntirish bilan har oy shug‘ullanamiz: oylik hisobot mijozning ofisida shaxsan topshiriladi, jarayonimiz brif va boshlang‘ich nuqtadan tortib yakuniy hisobotgacha olti bosqichdan iborat.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 200 dan ortiq loyiha qildik. Biz matematika o‘qitmaymiz, lekin raqamni tushuntirish bilan har oy shug‘ullanamiz: oylik hisobot mijozning ofisida shaxsan topshiriladi, jarayonimiz brif va boshlang‘ich nuqtadan tortib yakuniy hisobotgacha olti bosqichdan iborat.
 
 Shundan maslahat: biznesda ham javobning o‘zi emas, yo‘li muhim. Lid narxini hisoblasangiz, formulani yozib qo‘ying: xarajat ÷ arizalar soni. Masalan, shartli: $300 sarflab 150 ariza olinsa, bitta ariza $2 bo‘ladi. Taqqoslash uchun, reklama kabinetlarimiz bo‘yicha Meta lid formasida ta’limda o‘rtacha $1,59, mebel va interyerda $4,39 — bular reklama raqamlari, sotuv emas. O‘z hisobingizni birga tekshirish uchun [bepul auditga yoziling](/ariza/).
 

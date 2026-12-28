@@ -59,7 +59,7 @@ Bu videolar saqlanadi va do‘stlarga yuboriladi. Odam bu yerda sizni mutaxassis
 
 ## Level Marketing tajribasi: nega filtrsiz natija ko‘proq ishonch beradi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend va 50 dan ortiq loyiha. O‘z reklama videolarimizdan taxminan 3 000 tasini ko‘chirib yozdik va hook ushlab turishi, to‘liq ko‘rilishi va lid narxini solishtirdik. Hook va video uzunligi bo‘yicha qoidalarimiz shu tahlildan chiqqan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend va 200 dan ortiq loyiha. O‘z reklama videolarimizdan taxminan 3 000 tasini ko‘chirib yozdik va hook ushlab turishi, to‘liq ko‘rilishi va lid narxini solishtirdik. Hook va video uzunligi bo‘yicha qoidalarimiz shu tahlildan chiqqan.
 
 Vizajist uchun to‘rtta amaliy maslahat. Birinchisi: video birinchi soniyada natijani yoki jarayonni ko‘rsatsin, kirish so‘zlari kadrdan tashqarida qolsin. Ikkinchisi: bitta formatni («bir yuz — ikki obraz») takrorlang: auditoriya formatni taniydi. Uchinchisi: natijani halol ko‘rsating — tabiiy yuz va yorug‘lik, og‘ir filtrsiz. Mijoz keyin o‘z haqiqiy yuzini ko‘radi, shuning uchun filtrli video yozilishdan keyin hafsalani pir qiladi. To‘rtinchisi: videoning oxiri band qilish formasiga olib borsin.
 

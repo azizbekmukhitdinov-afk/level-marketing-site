@@ -54,7 +54,7 @@ Skype's retirement notice is not about AI. Skype itself had no AI features that 
 
 ## From Level Marketing's experience: the call is where leads are won
 
-We are Level Marketing, a marketing agency in Tashkent; across more than 50 projects we have managed more than $700 000 of ad budgets in Meta accounts. The cheapest lead is wasted if the conversation after it goes wrong, so the rule we hold ourselves to is a reply to a new lead within 30 minutes. A video call is often the second step, and a call that starts with "Skype is not working for me" costs trust in the first minute.
+We are Level Marketing, a marketing agency in Tashkent; across more than 200 projects we have managed more than $700 000 of ad budgets in Meta accounts. The cheapest lead is wasted if the conversation after it goes wrong, so the rule we hold ourselves to is a reply to a new lead within 30 minutes. A video call is often the second step, and a call that starts with "Skype is not working for me" costs trust in the first minute.
 
 From our ad accounts: a lead-form lead costs on average about $1.59 in education, $0.49 in medicine, $1.89 in B2B and production and $2.02 in real estate and construction. These are ad numbers, not sales, but they show what a lost conversation costs: in B2B, a lead at around $1.89 is cheap, while the meeting that follows is where the money is made. For B2B and long-sale niches, a call button often works better than a form.
 

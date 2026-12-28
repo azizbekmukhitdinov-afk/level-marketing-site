@@ -67,7 +67,7 @@ clean modern style, no text, no logo, no watermark.
 
 ## Level Marketing tajribasi: AI rasmlar va tez dizayn
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi. 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik) 50 dan ortiq loyihada ishlagan, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi. 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik) 200 dan ortiq loyihada ishlagan, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
 
 Biz o‘z reklama videolarimizdan taxminan 3 000 tasini transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Amaliy xulosamiz: kreativni raqam bilan baholash kerak, shuning uchun bir vizualning 4–5 variantini chiqarib sinash arzon vositalar uchun yaxshi vazifa. Designer va Image Creator aynan shu yerda foydali: qoralama va fon uchun.
 

@@ -59,7 +59,7 @@ Odam bir bosishda yubora oladigan material ko‘proq tarqaladi: qisqa jadval, na
 
 ## Level Marketing tajribasi: manbani so‘rash va javob tezligi
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha va 25 dan ortiq mutaxassis bilan. Bizda lidga 30 daqiqa ichida javob berish qoidasi bor, CRM tizimimizda esa qo‘ng‘iroqsiz qolgan lidni jamoaga eslatadigan AI yordamchi ishlaydi.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyiha va 25 dan ortiq mutaxassis bilan. Bizda lidga 30 daqiqa ichida javob berish qoidasi bor, CRM tizimimizda esa qo‘ng‘iroqsiz qolgan lidni jamoaga eslatadigan AI yordamchi ishlaydi.
 
 Dark social bo‘yicha maslahatimiz oddiy: manbani lid bilan birga bitta joyga yozing va savolni sotuvchi birinchi suhbatdayoq bersin. Keyin reklama hisobotidagi raqamlarni shu javoblar bilan yonma-yon qo‘ying: ular to‘liq mos kelmaydi, va bu odatiy. Farqni «xato» deb o‘chirmang, uni alohida «tavsiya» qatori qiling. O‘lchov tizimingizni birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

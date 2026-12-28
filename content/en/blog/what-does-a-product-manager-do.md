@@ -51,7 +51,7 @@ Do not fish for praise of your idea; ask about past experience. Useful questions
 
 ## From Level Marketing's experience: test demand with ads
 
-Level Marketing is a three-year-old marketing agency in Tashkent; our founder, Aziz Mukhitdinov, has six years in marketing and the portfolio holds more than 50 projects. Across our Meta ad accounts the average cost of a lead-form lead differs sharply by niche: about 1.59 dollars in education and 4.39 in furniture and interiors. In education a free first step such as a trial lesson or a master class makes leads several times cheaper.
+Level Marketing is a three-year-old marketing agency in Tashkent; our founder, Aziz Mukhitdinov, has six years in marketing and the portfolio holds more than 200 projects. Across our Meta ad accounts the average cost of a lead-form lead differs sharply by niche: about 1.59 dollars in education and 4.39 in furniture and interiors. In education a free first step such as a trial lesson or a master class makes leads several times cheaper.
 
 For a product manager the lesson is practical: you can probe interest with a small ad budget before anything is fully built. Show one audience two different promises, compare the lead cost, then phone the people who replied and ask what they expected. A lead is not a sale, so a cheap lead alone proves little. We can talk through such a test for your product in a [free audit](/en/request/).
 

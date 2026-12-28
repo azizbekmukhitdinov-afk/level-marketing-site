@@ -86,7 +86,7 @@ Vaqt tejash (shartli misol): 40 ta taom tavsifi qo‘lda 15 daqiqadan — 10 soa
 
 ## Level Marketing tajribasi: restoran va oziq-ovqat bilan ishlash
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 50 dan ortiq loyiha va 30 dan ortiq brend bizga ishonadi. Restoran, oziq-ovqat va mehmonxona sohasidagi 10 dan ortiq biznes bilan ishlaganmiz. Bu soha uchun ishonchli umumiy lid narxi keltirmaymiz: har bir zalning o‘rtacha chek va joylashuvi juda farq qiladi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 200 dan ortiq loyiha va 30 dan ortiq brend bizga ishonadi. Restoran, oziq-ovqat va mehmonxona sohasidagi 10 dan ortiq biznes bilan ishlaganmiz. Bu soha uchun ishonchli umumiy lid narxi keltirmaymiz: har bir zalning o‘rtacha chek va joylashuvi juda farq qiladi.
 
 AI bo‘yicha amaliy xulosalarimiz:
 

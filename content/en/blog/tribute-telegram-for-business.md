@@ -113,7 +113,7 @@ On the other platform: [Boosty for business: subscriptions and donations](/en/bl
 
 ## From Level Marketing's experience: a paid audience starts with advertising
 
-Level Marketing is a marketing agency in Tashkent: three years, 25+ specialists, more than 50 projects and over $700,000 of ad budgets across Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent: three years, 25+ specialists, more than 200 projects and over $700,000 of ad budgets across Meta ad accounts.
 
 For a paid-channel owner one practical rule follows from our experience: before anyone pays for a subscription, people have to be brought to the channel and convinced. Our online course case in Telegram covers 35,000 and 25,000 subscribers from zero: [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/). Work with experts and personal brands: [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/).
 

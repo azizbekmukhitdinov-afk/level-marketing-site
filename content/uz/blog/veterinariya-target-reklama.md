@@ -95,7 +95,7 @@ Birinchi oyda tushum reklama xarajatidan taxminan 1,8 baravar ko‘p, ammo marja
 
 ## Level Marketing tajribasi: bizning qaysi qoidalarimiz veterinariya klinikasiga mos
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Veterinariya uchun alohida lid narxi jadvalimiz yo‘q, odam klinikasining raqamini bu yerga ko‘chirmaymiz: u boshqa talab va boshqa narx. Shuning uchun umumiy tajribamizdagi qaysi qoidalar veterinariya klinikasiga mos kelishini yozamiz.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Veterinariya uchun alohida lid narxi jadvalimiz yo‘q, odam klinikasining raqamini bu yerga ko‘chirmaymiz: u boshqa talab va boshqa narx. Shuning uchun umumiy tajribamizdagi qaysi qoidalar veterinariya klinikasiga mos kelishini yozamiz.
 
 Birinchi qoida: lidga 30 daqiqa ichida javob. Reklamadan kelgan ariza tez soviydi, ayniqsa uy hayvoni haqida: egasi bir vaqtning o‘zida uch klinikaga yozadi. Shuning uchun klinikada «kim, qachon qo‘ng‘iroq qiladi» degan savolni reklamadan oldin hal qiling.
 

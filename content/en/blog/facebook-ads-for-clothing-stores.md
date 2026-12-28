@@ -74,7 +74,7 @@ Instead of "write a code word in the comments", use a button or a form: people t
 
 ## From Level Marketing's experience: what we learned from retail ads
 
-Level Marketing is a marketing agency in Tashkent, 3 years old. We have 25+ specialists, 50+ projects and more than $700,000 of ad budgets managed in Meta accounts. We have worked with clothing, kids' goods and jewellery in 5+ projects.
+Level Marketing is a marketing agency in Tashkent, 3 years old. We have 25+ specialists, 200+ projects and more than $700,000 of ad budgets managed in Meta accounts. We have worked with clothing, kids' goods and jewellery in 5+ projects.
 
 We don't quote a reliable average lead cost for clothing: the data is thin. But rules from neighbouring retail niches hold up:
 

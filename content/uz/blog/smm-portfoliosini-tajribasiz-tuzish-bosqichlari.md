@@ -55,7 +55,7 @@ Natija bo‘lmasa, «sinov o‘tkazilmagan» deb yozing.
 
 ## Level Marketing tajribasi: jarayonni ko‘rsating
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoamizda 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha qilingan. Ishimiz olti qadamda boradi: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoamizda 25 dan ortiq mutaxassis bor, 200 dan ortiq loyiha qilingan. Ishimiz olti qadamda boradi: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot.
 
 Yangi mutaxassisga maslahatimiz: portfolioda faqat tayyor postni emas, shu qadamlarning izini ko‘rsating — qisqa brif, reja, post va oxirida xulosa. Ishimizda rejaning bajarilishi haqiqiy natija bilan solishtiriladi, shuni o‘quv keysida ham takrorlang: nima rejalagan edingiz, nima chiqdi va keyingi safar nimani o‘zgartirasiz. Natija kutilgandan yomon bo‘lsa ham yozing, sababini tahlil qila oladigan nomzod ishonchliroq ko‘rinadi. Videoni yaxshi qilishni o‘rganish uchun boshlanishlar ustida mashq qiling: biz taxminan 3 000 reklama videomizni matnga aylantirib, hook va ushlab turish ko‘rsatkichlarini solishtirganmiz. Biznes egasi bo‘lsangiz va jamoa qidirsangiz, [bepul audit uchun ariza qoldiring](/ariza/). Organik video misoli [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/) sahifasida.
 

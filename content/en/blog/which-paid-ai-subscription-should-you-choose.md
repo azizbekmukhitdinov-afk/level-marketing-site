@@ -44,7 +44,7 @@ This is a testing order, not a verdict.
 
 ## From Level Marketing's experience: task first, subscription second
 
-Level Marketing is a marketing agency in Tashkent: 3 years, more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects. People do different work, so there is no need to give everyone the most expensive plan: a targeting specialist, an editor and a sales manager need different things.
+Level Marketing is a marketing agency in Tashkent: 3 years, more than 25 specialists (targeting, SMM, video, analytics), more than 200 projects. People do different work, so there is no need to give everyone the most expensive plan: a targeting specialist, an editor and a sales manager need different things.
 
 Write down the roles, give each one main task and count the hours saved. Our Reels are produced in 48 hours; the process gives the speed and the tool only helps. To see where time is lost in your process, [request a free audit](/en/request/).
 

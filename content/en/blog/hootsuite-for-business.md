@@ -45,7 +45,7 @@ For Uzbekistan this is the main limit: for a local audience a Telegram channel i
 
 ## From Level Marketing's experience: a tool does not create content, a process does
 
-A scheduler does not replace content. Level Marketing is a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), 30+ brands, 50+ projects. A few practical SMM rules come from that:
+A scheduler does not replace content. Level Marketing is a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), 30+ brands, 200+ projects. A few practical SMM rules come from that:
 
 - **Show the report in person.** We present the monthly report to the client in their office. If a number in the analytics is unclear to the client, sending a PDF is not enough. Platforms like Hootsuite give you the number; you give the explanation.
 - **The plan must be executed.** Our strategy is built on comparing plan and actual: what was in the calendar and what went out. A calendar tool shows it, but someone must review it every week.

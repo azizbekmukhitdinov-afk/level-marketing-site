@@ -69,7 +69,7 @@ Endless delay is also a decision: the chance goes. Give every important question
 
 ## From Level Marketing's experience: a test figure shortens arguments
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects behind it. Arguments over "I like it" eat time in ad decisions, so we advise a small test and measurement. Our rules for hooks and video length come from studying about 3,000 of our own videos.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects behind it. Arguments over "I like it" eat time in ad decisions, so we advise a small test and measurement. Our rules for hooks and video length come from studying about 3,000 of our own videos.
 
 Audience choice needs figures too. In our accounts, a tools store paid $0.68 per lead for a Tashkent audience and $0.45 country-wide, while medicine showed almost no difference. So "Tashkent always costs more" does not hold in every niche.
 

@@ -86,7 +86,7 @@ Tejash: 16 − 7 = 9 soat. Soatingiz masalan 80 000 so‘m bo‘lsa, 9 × 80 000
 
 ## Level Marketing tajribasi: qurilish va arxitektura mijozlari
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil davomida 50 dan ortiq loyiha qildik, 25 dan ortiq mutaxassis ishlaydi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil davomida 200 dan ortiq loyiha qildik, 25 dan ortiq mutaxassis ishlaydi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
 
 Ko‘chmas mulk va qurilish yo‘nalishida 10 dan ortiq loyihamiz bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari, 2026-yil noyabrgacha): taxminan 9 000 dollar xarajat, taxminan 4 600 lid, o‘rtacha lid narxi 2,02 dollar. Butun mamlakat bo‘yicha 1,29 dollar, viloyatlarda 2,75 dollar. Interyer dizayni esa eng qimmati: mebel va interyer yo‘nalishida o‘rtacha 4,39 dollar. Bu reklama raqamlari, sotuv emas.
 

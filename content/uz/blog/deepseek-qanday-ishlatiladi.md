@@ -67,7 +67,7 @@ Havola bersangiz, sahifa login talab qilsa yoki yopiq bo‘lsa, model uni o‘qi
 
 ## Level Marketing tajribasi: qoralama tez, tekshiruv odamda
 
-Level Marketing — Toshkentdagi marketing agentligi: uch yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. AI chatdan olingan matnni biz tayyor mahsulot emas, qoralama deb ko‘rishni maslahat beramiz. Sababi oddiy: model sizning mijozingizni ko‘rmagan, reklama kabinetingizni ham.
+Level Marketing — Toshkentdagi marketing agentligi: uch yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. AI chatdan olingan matnni biz tayyor mahsulot emas, qoralama deb ko‘rishni maslahat beramiz. Sababi oddiy: model sizning mijozingizni ko‘rmagan, reklama kabinetingizni ham.
 
 Bizda o‘z ma’lumotimizga tayanadigan ikki narsa bor. O‘z reklama videolarimizdan taxminan 3 000 tasini matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. CRM’imizdagi AI yordamchi esa sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan arizalarni eslatadi. Ikkalasida ham qoida bir: AI ko‘p hajmni saralaydi, qarorni raqam va odam tasdiqlaydi.
 

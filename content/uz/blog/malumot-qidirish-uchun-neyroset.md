@@ -66,7 +66,7 @@ Nega model to‘qiydi, tipik xatolar qanday — bu haqida [AI gallyutsinatsiyala
 
 ## Level Marketing tajribasi: tadqiqotni qaror bilan bog‘lash
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Olti bosqichli jarayonimizning birinchi qadami — brif va «A nuqta». Shu tajribadan amaliy qoida: qidiruvni «hammasini bil» deb emas, bitta qarorga bog‘lab boshlang.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis, 200 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Olti bosqichli jarayonimizning birinchi qadami — brif va «A nuqta». Shu tajribadan amaliy qoida: qidiruvni «hammasini bil» deb emas, bitta qarorga bog‘lab boshlang.
 
 B2B va ishlab chiqarish loyihalarida reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi taxminan 1,89 dollar; viloyatlarda 1,33, Toshkentda 2,18 dollar. Demak, «Toshkent bozori» va «butun mamlakat bozori» uchun qidiruvni alohida yuritish kerak: AI bergan umumiy raqamni o‘z shahringizga ko‘chirib bo‘lmaydi. Prompt ichida shahar va davrni har safar yozing.
 

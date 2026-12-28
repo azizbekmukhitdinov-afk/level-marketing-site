@@ -62,7 +62,7 @@ Terms marked with an asterisk (*) should be written only if you really offer the
 
 ## From Level Marketing's experience: the furniture profile as a showroom
 
-Furniture is a long and expensive purchase, so the profile matters more here than in fast niches. We are a marketing agency in Tashkent, three years old: more than 50 projects, 30+ brands and over $700,000 of ad budgets in Meta accounts. Our portfolio has more than 20 furniture and home-goods projects; about $20,000 went into their lead-form ads, around 4,600 leads came in, and the average cost per lead across our ad accounts is $4.39.
+Furniture is a long and expensive purchase, so the profile matters more here than in fast niches. We are a marketing agency in Tashkent, three years old: more than 200 projects, 30+ brands and over $700,000 of ad budgets in Meta accounts. Our portfolio has more than 20 furniture and home-goods projects; about $20,000 went into their lead-form ads, around 4,600 leads came in, and the average cost per lead across our ad accounts is $4.39.
 
 | Direction | Cost per lead (guide) |
 |---|---|

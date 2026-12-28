@@ -84,7 +84,7 @@ A simple way to check the loop: play the video 5 times in a row. If the «seam»
 
 ## From Level Marketing's experience: animation should show the product, not eat the hook time
 
-We are a marketing agency in Tashkent: 3 years, trusted by 30+ brands, 25+ specialists (media buying, SMM, video, analytics), 50+ projects. The numbers are averages across our ad accounts for lead-form ads; they are ad metrics, not sales.
+We are a marketing agency in Tashkent: 3 years, trusted by 30+ brands, 25+ specialists (media buying, SMM, video, analytics), 200+ projects. The numbers are averages across our ad accounts for lead-form ads; they are ad metrics, not sales.
 
 | Niche | Average cost per lead |
 |---|---|

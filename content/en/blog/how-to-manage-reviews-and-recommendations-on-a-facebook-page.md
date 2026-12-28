@@ -48,7 +48,7 @@ Do not argue in public or put personal data in replies. More examples are in [Re
 
 ## From Level Marketing's experience: a review continues your ad
 
-Level Marketing is a marketing agency in Tashkent: three years, the trust of more than 30 brands, over 25 specialists and more than 50 projects. We consider replying to a lead within 30 minutes important.
+Level Marketing is a marketing agency in Tashkent: three years, the trust of more than 30 brands, over 25 specialists and more than 200 projects. We consider replying to a lead within 30 minutes important.
 
 So our advice is to answer reviews quickly and give one person responsibility. Someone who saw your ad visits the Page and looks at ratings and replies first. A complaint left unanswered means the budget is spent and trust is lost. Check reviews at least twice a week, fix a recurring complaint in the product or service itself and tell salespeople which complaints come up most. Once a month, count the reasons for complaints: delivery, price, manner, quality. Make one concrete change on the most common one and watch whether it recurs next month. To see how your Page looks to a customer, [book a free audit](/en/request/).
 

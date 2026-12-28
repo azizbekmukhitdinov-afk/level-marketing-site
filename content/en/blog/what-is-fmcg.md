@@ -74,7 +74,7 @@ The producer keeps 1,500 soums of gross profit per bottle. A 500 soum promotiona
 
 ## From Level Marketing's experience: producer leads vary by region
 
-Level Marketing is a Tashkent marketing agency with more than 50 projects behind it. In our ad accounts, a lead-form enquiry in B2B and manufacturing has averaged $1.89: $1.33 in the regions and $2.18 in Tashkent. These are advertising averages, not sales, and no promise for any particular FMCG brand.
+Level Marketing is a Tashkent marketing agency with more than 200 projects behind it. In our ad accounts, a lead-form enquiry in B2B and manufacturing has averaged $1.89: $1.33 in the regions and $2.18 in Tashkent. These are advertising averages, not sales, and no promise for any particular FMCG brand.
 
 Our advice from this: if you are looking for dealers or partner shops, do not target only the capital; test a separate regional budget. In B2B a call button often beats a form, because a shop owner would rather agree terms by phone. In consumer advertising, show the offer, the pack and where to buy it in one frame. If you are unsure which audience to start with, we can work it out in a [free audit](/en/request/). Begin by recording stock levels outlet by outlet.
 

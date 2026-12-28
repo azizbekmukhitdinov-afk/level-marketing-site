@@ -61,7 +61,7 @@ Ecosys sahifasida ko‘rinadigan «Mening ishim» ilovasi boshqa narsa: u ta’r
 
 ## Level Marketing tajribasi: ariza kelgach nima qilish
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. O‘z CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi, lidga javob muddatimiz 30 daqiqa.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. O‘z CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi, lidga javob muddatimiz 30 daqiqa.
 
 Ishga olishda ham xuddi shu tartib foydali: vakansiya bersangiz, har bir nomzodga kim va qachon javob berishini oldindan yozing, bir jadvalda holatini belgilang. Nomzod javobsiz qolsa, boshqa taklifni qabul qiladi. Ishga olingach, shartnomani tizimda ro‘yxatdan o‘tkazishni kechiktirmang. Yangi xodimga birinchi kuni daftarchasidagi yozuvni ko‘rsatib bering: savol keyin emas, shu payt chiqadi. Mijoz arizalari uchun [bepul auditga yoziling](/ariza/).
 

@@ -51,7 +51,7 @@ Working at home does not mean working unregistered. Unregistered business carrie
 
 ## From Level Marketing's experience: first customers for a home business
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects and over 30 brands that trust us. As marketers we suggest that a home-based owner invest in repeat demand, not an office.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects and over 30 brands that trust us. As marketers we suggest that a home-based owner invest in repeat demand, not an office.
 
 Pick one clear product, show three to five real pieces of work, state price and lead time and say where you take orders. Answer fast; we reply to a lead within 30 minutes. Show the process in short Reels and publish only your district, not the home address. Our projects have included clothing, children's goods and jewellery. We can review your page and offer in a [free audit](/en/request/).
 

@@ -80,7 +80,7 @@ Bu guruh ustalar almashganda ham salon akkaunti tirik qolishini ta’minlaydi.
 
 ## Level Marketing tajribasi: salon videosi yozilishgacha qanday yetib boradi
 
-Salon Reels’ida eng ko‘p yo‘qotiladigan joy — videodan keyingi daqiqalar: odam qiziqdi, yozdi, javob esa keyin keldi. Biz Level Marketing — Toshkentdagi 3 yillik agentlik: 25+ mutaxassis (target, SMM, video, analitika), 30+ brend va 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet.
+Salon Reels’ida eng ko‘p yo‘qotiladigan joy — videodan keyingi daqiqalar: odam qiziqdi, yozdi, javob esa keyin keldi. Biz Level Marketing — Toshkentdagi 3 yillik agentlik: 25+ mutaxassis (target, SMM, video, analitika), 30+ brend va 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet.
 
 Amaliy qoidalar:
 

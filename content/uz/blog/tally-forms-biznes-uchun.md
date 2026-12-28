@@ -58,7 +58,7 @@ Raqiblar tariflari tez o‘zgaradi, shuning uchun jadvalda aniq limit yozmadik. 
 
 ## Level Marketing tajribasi: forma lid narxini qanday o‘zgartiradi
 
-Toshkentdagi Level Marketing agentligida 25 dan ortiq mutaxassis ishlaydi, 50 dan ortiq loyiha va $700 000 dan ortiq reklama byudjeti bizning Meta kabinetlarimizdan o‘tgan. Forma bilan kundalik ish qilamiz: Meta lid-forma reklamalarining narxi to‘g‘ridan-to‘g‘ri forma qanday tuzilganiga bog‘liq.
+Toshkentdagi Level Marketing agentligida 25 dan ortiq mutaxassis ishlaydi, 200 dan ortiq loyiha va $700 000 dan ortiq reklama byudjeti bizning Meta kabinetlarimizdan o‘tgan. Forma bilan kundalik ish qilamiz: Meta lid-forma reklamalarining narxi to‘g‘ridan-to‘g‘ri forma qanday tuzilganiga bog‘liq.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamasi, 2026-yil noyabrigacha):
 

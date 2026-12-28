@@ -69,7 +69,7 @@ Shuning uchun «sardor2007super» o‘rniga ism-familiya ko‘rinishidagi sodda 
 
 ## Level Marketing tajribasi: akkaunt kimning nomida
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaydi, 50 dan ortiq loyiha qilgan. Har oy hisobotni mijoz ofisida shaxsan taqdim etamiz, ya’ni ishimiz biznes egalari bilan yuzma-yuz o‘tadi.
+Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaydi, 200 dan ortiq loyiha qilgan. Har oy hisobotni mijoz ofisida shaxsan taqdim etamiz, ya’ni ishimiz biznes egalari bilan yuzma-yuz o‘tadi.
 
 iCloud bo‘yicha maslahatimiz sodda. Kompaniya telefonidagi Apple Account xodimning shaxsiy pochtasiga bog‘lanmasin: aks holda u ishdan ketganda suratlar, videolar va kontaktlar u bilan ketadi. Akkauntni kompaniya nazoratidagi pochtaga oching, ishonchli raqam sifatida rahbarning raqamini qo‘ying va kim parolni bilishini yozib boring. Reklama uchun olingan xom videolarni faqat bitta telefonda saqlamang, suratga olish kunining o‘zida umumiy bulutli papkaga ko‘chiring. Reklama va arizalaringizni birga ko‘rib chiqmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

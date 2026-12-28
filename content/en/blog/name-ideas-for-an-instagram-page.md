@@ -51,7 +51,7 @@ Illustrative example: "@sh.shirinliklar" turns into noise when spoken, while "@s
 
 ## From Level Marketing's experience: the name is only the start
 
-Level Marketing is a marketing agency in Tashkent: 30+ brands trust us, our team has 25+ specialists, and we have worked on more than 50 projects. Our standing advice to clients is to make sure the profile answers three questions before any ad money is spent: who you are, what you sell and how to reach you.
+Level Marketing is a marketing agency in Tashkent: 30+ brands trust us, our team has 25+ specialists, and we have worked on more than 200 projects. Our standing advice to clients is to make sure the profile answers three questions before any ad money is spent: who you are, what you sell and how to reach you.
 
 Reply speed matters just as much. We aim to answer a lead within 30 minutes, and a clever username does not help if direct messages wait until evening. For an example of gaining an audience organically, see the [AutoRobot case](/en/blog/case-autorobot/).
 

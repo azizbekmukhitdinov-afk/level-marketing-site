@@ -49,7 +49,7 @@ Hududiy sozlamaga qarab formulada nuqtali vergul o‘rniga vergul kerak bo‘lis
 
 ## Level Marketing tajribasi: biznes pulini shaxsiy byudjetdan ajratish
 
-Level Marketing — Toshkentdagi marketing agentlik: 3 yillik tajriba, 25 dan ortiq mutaxassis va 50 dan ko‘p loyiha. Reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan. Shu ish nuqtayi nazaridan tadbirkorga bir maslahatimiz bor: reklama puli uydagi uch savatning birortasiga tushmasin, u biznes hisobidan chiqsin va alohida rejalansin.
+Level Marketing — Toshkentdagi marketing agentlik: 3 yillik tajriba, 25 dan ortiq mutaxassis va 200 dan ko‘p loyiha. Reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan. Shu ish nuqtayi nazaridan tadbirkorga bir maslahatimiz bor: reklama puli uydagi uch savatning birortasiga tushmasin, u biznes hisobidan chiqsin va alohida rejalansin.
 
 Reklama byudjetini his-tuyg‘u bilan emas, lid narxi bilan hisoblash qulay. Reklama kabinetlarimiz bo‘yicha lid-forma reklamasida o‘rtacha lid narxi ta’limda 1,59 dollar, mebel va interyerda 4,39 dollar, B2B va ishlab chiqarishda 1,89 dollar. Bular reklama raqamlari, sotuv emas. Masalan, o‘quv markazi 200 ta lid istasa, taxminan 318 dollar ajratishi kerakligini oldindan ko‘radi va bu summani oilaviy jamg‘armadan “vaqtincha” olmaydi.
 

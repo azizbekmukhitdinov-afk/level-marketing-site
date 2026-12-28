@@ -49,7 +49,7 @@ A funnel splits the journey into stages. An illustrative example for an online c
 If advertising cost 3,000,000 soʻm, each payment costs 600,000. If the profit on a course is less, do not raise the budget; fix the weakest step, here the move from lead to trial.
 
 ## From Level Marketing's experience: seeing the whole route in one table
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists, over 30 brands trusting us and more than 50 projects. Our process has six steps: starting point, strategy, content, launch, optimisation and report. We advise digital marketers to start from point A in numbers, since without them nobody can prove growth a month later. In education lead-form accounts our average lead cost is about $1.59, and a free first step made leads several times cheaper. Replying to a lead within 30 minutes is also our rule. To find the weak spot in your funnel together, [book a free audit](/en/request/).
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists, over 30 brands trusting us and more than 200 projects. Our process has six steps: starting point, strategy, content, launch, optimisation and report. We advise digital marketers to start from point A in numbers, since without them nobody can prove growth a month later. In education lead-form accounts our average lead cost is about $1.59, and a free first step made leads several times cheaper. Replying to a lead within 30 minutes is also our rule. To find the weak spot in your funnel together, [book a free audit](/en/request/).
 
 Then every decision has a number behind it.
 

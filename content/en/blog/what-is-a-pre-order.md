@@ -43,7 +43,7 @@ An add-on can be offered at checkout; see [upselling and cross-selling](/en/blog
 
 ## From Level Marketing's experience: filling a waiting list with ads
 
-Level Marketing is an agency in Tashkent that has worked on more than 50 projects and managed over $700,000 of Meta ad budget. For pre-order ads we advise keeping the request easy: a photo or short video, a concrete date and price, and a form asking only for name and phone. In education we have seen that a free first step, such as a trial lesson or master class, makes leads several times cheaper, with an average lead of $1.59 across our accounts. That is a different niche, but it suggests starting with a free sign-up.
+Level Marketing is an agency in Tashkent that has worked on more than 200 projects and managed over $700,000 of Meta ad budget. For pre-order ads we advise keeping the request easy: a photo or short video, a concrete date and price, and a form asking only for name and phone. In education we have seen that a free first step, such as a trial lesson or master class, makes leads several times cheaper, with an average lead of $1.59 across our accounts. That is a different niche, but it suggests starting with a free sign-up.
 
 Reply to a lead within 30 minutes, because people who are waiting cool off quickly. We can plan a pre-order campaign at a [free audit](/en/request/).
 

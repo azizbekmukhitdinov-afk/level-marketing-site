@@ -53,7 +53,7 @@ These proportions may not fit your niche. Calculate the total budget with the lo
 
 ## From Level Marketing's experience: B2B, real estate and medicine in the regions
 
-Level Marketing is a marketing agency in Tashkent: 25+ specialists, 30+ brands and more than 50 projects. We do not break our figures down by city, so the figures below are averages for the "regions" as a whole, not this city.
+Level Marketing is a marketing agency in Tashkent: 25+ specialists, 30+ brands and more than 200 projects. We do not break our figures down by city, so the figures below are averages for the "regions" as a whole, not this city.
 
 Across our Meta ad accounts (lead forms, all periods to November 2026) a B2B and production lead costs $1.33 on average in the regions against $2.18 in Tashkent, so the regions are cheaper there. In real estate it is the opposite: $1.29 for the whole country and $2.75 in the regions. In medicine there is almost no difference between Tashkent and the regions: cost per lead ranges from $0.15 to $3 depending on the service.
 

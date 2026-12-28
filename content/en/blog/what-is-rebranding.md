@@ -54,7 +54,7 @@ Result: 0–1, leave it alone; 2–3, consider a refresh or repositioning; 4 or 
 
 ## From Level Marketing's experience: numbers before a new logo
 
-Level Marketing has worked in Tashkent for three years, and our founder Aziz Mukhitdinov has six years in marketing. The agency has handled more than 50 projects and over $700,000 of ad budgets. In our accounts a Tashkent-only audience costs more than a country-wide one in many niches (for courses, $1.58 against $0.55 per lead). So a complaint that "the ads do not work" is not always about the brand: geography, the offer or the video may be the cause.
+Level Marketing has worked in Tashkent for three years, and our founder Aziz Mukhitdinov has six years in marketing. The agency has handled more than 200 projects and over $700,000 of ad budgets. In our accounts a Tashkent-only audience costs more than a country-wide one in many niches (for courses, $1.58 against $0.55 per lead). So a complaint that "the ads do not work" is not always about the brand: geography, the offer or the video may be the cause.
 
 Before deciding on a rebrand, we advise writing down current indicators: searches for your name, cost per enquiry and the share of repeat customers. After the change you will have something to compare against. To work out whether the problem lies in the brand or in the advertising, [ask for a free audit](/en/request/).
 

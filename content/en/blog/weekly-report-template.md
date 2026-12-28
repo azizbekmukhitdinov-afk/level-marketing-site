@@ -61,7 +61,7 @@ Daily and monthly sales formats are covered in our guide to [sales reports](/en/
 
 ## From Level Marketing's experience: reports exist to drive decisions
 
-Level Marketing is a marketing agency in Tashkent with three years of work, 25+ specialists, 50+ projects and more than 700,000 US dollars of managed ad budgets. We work in six steps and treat strategy as plan against actual. We present the monthly report in person at the client’s office, because sending numbers and discussing them together are different things. For weekly reports we recommend the same habit: next to each figure write what you will do about it. If the cost per lead changes, record the reason and the next step. If you would like a second pair of eyes on your ad reporting, [request a free audit](/en/request/).
+Level Marketing is a marketing agency in Tashkent with three years of work, 25+ specialists, 200+ projects and more than 700,000 US dollars of managed ad budgets. We work in six steps and treat strategy as plan against actual. We present the monthly report in person at the client’s office, because sending numbers and discussing them together are different things. For weekly reports we recommend the same habit: next to each figure write what you will do about it. If the cost per lead changes, record the reason and the next step. If you would like a second pair of eyes on your ad reporting, [request a free audit](/en/request/).
 
 Write down the data sources once as well: spend from the ad account, leads from the CRM, revenue from the till. The weekly argument about which number is right then stops.
 

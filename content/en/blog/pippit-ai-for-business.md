@@ -64,7 +64,7 @@ A holiday, a promotion or a welcome for a new customer: a photo of the owner or 
 
 ## From Level Marketing's experience: how to check AI video ads
 
-Level Marketing is a marketing agency in Tashkent: we have worked for 3 years, with more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed. The numbers are averages across our Meta ad accounts and describe ads, not sales.
+Level Marketing is a marketing agency in Tashkent: we have worked for 3 years, with more than 25 specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed. The numbers are averages across our Meta ad accounts and describe ads, not sales.
 
 About video: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead. A practical tip: however fast AI makes videos, the first seconds and a precise offer decide the result. So use an AI tool for "many variants", not for "a ready idea".
 

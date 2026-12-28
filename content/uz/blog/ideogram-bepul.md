@@ -57,7 +57,7 @@ Har safar faqat bitta narsani o‘zgartiring, aks holda nima ishlaganini bilmays
 
 ## Level Marketing tajribasi: kreativni test hal qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq byudjet. Biz 3 000 ga yaqin o‘z reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Shu sabab rasm generatoriga ham «chiroyli» deb emas, «to‘xtatadimi» deb qarashni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq byudjet. Biz 3 000 ga yaqin o‘z reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Shu sabab rasm generatoriga ham «chiroyli» deb emas, «to‘xtatadimi» deb qarashni maslahat beramiz.
 
 Amaliy tartib: bitta taklif uchun ikki-uch xil fon yarating, narx va chaqiruvni o‘zingiz yozing, keyin kichik byudjet bilan qaysi biri arizani arzonroq olib kelishini tekshiring. Bitta rasmning yoqqani hali natija emas. Reklama rejangizni birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

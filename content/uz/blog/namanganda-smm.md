@@ -80,7 +80,7 @@ Ulushlar boshlang‘ich nuqta, ikki oydan keyin o‘z saqlash va DM statistikang
 
 ## Level Marketing tajribasi: ta’lim va chakana savdo raqamlari
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil ishlaydi. Bizda 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi va 50 dan ortiq loyiha bor. Shaharlar kesimida alohida raqam ajratmaymiz, shuning uchun quyidagi raqamlar shaharga emas, «viloyatlar»ga bo‘lgan umumiy o‘rtachalar.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil ishlaydi. Bizda 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi va 200 dan ortiq loyiha bor. Shaharlar kesimida alohida raqam ajratmaymiz, shuning uchun quyidagi raqamlar shaharga emas, «viloyatlar»ga bo‘lgan umumiy o‘rtachalar.
 
 Reklama kabinetlarimizdagi lid-forma raqamlari (Meta, 2026-yil noyabrgacha):
 

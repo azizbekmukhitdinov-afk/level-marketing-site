@@ -55,7 +55,7 @@ The data is illustrative. Put plain wording under the form: "I agree to receive 
 
 ## From Level Marketing's experience: collecting a contact is half the job
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects delivered. Replying to a lead within 30 minutes is our working rule, and the AI assistant in our CRM reminds the team about leads that have had no call.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects delivered. Replying to a lead within 30 minutes is our working rule, and the AI assistant in our CRM reminds the team about leads that have had no call.
 
 Our advice to anyone building a list: before opening a new source, write down who answers an enquiry and how quickly. Otherwise a number brought in by ads becomes a dead row. If you collect through ads, first test one offer on a small budget and count the share of qualified leads. In B2B a call button often works better than a form, which is worth comparing too. If you would like to go through your sources together, [request a free audit](/en/request/).
 

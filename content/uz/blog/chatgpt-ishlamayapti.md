@@ -66,7 +66,7 @@ Bepul tarifda limitga yetganda ChatGPT odatda qachon qayta urinish mumkinligini 
 
 ## Level Marketing tajribasi: AI to‘xtasa, ish to‘xtamasin
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ko‘p loyiha. O‘z CRM tizimimizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan AI yordamchi bor, shuning uchun AI’ga bog‘lanib qolish xavfini jiddiy qabul qilamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ko‘p loyiha. O‘z CRM tizimimizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan AI yordamchi bor, shuning uchun AI’ga bog‘lanib qolish xavfini jiddiy qabul qilamiz.
 
 Biznesga maslahatimiz: eng kerakli promptlar, mahsulot tavsifi va javob shablonlarini chat ichida emas, umumiy hujjatda saqlang. Shunda ChatGPT ochilmasa, menejer mijozga shablon bilan javob beradi yoki matnni boshqa vositaga ko‘chiradi. Mijoz AI tiklanishini kutmaydi: yangi lidga 30 daqiqa ichida javob berish o‘zimizning qoidamiz.
 

@@ -67,7 +67,7 @@ Gather facts first and write sentences second.
 
 ## From Level Marketing's experience: a platform makes ad copy easier
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects behind it. Our work runs in six steps: brief and starting point, strategy, content, launch, optimisation and report. We have transcribed and compared about 3,000 of our own ad videos, so we know that hooks and messages should be checked with numbers rather than guesses.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects behind it. Our work runs in six steps: brief and starting point, strategy, content, launch, optimisation and report. We have transcribed and compared about 3,000 of our own ad videos, so we know that hooks and messages should be checked with numbers rather than guesses.
 
 A platform feeds this directly: the "problem" line becomes the opening hook of a video, and the "proof" line supplies the next shots. We suggest taking three messages from it (problem, result and proof), testing each as a separate ad and leading with the one that brings the best and most affordable enquiries. Write the test results back into the platform: the problem and proof that caught attention best are the base for the next round of content. We can look at how to start in your business during a [free audit](/en/request/).
 

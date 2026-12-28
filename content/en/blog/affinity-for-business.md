@@ -108,7 +108,7 @@ Read the result yourself: an AI can invent ingredients, shelf life and certifica
 
 ## From Level Marketing's experience: brand materials in one style
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with a founder who has 6 years in marketing. We have 25+ specialists, 30+ brands trust us and we have worked on 50+ projects.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with a founder who has 6 years in marketing. We have 25+ specialists, 30+ brands trust us and we have worked on 200+ projects.
 
 Whatever software you use, advertising reads better when all brand materials share one style. Practical advice:
 

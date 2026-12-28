@@ -88,7 +88,7 @@ Sales idea: an ad before holidays ("A photo of grandpa or grandma is a gift") pl
 
 ## From Level Marketing's experience: a free sample and reply speed
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Here are the practical rules from our data that apply to a photo restoration service.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. Here are the practical rules from our data that apply to a photo restoration service.
 
 First, a **free first step**. In education accounts, a free entry such as a trial lesson or master class makes a lead several times cheaper. The same logic applies here: show the customer a free before/after on one of their own photos. A before/after sample earns more trust than an ad with a price alone.
 

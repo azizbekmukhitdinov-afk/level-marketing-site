@@ -43,7 +43,7 @@ Avtomatik natijada tugunlar ko‘p, chiziqlar to‘lqinsimon bo‘ladi. Aylana v
 
 ## Level Marketing tajribasi: fayl tartibi reklamani tezlashtiradi
 
-Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentlik, 50 dan ortiq loyiha qilganmiz. Ishimiz brif va A nuqtadan boshlanadi, Reels’ni 48 soatda tayyorlaymiz.
+Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentlik, 200 dan ortiq loyiha qilganmiz. Ishimiz brif va A nuqtadan boshlanadi, Reels’ni 48 soatda tayyorlaymiz.
 
 Maslahat: yangi hamkorlikni boshlashdan oldin logotipning vektor nusxasi, shrift nomi va rang kodlarini bitta papkaga yig‘ing. Aks holda har bir banner va videoda xira rasm qidirib vaqt ketadi, peshlavhada esa sifat pasaygani ko‘rinib qoladi. Vektorni faqat bir marta tartibga soling va barcha ijrochilarga o‘shani bering. Brend materiallari va reklamangizni ko‘rib chiqish uchun [bepul audit so‘rang](/ariza/).
 

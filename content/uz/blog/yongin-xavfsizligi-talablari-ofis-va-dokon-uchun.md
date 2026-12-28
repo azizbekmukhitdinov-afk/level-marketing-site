@@ -51,7 +51,7 @@ Avtomatik o‘chirish qurilmalari va signalizatsiya kerak yoki yo‘qligi obyekt
 
 ## Level Marketing tajribasi: ochilishdan oldin nimani tekshirish kerak
 
-Level Marketing — Toshkentdagi marketing agentlik: 3 yillik faoliyat, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Portfelimizda mebel va interyer sohasida 20 dan ortiq, restoran, ovqatlanish va mehmonxona yo‘nalishida 10 dan ortiq biznes bor — bu sohalarning barchasi jismoniy joyga bog‘liq.
+Level Marketing — Toshkentdagi marketing agentlik: 3 yillik faoliyat, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Portfelimizda mebel va interyer sohasida 20 dan ortiq, restoran, ovqatlanish va mehmonxona yo‘nalishida 10 dan ortiq biznes bor — bu sohalarning barchasi jismoniy joyga bog‘liq.
 
 Reklama mijozni eshikka olib keladi, lekin eshik ortidagi tartib sizga bog‘liq. Maslahatimiz: ochilish aksiyasini e’lon qilishdan oldin yong‘in xavfsizligini alohida tekshirib chiqing. Ochilish kuni odam ko‘payadi, shuning uchun chiqish yo‘liga aksiya stendi, sovg‘a qutilari yoki navbat to‘sig‘i qo‘yilmasin. Qoidalarning 362-bandi ommaviy savdo tadbirlarida tashrif buyuruvchilar soni loyihadagidan oshmasligini va mas’ul shaxs tayinlashni ham talab qiladi.
 

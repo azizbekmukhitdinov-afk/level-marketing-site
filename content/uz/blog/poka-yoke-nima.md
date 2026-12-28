@@ -67,7 +67,7 @@ Himoya ishlaganini bilish uchun oldin va keyin sanang. Masalan (shartli misol): 
 
 ## Level Marketing tajribasi: reklamada ham xatodan himoya kerak
 
-Level Marketing — Toshkentdagi marketing agentlik, 3 yildan beri faoliyat yuritamiz va 50 dan ortiq loyihada ishlaganmiz. Reklamada eng qimmat xatolar ko‘pincha kichik: noto‘g‘ri telefon raqami, ishlamaydigan havola, javobsiz qolgan lid. Maslahatimiz — har ishga tushirishdan oldin qisqa nazorat ro‘yxati yurgizing: forma sinov arizasi bilan tekshirildimi, telefon ochiladimi, lidlar qayerga tushadi.
+Level Marketing — Toshkentdagi marketing agentlik, 3 yildan beri faoliyat yuritamiz va 200 dan ortiq loyihada ishlaganmiz. Reklamada eng qimmat xatolar ko‘pincha kichik: noto‘g‘ri telefon raqami, ishlamaydigan havola, javobsiz qolgan lid. Maslahatimiz — har ishga tushirishdan oldin qisqa nazorat ro‘yxati yurgizing: forma sinov arizasi bilan tekshirildimi, telefon ochiladimi, lidlar qayerga tushadi.
 
 Javob vaqti ham jarayonga o‘rnatilishi kerak: biz lidga 30 daqiqa ichida javob berish me’yorini ushlaymiz, o‘z CRM tizimimizdagi sun’iy intellekt yordamchisi esa qo‘ng‘iroqsiz lidlarni eslatadi. Bu aynan «aniqlash» turidagi himoya. Sizning zanjiringizdagi teshiklarni [bepul auditda](/ariza/) tekshiramiz.
 

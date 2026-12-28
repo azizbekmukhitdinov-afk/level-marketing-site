@@ -46,7 +46,7 @@ O‘zbekistonda mahsulot xususiyati kelib chiqqan joyga bog‘liq bo‘lsa, uni 
 
 ## Level Marketing tajribasi: joy va auditoriyani alohida sinash
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, portfelimizda 50 dan ortiq loyiha bor, jumladan 5 ta turizm yo‘nalishidagi loyiha bilan ishlaganmiz. Hudud haqidagi xabar kimga ko‘rsatilishi natijaga kuchli ta’sir qiladi.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, portfelimizda 200 dan ortiq loyiha bor, jumladan 5 ta turizm yo‘nalishidagi loyiha bilan ishlaganmiz. Hudud haqidagi xabar kimga ko‘rsatilishi natijaga kuchli ta’sir qiladi.
 
 Meta reklama kabinetlarimizdagi lid-forma ma’lumotlarida ko‘pchilik sohalarda faqat Toshkent auditoriyasi butun mamlakat bo‘yicha auditoriyadan qimmatroqqa tushadi; tibbiyot bundan mustasno. Masalan, kurslarda Toshkentda ariza $1,58, butun mamlakatda $0,55. Turizm yoki hudud loyihasida bu raqamlar tayyor mo‘ljal emas, lekin bitta amaliy xulosa beradi: shahar va viloyat auditoriyasini alohida kampaniyada sinab, sifatini solishtiring. Arzon ariza har doim ham kelib boradigan mehmon degani emas.
 

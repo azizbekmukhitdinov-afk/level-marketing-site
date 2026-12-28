@@ -50,7 +50,7 @@ Illustrative example: a 120 cm shelf with 10 cm packs holds 12 facings. Weekly s
 
 ## From Level Marketing's experience: shelf and advert should promise the same
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects, some in retail. Across our ad accounts a lead-form lead cost $0.39 on average in electronics and tool shops and $4.39 in furniture and home goods. Merchandising is not offered as a separate service of ours, so the tip below is practical opinion, not a research result.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects, some in retail. Across our ad accounts a lead-form lead cost $0.39 on average in electronics and tool shops and $4.39 in furniture and home goods. Merchandising is not offered as a separate service of ours, so the tip below is practical opinion, not a research result.
 
 A product shown in an advert should be easy to find in the shop, near the entrance with a price tag. If someone trusted the advert and keeps searching, the money for that lead is wasted. We can check how advertising and the sales floor match in a [free audit](/en/request/).
 

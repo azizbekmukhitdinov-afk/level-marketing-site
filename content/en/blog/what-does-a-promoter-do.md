@@ -49,7 +49,7 @@ Even a shift that does not pay back may bring returning buyers. Check by compari
 
 ## From Level Marketing's experience: tracking promo results
 
-Level Marketing is a marketing agency in Tashkent with 3 years of work, more than 25 specialists and over 50 projects. We mostly run online advertising, but one rule suits both worlds: every contact needs a follow-up. We advise answering an online lead within 30 minutes, and calling numbers collected by a promoter on the same day, because interest cools by morning.
+Level Marketing is a marketing agency in Tashkent with 3 years of work, more than 25 specialists and over 200 projects. We mostly run online advertising, but one rule suits both worlds: every contact needs a follow-up. We advise answering an online lead within 30 minutes, and calling numbers collected by a promoter on the same day, because interest cools by morning.
 
 In our ad accounts the average lead cost for electronics and tool stores is about 0.39 dollars, and instalment offers bring it lower. If a promoter works in your store, run the same offer as a small ad and measure the two channels with separate promo codes. We can work out which pays better in a [free audit](/en/request/).
 

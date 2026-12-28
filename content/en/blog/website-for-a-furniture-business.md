@@ -84,7 +84,7 @@ Practical rules:
 
 ## From Level Marketing's experience: where a furniture customer is lost
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Our portfolio has 20+ furniture and interior projects.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. Our portfolio has 20+ furniture and interior projects.
 
 Across our ad accounts (lead-form ads, all periods to November 2026), furniture and interior campaigns spent roughly $20,000 and produced about 4,600 leads, an average of $4.39 per lead. These are ad figures, not sales.
 

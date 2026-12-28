@@ -51,7 +51,7 @@ Miqdor o‘zgarmas, masalan 800 dona bo‘lsa, By changing cell sifatida B1 ni t
 
 ## Level Marketing tajribasi: maqsaddan byudjetga
 
-Level Marketing Toshkentda 3 yildan beri ishlayotgan marketing agentligi, 50 dan ortiq loyiha qildik. Reklama rejasini ham maqsaddan orqaga hisoblash mumkin: kerakli sotuv soni, lidning sotuvga aylanishi va lid narxidan byudjet chiqadi.
+Level Marketing Toshkentda 3 yildan beri ishlayotgan marketing agentligi, 200 dan ortiq loyiha qildik. Reklama rejasini ham maqsaddan orqaga hisoblash mumkin: kerakli sotuv soni, lidning sotuvga aylanishi va lid narxidan byudjet chiqadi.
 
 Kabinetlarimiz bo‘yicha klinika va tibbiyotda o‘rtacha lid narxi 0,49 dollar, ammo xizmatga qarab 0,15 dan 3 dollargacha o‘zgaradi. Shuning uchun maslahatimiz: Goal Seek ga o‘rtacha qiymatni qo‘yib qo‘ya qolmang, o‘z xizmatingiz bo‘yicha kichik testdan olingan narx va aylanishni kiriting va eng yomon variantni ham hisoblab ko‘ring. Arizaning narxi arzon bo‘lishi sotuvni kafolatlamaydi.
 

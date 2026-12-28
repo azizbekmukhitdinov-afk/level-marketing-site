@@ -46,7 +46,7 @@ Before export, check that placed images are up to date, fonts are present and li
 
 ## From Level Marketing's experience: a clear brief saves time
 
-We are a marketing agency in Tashkent with more than 25 specialists, over 30 brands that trust us and more than 50 projects. Our process starts with a brief, followed by strategy and content. The same logic helps with print: a layout begun without a goal, audience and size often has to be redone.
+We are a marketing agency in Tashkent with more than 25 specialists, over 30 brands that trust us and more than 200 projects. Our process starts with a brief, followed by strategy and content. The same logic helps with print: a layout begun without a goal, audience and size often has to be redone.
 
 Our advice is to write one main message, one call to action and a way to measure in the brief, such as a dedicated QR code or promo code. Mark people who arrive from a flyer in your CRM by source and answer them as fast as an ad lead, within 30 minutes. See [How to measure offline advertising: QR codes, promo codes, CRM](/en/blog/measure-offline-advertising/) for measuring offline results.
 

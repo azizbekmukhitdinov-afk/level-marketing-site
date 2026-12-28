@@ -52,7 +52,7 @@ Oyiga 120 ta hujjat, har birini chop etish, imzolash, yuborish uchun xodim 8 daq
 
 ## Level Marketing tajribasi: tartib raqamlashtirishdan oldin keladi
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. O‘z CRM tizimimiz bor, unda AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi. Har oylik hisobot mijoz ofisida shaxsan taqdim etiladi.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. O‘z CRM tizimimiz bor, unda AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi. Har oylik hisobot mijoz ofisida shaxsan taqdim etiladi.
 
 Bizning maslahatimiz: raqamli tizim tartibsizlikni yo‘q qilmaydi. Avval kim hujjat tuzadi, kim tekshiradi, kim imzolaydi va qayerda saqlanadi — yozib oling, so‘ng vositani tanlang. Raqamli kanallaringiz va reklama hisobotingizni ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

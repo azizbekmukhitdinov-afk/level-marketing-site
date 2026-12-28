@@ -41,7 +41,7 @@ With ordinary ads you pay for views or clicks in advance and carry the risk. Wit
 
 ## From Level Marketing's experience: before you set a commission
 
-We have worked in Tashkent for three years and run more than 50 projects. Before deciding what to pay a partner, we advise finding out what an enquiry costs in your own advertising, because that is your yardstick.
+We have worked in Tashkent for three years and run more than 200 projects. Before deciding what to pay a partner, we advise finding out what an enquiry costs in your own advertising, because that is your yardstick.
 
 Averages from our ad accounts for Meta lead forms:
 

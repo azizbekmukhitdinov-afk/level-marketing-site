@@ -74,7 +74,7 @@ Firma uchun alohida ro‘yxatdan o‘tilmaydi. Rahbar avval jismoniy shaxs sifat
 
 ## Level Marketing tajribasi: direktor profili va biznes
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, portfelimizda 50 dan ortiq loyiha bor. Davlat xizmatlarida vositachilik qilmaymiz, ammo tadbirkorga bir amaliy maslahatimiz bor.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, portfelimizda 200 dan ortiq loyiha bor. Davlat xizmatlarida vositachilik qilmaymiz, ammo tadbirkorga bir amaliy maslahatimiz bor.
 
 Yuridik shaxsni OneID’ga faqat rahbarning o‘zi, o‘z kabinetidan STIR orqali bog‘laydi. Shuning uchun akkauntni yordamchi yoki buxgalter nomidan emas, rahbar ismidan oching va raqam ham uniki bo‘lsin. Login qayerda saqlanishi, ERI kalit kimda turishi va kim kira olishini bir varaqqa yozib qo‘ying, xodim almashganda qayta ko‘rib chiqing. Parol SMS’ni umumiy chatga tashlamang. Biznesingizdagi arizalar va javoblar tartibini ham tekshirib berishimizni xohlasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

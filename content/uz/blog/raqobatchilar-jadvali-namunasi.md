@@ -63,7 +63,7 @@ Hisob: biz — 3×0,3 + 4×0,2 + 3×0,3 + 5×0,2 = 3,6. A markaz — 1,5 + 0,6 +
 
 ## Level Marketing tajribasi: jadvalning reklama ustuni
 
-Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyihada qatnashganmiz. Reklama ustunini o‘qiyotganda bir narsani yodda tuting: raqobatchining lid narxini tashqaridan ko‘rib bo‘lmaydi, shuning uchun jadvalga faqat ko‘ringan narsani yozing — taklif, format va sana.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 200 dan ortiq loyihada qatnashganmiz. Reklama ustunini o‘qiyotganda bir narsani yodda tuting: raqobatchining lid narxini tashqaridan ko‘rib bo‘lmaydi, shuning uchun jadvalga faqat ko‘ringan narsani yozing — taklif, format va sana.
 
 O‘z tarafingizni solishtirish uchun reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxlari (Meta lid-forma reklamasi):
 

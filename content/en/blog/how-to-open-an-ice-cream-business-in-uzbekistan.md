@@ -39,7 +39,7 @@ Two things matter: people who will stop on a hot day, and shade or cool space. C
 
 ## From Level Marketing's experience: advertising a seasonal product
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 30 brands and over 50 projects. We have worked with more than 10 restaurant, food and hotel businesses and have no reliable average lead cost for this niche.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 30 brands and over 200 projects. We have worked with more than 10 restaurant, food and hotel businesses and have no reliable average lead cost for this niche.
 
 Ice cream is an impulse purchase, so we advise targeting the area around your point rather than the whole city and tying content to the weather: post more stories and short videos on hot days. We aim to show a new flavour in Reels within 48 hours so interest does not fade. Answer questions within 30 minutes, especially event requests. Measure results by visitors rather than likes: put a code word or small gift in the ad and count how many people mention it.
 

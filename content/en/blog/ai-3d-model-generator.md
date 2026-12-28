@@ -91,7 +91,7 @@ General possibilities for furniture: [AI for a furniture business](/en/blog/ai-f
 
 ## From Level Marketing's experience: 3D views in furniture and interiors
 
-Level Marketing is a marketing agency in Tashkent, working for 3 years. We have 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. In furniture and interiors we have 20+ projects.
+Level Marketing is a marketing agency in Tashkent, working for 3 years. We have 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. In furniture and interiors we have 20+ projects.
 
 Averages across our ad accounts (lead-form ads, periods to November 2026):
 

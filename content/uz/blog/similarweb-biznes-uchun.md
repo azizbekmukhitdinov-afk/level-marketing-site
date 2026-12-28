@@ -79,7 +79,7 @@ Hisob: qidiruvdan kelgan tashrif taxminan 84 000 × 0,34 = 28 560; ijtimoiy tarm
 
 ## Level Marketing tajribasi: raqobatchi trafigidan reklama qarorigacha
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Raqobatchi trafigi reklama qarori uchun faqat boshlang‘ich nuqta; haqiqiy qaror o‘z reklamangizdagi raqamlarga tayanadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Raqobatchi trafigi reklama qarori uchun faqat boshlang‘ich nuqta; haqiqiy qaror o‘z reklamangizdagi raqamlarga tayanadi.
 
 Kabinetlarimiz bo‘yicha B2B va ishlab chiqarish sohasida o‘rtacha lid narxi $1,89, shundan hududlarda $1,33, Toshkentda esa $2,18 (lid-forma reklamasi; bu reklama raqamlari, sotuv emas). Demak, Similarweb’da raqobatchining auditoriyasi Toshkent emas, hududlar bo‘lsa ham, reklama byudjetini bo‘lishda shu farqni hisobga oling. B2B uchun ko‘pincha forma o‘rniga qo‘ng‘iroq tugmasi yaxshiroq ishlaydi.
 

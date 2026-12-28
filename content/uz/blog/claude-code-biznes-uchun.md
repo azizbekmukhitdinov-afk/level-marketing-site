@@ -85,7 +85,7 @@ Yana bir xavf: agent ishonchli ko‘rinadigan, lekin noto‘g‘ri kod yozishi m
 
 ## Level Marketing tajribasi: avtomatlashtirishdan oldin nimani o‘lchash kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Quyidagi raqamlar Meta reklama kabinetlarimiz bo‘yicha o‘rtacha va sotuv emas, reklama ko‘rsatkichlari.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Quyidagi raqamlar Meta reklama kabinetlarimiz bo‘yicha o‘rtacha va sotuv emas, reklama ko‘rsatkichlari.
 
 Eng ko‘p uchraydigan holat: tadbirkor «arizalarni avtomat qaytaradigan dastur kerak» deydi, lekin arizalar nechta kelayotganini va qanchaga tushayotganini bilmaydi. Shuning uchun jarayonimiz birinchi qadamdan boshlanadi: brif va nuqta A, so‘ng strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Avtomatlashtirish ham shu tartibda: avval o‘lchang, keyin quring.
 

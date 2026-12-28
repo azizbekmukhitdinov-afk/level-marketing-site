@@ -114,7 +114,7 @@ Magic Mask odam yoki buyumni fondan ajratib beradi, shunda faqat unga rang yoki 
 
 ## Level Marketing tajribasi: dastur emas, birinchi soniyalar
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha, jamoada 25 dan ortiq mutaxassis. O‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Video uzunligi va hook bo‘yicha qoidalarimiz shu tahlildan chiqadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 200 dan ortiq loyiha, jamoada 25 dan ortiq mutaxassis. O‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Video uzunligi va hook bo‘yicha qoidalarimiz shu tahlildan chiqadi.
 
 Resolve o‘rganayotgan tadbirkorga bundan amaliy xulosa: rangga soat sarflashdan oldin birinchi kadr va birinchi gapni tekshiring. Montaj dasturida buni arzon sinash mumkin: bitta asosiy video, ikki xil ochilish. Timeline’ni nusxalab (**Duplicate Timeline**), faqat birinchi 3 soniyani almashtiring va ikkalasini eksport qiling.
 

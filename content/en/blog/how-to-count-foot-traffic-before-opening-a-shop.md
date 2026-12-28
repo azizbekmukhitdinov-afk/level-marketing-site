@@ -76,7 +76,7 @@ Composition matters as much as numbers. A children’s clothing shop gains littl
 
 ## From Level Marketing's experience: district and audience
 
-Level Marketing is a three-year-old Tashkent marketing agency with more than 50 projects. Across our ad accounts, in many niches a Tashkent-only audience costs more than a country-wide one: a tool store’s lead is $0.45 country-wide against $0.68, and furniture leads are about $2 in Tashkent against $0.4 in the regions. Medicine is the exception.
+Level Marketing is a three-year-old Tashkent marketing agency with more than 200 projects. Across our ad accounts, in many niches a Tashkent-only audience costs more than a country-wide one: a tool store’s lead is $0.45 country-wide against $0.68, and furniture leads are about $2 in Tashkent against $0.4 in the regions. Medicine is the exception.
 
 For a shop, physical footfall depends on the district while advertising can bring a wider audience. Plan both before opening, and a [free audit](/en/request/) helps.
 

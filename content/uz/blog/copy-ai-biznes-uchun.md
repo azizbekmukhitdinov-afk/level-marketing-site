@@ -65,7 +65,7 @@ B2B savdoda birinchi xat javobsiz qolishining asosiy sababi — u «biz haqimizd
 
 ## Level Marketing tajribasi: matn AI’dan, qaror ma’lumotdan
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan. Jamoada 25+ mutaxassis: target, SMM, video va analitika.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan. Jamoada 25+ mutaxassis: target, SMM, video va analitika.
 
 Matn bo‘yicha asosiy saboqni o‘z reklama videolarimizdan oldik. Taxminan 3 000 ta videoni matnga aylantirib, hook rate, hold rate va lid narxini solishtirdik. Shundan hook va video uzunligi bo‘yicha qoidalarimiz chiqdi. Amaliy xulosa: generator o‘nlab hook beradi, lekin qaysi biri ishlashini faqat reklama hisoboti ko‘rsatadi. Shuning uchun har matnni kichik byudjetda sinashni va g‘olibini qoldirishni tavsiya qilamiz.
 

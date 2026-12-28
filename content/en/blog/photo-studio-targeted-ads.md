@@ -76,7 +76,7 @@ For hooks and length see [Reels hooks](/en/blog/reels-hooks/) and [Reels length]
 
 ## From Level Marketing's experience: turning empty hours into enquiries
 
-We are a marketing agency in Tashkent with 25+ specialists (target, SMM, video, analytics), more than 50 projects and over $700 000 of Meta ad budgets managed. We do not quote a cost per lead for photo studios: we have no reliable figure for this niche, and moving a number over from a neighbouring niche would be dishonest.
+We are a marketing agency in Tashkent with 25+ specialists (target, SMM, video, analytics), more than 200 projects and over $700 000 of Meta ad budgets managed. We do not quote a cost per lead for photo studios: we have no reliable figure for this niche, and moving a number over from a neighbouring niche would be dishonest.
 
 What we can say for sure: in any service business running on lead forms, the result is decided less by the price of a lead than by the speed of the reply. Our standard is to answer a lead within 30 minutes. For a studio this is critical, because a photographer who hears about a free hour two hours later has already booked another studio.
 

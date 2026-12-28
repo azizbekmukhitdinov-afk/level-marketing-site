@@ -92,7 +92,7 @@ Always compare the result with the original: colour, text and details must match
 
 ## From Level Marketing's experience: catalogue photos and electronics ads
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. The numbers below are averages across our ad accounts (lead-form ads). They are ad numbers, not sales.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. The numbers below are averages across our ad accounts (lead-form ads). They are ad numbers, not sales.
 
 | Niche | Lead-form spend | Leads | Average cost per lead |
 |---|---|---|---|

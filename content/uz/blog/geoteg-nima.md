@@ -64,7 +64,7 @@ Matnda mo‘ljalni ham yozing: geoteg xaritada nuqtani ko‘rsatadi, mo‘ljal e
 
 ## Level Marketing tajribasi: hudud bo‘yicha narx farqi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 50 dan ortiq loyiha. Reklama kabinetlarimizdagi lead-forma e’lonlari bo‘yicha o‘rtacha hisobda ko‘p nishalarda faqat Toshkent auditoriyasi butun mamlakatga qaraganda qimmatroq chiqadi: o‘quv kurslarida taxminan $1,58 va $0,55, asbob-uskuna do‘konida $0,68 va $0,45. Tibbiyot bundan mustasno.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 200 dan ortiq loyiha. Reklama kabinetlarimizdagi lead-forma e’lonlari bo‘yicha o‘rtacha hisobda ko‘p nishalarda faqat Toshkent auditoriyasi butun mamlakatga qaraganda qimmatroq chiqadi: o‘quv kurslarida taxminan $1,58 va $0,55, asbob-uskuna do‘konida $0,68 va $0,45. Tibbiyot bundan mustasno.
 
 Bu geoteg haqida emas, reklama geografiyasi haqidagi raqamlar, lekin xulosa foydali: hudud biznesning haqiqiy xizmat radiusiga qarab tanlanadi. Mijoz faqat o‘zi kela oladigan kafe uchun aniq geoteg va yaqin atrof muhim; yetkazib beradigan do‘kon esa bitta shahar belgisi bilan cheklanmasligi kerak. Maslahatimiz: avval mijozlar qayerdan kelayotganini so‘rang, keyin hududni tanlang. Manzilli biznesingiz uchun qayerdan boshlashni bilmasangiz, [bepul auditga yoziling](/ariza/).
 

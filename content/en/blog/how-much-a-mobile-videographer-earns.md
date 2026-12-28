@@ -41,7 +41,7 @@ Duties and test task: [What a mobile videographer does: phone video for business
 
 ## From Level Marketing's experience: a working clip beats a count
 
-Level Marketing is a marketing agency in Tashkent with video specialists among 25+ people and more than 50 projects. We produce Reels within 48 hours, and we transcribed about 3,000 of our own ad videos and compared hook, retention and lead cost.
+Level Marketing is a marketing agency in Tashkent with video specialists among 25+ people and more than 200 projects. We produce Reels within 48 hours, and we transcribed about 3,000 of our own ad videos and compared hook, retention and lead cost.
 
 We advise videographers to offer hook variations and measurement, not just clips, so the price talk moves from "how many videos" to "what result". Do not promise sales, which also depend on the offer and the sales team. For a video plan, [request a free audit](/en/request/).
 

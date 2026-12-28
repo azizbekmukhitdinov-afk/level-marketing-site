@@ -120,7 +120,7 @@ Use window light and a clip-on mic. Technical rules: [Shooting Reels on a phone:
 
 ## From Level Marketing's experience: video and leads in education
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $700,000 of Meta ad budgets managed. In education (schools, learning centres, courses, trainers) we have worked on 25+ projects.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and more than $700,000 of Meta ad budgets managed. In education (schools, learning centres, courses, trainers) we have worked on 25+ projects.
 
 Across our ad accounts the average lead-form cost in education is about $1.59: $1.27 in Tashkent and $2.13 in the regions. These are ad numbers, not enrolled students. The key observation: a free first step (a trial lesson, a master class) makes a lead several times cheaper. That is why two of the three scripts above lead to a trial lesson.
 

@@ -119,7 +119,7 @@ Keep the grid in one style: the same light and 2–3 main colours.
 
 ## From Level Marketing's experience: what the profile solves for an atelier
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 25 specialists (target, SMM, video, analytics) and more than 50 projects. We have more than 5 projects in clothing, kids goods and jewellery; we give no figures for ateliers.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 25 specialists (target, SMM, video, analytics) and more than 200 projects. We have more than 5 projects in clothing, kids goods and jewellery; we give no figures for ateliers.
 
 What our practice says about the profile:
 

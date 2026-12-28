@@ -52,7 +52,7 @@ Unit cost fell by 857 soums from September to October and by only 176 the follow
 
 ## From Level Marketing's experience: volume does not always cheapen ads
 
-Level Marketing is an agency in Tashkent with 3 years of work, more than 25 specialists, over 50 projects and more than $700,000 of ad budgets managed. In marketing, economies of scale are clearest when finished creatives and a website serve several branches and share their cost. The price of a lead does not fall just because the budget rises; it depends much more on audience and offer.
+Level Marketing is an agency in Tashkent with 3 years of work, more than 25 specialists, over 200 projects and more than $700,000 of ad budgets managed. In marketing, economies of scale are clearest when finished creatives and a website serve several branches and share their cost. The price of a lead does not fall just because the budget rises; it depends much more on audience and offer.
 
 Averages from our accounts illustrate this: in B2B and production, a lead-form lead costs $1.33 in the regions and $2.18 in Tashkent. A wider audience can change the price, but it helps only if you can deliver to and serve those customers. We advise raising budgets in small steps while watching cost and quality of enquiries separately. These are advertising figures, not sales.
 

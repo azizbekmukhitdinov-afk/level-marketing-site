@@ -58,7 +58,7 @@ Sonlar shartli va taqqoslash tartibini ko‘rsatadi. Texnik yordamni o‘zingiz 
 
 ## Level Marketing tajribasi: platformadan oldin yo‘l
 
-Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentligi; 50 dan ortiq loyihada ishlaganmiz va Meta reklama kabinetlarida 700 000 dollardan ortiq budjet boshqarganmiz. Lid formali reklamada ko‘chmas mulk va qurilish bo‘yicha bitta lid o‘rtacha 2,02 dollar, huquqiy va buxgalteriya xizmatlarida esa 5 dan ortiq loyiha tajribamiz bor.
+Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentligi; 200 dan ortiq loyihada ishlaganmiz va Meta reklama kabinetlarida 700 000 dollardan ortiq budjet boshqarganmiz. Lid formali reklamada ko‘chmas mulk va qurilish bo‘yicha bitta lid o‘rtacha 2,02 dollar, huquqiy va buxgalteriya xizmatlarida esa 5 dan ortiq loyiha tajribamiz bor.
 
 Maslahatimiz: platforma haqida bahslashishdan oldin mijoz saytda nima qilishi kerakligini bitta gapda yozing: qo‘ng‘iroqmi, arizami, xaridmi. Keyin har ikki tizimda shu yo‘l necha bosishda bajarilishini sinang. Ko‘p hollarda natijani platforma emas, sahifadagi taklif va javob tezligi belgilaydi.
 

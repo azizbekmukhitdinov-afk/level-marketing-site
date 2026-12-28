@@ -86,7 +86,7 @@ Russian captions also distort prices, names and slang. One rule: numbers, names 
 
 ## From Level Marketing's experience: what you see once video is turned into text
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have worked on more than 50 projects, with 30+ brands and more than $700,000 of ad budgets managed in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent, three years old. We have worked on more than 200 projects, with 30+ brands and more than $700,000 of ad budgets managed in Meta ad accounts.
 
 One piece of our work touches subtitles directly: we transcribed about 3,000 of our own ad videos and compared them by hook rate, hold rate and cost per lead. Our rules for hooks and video length came out of that analysis. Two conclusions for the reader:
 

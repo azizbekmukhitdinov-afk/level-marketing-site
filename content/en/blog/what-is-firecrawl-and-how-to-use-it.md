@@ -45,7 +45,7 @@ Illustrative example: an electronics shop in Tashkent checks 30 public price pag
 
 ## From Level Marketing's experience: ask before you collect
 
-Level Marketing is a marketing agency in Tashkent with 3 years of work, more than 50 projects and over 700,000 dollars of managed ad budgets. Across our ad accounts, average lead cost differs sharply by niche: about 0.39 dollars for electronics and tool stores and 4.39 for furniture and interiors. These are ad figures, not sales.
+Level Marketing is a marketing agency in Tashkent with 3 years of work, more than 200 projects and over 700,000 dollars of managed ad budgets. Across our ad accounts, average lead cost differs sharply by niche: about 0.39 dollars for electronics and tool stores and 4.39 for furniture and interiors. These are ad figures, not sales.
 
 The practical lesson is that watching competitor prices helps only when it changes a decision. Before you set up collection, answer three questions: what you will do if the number moves, who will look at it, and how often you truly need it. Without answers, a weekly manual check is enough. To see where your ads and website offer lose people, [request a free audit](/en/request/).
 

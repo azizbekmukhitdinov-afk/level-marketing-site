@@ -72,7 +72,7 @@ Har bir yuborilgan bayonnomaga raqam va sana bering: «2-versiya, 27.12». Qabul
 
 ## Level Marketing tajribasi: kelishuv yozma bo‘lsa, hisobot ham aniq
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 30 dan ortiq brend. Ishimiz brif va A nuqtadan boshlanib, reja-fakt strategiyasi, ishga tushirish, optimallashtirish va B nuqta hisoboti bilan davom etadi; oylik hisobot mijoz ofisida shaxsan topshiriladi.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va 30 dan ortiq brend. Ishimiz brif va A nuqtadan boshlanib, reja-fakt strategiyasi, ishga tushirish, optimallashtirish va B nuqta hisoboti bilan davom etadi; oylik hisobot mijoz ofisida shaxsan topshiriladi.
 
 Marketing shartnomasida quyidagi bandlar matnini alohida tekshiring: ish hajmi, reklama byudjeti kimdan yechilishi, natija o‘lchovi. Bayonnoma shu bandlarni ochiq muhokamaga chiqaradi. Imzolashdan oldin har bir raqamni jadvalga yozib chiqing. Hisobot va reklama ishini ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

@@ -56,7 +56,7 @@ Bu jadvalni kassa yoki ombor yoniga osib qo‘ysangiz, yangi xodim ham nima qili
 
 ## Level Marketing tajribasi: arizadan to‘lovgacha yozma iz
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, biz 50 dan ortiq loyihada ishlaganmiz. O‘z CRM tizimimizda qo‘ng‘iroqsiz qolgan arizalar haqida jamoaga eslatma yuboriladi; bundan kelib chiqadigan umumiy maslahat: har bosqich xotirada emas, tizimda ko‘rinsin.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, biz 200 dan ortiq loyihada ishlaganmiz. O‘z CRM tizimimizda qo‘ng‘iroqsiz qolgan arizalar haqida jamoaga eslatma yuboriladi; bundan kelib chiqadigan umumiy maslahat: har bosqich xotirada emas, tizimda ko‘rinsin.
 
 To‘lovga ham shuni qo‘llang. Buyurtma kartasida “to‘lov kutilmoqda”, “hisobda tasdiqlandi” va “topshirildi” holatlari alohida bo‘lsin, tasdiqlagan xodim ismi yozilsin. Shunda kechqurun buyurtmalar bilan tushumni solishtirish bir necha daqiqalik ish bo‘ladi, soxta chek esa shu kunning o‘zida aniqlanadi. Reklama arizalari sotuvga aylanishigacha bo‘lgan yo‘lni birga ko‘rib chiqish uchun [bepul audit so‘rang](/ariza/).
 

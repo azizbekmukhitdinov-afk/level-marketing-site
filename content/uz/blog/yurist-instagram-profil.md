@@ -94,7 +94,7 @@ Farq reklamada emas, profilda: bir xil auditoriya, lekin odam nima uchun yozayot
 
 ## Level Marketing tajribasi: yuridik profilni so‘rovga aylantirish
 
-Yuridik, buxgalteriya va biznes xizmatlari sohasida 5 dan ortiq loyiha bilan ishlaganmiz. Umuman olganda Level Marketing — Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet.
+Yuridik, buxgalteriya va biznes xizmatlari sohasida 5 dan ortiq loyiha bilan ishlaganmiz. Umuman olganda Level Marketing — Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet.
 
 Shu tajribadan amaliyotchi uchun uchta qoida:
 

@@ -50,7 +50,7 @@ Do not put a number without a second proof into a pitch deck. For the deck itsel
 
 ## From Level Marketing's experience: read rivals through their ads too
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects. Crunchbase tells you who raised money, not what local buyers respond to. We studied about 3,000 of our own ad videos and drew our rules for hooks and video length from them.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects. Crunchbase tells you who raised money, not what local buyers respond to. We studied about 3,000 of our own ad videos and drew our rules for hooks and video length from them.
 
 Numbers differ sharply by niche: across our ad accounts a lead in B2B and production averages $1.89, in clinics $0.49. So when you research a competitor, open two sources together, the company database and its ads, then test your own offer on a small budget. We can discuss a starting benchmark for your niche in a [free audit](/en/request/).
 

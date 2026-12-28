@@ -51,7 +51,7 @@ Boshqa lavozimlarda ko‘rsatkich tanlash uchun [Xodimlar uchun KPI: administrat
 
 ## Level Marketing tajribasi: jadvalda natija va javobgarlik
 
-Level Marketing Toshkentdagi marketing agentlik: 3 yil, 30 dan ortiq brend ishonchi, 50 dan ortiq loyiha. Bizda mutaxassisning mukofoti mijozning xizmatni davom ettirishiga bog‘liq. Bu qoida jadvalga bitta fikr beradi: xodimning KPI’sida faqat bajarilgan ishlar soni emas, mijoz uchun oxirgi natija ham bo‘lsin.
+Level Marketing Toshkentdagi marketing agentlik: 3 yil, 30 dan ortiq brend ishonchi, 200 dan ortiq loyiha. Bizda mutaxassisning mukofoti mijozning xizmatni davom ettirishiga bog‘liq. Bu qoida jadvalga bitta fikr beradi: xodimning KPI’sida faqat bajarilgan ishlar soni emas, mijoz uchun oxirgi natija ham bo‘lsin.
 
 Ikkinchi maslahat: hisobot yuzma-yuz bo‘lsin. Biz oylik hisobotni mijoz ofisida shaxsan taqdim etamiz va hisobotda reja bilan faktni yonma-yon qo‘yamiz; sizning jamoangizda ham jadvalni ochib, birga o‘qish kelishmovchilikni kamaytiradi. Marketing jamoangiz uchun ko‘rsatkich tanlashda yordam kerak bo‘lsa, [bepul audit so‘rang](/ariza/).
 

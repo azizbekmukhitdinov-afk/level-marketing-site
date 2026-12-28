@@ -67,7 +67,7 @@ Yandex ID bilan birga pochta, Disk va boshqa xizmatlar ma’lumotlari ham o‘ch
 
 ## Level Marketing tajribasi: mijoz ma’lumoti shaxsiy chatda qolmasin
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, portfelda 50 dan ortiq loyiha bor. O‘z CRM’imizdagi sun’iy intellekt yordamchisi qo‘ng‘iroqlar sifatini tekshiradi va qo‘ng‘iroqsiz qolgan arizalarni eslatadi, shuning uchun bunday vositalarga savdo bo‘limining bir qismi sifatida qaraymiz.
+Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, portfelda 200 dan ortiq loyiha bor. O‘z CRM’imizdagi sun’iy intellekt yordamchisi qo‘ng‘iroqlar sifatini tekshiradi va qo‘ng‘iroqsiz qolgan arizalarni eslatadi, shuning uchun bunday vositalarga savdo bo‘limining bir qismi sifatida qaraymiz.
 
 Tadbirkorga maslahat: mijozlar bilan yozishmalar kompaniyada qolishi kerak. Menejer javob tayyorlayotib, ism va telefonlarni shaxsiy Yandex ID’dagi Alisa’ga qo‘ysa, ishdan ketgach ular unda qoladi. Chat-botga shaxsiy ma’lumot kiritilmasligini, arizalar esa CRM’ga yozilishini oldindan kelishib oling.
 

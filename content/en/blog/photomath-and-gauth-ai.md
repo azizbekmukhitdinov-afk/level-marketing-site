@@ -93,7 +93,7 @@ Along with the problem, a photo may include a name, class or other notes from th
 
 ## From Level Marketing's experience: what a centre shows parents
 
-Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, 50+ projects, more than $700,000 of ad budgets in Meta accounts. In education (schools, learning centres, courses, trainers) our portfolio holds 25+ projects. The numbers below are averages across our ad accounts (lead-form ads); they are ad numbers, not sales:
+Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, 200+ projects, more than $700,000 of ad budgets in Meta accounts. In education (schools, learning centres, courses, trainers) our portfolio holds 25+ projects. The numbers below are averages across our ad accounts (lead-form ads); they are ad numbers, not sales:
 
 | Region | Average lead cost in education |
 |---|---|

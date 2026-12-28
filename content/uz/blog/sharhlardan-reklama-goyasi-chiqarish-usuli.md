@@ -54,7 +54,7 @@ Bu misolda birinchi test uchun uyda o‘lchov mavzusi olinadi, ikkinchisi — mu
 
 ## Level Marketing tajribasi: birinchi soniyalar va mijoz so‘zi
 
-Level Marketing Toshkentda ishlaydigan marketing agentligi; 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyiha bajarilgan. Biz o‘zimizning taxminan 3 000 ta reklama videomizni o‘rganganmiz: matnini yozib chiqib, videoni ko‘rishda ushlab qolish ko‘rsatkichlarini va lid narxini solishtirganmiz. Boshlanish (hook) va video davomiyligi bo‘yicha qoidalarimiz shu ishdan kelib chiqqan.
+Level Marketing Toshkentda ishlaydigan marketing agentligi; 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyiha bajarilgan. Biz o‘zimizning taxminan 3 000 ta reklama videomizni o‘rganganmiz: matnini yozib chiqib, videoni ko‘rishda ushlab qolish ko‘rsatkichlarini va lid narxini solishtirganmiz. Boshlanish (hook) va video davomiyligi bo‘yicha qoidalarimiz shu ishdan kelib chiqqan.
 
 Sharhlar bilan ishlashda maslahatimiz: bitta mavzudan bitta kreativ emas, bir nechta boshlanish yozing va ularni alohida sinang. Masalan, birinchisi mijozning savoli bilan, ikkinchisi natija bilan, uchinchisi e’tiroz bilan boshlansin; qolgan qismi bir xil qoladi. Shunda farq aynan boshlanishda ekanini ko‘rasiz. Qaysi iborangiz eng kuchli ekanini birga ko‘rib chiqishni istasangiz, [bepul audit uchun yozing](/ariza/).
 

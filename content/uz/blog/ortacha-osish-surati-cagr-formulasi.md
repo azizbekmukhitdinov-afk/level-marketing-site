@@ -67,7 +67,7 @@ RRI argumentlari: davrlar soni, hozirgi qiymat, kelajak qiymat ([Microsoft ma’
 
 ## Level Marketing tajribasi: o‘sishni davrlar bo‘yicha ko‘rish
 
-Level Marketing Toshkentda 3 yildan beri ishlayotgan marketing agentligi, 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyiha qildik. Reklamada bitta kuchli oy bo‘yicha xulosa chiqarish xavfli: bayram mavsumi yoki aksiya raqamni vaqtincha ko‘tarishi mumkin.
+Level Marketing Toshkentda 3 yildan beri ishlayotgan marketing agentligi, 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyiha qildik. Reklamada bitta kuchli oy bo‘yicha xulosa chiqarish xavfli: bayram mavsumi yoki aksiya raqamni vaqtincha ko‘tarishi mumkin.
 
 Oylik hisobotni mijozning ofisida shaxsan taqdim qilamiz va unda reja bilan fakt yonma-yon turadi. Maslahatimiz: uzoq davr bo‘yicha tushum o‘sishini CAGR bilan, reklama samarasini esa oyma-oy lid narxi va sotuvga aylanish bilan kuzating — bu ikkalasi bir-birining o‘rnini bosmaydi. Kabinetlarimizda Toshkent va viloyat auditoriyasida narx farqi ham bo‘ladi, shuning uchun hududlarni alohida yozing.
 

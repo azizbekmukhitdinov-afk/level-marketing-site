@@ -50,7 +50,7 @@ Prompt qanchalik aniq bo‘lsa, AI shunchalik kam o‘ylab topadi. Quyidagilarni
 
 ## Level Marketing tajribasi: tarjima sotuv matniga aylanguncha
 
-Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi, 50 dan ziyod loyiha qilganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob-uskuna do‘konlarida lid-forma arizasining o‘rtacha narxi 0,39 dollar, muddatli to‘lov qo‘shilganda 0,16–0,47 dollar oralig‘ida bo‘ladi. Ishlab chiqarish va B2B yo‘nalishida esa o‘rtacha 1,89 dollar. Bu reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi, 200 dan ziyod loyiha qilganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob-uskuna do‘konlarida lid-forma arizasining o‘rtacha narxi 0,39 dollar, muddatli to‘lov qo‘shilganda 0,16–0,47 dollar oralig‘ida bo‘ladi. Ishlab chiqarish va B2B yo‘nalishida esa o‘rtacha 1,89 dollar. Bu reklama raqamlari, sotuv emas.
 
 Amaliy maslahatimiz oddiy: mijozning quvvat, o‘lcham va kafolat haqidagi savollariga javobni oldindan tayyorlab qo‘ying. Agar bu ma’lumot xitoycha hujjatdan xato ko‘chirilgan bo‘lsa, reklama ishlasa ham sotuv bo‘linmasi noto‘g‘ri javob beradi. Shuning uchun parametrlar jadvalini e’lon va sotuvchi uchun alohida tasdiqlashni maslahat beramiz. Ulgurji mijoz bilan ishlaganda formaga qaraganda qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Namuna sifatida [TEH keysini](/blog/keys-teh-elektr-asboblar/) ko‘ring. Kartochka va reklamangizni [bepul auditga](/ariza/) yuboring.
 

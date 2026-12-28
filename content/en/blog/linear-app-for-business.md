@@ -55,7 +55,7 @@ Language: the interface and documentation are in English; we could not confirm w
 
 ## From Level Marketing's experience: tie task statuses to work stages
 
-In agency work, task control is a daily question. Level Marketing is a Tashkent agency, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands and more than 50 projects. In a team like that, "who is doing what" comes up every day.
+In agency work, task control is a daily question. Level Marketing is a Tashkent agency, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands and more than 200 projects. In a team like that, "who is doing what" comes up every day.
 
 The first practical rule: tie the statuses in your task system to the stages of work. We run a project in 6 steps: brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B. In any system (Linear, Trello or Asana) name columns or statuses after these steps, and when a client asks "which stage are we at?", the answer is visible at a glance.
 

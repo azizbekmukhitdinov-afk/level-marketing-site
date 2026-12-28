@@ -79,7 +79,7 @@ Mehmonlarning telefon raqamlari ro‘yxatini ommaviy chatga yuklamang — [AI va
 
 ## Level Marketing tajribasi: tadbir biznesi uchun mijoz oqimi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor (target, SMM, video, analitika). 50 dan ortiq loyihada $700 000 dan ortiq reklama byudjetini boshqarganmiz (Meta reklama kabinetlari).
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor (target, SMM, video, analitika). 200 dan ortiq loyihada $700 000 dan ortiq reklama byudjetini boshqarganmiz (Meta reklama kabinetlari).
 
 To‘y va tadbir bo‘yicha alohida CPL raqamimiz yo‘q, shuning uchun uni to‘qimaymiz. Lekin restoran, ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz, ularning mijoz oqimi tadbir biznesiga yaqin: buyurtma uzoq o‘ylanadi, qaror oilada qabul qilinadi, birinchi javob tezligi hal qiladi. Bundan chiqadigan amaliy qoidalar:
 

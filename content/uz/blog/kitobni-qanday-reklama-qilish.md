@@ -68,7 +68,7 @@ Bir buyurtmaga reklama 30 000 so‘mdan oshsa, har bir nusxa zararga sotiladi. B
 
 ## Level Marketing tajribasi: muallif ham shaxsiy brend
 
-Biz Toshkentdagi marketing agentlikmiz, 30 dan ortiq brend bilan ishlaymiz va 50 dan ortiq loyiha qildik. Kitob reklamasida ko‘pincha mahsulotning o‘zidan oldin muallifga ishonch kerak bo‘ladi, shuning uchun yo‘l ekspertning shaxsiy brendiga o‘xshaydi: yuz, ovoz, takrorlanadigan rubrika. Shunday ishlar [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) sahifasida ko‘rsatilgan.
+Biz Toshkentdagi marketing agentlikmiz, 30 dan ortiq brend bilan ishlaymiz va 200 dan ortiq loyiha qildik. Kitob reklamasida ko‘pincha mahsulotning o‘zidan oldin muallifga ishonch kerak bo‘ladi, shuning uchun yo‘l ekspertning shaxsiy brendiga o‘xshaydi: yuz, ovoz, takrorlanadigan rubrika. Shunday ishlar [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) sahifasida ko‘rsatilgan.
 
 Biz o‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, birinchi soniyalarda ushlab qolish, oxirigacha ko‘rish va ariza narxini solishtirganmiz. Videolaringizni baholashda shu uch ko‘rsatkichni ko‘rishni maslahat beramiz: ko‘rishlar soni yaxshi, ammo buyurtma bermayotgan parchani topishga yordam beradi. Bu reklama ko‘rsatkichlari, sotuv kafolati emas: yakuniy natija kitobning o‘ziga, narxga va buyurtmani qabul qilish tezligiga ham bog‘liq. Bitta kitobdan 4–5 xil boshlanish bilan video qiling va pulni kuchlisiga qo‘shing. Reklama rejangizni bepul ko‘rib beramiz: [ariza qoldiring](/ariza/).
 

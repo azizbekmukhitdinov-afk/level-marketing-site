@@ -82,7 +82,7 @@ Add your industry's point as number twenty-one and give it an owner too.
 
 ## From Level Marketing's experience: marketing assets need protecting too
 
-Level Marketing is a marketing agency in Tashkent: in three years we have worked on more than 50 projects, with over 25 specialists. Marketing involves many logins: ad account, Instagram page, website, analytics, CRM. So we advise putting these on your protection list, not just accounting and banking.
+Level Marketing is a marketing agency in Tashkent: in three years we have worked on more than 200 projects, with over 25 specialists. Marketing involves many logins: ad account, Instagram page, website, analytics, CRM. So we advise putting these on your protection list, not just accounting and banking.
 
 A practical rule: give a contractor a separate permission rather than your password, and state in the contract when access ends. The company should always remain the owner. A CRM holds customer phone numbers, so decide separately who sees them and who may export them. To look at how your ads and lead flow are set up, [request a free audit](/en/request/); we review the marketing side.
 

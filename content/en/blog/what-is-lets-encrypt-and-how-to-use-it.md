@@ -38,7 +38,7 @@ They are links in one chain. TLS is the protocol that encrypts a connection; SSL
 
 ## From Level Marketing's experience: HTTPS on an ad landing page
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects. If someone clicks your ad and sees "not secure" in the browser, they will not fill in the form and the budget is wasted.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects. If someone clicks your ad and sees "not secure" in the browser, they will not fill in the form and the budget is wasted.
 
 Before launching, check five things: HTTPS opens, http redirects, the expiry date, the page on a phone and form submission. Then make sure leads are answered within 30 minutes. Education lead-form leads averaged about $1.59 across our ad accounts, so each lost form costs money. To review your site and ads together, [request a free audit](/en/request/).
 

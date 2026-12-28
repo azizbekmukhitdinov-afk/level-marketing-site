@@ -97,7 +97,7 @@ n8n qoralamani avtomatik saqlaydi, ammo [ishga tushgan versiya faqat Publish bil
 
 ## Level Marketing tajribasi: avtomatlashtirish qayerda pul tejaydi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Arizaga 30 daqiqa ichida javob berishni o‘zimiz uchun qoida qilganmiz, CRM’imizdagi AI yordamchi esa qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi. Shu ikki qoida ko‘rsatadi: yuqoridagi jarayonning asosiy foydasi chiroyli sxema emas, menejer arizani darhol ko‘rishi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Arizaga 30 daqiqa ichida javob berishni o‘zimiz uchun qoida qilganmiz, CRM’imizdagi AI yordamchi esa qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi. Shu ikki qoida ko‘rsatadi: yuqoridagi jarayonning asosiy foydasi chiroyli sxema emas, menejer arizani darhol ko‘rishi.
 
 Lid qanchalik qimmat bo‘lsa, yo‘qolgan bittasi shuncha qimmat. Bizning reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma narxi (2026-yil noyabrgacha):
 

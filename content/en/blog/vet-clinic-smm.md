@@ -64,7 +64,7 @@ How to film: [shooting Reels on a phone](/en/blog/shooting-reels-on-a-phone/). S
 
 ## From Level Marketing's experience: SMM that follows a process, not a mood
 
-Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, 30+ brands, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We do not quote a lead cost for vet clinics, because we have no reliable average for this niche and human-clinic numbers do not transfer. What we do have is process experience.
+Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, 30+ brands, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. We do not quote a lead cost for vet clinics, because we have no reliable average for this niche and human-clinic numbers do not transfer. What we do have is process experience.
 
 What applies to a vet clinic:
 

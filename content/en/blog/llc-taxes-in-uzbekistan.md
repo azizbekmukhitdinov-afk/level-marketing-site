@@ -52,7 +52,7 @@ In the general regime the result depends on the share of costs carrying VAT, so 
 
 ## From Level Marketing's experience: B2B clients and VAT
 
-Level Marketing is a three year old Tashkent agency with more than 50 projects. In B2B sales the regime also affects the client's decision: a VAT payer wants to offset the tax on your invoice. Across our ad accounts a B2B and manufacturing lead averages $1.89: $2.18 in Tashkent and $1.33 in the regions.
+Level Marketing is a three year old Tashkent agency with more than 200 projects. In B2B sales the regime also affects the client's decision: a VAT payer wants to offset the tax on your invoice. Across our ad accounts a B2B and manufacturing lead averages $1.89: $2.18 in Tashkent and $1.33 in the regions.
 
 Advice: say clearly in your offer whether the price includes VAT. The [TEH wholesale case](/en/blog/case-teh-power-tools/) may help too. We can review your sales funnel in a [free audit](/en/request/).
 

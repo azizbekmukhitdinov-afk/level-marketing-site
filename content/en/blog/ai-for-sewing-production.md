@@ -102,7 +102,7 @@ The time saving is illustrative too: a technologist who spent 6 hours a week wri
 
 ## From Level Marketing's experience: how manufacturers find orders
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (ads, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We have 10+ projects in B2B and production.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (ads, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. We have 10+ projects in B2B and production.
 
 Across our ad accounts (lead-form ads, all periods to November 2026) a lead in B2B and production costs about $1.89 on average: $2.18 in Tashkent and $1.33 in the regions. These are ad numbers, not sales.
 

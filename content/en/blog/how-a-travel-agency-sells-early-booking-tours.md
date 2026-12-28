@@ -38,7 +38,7 @@ This item decides trust. Before selling, state in writing the amount and deadlin
 
 ## From Level Marketing's experience: tour advertising
 
-We are a marketing agency in Tashkent with 5 tourism projects in our portfolio, out of more than 50 projects overall. We publish no average lead cost for tourism because our data is not enough for one, so we promise no figure.
+We are a marketing agency in Tashkent with 5 tourism projects in our portfolio, out of more than 200 projects overall. We publish no average lead cost for tourism because our data is not enough for one, so we promise no figure.
 
 A practical tip: in early booking ads ask one concrete question, such as “Where to go with the family in July?”, rather than leading with price, so a conversation starts at once. Try to reply within 30 minutes, as the client is writing to other agencies too. We present the monthly report in person at the client’s office. To plan a campaign, [request a free audit](/en/request/).
 

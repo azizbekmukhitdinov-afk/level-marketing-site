@@ -81,7 +81,7 @@ From columns product, stock, daily sales, work out "how many days it lasts": sto
 
 ## From Level Marketing's experience: what makes a number reliable
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. We work with numbers every day and repeat one rule: a tool can be fast, but a person answers for the number.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta ad accounts. We work with numbers every day and repeat one rule: a tool can be fast, but a person answers for the number.
 
 We transcribed about 3,000 of our own ad videos and put hook rate, hold rate and lead cost side by side. The main lesson for data work: what matters is not the formula but an agreement on what each column means. The same applies to Julius: "CPL = spend / leads" is something you write.
 

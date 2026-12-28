@@ -67,7 +67,7 @@ Our advice: start with "only when I invite it". Automatic mode can bring the bot
 
 ## From Level Marketing's experience: keeping leads alive at the call stage
 
-We are Level Marketing, a marketing agency in Tashkent, three years in business: 25+ specialists, 30+ brands, more than 50 projects and over $700,000 of Meta ad budgets managed. In our work an ad becomes a lead, a lead becomes a phone call, and that call is where a sale is most often lost.
+We are Level Marketing, a marketing agency in Tashkent, three years in business: 25+ specialists, 30+ brands, more than 200 projects and over $700,000 of Meta ad budgets managed. In our work an ad becomes a lead, a lead becomes a phone call, and that call is where a sale is most often lost.
 
 That is why we reply to a lead within 30 minutes, and why the AI assistant in our own CRM checks the quality of sales calls and reminds the team about leads nobody has called. The lesson for you: a recording tool does not improve sales by itself. It works only when it is decided who listens, and when. A transcript nobody opens is one more file in an archive.
 

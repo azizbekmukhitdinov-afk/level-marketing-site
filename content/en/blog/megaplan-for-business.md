@@ -93,7 +93,7 @@ Conclusion: in the first year, with the package and setup, the total is about 36
 
 ## From Level Marketing's experience: in B2B the lead cost depends on the region
 
-We are a marketing agency in Tashkent: 3 years, 50+ projects and more than $700,000 of ad budgets managed. We have more than 10 B2B and production projects. Numbers that help a company choosing a CRM:
+We are a marketing agency in Tashkent: 3 years, 200+ projects and more than $700,000 of ad budgets managed. We have more than 10 B2B and production projects. Numbers that help a company choosing a CRM:
 
 | Measure (across our ad accounts, Meta lead-form ads) | Value |
 |---|---|

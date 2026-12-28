@@ -79,7 +79,7 @@ Hamma kun majburiy emas. Bir o‘zi ishlaydigan vizajist uchun real reja: haftad
 
 Biz o‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, hook va ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirgan­miz; bu ishdan Reels uchun qoidalarimiz chiqqan. Vizajist uchun xulosa shunday: transformatsiya Reels’i birinchi soniyada natijani (tayyor yuz) ko‘rsatsin, jarayon esa undan keyin kelsin. «Bugun makiyaj qildim» deb boshlangan video odamni ushlab turmaydi.
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoada 25+ mutaxassis bor, 30 dan ortiq brend va 50 dan ortiq loyiha bilan ishlaganmiz. Ishimiz 6 bosqichdan iborat: brif va A nuqta, strategiya (reja va haqiqat), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Vizajist uchun shu ketma-ketlikning o‘zi ishlaydi:
+Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoada 25+ mutaxassis bor, 30 dan ortiq brend va 200 dan ortiq loyiha bilan ishlaganmiz. Ishimiz 6 bosqichdan iborat: brif va A nuqta, strategiya (reja va haqiqat), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Vizajist uchun shu ketma-ketlikning o‘zi ishlaydi:
 
 - brif: ayting, kimni olmoqchisiz — kelinlarni, kechki makiyaj mijozlarini yoki dars o‘quvchilarini;
 - strategiya: oy boshida jadvalni tuzing va oy oxirida rejadagi va chiqqan postlarni solishtiring: nima chiqmadi va nega;

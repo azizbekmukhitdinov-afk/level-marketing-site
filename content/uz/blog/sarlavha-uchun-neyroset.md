@@ -76,7 +76,7 @@ Endi tekshiruv: «erkin gapirish» — va’da juda katta, 8 haftada ko‘p odam
 
 ## Level Marketing tajribasi: sarlavha va birinchi soniyalar
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Sarlavhalar bo‘yicha uchta xulosa.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Sarlavhalar bo‘yicha uchta xulosa.
 
 Birinchi: biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirdik; hozirgi hook va video uzunligi qoidalarimiz shu tahlildan chiqqan. O‘quvchi uchun saboq: sarlavha — bu faqat so‘z emas, e’tiborni ushlab turish masalasi, shuning uchun sarlavha ham «bosildi/ko‘rildi» o‘lchamlari bilan baholanadi, did bilan emas.
 

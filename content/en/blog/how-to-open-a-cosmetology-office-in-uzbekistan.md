@@ -54,7 +54,7 @@ Work out break-even the same way. Say the average bill is 250,000 soum and mater
 
 ## From Level Marketing's experience: advertising clinics and cosmetology
 
-We are a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects behind us. Across our ad accounts, a lead-form enquiry in the clinics and medicine niche costs $0.49 on average, ranging from $0.15 to $3 depending on the service. Unlike most niches, there is hardly any gap between Tashkent and the regions.
+We are a three-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects behind us. Across our ad accounts, a lead-form enquiry in the clinics and medicine niche costs $0.49 on average, ranging from $0.15 to $3 depending on the service. Unlike most niches, there is hardly any gap between Tashkent and the regions.
 
 For a cosmetologist this means three things. Do not run a single "all services" advert, since the cost of an enquiry differs widely by procedure; give each one its own creative and compare. Reply to every enquiry within 30 minutes, which is our own rule. Before opening, collect people who want a time slot, not only followers. If you are building your own name as a specialist, look at our [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/). For a plan built around your office, [request a free audit](/en/request/).
 

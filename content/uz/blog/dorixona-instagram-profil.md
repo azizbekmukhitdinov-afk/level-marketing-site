@@ -94,7 +94,7 @@ Ritm: haftada 3–4 post, kuniga 1–2 Stories. Batafsil reja — [Instagram uch
 
 ## Level Marketing tajribasi: dorixona profilida ishonch
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Dorixona uchun alohida raqamlar bermaymiz: boshqa sohalarning ko‘rsatkichlarini bu yerga ko‘chirmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; jamoada 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Dorixona uchun alohida raqamlar bermaymiz: boshqa sohalarning ko‘rsatkichlarini bu yerga ko‘chirmaymiz.
 
 Profilga oid qoidalarimiz oddiy. Birinchidan, reklama va kontent birga ishlaydi: odam reklamani ko‘rib profilga kiradi, shuning uchun bio va aktuallar reklama va’dasini tasdiqlashi kerak. Ikkinchidan, o‘z reklama videolarimizning taxminan 3 000 tasini o‘rganganmiz: ularda birinchi soniyalarda aniq foyda bo‘lsa, ko‘rish davomiyligi yaxshi bo‘ladi. Profilda ham xuddi shu: «24/7», «yetkazib berish», «manzil» kabi aniq foyda birinchi qatorda turishi kerak.
 

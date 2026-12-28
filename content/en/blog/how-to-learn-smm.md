@@ -69,7 +69,7 @@ Spend 20 minutes on one of three: write five first lines for one post; break dow
 
 ## From Level Marketing's experience: what to practise first
 
-Level Marketing is a Tashkent marketing agency, three years old, with more than 25 specialists and over 50 projects. We transcribed around 3,000 of our own ad videos and compared how the first seconds hold viewers and what each lead costs. So our advice to beginners is to practise the opening line before polishing design, and to test every video with at least two different openings.
+Level Marketing is a Tashkent marketing agency, three years old, with more than 25 specialists and over 200 projects. We transcribed around 3,000 of our own ad videos and compared how the first seconds hold viewers and what each lead costs. So our advice to beginners is to practise the opening line before polishing design, and to test every video with at least two different openings.
 
 Our work runs in six steps: brief and starting point, strategy, content, launch, optimisation and a report on where you ended up. Repeating that chain on a small scale is useful, because content without a goal cannot be measured. We can review your business's social media in a [free audit](/en/request/).
 

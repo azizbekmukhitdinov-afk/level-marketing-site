@@ -86,7 +86,7 @@ Chat-yordamchi shartnomadagi muddat, jarima, kafolat va to‘lov bosqichlari bo�
 
 ## Level Marketing tajribasi: qurilish va ko‘chmas mulkda reklama raqamlari
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi; 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet boshqarganmiz. Quyidagilar bizning o‘z kabinetlarimiz bo‘yicha o‘rtacha reklama raqamlari (sotuv emas).
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi; 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet boshqarganmiz. Quyidagilar bizning o‘z kabinetlarimiz bo‘yicha o‘rtacha reklama raqamlari (sotuv emas).
 
 | Yo‘nalish | Lid formali reklama byudjeti | Lidlar | O‘rtacha lid narxi |
 |---|---|---|---|

@@ -63,7 +63,7 @@ Korxona nomi, manzili yoki huquqiy shakli o‘zgarsa, o‘zgarish ro‘yxatdan o
 
 ## Level Marketing tajribasi: ruxsat va reklama ketma-ketligi
 
-Level Marketing — Toshkentdagi marketing agentlik. Jamoamizda 25 dan ortiq mutaxassis bor, portfelimizda 50 dan ortiq loyiha. Litsenziya talab qiladigan sohalardan klinika va tibbiyot yo‘nalishida 15 dan ortiq loyiha bilan ishlaganmiz; reklama kabinetlarimizda bu yo‘nalishda lid-forma so‘rovining o‘rtacha narxi taxminan 0,49 dollar, xizmat turiga qarab 0,15 dan 3 dollargacha o‘zgaradi. Ta’limda esa o‘rtacha 1,59 dollar. Bular reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentlik. Jamoamizda 25 dan ortiq mutaxassis bor, portfelimizda 200 dan ortiq loyiha. Litsenziya talab qiladigan sohalardan klinika va tibbiyot yo‘nalishida 15 dan ortiq loyiha bilan ishlaganmiz; reklama kabinetlarimizda bu yo‘nalishda lid-forma so‘rovining o‘rtacha narxi taxminan 0,49 dollar, xizmat turiga qarab 0,15 dan 3 dollargacha o‘zgaradi. Ta’limda esa o‘rtacha 1,59 dollar. Bular reklama raqamlari, sotuv emas.
 
 Yana bir maslahat: ruxsat kutilayotgan haftalarni bo‘sh o‘tkazmang — sahifa matni, savol-javoblar va murojaatlarga javob beradigan xodimni shu paytda tayyorlang.
 

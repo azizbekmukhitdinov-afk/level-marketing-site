@@ -63,7 +63,7 @@ Kirim-chiqim pulning harakatini ko‘rsatadi, foyda esa sotilgan tovar qiymati b
 
 ## Level Marketing tajribasi: reklama xarajatini alohida qatorda ko‘rish
 
-Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassisimiz bor va 50 dan ortiq loyihada ishlaganmiz. Ishimiz 6 bosqichdan iborat: A nuqtani aniqlash, reja va haqiqatni solishtiradigan strategiya, kontent, ishga tushirish, optimallashtirish va B nuqta bo‘yicha hisobot. Oylik hisobotni mijoz ofisida shaxsan taqdim etamiz.
+Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassisimiz bor va 200 dan ortiq loyihada ishlaganmiz. Ishimiz 6 bosqichdan iborat: A nuqtani aniqlash, reja va haqiqatni solishtiradigan strategiya, kontent, ishga tushirish, optimallashtirish va B nuqta bo‘yicha hisobot. Oylik hisobotni mijoz ofisida shaxsan taqdim etamiz.
 
 Kirim-chiqim daftarida reklama xarajatini umumiy «boshqa» qatoriga tiqmang. Kabinetlarimizda mebel va interyerda lid-formadagi o‘rtacha ariza narxi 4,39 dollar, klinika va tibbiyotda esa 0,49 dollar — farq sohaga qarab juda katta. Bu raqamlar sotuv emas, ariza narxi. Maslahatimiz: har oy reklama sarfini kelgan arizalar va sotuv bilan yonma-yon yozing, shunda chiqimning qaysi qismi pul olib kelayotgani ko‘rinadi. Kerak bo‘lsa, [bepul auditga ariza qoldiring](/ariza/).
 

@@ -122,7 +122,7 @@ Print cost (illustrative): 200 copies × 5 pages × 300 soums = 300,000 soums. A
 
 ## From Level Marketing's experience: colouring pages and education ads
 
-Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, more than 50 projects. In education we have 25+ projects: schools, learning centres, courses. Here are averages across our ad accounts for Meta lead-form ads (these are ad numbers, not sales):
+Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, more than 200 projects. In education we have 25+ projects: schools, learning centres, courses. Here are averages across our ad accounts for Meta lead-form ads (these are ad numbers, not sales):
 
 | Indicator | Education, Meta lead forms |
 |---|---|

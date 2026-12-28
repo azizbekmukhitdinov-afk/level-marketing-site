@@ -38,7 +38,7 @@ A certificate of origin shows where goods were made and, under some agreements, 
 
 ## From Level Marketing's experience: showing documents in ads
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects. Across our Meta lead-form ad accounts the average lead cost in B2B and production is $1.89: $1.33 in the regions and $2.18 in Tashkent. They are advertising averages and say nothing about sales. In B2B a call button often works better than a form.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 200 projects. Across our Meta lead-form ad accounts the average lead cost in B2B and production is $1.89: $1.33 in the regions and $2.18 in Tashkent. They are advertising averages and say nothing about sales. In B2B a call button often works better than a form.
 
 If you sell certified goods, mention in ads only a document you hold that has not expired. Before posting a photo of it, check for personal data and other people's signatures. Instead of a vague "100% certified", name the exact type. Wholesalers may also find the [TEH case](/en/blog/case-teh-power-tools/) useful. To review your ads, [request a free audit](/en/request/).
 

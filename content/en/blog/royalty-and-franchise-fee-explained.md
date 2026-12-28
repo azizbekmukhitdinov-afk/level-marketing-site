@@ -48,7 +48,7 @@ If revenue is 20% lower, at 64,000,000, and other costs stay, then 64 − 60 −
 
 ## From Level Marketing's experience: local ads are separate from fees
 
-A marketing levy may fund the network's general advertising, while local ads for your outlet often remain a separate cost. We are a marketing agency in Tashkent with more than 50 projects. Across our ad accounts the average lead cost is $1.59 in education and $1.71 in dentistry, where our data is thin. They describe the price of an enquiry, not what your outlet will sell.
+A marketing levy may fund the network's general advertising, while local ads for your outlet often remain a separate cost. We are a marketing agency in Tashkent with more than 200 projects. Across our ad accounts the average lead cost is $1.59 in education and $1.71 in dentistry, where our data is thin. They describe the price of an enquiry, not what your outlet will sell.
 
 Before signing, ask in writing what the levy covers, how leads are split by territory and who pays for local ads. A [free audit](/en/request/) can help plan that budget.
 

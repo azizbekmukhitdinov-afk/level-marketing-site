@@ -56,7 +56,7 @@ Savdo kunidan oldin tekshiring: parol esingizda, telefon quvvatlangan, internet 
 
 ## Level Marketing tajribasi: savdodan oldin reja
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz. Auksion xizmatlarini o‘tkazmaymiz, ammo tadbirkorlarga bitta amaliy tartibni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qilganmiz. Auksion xizmatlarini o‘tkazmaymiz, ammo tadbirkorlarga bitta amaliy tartibni maslahat beramiz.
 
 Lotga qatnashishdan oldin yozib qo‘ying: eng yuqori to‘lashga tayyor summangiz, obyektdan biznesda nima foyda kutasiz va pul qachon qaytadi. Savdo qizib ketganda shu yozuv narxni haddan oshirishdan saqlaydi. Ijaraga yoki sotib olinadigan joy do‘kon uchun bo‘lsa, atrofdagi mijozlar oqimini ham hisoblang: reklama xarajati joy narxiga qo‘shiladi. Ikkinchi maslahat: lot rasmi va tavsifiga qarab emas, joyni o‘zingiz ko‘rib qaror qiling, va e’lon matnini savdo sanasidan kamida bir kun oldin qayta o‘qing. Loyihangizning marketing qismini birga hisoblash uchun [bepul auditga ariza qoldiring](/ariza/).
 

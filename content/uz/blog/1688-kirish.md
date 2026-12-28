@@ -63,7 +63,7 @@ Eski raqam endi sizda bo‘lmasa, kod begona odamga ketadi. Bunday holatda yangi
 
 ## Level Marketing tajribasi: akkaunt kompaniyaniki bo‘lsin
 
-Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyiha qilganmiz. Xitoydan tovar olib sotadigan biznesga maslahatimiz: 1688 akkaunti xaridchining shaxsiy raqamiga ochilmasin. Xodim ketsa, buyurtmalar tarixi va yetkazib beruvchilar bilan yozishma ham u bilan ketadi.
+Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyiha qilganmiz. Xitoydan tovar olib sotadigan biznesga maslahatimiz: 1688 akkaunti xaridchining shaxsiy raqamiga ochilmasin. Xodim ketsa, buyurtmalar tarixi va yetkazib beruvchilar bilan yozishma ham u bilan ketadi.
 
 Sotuv tomonini ham oldindan o‘ylang. Partiya yo‘lda ekan, kimga sotishingizni tekshirib ko‘rish mumkin. Reklama kabinetlarimizda elektronika va asbob-uskuna do‘konlarida bitta ariza o‘rtacha $0,39 turgan; bu reklama ko‘rsatkichi, sotuv emas. Tovaringiz uchun sinov reklamasini rejalashtirishda yordam kerakmi? [Bepul auditga yoziling](/ariza/).
 

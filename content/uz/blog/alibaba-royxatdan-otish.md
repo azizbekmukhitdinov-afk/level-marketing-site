@@ -77,7 +77,7 @@ Javoblarni bitta jadvalga yozing: narx, minimal buyurtma, namuna, og‘irlik. Uc
 
 ## Level Marketing tajribasi: avval bozor, keyin partiya
 
-Level Marketing Toshkentdagi 3 yillik marketing agentligi: 50 dan ortiq loyiha, ishlab chiqarish va B2B’da 10 dan ortiq loyiha. Alibaba’da akkaunt ochish oson, qiyini olib kelingan tovarni sotish.
+Level Marketing Toshkentdagi 3 yillik marketing agentligi: 200 dan ortiq loyiha, ishlab chiqarish va B2B’da 10 dan ortiq loyiha. Alibaba’da akkaunt ochish oson, qiyini olib kelingan tovarni sotish.
 
 Reklama kabinetlarimiz bo‘yicha ishlab chiqarish va B2B sohasida lid-forma arizasi o‘rtacha $1,89 turadi (viloyatlarda $1,33, Toshkentda $2,18). Bu reklama raqami, sotuv emas. Amaliy qoida: partiyaga pul to‘lashdan oldin namuna oling, narxni so‘mda hisoblang va kichik reklama sinovida nechta odam qiziqishini ko‘ring. B2B’da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi.
 

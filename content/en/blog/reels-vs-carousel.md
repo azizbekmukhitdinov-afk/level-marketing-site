@@ -50,7 +50,7 @@ Opening lines for videos are in [Reels hooks](/en/blog/reels-hooks/).
 
 ## From Level Marketing's experience: data first, format second
 
-Level Marketing is a marketing agency in Tashkent with over 50 projects behind it, and we produce Reels within 48 hours. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, which is where our rules on openings and length come from.
+Level Marketing is a marketing agency in Tashkent with over 200 projects behind it, and we produce Reels within 48 hours. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, which is where our rules on openings and length come from.
 
 Our advice: pick a format by the task, not by taste, and test both on the same topic. The cost of a lead-form lead depends heavily on niche: in our ad accounts it averaged $0.39 for electronics and tools stores and $4.39 for furniture and interiors. So compare yourself with your own niche. To review content and advertising together, [request a free audit](/en/request/).
 

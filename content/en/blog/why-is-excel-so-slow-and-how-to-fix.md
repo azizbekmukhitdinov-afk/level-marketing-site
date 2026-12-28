@@ -45,7 +45,7 @@ Formulas > Calculation Options > Manual means Excel calculates only on F9. Switc
 
 ## From Level Marketing's experience: where data should live
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind it. A single workbook collecting leads, ad spend and sales for years will get heavy. We have our own CRM, and its AI assistant reminds the team about leads with no call.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind it. A single workbook collecting leads, ad spend and sales for years will get heavy. We have our own CRM, and its AI assistant reminds the team about leads with no call.
 
 Volume grows quickly. In our ad accounts a medicine lead from a Meta lead form averages 0.49 dollars, so even a small budget produces many rows a month. We advise keeping raw enquiries in a CRM or a separate file and only monthly summaries in the report workbook.
 

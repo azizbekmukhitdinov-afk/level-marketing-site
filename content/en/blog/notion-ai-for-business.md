@@ -73,7 +73,7 @@ Illustrative calculation: 6 SOPs at 2 hours each by hand = 12 hours; if the AI g
 
 ## From Level Marketing's experience: how AI enters a team's work
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. From our own work with AI come three rules that fit Notion and any other tool.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 200 projects and more than $700,000 of ad budgets managed in Meta accounts. From our own work with AI come three rules that fit Notion and any other tool.
 
 First: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The main lesson of that work: AI gives speed, but a document's quality depends on your order. If the input notes are chaotic, AI multiplies the chaos faster. So first set the SOP skeleton yourself (step, owner, deadline).
 

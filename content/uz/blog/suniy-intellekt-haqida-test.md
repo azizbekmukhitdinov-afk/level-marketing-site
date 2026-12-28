@@ -95,7 +95,7 @@ Izohlardagi sanalarni tekshirish uchun manbalar: Tyuring maqolasi — [doi.org/1
 
 ## Level Marketing tajribasi: ta’lim sohasi va bepul birinchi qadam
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq reklama byudjeti. Ta’lim sohasida (maktab, o‘quv markazi, kurs, trener) 25 dan ortiq loyiha portfelimizda bor.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq reklama byudjeti. Ta’lim sohasida (maktab, o‘quv markazi, kurs, trener) 25 dan ortiq loyiha portfelimizda bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lid-forma reklamasi, 2026-yil noyabrgacha davr):
 

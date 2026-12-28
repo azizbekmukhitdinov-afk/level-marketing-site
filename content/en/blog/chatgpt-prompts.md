@@ -116,7 +116,7 @@ The image formula and more templates: [AI photo prompts: 25 templates for ChatGP
 
 ## From Level Marketing's experience: test the prompt with numbers
 
-We are a marketing agency in Tashkent: three years in business, more than 50 projects for 30+ brands, and more than $700,000 of budgets managed in Meta ad accounts. Two concrete facts bear on prompts.
+We are a marketing agency in Tashkent: three years in business, more than 200 projects for 30+ brands, and more than $700,000 of budgets managed in Meta ad accounts. Two concrete facts bear on prompts.
 
 First, we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules for hooks and video length come from that analysis. The rule for you: a line that sounds good proves nothing, numbers do. So choose among the variants from prompts 6-10 with a test: one audience, one budget, one variable changed.
 

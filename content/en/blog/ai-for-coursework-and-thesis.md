@@ -98,7 +98,7 @@ Reading in week two matters most: that is where you actually understand the topi
 
 ## From Level Marketing's experience: AI as a checker, not an author
 
-We are a marketing agency in Tashkent, three years on the market. Our team has 25+ specialists and 30+ brands trust us. In that time we have run more than 50 projects.
+We are a marketing agency in Tashkent, three years on the market. Our team has 25+ specialists and 30+ brands trust us. In that time we have run more than 200 projects.
 
 Coursework is built on data, and we have two facts about data. We transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules for hooks and video length grew from that data, not from guesses. The AI assistant in our CRM checks the quality of sales calls and reminds the team about leads with no call. The advice for a student: do not invent numbers, take them from your own survey or a source, give AI the checking and comparing, and draw the conclusion yourself.
 

@@ -53,7 +53,7 @@ With two managers that is 3–4 conversations each, though repeat calls make the
 
 ## From Level Marketing's experience: response time belongs in the plan
 
-Level Marketing is a marketing agency in Tashkent: more than 50 projects in 3 years and over $700,000 of ad budgets. Our own rule is to reply to a lead within 30 minutes, and our CRM's AI assistant reminds us of leads with no call.
+Level Marketing is a marketing agency in Tashkent: more than 200 projects in 3 years and over $700,000 of ad budgets. Our own rule is to reply to a lead within 30 minutes, and our CRM's AI assistant reminds us of leads with no call.
 
 Across our ad accounts, B2B and production brought about 20,000 lead-form leads at an average of $1.89 ($1.33 in the regions, $2.18 in Tashkent). That is an advertising figure, not sales. The practical point: the plan should not only say "call" but also track response time as its own metric. We advise naming a duty person for lunch and weekends, and in B2B testing a call button instead of a form, as it often works better. We can see where the path from lead to deal breaks in a [free audit](/en/request/).
 

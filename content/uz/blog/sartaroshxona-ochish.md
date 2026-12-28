@@ -45,7 +45,7 @@ Xarajatni ikki guruhga ajrating. Bir martalik: ta’mir, jihoz, ko‘rsatkich, r
 
 ## Level Marketing tajribasi: mahalladagi salonni qanday ko‘rsatish
 
-Level Marketing — Toshkent agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyihamiz bor. Kichik mahalla salonida katta reklama byudjetidan ko‘ra to‘g‘ri radius va tez javob muhimroq: biz agentlikda lidga 30 daqiqa ichida javob berish tartibiga rioya qilamiz. Sartaroshxonada ham “necha pul, qachon bo‘sh” savoliga darhol javob beradigan odam bo‘lsin.
+Level Marketing — Toshkent agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyihamiz bor. Kichik mahalla salonida katta reklama byudjetidan ko‘ra to‘g‘ri radius va tez javob muhimroq: biz agentlikda lidga 30 daqiqa ichida javob berish tartibiga rioya qilamiz. Sartaroshxonada ham “necha pul, qachon bo‘sh” savoliga darhol javob beradigan odam bo‘lsin.
 
 Videolar uchun maslahatimiz: biz o‘z reklama videolarimizning 3 000 ga yaqinini solishtirganmiz va natijani boshida ko‘rsatishga ishonamiz. Soch “oldin” va “keyin” holatini bir kadrda bering, mijoz yuzini faqat ruxsati bilan oling. Narx va manzilni videoning oxirida matn bilan yozing. Rejangizni bepul auditda ko‘rib chiqamiz: [ariza qoldiring](/ariza/).
 

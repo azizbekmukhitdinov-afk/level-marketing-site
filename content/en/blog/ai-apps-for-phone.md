@@ -67,7 +67,7 @@ The Android and iPhone versions of the same service can differ in features: one 
 
 ## From Level Marketing's experience: a rule for choosing a phone app
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, trusted by 30+ brands, with more than 50 projects and over $700,000 of ad budgets managed. From that experience come three rules for phone apps.
+Level Marketing is a marketing agency in Tashkent: 3 years old, trusted by 30+ brands, with more than 200 projects and over $700,000 of ad budgets managed. From that experience come three rules for phone apps.
 
 **First: the app must fit the work into a day.** Our Reels are produced in 48 hours. So a phone editor should let you finish editing, captions and export in one day too. If an app puts a watermark on export or makes you type captions by hand, it saves no time. Test it on one real Reels and time the hours.
 

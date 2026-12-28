@@ -56,7 +56,7 @@ Sababni uzun tushuntirmang va shaxsiy tafsilotlarni ochmang.
 
 ## Level Marketing tajribasi: javob tezligi va eslatma
 
-Level Marketing — Toshkentdagi agentlik: 3 yillik tajriba, 30 dan ortiq brend va 50 dan ortiq loyiha. Ishimizda arizaga 30 daqiqa ichida javob berishga amal qilamiz, mijoz bilan oylik hisobot uchrashuvini esa uning ofisida shaxsan o‘tkazamiz. Bizning CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan arizalarni jamoaga eslatadi.
+Level Marketing — Toshkentdagi agentlik: 3 yillik tajriba, 30 dan ortiq brend va 200 dan ortiq loyiha. Ishimizda arizaga 30 daqiqa ichida javob berishga amal qilamiz, mijoz bilan oylik hisobot uchrashuvini esa uning ofisida shaxsan o‘tkazamiz. Bizning CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan arizalarni jamoaga eslatadi.
 
 Uchrashuv ko‘chganda maslahatimiz: yangi vaqtni darhol CRM yoki taqvimga kiriting, mas’ulni yozing va eslatma qo‘ying. «Keyinroq kelishamiz» degan yozuv ko‘pincha unutiladi. Sotuv jarayonidagi bunday yo‘qotishlarni ko‘rmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 

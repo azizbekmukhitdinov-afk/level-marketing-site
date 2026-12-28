@@ -44,7 +44,7 @@ Revenue is not profit. Check the margin of each line with a [profitability](/en/
 
 ## From Level Marketing's experience: budget follows the quadrant
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects, over 20 of them in furniture and home goods. Across our ad accounts the average lead cost in this niche is about $4.39, but the spread is wide: interior design is the most expensive, while ready furniture and mattresses sit between $0.2 and $3. These are advertising figures, not sales.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects, over 20 of them in furniture and home goods. Across our ad accounts the average lead cost in this niche is about $4.39, but the spread is wide: interior design is the most expensive, while ready furniture and mattresses sit between $0.2 and $3. These are advertising figures, not sales.
 
 Our advice: instead of one common budget, give a product from each quadrant its own ad and report. Set a test limit for a question mark in advance, and do not switch off a cash cow's ads without a reason. If leads are tagged by product in your CRM, you will see which line brings money.
 

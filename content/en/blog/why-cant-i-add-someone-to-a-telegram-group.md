@@ -46,7 +46,7 @@ A Telegram supergroup holds up to 200,000 members ([official documentation](http
 
 ## From Level Marketing's experience: give a reason to join
 
-We are a marketing agency in Tashkent with more than 25 specialists and over 50 projects behind us. A group filled by force-adding people does very little for a business: members do not know why they are there, so they leave or report it. Our advice is to share the link together with a concrete benefit, such as a discount, a lesson recording or priority answers.
+We are a marketing agency in Tashkent with more than 25 specialists and over 200 projects behind us. A group filled by force-adding people does very little for a business: members do not know why they are there, so they leave or report it. Our advice is to share the link together with a concrete benefit, such as a discount, a lesson recording or priority answers.
 
 In education, our ad accounts show that a free first step (a trial lesson or a master class) makes leads several times cheaper. The average lead cost in that niche is $1.59, with $1.27 in Tashkent and $2.13 in the regions. Group invitations follow the same logic: value first, selling second. Use a separate link for each source so you can see where active members come from.
 

@@ -71,7 +71,7 @@ Yandex yozishicha, o‘zbekcha Alisa dunyoning istalgan joyida, Yandex’ning ba
 
 ## Level Marketing tajribasi: til tanlovini taxmin qilmang
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Ovozli yordamchi yoki chat-botni mijoz oldiga qo‘yishdan avval uni o‘z mijozlaringiz tilida sinang — bu bizning maslahatimiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Ovozli yordamchi yoki chat-botni mijoz oldiga qo‘yishdan avval uni o‘z mijozlaringiz tilida sinang — bu bizning maslahatimiz.
 
 Amaliy usul: mijozlar eng ko‘p beradigan 10 ta savolni yozib oling (narx, manzil, ish vaqti, yetkazish), ularni o‘zbekcha, ruscha va aralash aytib ko‘ring, to‘g‘ri javoblar sonini belgilang. Narx yoki manzilda bitta xato ham bo‘lsa, javobni odam tekshirsin. AI biz uchun ham yordamchi: o‘z CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi, qarorni esa jamoa qabul qiladi.
 

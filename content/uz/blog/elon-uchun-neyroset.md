@@ -92,7 +92,7 @@ Xizmatda «dan» (350 000 so‘mdan) so‘zi muhim: aniq oraliq yo‘q bo‘lsa,
 
 ## Level Marketing tajribasi: e’lon, lid va ko‘chmas mulk raqamlari
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha, ko‘chmas mulk va qurilish sohasida lid-forma orqali bitta lid narxi taxminan $2,02. Butun mamlakat bo‘yicha $1,29, viloyatlarda $2,75. Bu reklama raqamlari, sotuv emas.
 

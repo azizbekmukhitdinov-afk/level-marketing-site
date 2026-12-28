@@ -75,7 +75,7 @@ If one section is far weaker than the rest, start there regardless of the total:
 
 ## From Level Marketing's experience: a lead came in, who replied?
 
-Level Marketing is a marketing agency in Tashkent with more than 30 brands that trust us and over 50 projects. We have a rule to answer a lead within 30 minutes, and the AI assistant in our CRM checks sales call quality and reminds the team about leads with no call. So we advise scoring points 21–26 from real conversations, not from what people say.
+Level Marketing is a marketing agency in Tashkent with more than 30 brands that trust us and over 200 projects. We have a rule to answer a lead within 30 minutes, and the AI assistant in our CRM checks sales call quality and reminds the team about leads with no call. So we advise scoring points 21–26 from real conversations, not from what people say.
 
 Budget also depends on the niche: across our accounts a lead-form lead for learning centres and courses averaged about $1.59 and for furniture $4.39. Compare spend with your own niche and previous month. For an outside view, [request a free audit](/en/request/).
 

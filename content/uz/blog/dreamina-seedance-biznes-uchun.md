@@ -65,7 +65,7 @@ Taqqoslash uchun: Higgsfield’ning rasmiy jadvalida Seedance 2.0 ning 5 soniyal
 
 ## Level Marketing tajribasi: AI-klip va reklama natijasi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30+ brend, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Reels’ni 48 soatda tayyorlaymiz va lidga 30 daqiqa ichida javob beramiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30+ brend, 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Reels’ni 48 soatda tayyorlaymiz va lidga 30 daqiqa ichida javob beramiz.
 
 Biz 3 000 ga yaqin o‘z reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik. Undan chiqqan qoida AI-klipga ham tegishli: klipni chiroyli qilish yetmaydi, birinchi soniyalardagi taklif va hook odam tomonidan yoziladi, Seedance esa tayyor mahsulot suratini harakatlantiradi. Klipni avval kichik byudjetda sinab, tomoshabin qayerda ketishiga qarab qaror qiling: odamlar birinchi soniyalarda ketsa, modelni emas, boshlanishni qayta yig‘ing; oxirigacha ko‘rsa, klipni kengaytirish mumkin. Oylik hisobotni ham mijoz ofisida shaxsan taqdim etamiz, shuning uchun kreativ tajribalarni his-tuyg‘u bilan emas, raqamlar bilan muhokama qilamiz.
 

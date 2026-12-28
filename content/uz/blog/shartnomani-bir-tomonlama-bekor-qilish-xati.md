@@ -52,7 +52,7 @@ Kvadrat qavslar o‘rnini o‘z ma’lumotingiz bilan to‘ldiring.
 
 ## Level Marketing tajribasi: agentlik bilan ishlaganda nimani oldindan yozib qo‘yish kerak
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi; bizga 30 dan ortiq brend ishonadi va 50 dan ortiq loyiha bajarilgan. Xizmat shartnomasi aniq o‘lchanadigan narsa ustiga qurilsa, uni tugatish haqida bahs kamroq bo‘ladi. Bizning ish jarayonimiz 6 bosqichdan iborat: brif va A nuqta, reja-fakt bilan strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Oylik hisobotni mijoz ofisida shaxsan taqdim etamiz, mutaxassis bonusi esa mijozning shartnomani uzaytirishiga bog‘liq.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi; bizga 30 dan ortiq brend ishonadi va 200 dan ortiq loyiha bajarilgan. Xizmat shartnomasi aniq o‘lchanadigan narsa ustiga qurilsa, uni tugatish haqida bahs kamroq bo‘ladi. Bizning ish jarayonimiz 6 bosqichdan iborat: brif va A nuqta, reja-fakt bilan strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Oylik hisobotni mijoz ofisida shaxsan taqdim etamiz, mutaxassis bonusi esa mijozning shartnomani uzaytirishiga bog‘liq.
 
 Buyurtmachi sifatida maslahatimiz: xizmat shartnomasiga har oy nima topshirilishi, hisobot shakli, reklama kabinetlari kimda qolishi va ogohlantirish muddatini yozing. Shunda bekor qilish xatida «asos» bandini to‘ldirish oson bo‘ladi. Bepul auditga [ariza qoldiring](/ariza/): mavjud reklama va hisobotlaringizni ko‘rib chiqamiz.
 

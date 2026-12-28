@@ -75,7 +75,7 @@ The lesson happens at the centre, assignments and materials sit in Moodle. The s
 
 ## From Level Marketing's experience: in education projects the first step brings students, not the platform
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, have run more than 50 projects and have managed over $700,000 of Meta ad budgets. Our portfolio holds 25+ education projects: schools, learning centres, courses and trainers.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, have run more than 200 projects and have managed over $700,000 of Meta ad budgets. Our portfolio holds 25+ education projects: schools, learning centres, courses and trainers.
 
 Across our ad accounts, an education lead from a lead-form ad costs about $1.59 on average (roughly $146,000 of spend and around 92,000 leads). Tashkent averages $1.27 and the regions $2.13; language schools usually land at $2–4. These are ad numbers, not sales.
 

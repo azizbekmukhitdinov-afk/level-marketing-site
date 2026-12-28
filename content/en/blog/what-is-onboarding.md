@@ -64,7 +64,7 @@ Illustrative example for a sales manager:
 
 ## From Level Marketing's experience: clear standards for newcomers
 
-We are a marketing agency in Tashkent with more than 25 specialists and more than 50 projects. What helps a newcomer most is not a general speech but concrete standards. Ours are these: work runs in six steps (brief, strategy, content, launch, optimisation, report), Reels are produced in 48 hours, a lead gets a reply within 30 minutes and the monthly report is presented at the client's office.
+We are a marketing agency in Tashkent with more than 25 specialists and more than 200 projects. What helps a newcomer most is not a general speech but concrete standards. Ours are these: work runs in six steps (brief, strategy, content, launch, optimisation, report), Reels are produced in 48 hours, a lead gets a reply within 30 minutes and the monthly report is presented at the client's office.
 
 We advise clients the same: give a new sales hire three or four measurable rules on day one. So that an enquiry from advertising does not sit with a newcomer, write down the response time and the owner. We can go through your enquiry flow in a [free audit](/en/request/).
 

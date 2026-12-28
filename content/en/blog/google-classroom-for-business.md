@@ -70,7 +70,7 @@ Illustrative example: 4 groups × 10 students = 40 homework pieces. Collecting a
 
 ## From Level Marketing's experience: in a learning centre the first contact catches the returning student
 
-We have worked on more than 25 education projects: schools, learning centres, courses and trainers. Across the whole portfolio we have 50+ projects and over $700,000 of ad budgets in Meta accounts.
+We have worked on more than 25 education projects: schools, learning centres, courses and trainers. Across the whole portfolio we have 200+ projects and over $700,000 of ad budgets in Meta accounts.
 
 Across our ad accounts, on average: an education lead from a lead-form ad costs $1.59, Tashkent $1.27 and regions $2.13; language schools usually $2–4. For courses a Tashkent-only audience cost $1.58 while the whole country cost $0.55. These are ad numbers, not sales.
 

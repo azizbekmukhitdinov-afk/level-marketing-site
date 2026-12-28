@@ -88,7 +88,7 @@ A search for "proton mail uk" often means looking for one's own country page. Th
 
 ## From Level Marketing's experience: order first, encrypted mail second
 
-We are a marketing agency in Tashkent: 3 years, 25+ specialists, 50+ projects and more than $700,000 of managed ad budgets. We have worked with 5+ clients in legal, accounting and business services, plus lawyers, doctors and experts building a personal brand — examples are on the [personal brand cases](/en/blog/case-personal-brand/) page. In medicine we have 15+ projects.
+We are a marketing agency in Tashkent: 3 years, 25+ specialists, 200+ projects and more than $700,000 of managed ad budgets. We have worked with 5+ clients in legal, accounting and business services, plus lawyers, doctors and experts building a personal brand — examples are on the [personal brand cases](/en/blog/case-personal-brand/) page. In medicine we have 15+ projects.
 
 What these niches share: client data lives in emails and chats after the ad. Across our ad accounts the average lead cost is $0.49 in medicine and $1.59 in education: a lead is cheap, but each one carries personal data (name, phone, sometimes a diagnosis) into your system. A practical rule: before buying encrypted mail, decide where data actually lands — lead form, CRM, Telegram group, mailbox. The weakest spot is often not email but a shared password or a Telegram group every employee can see.
 

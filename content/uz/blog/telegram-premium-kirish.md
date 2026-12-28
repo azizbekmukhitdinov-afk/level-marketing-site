@@ -57,7 +57,7 @@ Rasmiy ro‘yxatda, jumladan, ikki baravar limitlar, 4 GB gacha fayl yuklash, ov
 
 ## Level Marketing tajribasi: obuna ham, akkaunt ham egasida bo‘lsin
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha ustida ishlaganmiz. Agentlik sifatida maslahatimiz: biznes Telegram akkaunti va Premium obunasini xodimning shaxsiy kartasi yoki raqamiga bog‘lab qo‘ymang. Kompaniya raqami, ikki bosqichli tasdiqlash va kimda kirish borligini yozib qo‘yish kifoya.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyiha ustida ishlaganmiz. Agentlik sifatida maslahatimiz: biznes Telegram akkaunti va Premium obunasini xodimning shaxsiy kartasi yoki raqamiga bog‘lab qo‘ymang. Kompaniya raqami, ikki bosqichli tasdiqlash va kimda kirish borligini yozib qo‘yish kifoya.
 
 Xodim ishdan ketsa, o‘sha kuni qurilmalar ro‘yxatini ko‘rib, uning seanslarini yoping va mijozlar bilan yozishmalar kompaniyada qolganini tekshiring. Yana bir qoida: Premium sotuvni o‘zi oshirmaydi. Arizaga javob tezligi muhimroq, biz 30 daqiqa ichida javob berishni normaga olganmiz. Kanal orqali kurs sotadiganlar uchun [onlayn kurs va Telegram auditoriya keysimizni](/blog/keys-onlayn-kurs-telegram-auditoriya/) ko‘ring, reklamangizni tekshirtirish uchun [ariza qoldiring](/ariza/).
 

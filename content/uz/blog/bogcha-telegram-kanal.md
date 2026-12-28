@@ -76,7 +76,7 @@ Toshkent uchun o‘rtacha lid narxi 1,27 dollar, viloyatlarda 2,13 dollar. Ta’
 | Toshkent | — | 1,27 dollar |
 | Viloyatlar | — | 2,13 dollar |
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Lidga 30 daqiqa ichida javob beramiz va oylik hisobotni mijoz ofisida shaxsan taqdim etamiz. Bog‘changiz uchun reklama va kanal zanjirini birga rejalashtirmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 200 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Lidga 30 daqiqa ichida javob beramiz va oylik hisobotni mijoz ofisida shaxsan taqdim etamiz. Bog‘changiz uchun reklama va kanal zanjirini birga rejalashtirmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 
 ## Obunachilar qayerdan keladi
 

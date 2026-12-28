@@ -54,7 +54,7 @@ Example output (illustrative): "Cup 250 ml: A 1,200 so‘m; B check, size listed
 
 ## From Level Marketing's experience: cost price shapes ad budgets
 
-Our agency, Level Marketing, has worked in Tashkent for three years and has more than 25 specialists and over 50 projects behind it. In B2B and production, our ad accounts spent about $37,000 and received nearly 20,000 leads, an average of $1.89: $1.33 in the regions and $2.18 in Tashkent. A call button often works better than a form here. Your purchase cost decides how much you can pay for a customer, and a thin margin turns an expensive lead into a loss. We advise reviewing the ad budget whenever the purchase table changes. A public wholesale tools example is [TEH case: a power tools wholesaler goes online — 18,661 enquiries at $0.51 each](/en/blog/case-teh-power-tools/). To check margin against ad spend, [ask for a free audit](/en/request/).
+Our agency, Level Marketing, has worked in Tashkent for three years and has more than 25 specialists and over 200 projects behind it. In B2B and production, our ad accounts spent about $37,000 and received nearly 20,000 leads, an average of $1.89: $1.33 in the regions and $2.18 in Tashkent. A call button often works better than a form here. Your purchase cost decides how much you can pay for a customer, and a thin margin turns an expensive lead into a loss. We advise reviewing the ad budget whenever the purchase table changes. A public wholesale tools example is [TEH case: a power tools wholesaler goes online — 18,661 enquiries at $0.51 each](/en/blog/case-teh-power-tools/). To check margin against ad spend, [ask for a free audit](/en/request/).
 
 ## Catching errors
 

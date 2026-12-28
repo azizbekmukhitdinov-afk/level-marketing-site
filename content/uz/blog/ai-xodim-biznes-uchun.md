@@ -99,7 +99,7 @@ Bunday hisobda AI xodim 1 000 000 so‘mlik oylik xarajatni qoplaydi. Lekin raqa
 
 ## Level Marketing tajribasi: arizaga tez javob nega hal qiluvchi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan. 30 dan ortiq brend bizga ishonadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan. 30 dan ortiq brend bizga ishonadi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi sohaga qarab farq qiladi:
 

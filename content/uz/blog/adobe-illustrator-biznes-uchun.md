@@ -52,7 +52,7 @@ AI’ni tayyor logotip qilib olishga urinmang: u g‘oya va variant beradi, yaku
 
 ## Level Marketing tajribasi: brend fayllari reklamadan oldin
 
-Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yildan beri ishlaymiz, jamoamizda target, SMM, video va analitika bo‘yicha 25+ mutaxassis bor. 30+ brend bilan ishlaganmiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yildan beri ishlaymiz, jamoamizda target, SMM, video va analitika bo‘yicha 25+ mutaxassis bor. 30+ brend bilan ishlaganmiz, 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz.
 
 Ish jarayonimiz 6 qadamdan iborat: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Amaliyotchi sifatida maslahatimiz: brif bosqichidayoq logotip paketini (vektor fayl, ranglar kodi, shriftlar) tekshiring. Chunki reklama kabineti ochilgach, banner, Reels muqovasi va landing bir vaqtda kerak bo‘ladi, “logotipning vektori topilmayapti” degan to‘siq esa hamma narsani to‘xtatadi.
 

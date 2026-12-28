@@ -75,7 +75,7 @@ These are illustrative figures, not market prices: compare offers in your own ci
 
 ## From Level Marketing's experience: a process that ends in a sale
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (paid ads, SMM, video, analytics) and more than 50 projects. We do not quote a cost per enquiry for car dealerships, because we have no reliable average for this niche. So we describe only the process.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (paid ads, SMM, video, analytics) and more than 200 projects. We do not quote a cost per enquiry for car dealerships, because we have no reliable average for this niche. So we describe only the process.
 
 We work in six steps: brief and "point A", strategy (plan vs actual), content, launch, optimisation, and a report with "point B". SMM most often breaks at the first step: nobody knows how many test drives and enquiries the dealership gets today, so "it got better" stays a feeling.
 

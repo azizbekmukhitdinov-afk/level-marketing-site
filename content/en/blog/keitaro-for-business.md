@@ -74,7 +74,7 @@ Bottom line: if someone can run the server, you have several sources and enough 
 
 ## From Level Marketing's experience: where cost per lead comes from before any tracker
 
-We are a marketing agency in Tashkent: 3 years in business, more than 50 projects and over $700 000 of ad budgets managed in Meta ad accounts. In practice the question that comes before any tracker is different: what does a lead cost, and did it reach a sale?
+We are a marketing agency in Tashkent: 3 years in business, more than 200 projects and over $700 000 of ad budgets managed in Meta ad accounts. In practice the question that comes before any tracker is different: what does a lead cost, and did it reach a sale?
 
 Across our ad accounts the average cost per lead (lead-form ads, all periods up to November 2026) varies sharply by niche. These are ad numbers, not sales:
 

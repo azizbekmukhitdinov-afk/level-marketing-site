@@ -107,7 +107,7 @@ The game creates interest and the form brings a [lead](/en/blog/what-is-a-lead/)
 
 ## From Level Marketing's experience: a free first step in education ads
 
-Level Marketing is a marketing agency in Tashkent. We are three years old, with more than 50 projects and over $700 000 of ad budgets managed. Education is the largest direction in our portfolio: more than 25 projects (learning centres, schools, courses, trainers).
+Level Marketing is a marketing agency in Tashkent. We are three years old, with more than 200 projects and over $700 000 of ad budgets managed. Education is the largest direction in our portfolio: more than 25 projects (learning centres, schools, courses, trainers).
 
 Across our ad accounts, on average (lead-form ads, all periods to November 2026), an education lead costs about $1.59: $1.27 in Tashkent and $2.13 in the regions. Language schools usually fall in the $2–4 range. These are ad numbers, not sales.
 

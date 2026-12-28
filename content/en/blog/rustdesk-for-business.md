@@ -92,7 +92,7 @@ The page says the paid plans are Pro licences for self-hosting and that payment 
 
 ## From Level Marketing's experience: who controls remote access
 
-Level Marketing is an agency in Tashkent, three years old, with more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects and more than $700,000 of ad budgets in Meta accounts. Access to client accounts and ad cabinets is the most sensitive part of marketing, so here is our view on remote access.
+Level Marketing is an agency in Tashkent, three years old, with more than 25 specialists (targeting, SMM, video, analytics), more than 200 projects and more than $700,000 of ad budgets in Meta accounts. Access to client accounts and ad cabinets is the most sensitive part of marketing, so here is our view on remote access.
 
 First rule: tie access to a task. A specialist gets only what the task needs, and access closes when it is done. Our work follows 6 steps (brief, strategy, content, launch, optimisation, report), and at each step it is clear who answers for what: the same order suits access rights.
 

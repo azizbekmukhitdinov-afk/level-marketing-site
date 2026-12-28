@@ -55,7 +55,7 @@ Yillik daromadi 1 million dollardan yuqori kompaniyalarga Pro yoki Mega kerak: k
 
 ## Level Marketing tajribasi: avval g‘oya, keyin rasm
 
-Level Marketing Toshkentdagi marketing agentligi: uch yil, 50 dan ortiq loyiha. Biz o‘zimizning 3 000 ga yaqin reklama videomizni yozib chiqib, hook rate va lid narxini solishtirganmiz. Shundan chiqqan maslahat: chiroyli kadrning o‘zi buyurtma olib kelmaydi, birinchi soniyadagi va’da ishlaydi.
+Level Marketing Toshkentdagi marketing agentligi: uch yil, 200 dan ortiq loyiha. Biz o‘zimizning 3 000 ga yaqin reklama videomizni yozib chiqib, hook rate va lid narxini solishtirganmiz. Shundan chiqqan maslahat: chiroyli kadrning o‘zi buyurtma olib kelmaydi, birinchi soniyadagi va’da ishlaydi.
 
 Shuning uchun obunaga pul berishdan oldin qog‘ozda uch narsani yozing: kimga sotasiz, nimani taklif qilasiz, odam nima qilsin. Keyin bitta taklifga ikki-uch xil fon chizib, kichik byudjetda solishtiring. Farq sezilmasa, mahsulotning telefonda olingan haqiqiy surati yetadi. Sinovni reklamada ariza narxi bo‘yicha baholang, «jamoaga yoqdi» degan fikr bo‘yicha emas.
 

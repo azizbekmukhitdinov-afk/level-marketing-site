@@ -72,7 +72,7 @@ Ro‘yxatni oldindan yozing, aks holda chatda har xil ko‘rinadigan variantlar 
 
 ## Level Marketing tajribasi: bir uslub — bu ikonkada ham, brendda ham qoida
 
-Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi, 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, 50 dan ortiq loyiha qilingan. Brendga bitta ikonka emas, hamma joydagi umumiy ko‘rinish ishlaydi: aktual doiralari, post muqovalari va sayt belgilari bir-biriga o‘xshamasa, profil tasodifiy yig‘ilgandek tuyuladi.
+Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi, 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, 200 dan ortiq loyiha qilingan. Brendga bitta ikonka emas, hamma joydagi umumiy ko‘rinish ishlaydi: aktual doiralari, post muqovalari va sayt belgilari bir-biriga o‘xshamasa, profil tasodifiy yig‘ilgandek tuyuladi.
 
 Agentligimiz ishi 6 bosqichdan iborat: brif (A nuqta), strategiya, kontent, ishga tushirish, optimallashtirish, hisobot (B nuqta). Bu tartibdan sizga tegishli qoida: avval brend ranglari va uslubini yozing (yuqoridagi «uslub qoidasi bloki» aynan shuning ikonka uchun varianti), keyin neyrosetga bering.
 

@@ -91,7 +91,7 @@ Bu reklama raqamlari, sotuv emas va bog‘chaga aynan tegishli emas. Undan olina
 - **Video qoidalari tahlildan chiqqan.** Biz o‘z reklama videolarimizning taxminan 3 000 tasini matnga aylantirib, hook va tomosha ushlab turishni lid narxi bilan solishtirganmiz. Birinchi soniyada aniq kadr va bitta g‘oya shundan.
 - **Hisobot ofisda, shaxsan.** Biz oylik hisobotni mijoz ofisida shaxsan taqdim etamiz; bog‘cha uchun ham Reels natijasini ariza va ekskursiya soni bilan ko‘rsatish ma’qul.
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Bog‘changiz uchun bepul audit: [ariza qoldiring](/ariza/).
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Bog‘changiz uchun bepul audit: [ariza qoldiring](/ariza/).
 
 ## Haftalik ritm va kim suratga oladi
 

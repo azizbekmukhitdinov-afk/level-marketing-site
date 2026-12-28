@@ -88,7 +88,7 @@ Farq asosan qoralamada: AI birinchi variantni tez beradi, lekin nashrdan oldingi
 
 ## Level Marketing tajribasi: dizayn emas, taklif lid keltiradi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25+ mutaxassis, 30+ brend, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Chiroyli kreativ ham, uni tez yasash ham lid keltirmaydi, agar birinchi qadam (taklif) kuchsiz bo‘lsa.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25+ mutaxassis, 30+ brend, 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Chiroyli kreativ ham, uni tez yasash ham lid keltirmaydi, agar birinchi qadam (taklif) kuchsiz bo‘lsa.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (lid-forma reklamasi, bu reklama raqamlari, sotuv emas):
 

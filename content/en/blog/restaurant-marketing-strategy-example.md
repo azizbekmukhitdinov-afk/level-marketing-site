@@ -49,7 +49,7 @@ For a publishing schedule see the [restaurant content plan](/en/blog/restaurant-
 
 ## From Level Marketing's experience: food service
 
-Level Marketing is a three-year-old Tashkent marketing agency, trusted by more than 30 brands, with more than 50 projects behind us. We have worked with more than 10 businesses in restaurants, food and hotels. We have no reliable average lead cost for this sector: guests often arrive without filling a form, so measure results through bills and table bookings. We produce Reels within 48 hours, which suits a changing menu, since a new dish can be shown at once. We build a strategy in six steps: starting point, plan-versus-actual, content, launch, optimisation, report. Our advice: for two weeks, ask at the till how guests heard of you and write it down. That shows which channel actually fills tables. To have your strategy checked, [request a free audit](/en/request/).
+Level Marketing is a three-year-old Tashkent marketing agency, trusted by more than 30 brands, with more than 200 projects behind us. We have worked with more than 10 businesses in restaurants, food and hotels. We have no reliable average lead cost for this sector: guests often arrive without filling a form, so measure results through bills and table bookings. We produce Reels within 48 hours, which suits a changing menu, since a new dish can be shown at once. We build a strategy in six steps: starting point, plan-versus-actual, content, launch, optimisation, report. Our advice: for two weeks, ask at the till how guests heard of you and write it down. That shows which channel actually fills tables. To have your strategy checked, [request a free audit](/en/request/).
 
 ## Budget calculation: illustrative example
 

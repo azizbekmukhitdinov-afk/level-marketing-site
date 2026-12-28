@@ -46,7 +46,7 @@ Afzalligi: tez, oson o‘rgatiladi, sotuvchilar bir xil tilda gapiradi. Cheklovi
 
 ## Level Marketing tajribasi: saralash tez javobdan keyin keladi
 
-Level Marketing Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyihada qatnashganmiz. Bizda lidga 30 daqiqa ichida javob berish qoidasi bor va o‘z CRM imizdagi AI yordamchi qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi. Javob kechiksa, eng yaxshi saralash jadvali ham foyda bermaydi.
+Level Marketing Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyihada qatnashganmiz. Bizda lidga 30 daqiqa ichida javob berish qoidasi bor va o‘z CRM imizdagi AI yordamchi qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi. Javob kechiksa, eng yaxshi saralash jadvali ham foyda bermaydi.
 
 Maslahatimiz: arzon lid ko‘p bo‘lsa, BANT ni birinchi qo‘ng‘iroqda ikki savolgacha qisqartiring (ehtiyoj va muddat), qolganini uchrashuvda aniqlang. Reklama kabinetlarimiz bo‘yicha ta’limda lid o‘rtacha $1,59, mebelda $4,39 turgan — narx farqi saralashga qancha vaqt ajratishni ham o‘zgartiradi: qimmat lidga ko‘proq vaqt bering. Sizning voronkangizni [bepul auditda](/ariza/) tekshiramiz.
 

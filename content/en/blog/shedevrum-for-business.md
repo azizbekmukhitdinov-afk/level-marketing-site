@@ -77,7 +77,7 @@ A publishing rule: advertising and links to commercial sites are not allowed in 
 
 ## From Level Marketing's experience: AI image versus organic video
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 50 projects, over $700,000 of ad budgets managed in Meta accounts. The team has 25+ specialists in targeting, SMM, video and analytics.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 200 projects, over $700,000 of ad budgets managed in Meta accounts. The team has 25+ specialists in targeting, SMM, video and analytics.
 
 Our advice for social media: let an AI image be background and an idea, while a real person and a real product tell the story. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on hooks and length grew out of that. What organic video can do is visible in the case [iTOPS case: 6 million organic views in 3 months](/en/blog/case-itops/).
 

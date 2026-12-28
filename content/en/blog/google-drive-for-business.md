@@ -54,7 +54,7 @@ Keep scans of the charter, licences and contracts in a separate folder and limit
 
 ## From Level Marketing's experience: tidy files make advertising faster
 
-We are a marketing agency in Tashkent with more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. In a team like that, file chaos is a slow but costly loss: a promise to deliver Reels in 48 hours rests on being able to find the right material in a minute.
+We are a marketing agency in Tashkent with more than 25 specialists (targeting, SMM, video, analytics), more than 200 projects and more than $700,000 of ad budgets managed in Meta accounts. In a team like that, file chaos is a slow but costly loss: a promise to deliver Reels in 48 hours rests on being able to find the right material in a minute.
 
 Our practical lessons. First: separate raw material from approved creatives, or an old version will reach the ad account. Second: count volume. To analyse creatives we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. That is only possible with an archive where each file name carries a date, campaign and idea. Third: access rights. Open a client folder as "Viewer" by default.
 

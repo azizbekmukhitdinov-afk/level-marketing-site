@@ -84,7 +84,7 @@ Krea’ning ochiq rasmiy holat (status) sahifasini topmadik. Shuning uchun boshq
 
 ## Level Marketing tajribasi: muddatni bitta vositaga bog‘lamang
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Bizda Reels 48 soatda tayyorlanadi, lidga 30 daqiqa ichida javob beriladi.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Bizda Reels 48 soatda tayyorlanadi, lidga 30 daqiqa ichida javob beriladi.
 
 Shuning uchun maslahatimiz: AI xizmati to‘xtab qolsa ham ish davom etsin. Tayyor promptlarni alohida hujjatda saqlang, yaxshi chiqqan rasmlarni kompyuterga yuklab oling, muddatdan bir kun oldin generatsiyani tugating va zaxira yo‘lini tayyorlang: oddiy fotosurat va dizayn dasturi. Mijozga «neyroset ishlamadi» degan javob yaxshi ko‘rinmaydi. Kontent va reklama jarayoni qayerda uzilayotganini ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

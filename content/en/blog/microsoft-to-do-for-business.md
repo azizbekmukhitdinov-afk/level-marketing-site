@@ -72,7 +72,7 @@ Once a week (Friday, 10 minutes) review the "later" list: a task that has sat th
 
 ## From Level Marketing's experience: task lists and process discipline
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists (targeting, SMM, video, analytics). We have run more than 50 projects, and more than 30 brands trust us.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists (targeting, SMM, video, analytics). We have run more than 200 projects, and more than 30 brands trust us.
 
 The strength of a task list lies in the process, not the app. We work in 6 steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. If you split your own owner's work into steps like these, the list builds itself: 3–5 concrete tasks per step.
 

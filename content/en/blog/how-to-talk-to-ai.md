@@ -97,7 +97,7 @@ More: [AI and data privacy: what never to paste and which plan to use](/en/blog/
 
 ## From Level Marketing's experience: a clear task and a fast reply
 
-The brief is the first of the six steps in our process (brief and "point A", then strategy, content, launch, optimisation and report). Level Marketing is a Tashkent agency: 3 years old, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed. One rule follows from that experience and fits talking to AI as well: the result depends on how clear the task is.
+The brief is the first of the six steps in our process (brief and "point A", then strategy, content, launch, optimisation and report). Level Marketing is a Tashkent agency: 3 years old, 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed. One rule follows from that experience and fits talking to AI as well: the result depends on how clear the task is.
 
 Take analysing ad videos. We transcribed about 3,000 of our own videos and compared attention in the first seconds with lead cost. If you want to do something similar with AI on your own videos, "analyse the videos" gives you little, while "write out the first sentence of each video and group them by type" gives a result you can check. A specific task gives a specific result. Talk to AI the same way: one chat, one task, a measurable format.
 

@@ -78,7 +78,7 @@ Amaliy qoida: birinchi bosqichda «yetkazganda to‘lash» va «havola bo‘yich
 
 ## Level Marketing tajribasi: gul biznesi uchun sayt va reklama
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet bilan ishlaganmiz. Gul do‘koni uchun alohida CPL ko‘rsatkichimiz yo‘q, shuning uchun bu yerda raqam keltirmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet bilan ishlaganmiz. Gul do‘koni uchun alohida CPL ko‘rsatkichimiz yo‘q, shuning uchun bu yerda raqam keltirmaymiz.
 
 Umumiy amaliyotimizdan sayt uchun foydali bo‘lgan uch narsa:
 

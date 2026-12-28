@@ -86,7 +86,7 @@ More on hooks: [10 Reels hooks: how to hold attention in the first 3 seconds](/e
 
 ## From Level Marketing's experience: why words and footage are written together
 
-We are Level Marketing, an agency in Tashkent with 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta accounts. We have no separate cost-per-lead figure for tattoo studios, so we do not borrow numbers from other niches.
+We are Level Marketing, an agency in Tashkent with 25+ specialists, more than 200 projects and over $700,000 of ad budgets in Meta accounts. We have no separate cost-per-lead figure for tattoo studios, so we do not borrow numbers from other niches.
 
 What helped us with copy:
 

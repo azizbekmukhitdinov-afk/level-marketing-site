@@ -72,7 +72,7 @@ Tuzatish: telefon maydonini “+998” maskasiz qabul qiladigan qiling va narxni
 
 ## Level Marketing tajribasi: lid narxi tushmasa, landingni tekshiring
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq byudjet. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi), sotuv emas.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq byudjet. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi), sotuv emas.
 
 | Soha | O‘rtacha CPL |
 |---|---|

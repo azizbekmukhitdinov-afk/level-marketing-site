@@ -76,7 +76,7 @@ Muhim qoida: struktura chizishdan oldin lavozimlar ro‘yxatini o‘zingiz tuzin
 
 ## Level Marketing tajribasi: jarayonni sxemaga solish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; jamoada 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Shu tajribadan sxemalar haqida uchta amaliy xulosa.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; jamoada 25 dan ortiq mutaxassis bor, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Shu tajribadan sxemalar haqida uchta amaliy xulosa.
 
 Birinchi: biznesda sxema chizishning asosiy sababi — «lid ketib qolmasin». Biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz, va aynan shu qoida sxemada alohida romb bo‘lishi kerak: «javob berildimi?» — yo‘q bo‘lsa, kimga eslatma ketadi. Sxemada egasi ko‘rinmagan qadam amalda bajarilmaydi.
 

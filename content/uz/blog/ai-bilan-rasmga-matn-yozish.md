@@ -38,7 +38,7 @@ Rasmdan oldin matnning o‘zini tayyorlang. Chat yordamchiga mahsulot, mijoz va 
 
 ## Level Marketing tajribasi: matn kreativning bir qismi
 
-Level Marketing — Toshkentdagi agentlik, 3 yildan beri ishlaymiz, 50 dan ortiq loyihada qatnashganmiz. Meta reklama kabinetlarimiz bo‘yicha raqamlar shuni eslatadiki, lid narxi nishaga qarab juda farq qiladi: ta’limda o‘rtacha $1,59, mebel va interyerda $4,39 atrofida. Demak, boshqa sohadan ko‘chirilgan banner qoidasi sizga mos kelmasligi mumkin. Qoidani tayyor holda olmang, o‘z auditoriyangizda sinab tasdiqlang va natijani yozib boring.
+Level Marketing — Toshkentdagi agentlik, 3 yildan beri ishlaymiz, 200 dan ortiq loyihada qatnashganmiz. Meta reklama kabinetlarimiz bo‘yicha raqamlar shuni eslatadiki, lid narxi nishaga qarab juda farq qiladi: ta’limda o‘rtacha $1,59, mebel va interyerda $4,39 atrofida. Demak, boshqa sohadan ko‘chirilgan banner qoidasi sizga mos kelmasligi mumkin. Qoidani tayyor holda olmang, o‘z auditoriyangizda sinab tasdiqlang va natijani yozib boring.
 
 Rasmga matn yozganda shunday sinab ko‘ring: bitta fon, uch xil sarlavha — biri muammo, biri aniq taklif, biri savol. Faqat matnni o‘zgartiring, qolganini tegmang, shunda qaysi gap ishlaganini bilasiz. Ariza kelgach natijani ariza soni emas, sotuvga yetgan mijoz bo‘yicha baholang. Bannerlaringiz nega ariza bermayotganini tushunmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

@@ -88,7 +88,7 @@ Kodda «Ism» va «Telefon» — formangizdagi savol sarlavhalari bilan aynan bi
 
 ## Level Marketing tajribasi: forma lidni emas, uni tashlab ketishni boshqaradi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Forma haqida gap ketganda biz uni ariza yo‘lining bir qismi sifatida ko‘ramiz: reklamadagi har bir lid pul turadi.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Forma haqida gap ketganda biz uni ariza yo‘lining bir qismi sifatida ko‘ramiz: reklamadagi har bir lid pul turadi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lid-forma reklamalari, 2026-yil noyabrgacha) bitta lid narxi sohaga qarab farqlanadi:
 

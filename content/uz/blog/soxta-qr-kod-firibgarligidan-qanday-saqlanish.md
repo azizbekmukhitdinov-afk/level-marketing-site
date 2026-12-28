@@ -44,7 +44,7 @@ Kamera kodni tanigach, havola ekranda ko‘rinadi — uni bosishdan oldin uch na
 
 ## Level Marketing tajribasi: kod qayerga olib borishini hujjatlashtiring
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, jamoada 25 dan ortiq mutaxassis bor va 50 dan ortiq loyihada ishlaganmiz. Marketingda QR kod qadoq, flayer, menyu va bannerda uzoq yashaydi, shuning uchun maslahatimiz: har kod uchun jadvalga yozing — qaysi manzilga olib boradi, qayerga bosilgan, kim mas’ul.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, jamoada 25 dan ortiq mutaxassis bor va 200 dan ortiq loyihada ishlaganmiz. Marketingda QR kod qadoq, flayer, menyu va bannerda uzoq yashaydi, shuning uchun maslahatimiz: har kod uchun jadvalga yozing — qaysi manzilga olib boradi, qayerga bosilgan, kim mas’ul.
 
 Kodni o‘z domeningizdagi manzilga yo‘naltiring: xaridor tanish nomni ko‘radi, begona manzil esa ko‘zga tashlanadi. Uchinchi tomonning qisqartirgich xizmatidan foydalansangiz, uning akkaunti ham himoyalangan bo‘lsin. Aksiya tugagach, kod “sahifa topilmadi”ga emas, amaldagi sahifaga olib borsin. Oflayn materiallardan kelgan arizalarni qanday o‘lchashni birga ko‘rib chiqish uchun [bepul audit so‘rang](/ariza/).
 

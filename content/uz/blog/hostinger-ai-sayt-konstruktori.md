@@ -55,7 +55,7 @@ Til: sahifada tillar ro‘yxati yo‘q, faqat «website localization» Agentic r
 
 ## Level Marketing tajribasi: sayt reklama uchun nimani bajarishi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $700 000 dan ortiq reklama byudjeti. Saytga biz «dizayn» emas, «ariza qabul qiluvchi mexanizm» sifatida qaraymiz: reklamadagi odam sahifaga tushadi va yo‘qolmasligi kerak.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $700 000 dan ortiq reklama byudjeti. Saytga biz «dizayn» emas, «ariza qabul qiluvchi mexanizm» sifatida qaraymiz: reklamadagi odam sahifaga tushadi va yo‘qolmasligi kerak.
 
 Shu sababli oltita bosqichli jarayonimizning birinchisi — brif va A nuqtasi: sayt qurishdan oldin maqsad aniqlanadi. Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma, 2026-yil noyabrgacha) lid narxi sohaga qarab $0,39 dan $4,39 gacha oraliqda: elektronika do‘konlarida $0,39, klinikalarda $0,49, ta’limda $1,59, B2B’da $1,89, mebel va interyerda $4,39. Bu reklama raqamlari, sotuv emas. Xulosa: qimmat sohalarda (interyer, ko‘chmas mulk) sayt sifati va ariza formasi arzon sohalardagidan ko‘proq ahamiyatga ega, chunki har bir yo‘qotilgan tashrif qimmatroq turadi.
 

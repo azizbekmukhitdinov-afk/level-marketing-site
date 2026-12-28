@@ -79,7 +79,7 @@ That is 7 posts a week: 2 with prices and 5 others, about 28 posts a month. Fixe
 
 ## From Level Marketing's experience: Telegram and installments in electronics
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists and more than 50 projects. We have run 5+ projects for electronics and tools stores.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists and more than 200 projects. We have run 5+ projects for electronics and tools stores.
 
 Across our ad accounts, on average, a Meta lead-form enquiry in this niche costs about $0.39, and when the offer includes installments the cost is $0.16–0.47. These are ad numbers, not sales. What follows for you: installments are the main offer in phones, so the first pinned post of the channel should show their terms.
 

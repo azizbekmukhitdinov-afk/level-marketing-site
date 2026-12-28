@@ -51,7 +51,7 @@ For producing many options, see [how to create a slogan](/en/blog/how-to-create-
 
 ## From Level Marketing's experience: let the ads judge the line
 
-Level Marketing is a marketing agency in Tashkent. In three years we have worked on more than 50 projects and managed over $700,000 of ad budgets. We also studied about 3,000 of our own ad videos: we transcribed them and compared early attention, viewing retention and lead cost. The practical lesson is modest but useful: a line that sounds great in a meeting still has to prove itself in numbers.
+Level Marketing is a marketing agency in Tashkent. In three years we have worked on more than 200 projects and managed over $700,000 of ad budgets. We also studied about 3,000 of our own ad videos: we transcribed them and compared early attention, viewing retention and lead cost. The practical lesson is modest but useful: a line that sounds great in a meeting still has to prove itself in numbers.
 
 So do not stop at a team vote. Take two or three options, show them to the same audience with the same visual, change only the text and compare enquiries. A slogan is not everything either: the offer and the opening hook of a video often matter more. If you want a second pair of eyes on your line and your offer together, [request a free audit](/en/request/).
 

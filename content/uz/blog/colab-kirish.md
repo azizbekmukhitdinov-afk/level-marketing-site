@@ -81,7 +81,7 @@ FAQ’ga ko‘ra bepul Colab’da daftar ko‘pi bilan 12 soat ishlashi mumkin, 
 
 ## Level Marketing tajribasi: avval savol, keyin kod
 
-Level Marketing Toshkentdagi marketing agentligi: jamoamizda target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Marketing ma’lumotini Colab’da tahlil qilmoqchi bo‘lgan biznesga maslahatimiz: koddan oldin bitta savol yozing.
+Level Marketing Toshkentdagi marketing agentligi: jamoamizda target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Marketing ma’lumotini Colab’da tahlil qilmoqchi bo‘lgan biznesga maslahatimiz: koddan oldin bitta savol yozing.
 
 Masalan: «Qaysi e’londan kelgan ariza sifatliroq?» Reklama kabinetidan sana, e’lon nomi, xarajat va ariza sonini, CRM’dan esa natijani oling. Shartli misol: 500 000 so‘mga 40 ariza kelsa, bitta ariza 12 500 so‘m; ulardan 4 tasi sotuvga aylansa, bitta sotuv 125 000 so‘m. Faylga mijoz ismi va telefonini qo‘shmang: tahlil uchun ular kerak emas. Jadval kichik bo‘lsa, Colab shart emas, [AI bilan Excel va Sheets](/blog/ai-bilan-excel-jadvallar/) yetadi. Reklama raqamlaringizni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

@@ -79,7 +79,7 @@ Important: phrases such as "No. 1", "the best" or "100 % guarantee" need proof a
 
 ## From Level Marketing's experience: a name works for the ad
 
-Level Marketing is a Tashkent marketing agency with 25+ specialists and more than 50 projects, and it has managed over $700,000 in Meta ad budgets. For renovation there is no reliable figure of our own, so the table shows neighbouring niches (average lead-form lead cost across our ad accounts, not sales).
+Level Marketing is a Tashkent marketing agency with 25+ specialists and more than 200 projects, and it has managed over $700,000 in Meta ad budgets. For renovation there is no reliable figure of our own, so the table shows neighbouring niches (average lead-form lead cost across our ad accounts, not sales).
 
 | Niche | Our projects | Average lead cost |
 |---|---|---|

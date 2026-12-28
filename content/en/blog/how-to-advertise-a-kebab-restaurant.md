@@ -72,7 +72,7 @@ To repay the ads you need 1,800,000 ÷ 90,000 = 20 extra sets, counted by code w
 
 ## From Level Marketing's experience: measuring restaurant ads
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects. We have worked with 10+ restaurant, food and hotel businesses. We have no reliable average lead cost for this field, so we quote none.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects. We have worked with 10+ restaurant, food and hotel businesses. We have no reliable average lead cost for this field, so we quote none.
 
 A general practical tip: for a kebab house a "lead" is usually not a call but a guest walking in, so plan the measurement in advance. Give the ad its own set name or code word and have the waiter mark it on the bill. Refresh videos for seasonal dishes; we produce Reels in 48 hours, and showing the summer yard in the week it turns warm catches people while they are choosing.
 

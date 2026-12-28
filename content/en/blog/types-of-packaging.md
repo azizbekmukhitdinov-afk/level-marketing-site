@@ -51,7 +51,7 @@ If your product sits next to rivals on a shelf, run the test in [Retail packagin
 
 ## From Level Marketing's experience: showing packaging in ads
 
-Level Marketing is a three year old agency in Tashkent. We have worked on more than 50 projects, and we transcribed about 3,000 of our own ad videos to compare how well they hold viewers and what each lead cost. Our video rules come from that review.
+Level Marketing is a three year old agency in Tashkent. We have worked on more than 200 projects, and we transcribed about 3,000 of our own ad videos to compare how well they hold viewers and what each lead cost. Our video rules come from that review.
 
 Our advice for packaging is to test it on a phone screen before you advertise. Film three separate shots: opening the box, the contents and a close-up of the label. They can be edited into several creative versions for the same product. Decide which one works by results, not taste: launch two or three videos on a small budget and compare the cost per enquiry. Glossy film produces glare and a dark box can swallow the lettering, and it is cheaper to discover this on a sample than after printing the whole run.
 

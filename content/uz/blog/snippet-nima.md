@@ -43,7 +43,7 @@ Snippetning ko‘rinishi so‘rov va sahifa turiga qarab o‘zgaradi.
 
 ## Level Marketing tajribasi: birinchi qatorning og‘irligi
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, 50 dan ortiq loyihada qatnashganmiz va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Snippet bilan reklama videosi boshqa-boshqa narsa, ammo mantiq o‘xshash: odam bir necha soniyada «bu menga kerakmi?» degan qarorni qiladi.
+Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, 200 dan ortiq loyihada qatnashganmiz va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Snippet bilan reklama videosi boshqa-boshqa narsa, ammo mantiq o‘xshash: odam bir necha soniyada «bu menga kerakmi?» degan qarorni qiladi.
 
 Biz o‘zimizning 3000 ga yaqin reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirdik — boshlanish qoidalarimiz shu tahlildan chiqqan. Qidiruv natijasi uchun ham maslahatimiz: sarlavha va tavsifning boshida odam so‘ragan narsaning o‘zini ayting, kompaniya tarixi bilan boshlamang. Va’da sahifada darhol bajarilsin, aks holda bosgan odam orqaga qaytadi.
 

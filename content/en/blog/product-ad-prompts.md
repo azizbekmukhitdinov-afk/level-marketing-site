@@ -104,7 +104,7 @@ That is about 10 leads per combination, which is thin, so decide by qualified le
 
 ## From Level Marketing's experience: lead cost by category
 
-Level Marketing is a marketing agency in Tashkent, three years old: more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. The numbers below are averages across our ad accounts for lead-form ads (not sales):
+Level Marketing is a marketing agency in Tashkent, three years old: more than 200 projects and more than $700,000 of ad budgets managed in Meta accounts. The numbers below are averages across our ad accounts for lead-form ads (not sales):
 
 | Category | Average cost per lead |
 |---|---|

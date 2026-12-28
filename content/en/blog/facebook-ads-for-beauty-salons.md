@@ -78,7 +78,7 @@ If a client's face or work is in the frame, get her consent ([photo and video co
 
 ## From Level Marketing's experience: what we look at in salon ads
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We have no separate lead-cost table for beauty salons, so we give no niche figures here: only general rules and process.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. We have no separate lead-cost table for beauty salons, so we give no niche figures here: only general rules and process.
 
 When we work with salons we check the following:
 

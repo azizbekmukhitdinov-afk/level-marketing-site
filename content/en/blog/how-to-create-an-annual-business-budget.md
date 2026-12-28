@@ -62,7 +62,7 @@ Write the trigger in advance: for example, which cost stops if revenue is 10% be
 
 ## From Level Marketing's experience: filling the marketing line
 
-Level Marketing is a 3-year-old marketing agency in Tashkent with more than 50 projects. The advertising line in a budget is often a guess. It is safer to work back from the number of leads you expect.
+Level Marketing is a 3-year-old marketing agency in Tashkent with more than 200 projects. The advertising line in a budget is often a guess. It is safer to work back from the number of leads you expect.
 
 Across our ad accounts the average lead costs $1.59 in education, $4.39 in furniture and interiors, $1.89 in B2B and production and $2.02 in real estate. These are enquiry costs, not sales, and your market may differ. Our advice: run a small test first, find your own lead cost and the share of leads that buy, then spread the annual sum across months by season.
 

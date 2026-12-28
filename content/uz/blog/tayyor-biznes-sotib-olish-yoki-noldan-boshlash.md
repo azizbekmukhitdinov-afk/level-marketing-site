@@ -48,7 +48,7 @@ Aksariyat kichik bitimlarda esa korxona emas, ayrim jihozlar yoki MChJdagi ulush
 
 ## Level Marketing tajribasi: mijoz oqimini sotuvchidan so‘rang
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyihada qatnashgan. Sifatni nazorat qilishda o‘z CRMimizdagi AI yordamchisi savdo qo‘ng‘iroqlarini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 200 dan ortiq loyihada qatnashgan. Sifatni nazorat qilishda o‘z CRMimizdagi AI yordamchisi savdo qo‘ng‘iroqlarini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi.
 
 Sotib olayotgan biznesda shunga o‘xshash savol bering: mijozlar qayerdan keladi, baza kimniki, reklama kabineti va ijtimoiy sahifalar kimning nomida? Instagram sahifasi sotuvchining shaxsiy hisobida qolsa, mijoz oqimi u bilan ketishi mumkin. Bularni topshirish ro‘yxatiga yozing. Ishga tushirish rejasini birga ko‘rmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 

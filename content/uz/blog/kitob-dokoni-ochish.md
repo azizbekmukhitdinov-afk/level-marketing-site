@@ -49,7 +49,7 @@ Doimiy xarajat oyiga 12 000 000 so‘m va o‘rtacha marja 30 foiz bo‘lsa (sha
 
 ## Level Marketing tajribasi: kitobga xaridorni qanday jalb qilish
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 30 dan ortiq brend va 50 dan ortiq loyiha bilan ishlagan. Kitob do‘konlari bo‘yicha alohida lid narxi statistikamiz yo‘q. Ta’lim sohasida esa 25 dan ortiq loyihada reklama kabinetlarimiz bo‘yicha o‘rtacha lid 1,59 dollar (Toshkentda 1,27, viloyatlarda 2,13); bu kitob savdosi narxi emas, lekin bepul birinchi qadam lidni bir necha barobar arzonlashtirishi shu sohadan bilingan.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 30 dan ortiq brend va 200 dan ortiq loyiha bilan ishlagan. Kitob do‘konlari bo‘yicha alohida lid narxi statistikamiz yo‘q. Ta’lim sohasida esa 25 dan ortiq loyihada reklama kabinetlarimiz bo‘yicha o‘rtacha lid 1,59 dollar (Toshkentda 1,27, viloyatlarda 2,13); bu kitob savdosi narxi emas, lekin bepul birinchi qadam lidni bir necha barobar arzonlashtirishi shu sohadan bilingan.
 
 Shu qoidani kitobga ko‘chiring: bepul o‘qish klubi uchrashuvi yoki muallif bilan suhbat odamni do‘konga olib keladi, sotuv esa undan keyin bo‘ladi. Ro‘yxatni Telegramda yuriting va har kitob haqida qisqa video oling. Do‘koningizga mos yo‘lni [bepul audit](/ariza/)da muhokama qilamiz.
 

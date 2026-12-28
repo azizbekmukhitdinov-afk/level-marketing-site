@@ -52,7 +52,7 @@ Guruhda xaridor keskin so‘z aytsa, bir xodim unga alohida yozib vaziyatni aniq
 
 ## Level Marketing tajribasi: tozalik ham xizmat sifati
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi va 50 dan ortiq loyiha. Lidga 30 daqiqa ichida javob berishni muhim deb bilamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi va 200 dan ortiq loyiha. Lidga 30 daqiqa ichida javob berishni muhim deb bilamiz.
 
 Guruhni boshqarishda ham shu fikrni maslahat beramiz: spam va haqorat qancha tez olib tashlansa, savol bergan mijoz shuncha kam asabiylashadi. Kim, qaysi holatda chiqarilishini oldindan yozib qo‘ying va moderatorlarga bir xil qoida bering. Norozi mijozni esa spamchi bilan aralashtirmang: uni chiqarish muammoni hal qilmaydi, boshqa joyga olib o‘tadi. Moderator navbatini ham belgilang: kechqurun va dam olish kunlari spam ko‘p keladi, o‘sha paytda kim qarashini hamma bilsin. Mas’ul yo‘q guruhda bitta reklama bir necha soat turib qolishi mumkin. Guruh sotuvga qanday ta’sir qilayotganini birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

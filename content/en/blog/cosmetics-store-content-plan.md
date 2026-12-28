@@ -66,7 +66,7 @@ For the list of Reels formats and their length, see [Reels formats](/en/blog/ree
 
 ## From Level Marketing's experience: a content plan as a system
 
-We are a Tashkent marketing agency founded three years ago: a team of 25+ specialists in targeting, SMM, video and analytics, 30+ brands that trust us and more than 50 projects behind us.
+We are a Tashkent marketing agency founded three years ago: a team of 25+ specialists in targeting, SMM, video and analytics, 30+ brands that trust us and more than 200 projects behind us.
 
 We do not give a separate cost-per-lead for cosmetics stores: we have no confirmed data for this niche and do not publish invented figures. What we do have is a study of about 3 000 of our own ad videos, comparing first seconds and hold rate. Two rules for a content plan come from it: the first line is a separate task, and each video carries one idea.
 

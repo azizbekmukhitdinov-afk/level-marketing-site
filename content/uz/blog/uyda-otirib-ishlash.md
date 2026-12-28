@@ -50,7 +50,7 @@ Ashyo yoki jihoz olishdan avval talabni arzon sinang. Tanishlar va mahalla guruh
 
 ## Level Marketing tajribasi: mijozni topish uydan turib ham
 
-Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentligi, 50 dan ortiq loyiha qilganmiz. Reklama kabinetlarimiz bo‘yicha kiyim, bolalar buyumlari va zargarlik kabi sohalarda 5 dan ortiq biznes bilan ishlaganmiz, mebel va uy tovarlarida esa 20 dan ortiq.
+Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentligi, 200 dan ortiq loyiha qilganmiz. Reklama kabinetlarimiz bo‘yicha kiyim, bolalar buyumlari va zargarlik kabi sohalarda 5 dan ortiq biznes bilan ishlaganmiz, mebel va uy tovarlarida esa 20 dan ortiq.
 
 Uydan ishlaydigan tadbirkorga maslahat: reklamadan oldin Instagram sahifasida narx, yetkazish hududi va buyurtma berish yo‘li bir qarashda ko‘rinsin. Aks holda to‘lagan reklama savollar ko‘paytiradi, buyurtma emas. Buyurtma uchun bitta oddiy shakl tuting: mahsulot, soni, sana, manzil, to‘lov. Sahifangizni [bepul auditda](/ariza/) ko‘rib, nimadan boshlashni aytamiz.
 

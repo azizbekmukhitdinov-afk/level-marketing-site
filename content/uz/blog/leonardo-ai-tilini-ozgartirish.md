@@ -64,7 +64,7 @@ Ko‘p foydalaniladigan so‘zlar kam. Ushbu jadvalni saqlab qo‘ying:
 
 ## Level Marketing tajribasi: menyu inglizcha, mijoz uchun matn o‘zbekcha
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz. Reklama videolarimizdan 3 000 ga yaqinini matnga o‘tkazib o‘rganganmiz, shuning uchun so‘zga e’tibor beramiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 200 dan ortiq loyihada qatnashganmiz. Reklama videolarimizdan 3 000 ga yaqinini matnga o‘tkazib o‘rganganmiz, shuning uchun so‘zga e’tibor beramiz.
 
 Maslahatimiz: vosita tili va reklama tilini ajrating. Promptni inglizcha yozavering, mijoz ko‘radigan sarlavha, narx va chaqiriqni esa uning tilida, qo‘lda yozing. AI chizgan yozuvni reklamaga qo‘ymang: bitta xato harf ishonchga zarar. Jamoada kimdir ingliz tilini bilmasa, yuqoridagi lug‘at va yaxshi chiqqan 5–10 ta promptdan iborat umumiy fayl qiling. Shunda har kim noldan boshlamaydi.
 

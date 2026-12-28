@@ -60,7 +60,7 @@ A parent is choosing an English course (illustrative).
 
 ## From Level Marketing's experience: a free first step and quick replies
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects. Across our ad accounts the average lead-form lead in education costs $1.59: $1.27 in Tashkent and $2.13 in the regions. The same figures show that a free first step such as a trial lesson or master class makes leads several times cheaper. Our way of working includes replying to a lead within 30 minutes.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects. Across our ad accounts the average lead-form lead in education costs $1.59: $1.27 in Tashkent and $2.13 in the regions. The same figures show that a free first step such as a trial lesson or master class makes leads several times cheaper. Our way of working includes replying to a lead within 30 minutes.
 
 Our advice: offer a small step to someone who is comparing and do not delay the reply, since they may be writing to others too. These are advertising enquiries, not sales. To look at your customer's path together, [request a free audit](/en/request/).
 

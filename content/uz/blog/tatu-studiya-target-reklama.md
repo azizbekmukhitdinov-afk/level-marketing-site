@@ -62,7 +62,7 @@ Tatuga «hozir yoz» deb bosim qilib bo‘lmaydi. Birinchi qadam kichik, xavfsiz
 
 ## Level Marketing tajribasi: tatu uchun reklama jarayoni
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $700 000 dan ortiq reklama byudjeti. Tatu salon uchun alohida lid narxi raqamini keltirmaymiz: bu soha bo‘yicha ishonchli o‘rtacha ko‘rsatkichimiz yo‘q, qo‘shni sohaning raqamini esa bu yerga ko‘chirish noto‘g‘ri bo‘lardi.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $700 000 dan ortiq reklama byudjeti. Tatu salon uchun alohida lid narxi raqamini keltirmaymiz: bu soha bo‘yicha ishonchli o‘rtacha ko‘rsatkichimiz yo‘q, qo‘shni sohaning raqamini esa bu yerga ko‘chirish noto‘g‘ri bo‘lardi.
 
 Bizda ishlaydigan tartib sizga ham foydali:
 

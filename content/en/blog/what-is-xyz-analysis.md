@@ -70,7 +70,7 @@ For stock levels, see [What is safety stock: formula and worked calculation](/en
 
 ## From Level Marketing's experience: ads move demand too
 
-We are a marketing agency in Tashkent with more than 25 specialists and more than 50 projects. XYZ analysis often forgets that ads and promotions push sales up, so a product that is really X can look like Y or Z.
+We are a marketing agency in Tashkent with more than 25 specialists and more than 200 projects. XYZ analysis often forgets that ads and promotions push sales up, so a product that is really X can look like Y or Z.
 
 So mark promotion months and calculate both with and without them. Across our Meta ad accounts the average cost per lead is $4.39 in furniture and interiors and $0.39 in electronics stores; this is the cost of an enquiry, not a sale, and budget planning should allow for natural swings in demand. We can discuss how ads and assortment connect in a [free audit](/en/request/).
 

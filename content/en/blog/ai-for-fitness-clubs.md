@@ -75,7 +75,7 @@ AI cannot fit a load to a person's condition because it does not see the person.
 
 ## From Level Marketing's experience: speed in fitness and service
 
-Level Marketing is a marketing agency in Tashkent, three years old: more than 25 specialists (target, SMM, video, analytics), more than 30 brands, over 50 projects and more than $700,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, three years old: more than 25 specialists (target, SMM, video, analytics), more than 30 brands, over 200 projects and more than $700,000 of ad budgets in Meta accounts.
 
 We do not give a separate cost-per-lead number for fitness: we have no reliable average for this field. What we can describe is our general practice:
 

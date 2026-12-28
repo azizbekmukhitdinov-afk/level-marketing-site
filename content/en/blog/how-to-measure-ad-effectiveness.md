@@ -70,7 +70,7 @@ Copy these columns into Google Sheets or any table: date, channel, spend, impres
 
 ## From Level Marketing's experience: close the loop with CRM
 
-Level Marketing has worked in Tashkent for three years, with more than 50 projects, and we present the monthly report in person at the client's office. Work runs through brief, strategy, content, launch, optimisation and a final report that puts plan beside actual.
+Level Marketing has worked in Tashkent for three years, with more than 200 projects, and we present the monthly report in person at the client's office. Work runs through brief, strategy, content, launch, optimisation and a final report that puts plan beside actual.
 
 We advise joining ad-account leads and CRM sales in one sheet, otherwise a cheap but unsuitable lead looks "good". In our own CRM the team is reminded about leads that have not been called. Try to reply within 30 minutes. In our accounts average lead cost is about $0.39 for electronics and tool stores and $4.39 for furniture, so effectiveness cannot be judged outside its niche. We can check your calculation in a [free audit](/en/request/).
 

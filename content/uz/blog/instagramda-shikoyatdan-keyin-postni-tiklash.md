@@ -49,7 +49,7 @@ Meta qarorni qayta ko‘rgandan keyin ham rozi bo‘lmasangiz, ayrim holatlarda 
 
 ## Level Marketing tajribasi: post yo‘qolsa, sotuv to‘xtamasin
 
-Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 3 yillik agentlik, 50 dan ko‘p loyiha. SMM, target va video bitta jamoada. Ishni reja asosida yuritamiz va murojaatlarga 30 daqiqa ichida javob berishga amal qilamiz.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 3 yillik agentlik, 200 dan ko‘p loyiha. SMM, target va video bitta jamoada. Ishni reja asosida yuritamiz va murojaatlarga 30 daqiqa ichida javob berishga amal qilamiz.
 
 Post o‘chirilishi biznes uchun nimani ko‘rsatadi? Butun sotuvni bitta platformadagi bitta nashrga bog‘lab qo‘yish xavfli. Maslahatimiz: har bir postning asl surati, video fayli va matnini o‘z papkangizda saqlang; mijozlar raqamini CRM’da yuriting; Telegram kanalni parallel olib boring. Shunda apellyatsiya kutilayotgan kunlarda ham odamlar sizni topadi. Kontent va reklamangizni tekshirib ko‘rishimizni istasangiz, [bepul auditga yoziling](/ariza/). Yana bir oddiy odat: eng ko‘p ariza keltirgan postlarning ro‘yxatini tuzing. Ulardan biri yo‘qolsa, o‘rnini nima bilan bosishni darhol bilasiz. Bu ro‘yxatni oyda bir yangilang.
 

@@ -55,7 +55,7 @@ Ayrim qurilmalar Play Market’siz sotiladi. Bunday holda internetdan «o‘rnat
 
 ## Level Marketing tajribasi: reklamadan kelgan odam qaysi do‘konga tushadi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyihada ishlaganmiz. Ilovasi bor biznes uchun amaliy maslahatimiz: reklama yoki QR-kodga do‘kon havolasini qo‘yishdan oldin uni uch xil telefonda o‘zingiz sinang — Android, iPhone va do‘koni yo‘q qurilmada.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyihada ishlaganmiz. Ilovasi bor biznes uchun amaliy maslahatimiz: reklama yoki QR-kodga do‘kon havolasini qo‘yishdan oldin uni uch xil telefonda o‘zingiz sinang — Android, iPhone va do‘koni yo‘q qurilmada.
 
 iPhone egasiga Play Market havolasi foydasiz, unga App Store kerak. Shuning uchun posterda ikkala belgi yoki qurilmani o‘zi aniqlaydigan sahifa bo‘lsin. Ilovani o‘rnatishni istamaydiganlar uchun telefon raqami yoki qisqa ariza formasini ham qoldiring: odam yuklab bo‘lguncha qiziqishi so‘nib qolishi mumkin. Arizaga tez javob bering, bizda bu muddat 30 daqiqa.
 

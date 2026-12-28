@@ -43,7 +43,7 @@ Automatic results have extra nodes and wavy lines. Replace circles and straight 
 
 ## From Level Marketing's experience: tidy files speed up ads
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects behind it. We start with a brief and the starting point, and we produce Reels in 48 hours.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects behind it. We start with a brief and the starting point, and we produce Reels in 48 hours.
 
 Our advice: before starting any cooperation, put the logo vector, font name and color codes in one folder. Otherwise someone hunts for a blurry picture before every banner and video, and on a shop sign the lost quality shows. Fix the vector once and give that file to every contractor. To review brand materials and ads, [request a free audit](/en/request/).
 

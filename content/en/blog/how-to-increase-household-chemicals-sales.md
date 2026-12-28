@@ -34,7 +34,7 @@ Group goods by task, not by brand: laundry, dishes, bathroom, floor, personal ca
 
 ## From Level Marketing's experience: reaching nearby shoppers
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects. We have no separate lead-cost figures for household chemicals, so we do not quote one. We can share a general observation: in our ad accounts a Tashkent-only audience costs more than a country-wide one in most niches.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects. We have no separate lead-cost figures for household chemicals, so we do not quote one. We can share a general observation: in our ad accounts a Tashkent-only audience costs more than a country-wide one in most niches.
 
 For a shop this means: advertise within a radius of the store, do not pay to reach places you cannot deliver to, and put the address, opening hours and real price in the ad. Answer messages within 30 minutes. Check the result at the till by asking "How did you hear about us?" To see the gap between advertising and the shop, [request a free audit](/en/request/).
 

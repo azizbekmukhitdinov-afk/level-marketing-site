@@ -95,7 +95,7 @@ That saves around 3 hours a week. But if the share of wrong rows rises above 10%
 
 ## From Level Marketing's experience: where a human stays in automation
 
-Level Marketing is a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 50 projects and over $700,000 in Meta ad budgets managed. We use automation every day, but we hold the line firmly.
+Level Marketing is a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 200 projects and over $700,000 in Meta ad budgets managed. We use automation every day, but we hold the line firmly.
 
 An example: the AI assistant in our own CRM checks the quality of sales calls and reminds the team about leads with no call. The decision and the conversation with the client stay with the manager. We have a rule to answer an ad lead within 30 minutes: the machine reminds, the human talks. The same logic fits an agent.
 

@@ -51,7 +51,7 @@ Ko‘rsatkichlarni [foyda va zarar hisoboti](/blog/foyda-va-zarar-hisoboti/) tuz
 
 ## Level Marketing tajribasi: reklama xarajati va foyda
 
-Level Marketing Toshkentdagi agentlik: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta kabinetlarida 700 ming dollardan ko‘p reklama byudjeti tajribamiz bor. Mijoz bilan 6 bosqichda ishlaymiz: brif, strategiya, kontent, ishga tushirish, optimizatsiya va hisobot.
+Level Marketing Toshkentdagi agentlik: 3 yildan beri ishlaymiz, 200 dan ortiq loyiha va Meta kabinetlarida 700 ming dollardan ko‘p reklama byudjeti tajribamiz bor. Mijoz bilan 6 bosqichda ishlaymiz: brif, strategiya, kontent, ishga tushirish, optimizatsiya va hisobot.
 
 Foyda solig‘i to‘laydigan biznesga maslahatimiz: marketing xarajatini hujjatli va tushunarli yuriting. Shartnoma, hisob-faktura va bajarilgan ishlar dalolatnomasi bo‘lsa, buxgalter xarajatni asoslay oladi; shaxsiy kartadan tasodifiy to‘langan reklama esa hisobotda yo‘qolishi mumkin. Xarajat qaysi shartlarda chegirilishini buxgalter bilan tasdiqlang. Ikkinchidan, reklamani foydaga qarab baholang: lid arzon, lekin sotuvdan foyda chiqmasa, natija yomon. Reja va faktni solishtirishda [rentabellik](/blog/rentabellik-nima/) ko‘rsatkichidan foydalaning. Har chorakda reklama xarajatlari hujjatlarini buxgalterga bir papkada topshirish odatini joriy qiling: hisobot kuni qidiruv kamayadi. Kabinetingizni ko‘rib chiqishimizni istasangiz, [auditga yoziling](/ariza/).
 

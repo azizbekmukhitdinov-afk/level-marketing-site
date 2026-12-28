@@ -66,7 +66,7 @@ Cycles — Blender’ning o‘rnatilgan fizik asoslangan rendereri. Shovqin kama
 
 ## Level Marketing tajribasi: 3D kadr va mebel reklamasi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyihada 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. 3 000 ga yaqin o‘z reklama videomizni matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz; hook va video davomiyligi bo‘yicha qoidalarimiz shu ishdan chiqqan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyihada 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. 3 000 ga yaqin o‘z reklama videomizni matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz; hook va video davomiyligi bo‘yicha qoidalarimiz shu ishdan chiqqan.
 
 Mebel va interyer sohasida 20 dan ortiq loyihamiz bor. Meta lid-forma reklamalari bo‘yicha reklama kabinetlarimizdagi o‘rtacha ko‘rsatkich: taxminan 20 000 dollar xarajat, taxminan 4 600 lid, o‘rtacha lid narxi 4,39 dollar. Bu reklama raqamlari, sotuv emas. Qoida shunday: interyer dizayni eng qimmat yo‘nalish, tayyor mebel va matras 0,2–3 dollar oralig‘ida, DM’ga yozish taxminan 1,2 dollar.
 

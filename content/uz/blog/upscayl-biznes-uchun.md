@@ -66,7 +66,7 @@ Ko‘p marketpleyslar rasmga minimal o‘lcham va aniqlik talab qiladi; aniq raq
 
 ## Level Marketing tajribasi: reklama rasmi qachon sifatga, qachon taklifga bog‘liq
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) jamoasi, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha va ular sotuv emas, reklama ko‘rsatkichlari.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) jamoasi, 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha va ular sotuv emas, reklama ko‘rsatkichlari.
 
 | Nisha | Lid-forma reklamasida o‘rtacha lid narxi |
 |---|---|

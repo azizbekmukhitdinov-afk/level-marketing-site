@@ -79,7 +79,7 @@ Dates are approximate: watch the weather in your city. Detailing has no separate
 
 ## From Level Marketing's experience: the first reply within 30 minutes
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have worked on more than 50 projects and managed more than $700,000 of ad budgets in Meta accounts. The team is 25+ specialists: targeting, SMM, video and analytics.
+Level Marketing is a marketing agency in Tashkent, three years old. We have worked on more than 200 projects and managed more than $700,000 of ad budgets in Meta accounts. The team is 25+ specialists: targeting, SMM, video and analytics.
 
 Three practical conclusions for a car service:
 

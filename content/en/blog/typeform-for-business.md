@@ -83,7 +83,7 @@ For requests from ads it is better to keep the form inside Meta rather than move
 
 ## From Level Marketing's experience: how many leads a form delivers
 
-Level Marketing is a Tashkent agency: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts.
+Level Marketing is a Tashkent agency: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta accounts.
 
 In education (schools, learning centres, courses, trainers; 25+ projects), across our ad accounts one lead-form lead averaged $1.59: $1.27 in Tashkent and $2.13 in the regions; language schools usually see $2–4. These are ad numbers, not sales. The practical conclusion: a quiz quietly makes a lead more expensive. If ads bring a visitor at $2 and only 40% finish the quiz, each finisher costs about $5. So keep the quiz short.
 

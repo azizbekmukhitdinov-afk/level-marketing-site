@@ -51,7 +51,7 @@ Action: set a minimum level for each fitting and have the storekeeper check it e
 
 ## From Level Marketing's experience: tracing uncalled leads
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects behind it. In advertising, 5 whys is especially useful when leads arrive but sales do not. The first answer is usually "the leads are bad", and our advice is not to accept it without checking.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 200 projects behind it. In advertising, 5 whys is especially useful when leads arrive but sales do not. The first answer is usually "the leads are bad", and our advice is not to accept it without checking.
 
 Our rule is to reply to a lead within 30 minutes. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. So start the chain at the first call rather than at the ad: when the lead came in, who called, what was said. Only then move on to audience and creative.
 

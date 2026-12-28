@@ -68,7 +68,7 @@ In the brief to a designer, state the limit of two fonts, the languages of the l
 
 ## From Level Marketing's experience: on-screen text in video openings
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind it. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind it. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost.
 
 Many people scroll with the sound off, so the caption at the start of a video has to carry the offer by itself. We advise treating video like a banner: a short line, solid letters, and a backing plate or shadow so the words do not sink into the footage. Pick one font family and repeat it across your videos, so that viewers begin to recognise you from the look of the caption. Approve layouts on a phone and not on a large monitor, and check that the app interface does not cover the lower part of the frame.
 

@@ -57,7 +57,7 @@ Read the surroundings as well as the numbers. If neighbouring shops change often
 Ask three or four local owners about seasonal dips so you can plan your cash reserve.
 ## From Level Marketing's experience: location and ad geography
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects, and we track lead costs in our ad accounts. We advise choosing premises together with the advertising plan, because audience geography changes the price of an enquiry.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects, and we track lead costs in our ad accounts. We advise choosing premises together with the advertising plan, because audience geography changes the price of an enquiry.
 
 Across our accounts, electronics and tool stores pay about $0.39 per lead on average, and country-wide ads are often cheaper than Tashkent only: a tool store saw $0.68 in the capital against $0.45 nationwide. Furniture and home goods are also cheaper in the regions. These are advertising figures, not sales, so test them on your own products.
 

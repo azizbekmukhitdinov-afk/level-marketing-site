@@ -82,7 +82,7 @@ Muhim eslatma: qaysi aniq xizmat AI bilan ishlashini rasmiy sahifalarda ko‘rma
 
 ## Level Marketing tajribasi: javob tezligi xizmat sifatini belgilaydi
 
-Davlat xizmatida ham, biznesda ham mijoz bitta narsani sezadi: so‘rovga qancha vaqtda javob berildi. Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha bajarilgan.
+Davlat xizmatida ham, biznesda ham mijoz bitta narsani sezadi: so‘rovga qancha vaqtda javob berildi. Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonadi, 200 dan ortiq loyiha bajarilgan.
 
 Bizda tezlik tartib bilan belgilanadi. Lidga 30 daqiqa ichida javob beramiz, oylik hisobotni mijozning ofisida yuzma-yuz taqdim etamiz, Reels videolarini 48 soatda tayyorlaymiz, mutaxassislarning bonusi mijoz shartnomani yangilashiga bog‘liq. Mana shu bog‘liqlik odamni natijaga qaratadi, mexanik «ishni yopishga» emas. Davlat xizmatlarida sun’iy intellekt ham xuddi shunday ishlaydi: chat-yordamchi birinchi javobni tezlashtiradi, lekin javobgarlik va yakuniy qaror odamda qoladi.
 

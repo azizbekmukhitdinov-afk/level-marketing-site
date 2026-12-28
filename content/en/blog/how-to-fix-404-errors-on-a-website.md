@@ -49,7 +49,7 @@ Avoid chains: if A points to B and B to C, send A straight to C. Then open each 
 
 ## From Level Marketing's experience: check the ad link too
 
-Level Marketing is a marketing agency in Tashkent. We have worked on more than 50 projects, and over $700,000 of Meta ad budget has passed through our accounts. Our process has six steps: brief, strategy, content, launch, optimisation and report. For any ad that sends traffic to a site, launch should begin with the link opening.
+Level Marketing is a marketing agency in Tashkent. We have worked on more than 200 projects, and over $700,000 of Meta ad budget has passed through our accounts. Our process has six steps: brief, strategy, content, launch, optimisation and report. For any ad that sends traffic to a site, launch should begin with the link opening.
 
 Our advice: before turning on an ad, tap its link on your own phone, UTM tags included. If the page returns 404, every paid click is wasted, and you may only notice days later in the numbers.
 

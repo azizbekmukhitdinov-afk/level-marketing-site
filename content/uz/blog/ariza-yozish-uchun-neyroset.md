@@ -86,7 +86,7 @@ Bu yerda ta’til kunlari soni va tartibi kompaniya qoidasi va qonunga bog‘liq
 
 ## Level Marketing tajribasi: HR shablonlari jamoa kattalashganda kerak bo‘ladi
 
-Yozma qoidalar kichik jamoada ham kerak, katta jamoada esa shart: Level Marketing’da 25+ mutaxassis (target, SMM, video, analitika) ishlaydi, shuning uchun bir xil so‘rovning bir xil shaklda kelishi vaqtni tejaydi. Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 30+ brend va 50+ loyiha bilan.
+Yozma qoidalar kichik jamoada ham kerak, katta jamoada esa shart: Level Marketing’da 25+ mutaxassis (target, SMM, video, analitika) ishlaydi, shuning uchun bir xil so‘rovning bir xil shaklda kelishi vaqtni tejaydi. Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 30+ brend va 200+ loyiha bilan.
 
 Amaliyotdan ikki fakt va ulardan kelib chiqadigan qoida:
 

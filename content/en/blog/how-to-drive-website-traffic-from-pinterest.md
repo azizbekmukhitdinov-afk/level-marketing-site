@@ -56,7 +56,7 @@ There must be a reason to click. Lists ("7 solutions for a small room"), size an
 
 ## From Level Marketing's experience: count leads, not traffic
 
-We are a marketing agency in Tashkent with 3 years of work and more than 50 projects, and each month we bring the plan-versus-actual report to the client's office. In real estate and construction our ad accounts show an average lead cost of $2.02: $1.29 across the whole country, $2.75 in the regions. These are Meta lead-form figures, not Pinterest; they only show how much sources differ.
+We are a marketing agency in Tashkent with 3 years of work and more than 200 projects, and each month we bring the plan-versus-actual report to the client's office. In real estate and construction our ad accounts show an average lead cost of $2.02: $1.29 across the whole country, $2.75 in the regions. These are Meta lead-form figures, not Pinterest; they only show how much sources differ.
 
 So we advise tagging every Pinterest visit and counting in a CRM or spreadsheet how many leave an enquiry. Do not celebrate views and saves alone.
 

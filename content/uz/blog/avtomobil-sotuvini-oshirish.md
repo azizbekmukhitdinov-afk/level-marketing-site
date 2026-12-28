@@ -42,7 +42,7 @@ Menejerning vazifasi «ko‘rib chiqing» deyish emas, balki keyingi qadamni bel
 
 ## Level Marketing tajribasi: so‘rovni tashrifgacha olib borish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va 50 dan ortiq loyiha qilganmiz. Avtomobil sotuvi bo‘yicha alohida narx o‘rtachasini keltirmaymiz, lekin har qanday nishada bir xil qoida ishlaydi: arizaga 30 daqiqa ichida javob berish kerak, aks holda mijoz boshqa salonga yozib ulguradi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va 200 dan ortiq loyiha qilganmiz. Avtomobil sotuvi bo‘yicha alohida narx o‘rtachasini keltirmaymiz, lekin har qanday nishada bir xil qoida ishlaydi: arizaga 30 daqiqa ichida javob berish kerak, aks holda mijoz boshqa salonga yozib ulguradi.
 
 O‘z CRM tizimimizdagi sun’iy intellekt yordamchisi qo‘ng‘iroq sifatini tekshiradi va javobsiz qolgan lidlarni eslatadi. Avtosalonga maslahatimiz shunday: reklama hisobotida faqat so‘rov narxini emas, tashrif va shartnoma sonini ham ko‘rsating. Aks holda arzon, lekin kelmaydigan so‘rovlar yaxshi natija bo‘lib ko‘rinadi. Reklamadan shartnomagacha bo‘lgan yo‘lni birga tekshirish uchun [bepul auditga yozing](/ariza/).
 

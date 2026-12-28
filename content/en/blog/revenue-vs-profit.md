@@ -57,7 +57,7 @@ Profit and cash in the till are also different. If a customer pays later, the re
 
 ## From Level Marketing's experience: a cheap lead is not profit
 
-Level Marketing is a three-year-old agency in Tashkent with more than 50 projects behind it. In reporting we remind owners that lead volume and price are advertising measures, while profit appears only after sales and costs.
+Level Marketing is a three-year-old agency in Tashkent with more than 200 projects behind it. In reporting we remind owners that lead volume and price are advertising measures, while profit appears only after sales and costs.
 
 In our ad accounts a lead-form lead in medicine averaged $0.49 and in education $1.59. These numbers say nothing about your profit on their own: service price, cost and how many enquiries your manager turns into clients decide it. The AI assistant in our own CRM reminds the team about leads with no call, because an unanswered enquiry is directly lost revenue. To walk through the path from ad to profit, [request a free audit](/en/request/).
 

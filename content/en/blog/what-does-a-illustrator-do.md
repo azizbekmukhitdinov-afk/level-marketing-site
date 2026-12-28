@@ -53,7 +53,7 @@ The hourly rate is chosen for the calculation; take real prices from quotes.
 
 ## From Level Marketing's experience: a picture should help sell
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects and the trust of over 30 brands. Our practical advice on creatives is to show what the customer gets before worrying about beauty. Across our ad accounts the average cost per lead is 4.39 dollars in furniture and interiors and 1.59 in education, so where leads are dearer a weak creative burns more money.
+We are a marketing agency in Tashkent, three years old, with more than 200 projects and the trust of over 30 brands. Our practical advice on creatives is to show what the customer gets before worrying about beauty. Across our ad accounts the average cost per lead is 4.39 dollars in furniture and interiors and 1.59 in education, so where leads are dearer a weak creative burns more money.
 
 Test an illustration on a small budget before a big launch and answer enquiries within 30 minutes. For a jewellery example see [Chorsu Gold Center case](/en/blog/case-chorsu-gold-center/). To have your creatives assessed, [request a free audit](/en/request/).
 

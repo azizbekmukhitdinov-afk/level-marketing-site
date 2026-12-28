@@ -73,7 +73,7 @@ Bu pul talab qilmaydi, lekin vaqt talab qiladi. Vositalar va ekran bo‘yicha [T
 
 ## Level Marketing tajribasi: bepul obunachi mijoz emas
 
-Level Marketing — Toshkentdagi marketing agentligi, uch yildan beri ishlaymiz, 50 dan ortiq loyihada qatnashganmiz. Sotib olingan yoki bot obunachi hech narsa so‘ramaydi va sotib olmaydi, shuning uchun biz natijani ariza va uning narxi bilan o‘lchaymiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid-forma arizasi o‘rtacha 0,39 dollar, mebel va interyerda 4,39 dollar. Bu Meta reklamasi raqamlari, TikTok narxi emas va sotuv ham emas.
+Level Marketing — Toshkentdagi marketing agentligi, uch yildan beri ishlaymiz, 200 dan ortiq loyihada qatnashganmiz. Sotib olingan yoki bot obunachi hech narsa so‘ramaydi va sotib olmaydi, shuning uchun biz natijani ariza va uning narxi bilan o‘lchaymiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid-forma arizasi o‘rtacha 0,39 dollar, mebel va interyerda 4,39 dollar. Bu Meta reklamasi raqamlari, TikTok narxi emas va sotuv ham emas.
 
 Amaliy qoida: «obunachi qancha?» degan savol o‘rniga «oyiga nechta odam narx so‘radi?» deb yozib boring. Reklama videolarimizning taxminan 3 000 tasini tahlil qilganimizdan kelib chiqib aytamiz: birinchi gapni alohida sinash arzon va foydali. Organik videongiz uchun ham shuni qiling. Video rejangizni tekshirtirmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

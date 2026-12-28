@@ -61,7 +61,7 @@ Details are not a password, but they can be used to build a fake payment letter.
 
 ## From Level Marketing's experience: a wrong detail stops the work
 
-Level Marketing is a Tashkent marketing agency, three years old, with more than 25 specialists and over 50 projects. We have worked with more than 5 businesses in legal, accounting and business services. Each project starts with a brief; complete client data at the start speeds up later documents and reports.
+Level Marketing is a Tashkent marketing agency, three years old, with more than 25 specialists and over 200 projects. We have worked with more than 5 businesses in legal, accounting and business services. Each project starts with a brief; complete client data at the start speeds up later documents and reports.
 
 Our advice: attach the details card to the brief, so the name and taxpayer ID match in the contract, the invoice and the ad account settings. To review ad reporting and data order together, [request a free audit](/en/request/).
 

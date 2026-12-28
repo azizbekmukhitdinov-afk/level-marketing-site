@@ -55,7 +55,7 @@ Portfolioni tekshirayotganda uch narsaga qarang: ovoz toza eshitiladimi, dastlab
 
 ## Level Marketing tajribasi: foydalanuvchi uslubidagi videoni qanday baholaymiz
 
-Level Marketing — Toshkentdagi marketing agentligi: jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, 50 dan ortiq loyihada ishlaganmiz. O‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz — boshlanish va davomiylik bo‘yicha qoidalarimiz shundan kelib chiqqan.
+Level Marketing — Toshkentdagi marketing agentligi: jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, 200 dan ortiq loyihada ishlaganmiz. O‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz — boshlanish va davomiylik bo‘yicha qoidalarimiz shundan kelib chiqqan.
 
 UGC buyurtma qilayotgan tadbirkorga amaliy maslahatimiz: videoni «chiroyli» yoki «chiroyli emas» deb emas, raqam bilan baholang. Bitta mahsulotga 3–4 xil boshlanish so‘rang, ularni bir xil byudjet va auditoriyada sinang, keyin birinchi soniyalarda qancha odam qolganini va ariza narxini solishtiring. Narx sohaga kuchli bog‘liq: reklama kabinetlarimiz bo‘yicha o‘rtacha lid ta’lim sohasida $1,59, mebel va interyerda $4,39. Shuning uchun begona sohadagi raqamni o‘zingizga maqsad qilib olmang.
 

@@ -55,7 +55,7 @@ Xitoydan tashqaridagi kompaniyalar uchun cheklovli bepul a’zolik va pullik tar
 
 ## Level Marketing tajribasi: bepul akkaunt, pullik sinov
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha qilganmiz. Tadbirkorga maslahat: Alibaba’da qidirish tekin, lekin talabni sinash tekin emas. Birinchi namuna, kuryer va kichik reklama byudjetini sinov xarajati sifatida alohida yozing.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyiha qilganmiz. Tadbirkorga maslahat: Alibaba’da qidirish tekin, lekin talabni sinash tekin emas. Birinchi namuna, kuryer va kichik reklama byudjetini sinov xarajati sifatida alohida yozing.
 
 Reklama kabinetlarimizda asbob va elektronika do‘konlari uchun lid-forma orqali o‘rtacha ariza narxi 0,39 dollar (bu reklama ko‘rsatkichi, sotuv emas). Har bir nishada raqam boshqacha, shuning uchun sinov byudjetini avval kichik qilib oling va natijani o‘lchang. Sinov rejasini tuzishda [bepul audit](/ariza/) yordam beradi. Sinovga muvaffaqiyat mezonini oldindan qo‘ying: masalan, necha ariza yoki necha buyurtma bo‘lsa, partiyani oshirasiz. Mezonsiz sinov pul sarflab, javob bermaydi.
 

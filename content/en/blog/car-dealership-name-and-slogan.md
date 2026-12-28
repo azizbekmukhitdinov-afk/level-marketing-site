@@ -70,7 +70,7 @@ Claims such as «No. 1», «the best», «guaranteed» and «the cheapest» need
 
 ## From Level Marketing's experience: how a name works in ads
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $700,000 of Meta ad budgets under management. For car dealerships we give no lead cost, since there is no reliable general figure for this niche.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 200 projects and over $700,000 of Meta ad budgets under management. For car dealerships we give no lead cost, since there is no reliable general figure for this niche.
 
 Our general observations come from advertising. First, we transcribed about 3,000 of our own ad videos and compared hold rate and lead cost; the rule that follows is that the first words of an ad must make clear what is being sold. A name works the same way: wherever it shows (avatar, signboard, first frame), it should say «this is a car dealership», otherwise part of the ad budget goes into explanation.
 

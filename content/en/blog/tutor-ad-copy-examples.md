@@ -134,7 +134,7 @@ Refresh the copy every 3–4 weeks: when one audience keeps seeing the same ad, 
 
 ## From Level Marketing's experience: the first step in education ads
 
-We are a marketing agency in Tashkent, 3 years in business: 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta accounts. In education (schools, learning centres, courses, trainers) we have more than 25 projects. Across our ad accounts the average cost per lead-form request was about $1.59: $1.27 in Tashkent and $2.13 in the regions. These are ad numbers, not sales.
+We are a marketing agency in Tashkent, 3 years in business: 25+ specialists, more than 200 projects and over $700,000 of ad budgets in Meta accounts. In education (schools, learning centres, courses, trainers) we have more than 25 projects. Across our ad accounts the average cost per lead-form request was about $1.59: $1.27 in Tashkent and $2.13 in the regions. These are ad numbers, not sales.
 
 Our working rule: a free first step (trial lesson, master class, diagnosis) makes a request several times cheaper. That is why most of the 10 examples offer a «trial» or a «diagnosis». Language schools usually pay $2–4 per request, so a tutor with $3–5 a day can still test, but should expect results only after 7–10 days.
 

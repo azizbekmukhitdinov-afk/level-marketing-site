@@ -88,7 +88,7 @@ Bu misolning muhim joyi: so‘rovdan olingan ma’lumot taklifni aniqlashtiradi.
 
 ## Level Marketing tajribasi: so‘rovdan mijozgacha tezlik
 
-Biz Toshkentdagi agentlikmiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha. Har bir arizaga 30 daqiqa ichida javob beramiz, oylik hisobotni mijoz ofisida shaxsan taqdim etamiz. Shu tajribadan vebinar va tadbirlar uchun uchta qoida chiqadi.
+Biz Toshkentdagi agentlikmiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha. Har bir arizaga 30 daqiqa ichida javob beramiz, oylik hisobotni mijoz ofisida shaxsan taqdim etamiz. Shu tajribadan vebinar va tadbirlar uchun uchta qoida chiqadi.
 
 Birinchisi — javob tezligi. Vebinar tugagach, ariza qoldirgan odam bir necha soatda sovib ketadi. Shuning uchun taklif slaydidan keyin kim va qachon qo‘ng‘iroq qilishini oldindan belgilang.
 

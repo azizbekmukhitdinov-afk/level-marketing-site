@@ -91,7 +91,7 @@ Qo‘shimcha qoida: agent ishlayotganda uni qarovsiz qoldirmang. Agar u kutilmag
 
 ## Level Marketing tajribasi: AI’ni qayerda qo‘yib, qayerda to‘xtatamiz
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri bozorda, 50 dan ortiq loyiha, 700 000 dollardan ko‘p reklama byudjeti boshqarilgan, jamoada 25+ mutaxassis bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri bozorda, 200 dan ortiq loyiha, 700 000 dollardan ko‘p reklama byudjeti boshqarilgan, jamoada 25+ mutaxassis bor.
 
 AI agentlarga munosabatimiz oddiy: tezlikni kuchaytirish uchun ishlating, javobgarlikni topshirmang. Ish jarayonimiz oltita qadam (brif, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot) va har birida natijani odam tasdiqlaydi. Mijoz arizasiga 30 daqiqa ichida javob berish qoidamiz bor: bu yerda tezlik muhim, shuning uchun qoralama yozishni AI’ga topshirsa bo‘ladi, ammo yuborishni xodim bosadi.
 

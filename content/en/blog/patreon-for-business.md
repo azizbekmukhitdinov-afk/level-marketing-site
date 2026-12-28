@@ -49,7 +49,7 @@ A prompt for tier descriptions:
 
 ## From Level Marketing's experience: membership needs trust, and trust comes before payment
 
-We have worked in Tashkent for 3 years: 25+ specialists, more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. These are ad figures, not sales.
+We have worked in Tashkent for 3 years: 25+ specialists, more than 200 projects and more than $700,000 of ad budgets managed in Meta accounts. These are ad figures, not sales.
 
 We have worked on more than 5 projects for experts and personal brands. The rule is simple: before paying, a person should see you, listen to you and believe you. So treat Patreon not as a "new income channel" but as a private floor for an audience that is already loyal. Open posts, Reels and short videos bring people in; membership keeps the closest ones.
 

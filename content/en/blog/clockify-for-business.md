@@ -121,7 +121,7 @@ First mistake: filling it in from memory at the end of the month, because memory
 
 ## From Level Marketing's experience: time tracking and plan versus actual
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 50 projects and over 25 specialists (ads, SMM, video, analytics). In an agency time is the main resource: the price of a service is built from it.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 200 projects and over 25 specialists (ads, SMM, video, analytics). In an agency time is the main resource: the price of a service is built from it.
 
 Our 6-step process starts with a brief and point A, and at the strategy step plan and actual are compared. Time tracking fits the same logic: first allot hours to each step, then record the actual with a timer. The gap between plan and actual shows where it is time to revisit the price.
 

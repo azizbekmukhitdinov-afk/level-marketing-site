@@ -125,7 +125,7 @@ E’londa har doim: nechta joy borligi, qaysi sanadan keyin buyurtma qabul qilin
 
 ## Level Marketing tajribasi: Telegram’da oziq-ovqat biznesi bilan ishlash
 
-Restoran, oziq-ovqat va mehmonxona sohasida 10 dan ortiq biznes bilan ishlaganmiz. Level Marketing — Toshkentdagi agentlik: 3 yil bozorda, 30 dan ortiq brend va 50 dan ortiq loyiha.
+Restoran, oziq-ovqat va mehmonxona sohasida 10 dan ortiq biznes bilan ishlaganmiz. Level Marketing — Toshkentdagi agentlik: 3 yil bozorda, 30 dan ortiq brend va 200 dan ortiq loyiha.
 
 Telegram kanalda konditerning vazifasi oddiy: odam birinchi ekranda tortni, vaznini va yakuniy narxni ko‘rsin. Mahkamlangan post va katalog shuni hal qiladi. Ish jarayonimiz ham shunday tuzilgan: oltita qadam — brif, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. Hisobotni har oy mijozning ofisida shaxsan taqdim etamiz.
 

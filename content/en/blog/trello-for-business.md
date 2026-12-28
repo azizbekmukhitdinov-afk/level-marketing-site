@@ -74,7 +74,7 @@ A trap: candidates' personal data (passport, phone) must not end up on a board w
 
 ## From Level Marketing's experience: how a task board connects to advertising
 
-Level Marketing is a Tashkent marketing agency that has run more than 50 projects in 3 years, with 25+ specialists in targeting, SMM, video and analytics and over $700,000 of ad budgets managed in Meta ad accounts.
+Level Marketing is a Tashkent marketing agency that has run more than 200 projects in 3 years, with 25+ specialists in targeting, SMM, video and analytics and over $700,000 of ad budgets managed in Meta ad accounts.
 
 The practical lesson: in a small business a task board gives nothing by itself; it has to be tied to client enquiries. Our rule is to reply to a lead from an ad within 30 minutes. If your board has a "New enquiry" column and cards sit there for more than 30 minutes, your ad budget is burning for nothing. Across our ad accounts the average lead-form lead cost depends on the niche: around $4.39 in furniture and interiors, around $1.89 in B2B and production. Losing an expensive lead to a slow reply is the costliest mistake.
 

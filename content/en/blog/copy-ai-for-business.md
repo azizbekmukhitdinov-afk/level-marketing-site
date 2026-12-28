@@ -65,7 +65,7 @@ The "only the number I give you" condition matters: AI fills gaps with invention
 
 ## From Level Marketing's experience: AI writes the draft, data makes the decision
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. The team has 25+ specialists in targeting, SMM, video and analytics.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. The team has 25+ specialists in targeting, SMM, video and analytics.
 
 Our main lesson about copy came from our own ad videos. We transcribed about 3,000 of them and compared hook rate, hold rate and lead cost, and our rules on hooks and video length grew out of that. The practical conclusion: a generator gives you ten hooks, but only the ad report says which one works. So we recommend testing every text on a small budget and keeping the winner.
 

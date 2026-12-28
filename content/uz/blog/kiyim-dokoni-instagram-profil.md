@@ -72,7 +72,7 @@ O‘lchamlar aktuali kiyim do‘koni uchun eng ko‘p so‘ralgan savolga javob 
 
 ## Level Marketing tajribasi: kiyim va bolalar tovarlari profilini tekshirish
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassisimiz va 50 dan ortiq loyihamiz bor, 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Kiyim, bolalar tovarlari va zargarlik yo‘nalishida 5 dan ortiq biznes bilan ishlaganmiz. Bu nisha uchun ishonchli o‘rtacha lid narxi bizda yo‘q, shuning uchun raqam keltirmaymiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassisimiz va 200 dan ortiq loyihamiz bor, 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Kiyim, bolalar tovarlari va zargarlik yo‘nalishida 5 dan ortiq biznes bilan ishlaganmiz. Bu nisha uchun ishonchli o‘rtacha lid narxi bizda yo‘q, shuning uchun raqam keltirmaymiz.
 
 Buning amaliy natijasi: reklamadan kelgan odam avval profilga kiradi, shuning uchun 6 bosqichli jarayonimizning birinchi qadami brif va «A nuqta»dir. Kiyim do‘koni uchun «A nuqta» — o‘lcham jadvali bormi, katalog havolasi ishlaydimi, yetkazish va to‘lov aktualda yozilganmi. Bularni reklamadan oldin tekshirish eng arzon yo‘l.
 

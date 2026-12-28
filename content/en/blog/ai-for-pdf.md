@@ -83,7 +83,7 @@ After the check, say 12 of the 400 rows needed fixing, that is 3% (illustrativel
 
 ## From Level Marketing's experience: suppliers, B2B and PDFs
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects and over $700,000 of ad budgets managed. In B2B and production we have 10+ projects. Across our Meta ad accounts, lead-form ads in this niche spent about $37,000 and produced about 20,000 leads, an average cost per lead of $1.89.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 200 projects and over $700,000 of ad budgets managed. In B2B and production we have 10+ projects. Across our Meta ad accounts, lead-form ads in this niche spent about $37,000 and produced about 20,000 leads, an average cost per lead of $1.89.
 
 | Measure (B2B and production, Meta lead-form ads) | Average cost per lead |
 |---|---|

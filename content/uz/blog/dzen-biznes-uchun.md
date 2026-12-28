@@ -59,7 +59,7 @@ Mijozlaringiz Toshkentda bo‘lsa va ular bilan o‘zbek tilida gaplashsangiz, D
 
 ## Level Marketing tajribasi: sayyoh va eksportchi Toshkentdagi mijozdan boshqacha o‘qiydi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yosh, 25+ mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha, 30 dan ortiq brend ishonadi. Ular orasida turizmda 5 ta, restoran, oziq-ovqat va mehmonxonalarda 10 dan ortiq loyiha bor. Dzen kabi maydon ayniqsa shu nishalar uchun foydali, mijoz uzoqdan kelganda.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yosh, 25+ mutaxassis (targetolog, SMM, video, analitika), 200 dan ortiq loyiha, 30 dan ortiq brend ishonadi. Ular orasida turizmda 5 ta, restoran, oziq-ovqat va mehmonxonalarda 10 dan ortiq loyiha bor. Dzen kabi maydon ayniqsa shu nishalar uchun foydali, mijoz uzoqdan kelganda.
 
 Bunday nishalar uchun amaliy qoida: uzoqdan kelgan mehmon shartlarni oldindan bilishi kerak, shuning uchun matn bosimsiz savollarga javob bersin. Boshqa shahar yoki mamlakatdan kelgan mehmon uchun maqolaga nimani kiritish kerak: mavsum, tushunarli valyutadagi narx, qanday yetib borish va bog‘lanishning bitta yo‘li.
 

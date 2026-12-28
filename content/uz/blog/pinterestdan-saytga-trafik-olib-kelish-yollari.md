@@ -62,7 +62,7 @@ Saytga olib boradigan sabab bo‘lishi kerak: pinning o‘zida hamma narsa aytil
 
 ## Level Marketing tajribasi: trafik bilan emas, buyurtma bilan o‘lchang
 
-Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha bajarganmiz, har oy mijoz ofisida reja va fakt hisobotini topshiramiz. Ko‘chmas mulk va qurilish yo‘nalishida reklama kabinetlarimiz bo‘yicha o‘rtacha lid $2,02, butun mamlakat bo‘yicha $1,29, hududlarda $2,75. Bu Meta lid-forma raqamlari, Pinterest emas; ular faqat manba bo‘yicha farq qancha katta bo‘lishini ko‘rsatadi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 200 dan ortiq loyiha bajarganmiz, har oy mijoz ofisida reja va fakt hisobotini topshiramiz. Ko‘chmas mulk va qurilish yo‘nalishida reklama kabinetlarimiz bo‘yicha o‘rtacha lid $2,02, butun mamlakat bo‘yicha $1,29, hududlarda $2,75. Bu Meta lid-forma raqamlari, Pinterest emas; ular faqat manba bo‘yicha farq qancha katta bo‘lishini ko‘rsatadi.
 
 Shuning uchun maslahatimiz: Pinterest’dan kelgan har bir o‘tishni alohida belgilang, keyin CRM yoki jadvalda nechtasi ariza berganini sanang. Faqat ko‘rishlar yoki pin saqlashlari bilan xursand bo‘lib qolmang.
 

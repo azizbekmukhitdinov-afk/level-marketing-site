@@ -95,7 +95,7 @@ Gemma xabarni 1–2 soniyada toifalaydi. Menejer faqat «SHIKOYAT» va noaniq ja
 
 ## Level Marketing tajribasi: AI va lidlar bilan ishlash
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. 30 dan ortiq brend bizga ishonadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. 30 dan ortiq brend bizga ishonadi.
 
 Lidlar bilan ishlashda ikki narsani doim ko‘ramiz. Birinchisi — tezlik: bizda lidga 30 daqiqa ichida javob berish qoidasi bor, chunki javob kechikkan sari ariza sovib boradi. Ikkinchisi — nazorat: o‘zimizning CRM’imizda AI yordamchi bor, u sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlar haqida jamoaga eslatadi. Bundan o‘quvchi uchun amaliy xulosa: AI ishni qo‘ng‘iroq qilmaydi, u faqat kim qolib ketganini ko‘rsatadi.
 

@@ -57,7 +57,7 @@ Doimiy xarajat: 16 000 000 so‘m. Bir donaga o‘zgaruvchan xarajat: 94 000 so�
 
 ## Level Marketing tajribasi: reklama qaysi xarajatga kiradi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz. Reklama xarajatini ikkiga bo‘lib yozishni maslahat beramiz: xizmat haqi, obunalar va jamoa okladi doimiy qismga, lid soniga bog‘liq reklama byudjeti esa o‘zgaruvchan qismga.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qilganmiz. Reklama xarajatini ikkiga bo‘lib yozishni maslahat beramiz: xizmat haqi, obunalar va jamoa okladi doimiy qismga, lid soniga bog‘liq reklama byudjeti esa o‘zgaruvchan qismga.
 
 Reklama kabinetlarimiz bo‘yicha lid formasidan bitta lidning o‘rtacha narxi nishaga qarab ancha farq qiladi:
 

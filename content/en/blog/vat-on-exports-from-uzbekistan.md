@@ -56,7 +56,7 @@ Selling the same 500 million at home would add 60 million in VAT. Returns are du
 
 ## From Level Marketing's experience: an exporter needs buyers
 
-Level Marketing is a Tashkent marketing agency, three years old, with more than 25 specialists and over 50 projects. We have more than ten projects in manufacturing and B2B. In our Meta accounts the average lead there cost 1.89 dollars, 1.33 in the regions and 2.18 in Tashkent.
+Level Marketing is a Tashkent marketing agency, three years old, with more than 25 specialists and over 200 projects. We have more than ten projects in manufacturing and B2B. In our Meta accounts the average lead there cost 1.89 dollars, 1.33 in the regions and 2.18 in Tashkent.
 
 Those figures are for domestic enquiries and are not a promise for foreign markets. Our suggestion to exporters: a tax benefit matters only when you sell, so plan buyer search alongside the paperwork, with product pages in English and Russian, a clear price and minimum order, and quick replies. We ourselves aim to answer a lead within 30 minutes. In B2B a call button often works better than a form. We can review this plan in a [free audit](/en/request/).
 

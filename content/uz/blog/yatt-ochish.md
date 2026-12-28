@@ -109,7 +109,7 @@ Shartli misol: muzqaymoq sotuvchisi maydan sentyabrgacha ishlaydi va YaTT ni yet
 
 ## Level Marketing tajribasi: YaTT ochilgandan keyingi birinchi mijoz
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha qilganmiz. Guvohnoma qo‘lga tekkach, keyingi savol odatda bitta: mijoz qayerdan keladi va u qancha turadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, 200 dan ortiq loyiha qilganmiz. Guvohnoma qo‘lga tekkach, keyingi savol odatda bitta: mijoz qayerdan keladi va u qancha turadi.
 
 Reklama kabinetlarimiz bo‘yicha lid-forma reklamasida bitta murojaatning o‘rtacha narxi sohaga qarab juda farq qiladi:
 

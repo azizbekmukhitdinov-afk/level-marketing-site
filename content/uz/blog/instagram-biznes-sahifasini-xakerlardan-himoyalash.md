@@ -54,7 +54,7 @@ Qancha kam odam parol bilsa, sizib chiqish yo‘li shuncha kam. Videograf yoki d
 
 ## Level Marketing tajribasi: parol emas, ruxsat
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; jamoamizda 25 dan ortiq mutaxassis bor va 50 dan ortiq loyihada qatnashganmiz. Buyurtmachi sahifasi bilan ishlashda biz maslahat beradigan tartib bitta: reklama uchun parol emas, biznes portfeli orqali ruxsat beriladi va sahifa egasi doim kompaniyaning o‘zi bo‘lib qoladi. Buni [Agentlikka reklama kabinetiga kirish: aktivlar sizda qolsin](/blog/agentlikka-kabinetga-kirish/) maqolasida bosqichma-bosqich yozganmiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; jamoamizda 25 dan ortiq mutaxassis bor va 200 dan ortiq loyihada qatnashganmiz. Buyurtmachi sahifasi bilan ishlashda biz maslahat beradigan tartib bitta: reklama uchun parol emas, biznes portfeli orqali ruxsat beriladi va sahifa egasi doim kompaniyaning o‘zi bo‘lib qoladi. Buni [Agentlikka reklama kabinetiga kirish: aktivlar sizda qolsin](/blog/agentlikka-kabinetga-kirish/) maqolasida bosqichma-bosqich yozganmiz.
 
 Yana bir maslahat: sahifa egasining shaxsiy akkaunti yagona kalit bo‘lib qolmasin — ikkinchi ishonchli odamga ham boshqaruv huquqi bering. Direct’dagi arizalarni CRM yoki jadvalga ko‘chirib boring, shunda akkaunt vaqtincha yo‘qolsa ham mijozlar bilan aloqa uzilmaydi. Sahifa va reklama tuzilmasini birga ko‘rib chiqish uchun [bepul audit so‘rang](/ariza/).
 

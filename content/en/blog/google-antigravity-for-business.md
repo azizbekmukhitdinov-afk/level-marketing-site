@@ -62,7 +62,7 @@ Download from the Download section of the site, only from the official domain. T
 
 ## From Level Marketing's experience: before you trust an agent with a pile of data
 
-We are a marketing agency in Tashkent: 3 years in business, more than 25 specialists, more than 30 brands and over 50 projects, with more than $700,000 of ad budgets run in Meta accounts.
+We are a marketing agency in Tashkent: 3 years in business, more than 25 specialists, more than 30 brands and over 200 projects, with more than $700,000 of ad budgets run in Meta accounts.
 
 The data-script job is familiar to us: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead. That volume cannot be watched by hand. The lesson for you: write down which metric you will decide on first, and only then ask the agent to calculate. Without a precise question a good-looking table turns out meaningless.
 

@@ -45,7 +45,7 @@ Put this table into the designer's brief, because reprinting costs more than che
 
 ## From Level Marketing's experience: settle the language before the layout
 
-Level Marketing is a marketing agency in Tashkent. We have worked for 3 years, have more than 25 specialists and have delivered over 50 projects. Our process has six steps: brief, strategy, content, launch, optimisation and report. We advise deciding the languages at the content step, because squeezing a second language into a finished design usually shrinks the letters and blurs the message.
+Level Marketing is a marketing agency in Tashkent. We have worked for 3 years, have more than 25 specialists and have delivered over 200 projects. Our process has six steps: brief, strategy, content, launch, optimisation and report. We advise deciding the languages at the content step, because squeezing a second language into a finished design usually shrinks the letters and blurs the message.
 
 Write the Uzbek headline first, then the translation, then design. For Instagram and Telegram it is also safer to treat the Uzbek version as the main one. If you would like a second pair of eyes on your texts and layouts, [request a free audit](/en/request/). For a legal opinion, ask a lawyer.
 

@@ -93,7 +93,7 @@ Natijada «issiq bej + yog‘och kirish qismi» tanlandi. Muhimi, smetani rasm e
 
 ## Level Marketing tajribasi: qurilish va ko‘chmas mulk reklamasidagi raqamlar
 
-Level Marketing Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Bu maqolaga tegishli faktlarimiz quyida.
+Level Marketing Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Bu maqolaga tegishli faktlarimiz quyida.
 
 Lid-forma reklamalari bo‘yicha reklama kabinetlarimizdagi o‘rtacha ko‘rsatkichlar (bu reklama raqamlari, sotuv emas):
 

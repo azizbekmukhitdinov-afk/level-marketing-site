@@ -67,7 +67,7 @@ Aytaylik, do‘kon buyurtma yig‘uvchi Telegram bot qurdi. Dasturchi 1 GiB / 1 
 
 ## Level Marketing tajribasi: texnik buyurtmani egasi qanday nazorat qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis (target, SMM, video, tahlil) bor, 30 dan ortiq brend va 50 dan ortiq loyiha bilan ishlaganmiz, reklama byudjetlarida $700 000 dan ortiq mablag‘ni boshqarganmiz. Har qanday pudratchi bilan ishlaganda bitta qoidani ushlang: mutaxassis sizning nomingizdan ishlasa ham, hisob egasi — siz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis (target, SMM, video, tahlil) bor, 30 dan ortiq brend va 200 dan ortiq loyiha bilan ishlaganmiz, reklama byudjetlarida $700 000 dan ortiq mablag‘ni boshqarganmiz. Har qanday pudratchi bilan ishlaganda bitta qoidani ushlang: mutaxassis sizning nomingizdan ishlasa ham, hisob egasi — siz.
 
 Server uchun ham shunday yuring. Akkauntni kompaniya pochtasida oching, dasturchini jamoa a’zosi sifatida qo‘shing va unga faqat kerakli huquqni bering. Dasturchi almashsa, parollarni emas, faqat ruxsatni olib tashlaysiz.
 

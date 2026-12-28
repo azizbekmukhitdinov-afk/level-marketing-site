@@ -55,7 +55,7 @@ It makes sense to list in two or three places at once: classified sites, Telegra
 
 ## From Level Marketing's experience: advice for car sellers
 
-At Level Marketing, a Tashkent marketing agency, we have been working for 3 years, with more than 50 projects and more than 30 brands trusting us. In the automotive field we have a public organic content case: [the car detailing case without targeted ads](/en/blog/case-autorobot/). It shows how video builds an audience without paid ads.
+At Level Marketing, a Tashkent marketing agency, we have been working for 3 years, with more than 200 projects and more than 30 brands trusting us. In the automotive field we have a public organic content case: [the car detailing case without targeted ads](/en/blog/case-autorobot/). It shows how video builds an audience without paid ads.
 
 Our advice to a private seller or a dealership is simple: film a short video of every car. In one or two minutes show the engine starting, the cabin, the dashboard and the defect. Try to reply to a lead within 30 minutes, because buyers message several listings at once. Record the outcome of every enquiry (came to view, disliked the price, stopped answering); after a week you can see what is blocking the sale.
 

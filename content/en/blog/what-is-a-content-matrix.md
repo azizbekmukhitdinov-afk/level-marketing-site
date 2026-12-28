@@ -54,7 +54,7 @@ A starting split to try: educational 40%, convincing 25%, inspiring 20%, enterta
 
 ## From Level Marketing's experience: from brief to content
 
-Level Marketing is a marketing agency in Tashkent with 25+ specialists and more than 50 projects. We work in 6 steps: brief and point A, strategy (plan against actual), content, launch, optimisation, report and point B. Reels are produced in 48 hours.
+Level Marketing is a marketing agency in Tashkent with 25+ specialists and more than 200 projects. We work in 6 steps: brief and point A, strategy (plan against actual), content, launch, optimisation, report and point B. Reels are produced in 48 hours.
 
 The practical lesson for a matrix is that content follows strategy. First write which number should change, then fill the boxes. Otherwise the table looks good but nothing can be checked. At month end we advise putting the plan by quadrant next to what was actually published and noting why they differ. To go through your matrix together, [request a free audit](/en/request/).
 

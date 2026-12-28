@@ -83,7 +83,7 @@ Eng ko‘p vaqt yo‘qotadigan xatolar oddiy: ariza rahbar o‘rniga vakolatsiz 
 
 ## Level Marketing tajribasi: sudda hujjat bor narsa gapiradi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 30 dan ortiq brend ishonchi bor. Huquqiy va biznes xizmatlari sohasidagi 5 dan ortiq biznes bilan ishlaganmiz. Bizning ishimiz brif va A nuqtadan boshlanib, reja-fakt strategiyasi va hisobot bilan yakunlanadi; har oylik hisobot mijoz ofisida shaxsan taqdim qilinadi.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: jamoada 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va 30 dan ortiq brend ishonchi bor. Huquqiy va biznes xizmatlari sohasidagi 5 dan ortiq biznes bilan ishlaganmiz. Bizning ishimiz brif va A nuqtadan boshlanib, reja-fakt strategiyasi va hisobot bilan yakunlanadi; har oylik hisobot mijoz ofisida shaxsan taqdim qilinadi.
 
 Marketing xizmati buyurtma qilayotgan har bir rahbarga maslahatimiz: kelishilgan hajm, reklama byudjeti kimning kartasidan yechilishi va hisobot muddati yozma bo‘lsin. Shu yozuvlar bahsda dalil bo‘ladi, og‘zaki va’da esa yo‘qolib ketadi. Reklama va hisobotlaringizni mustaqil ko‘zdan kechirish uchun [bepul auditga yoziling](/ariza/).
 

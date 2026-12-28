@@ -25,7 +25,7 @@ Because of this difference, one generic ad works poorly for both segments. For p
 
 Clients fear two things most: the estimate growing halfway through, and work stopping. Your trust signals should answer exactly these fears:
 
-- **A list of finished sites with address and year.** Ten sites on a map beat a claim of "200 projects".
+- **A list of finished sites with address and year.** Ten sites on a map beat a claim of "200 sites".
 - **A chance to visit a site.** Taking a client to a house under construction right now is the strongest proof. Make it an official offer: "come and see our site in Yunusabad this week".
 - **A stage-by-stage estimate.** Foundation, walls, roof and utilities on separate lines; materials and labour separately. One lump sum does not build trust.
 - **A clear contract:** deadlines, payment stages, how estimate changes are agreed, warranty.

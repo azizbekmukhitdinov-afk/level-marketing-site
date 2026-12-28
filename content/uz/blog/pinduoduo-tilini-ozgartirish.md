@@ -64,7 +64,7 @@ Eng kerakli bandlar:
 
 ## Level Marketing tajribasi: sotuvchi uchun til kerakmi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil va 50 dan ortiq loyiha, 25 dan ortiq mutaxassis. Elektronika va asbob do‘konlari bo‘yicha reklama kabinetlarimizda lid-formaning o‘rtacha narxi $0,39 (5 dan ortiq loyiha) — bu reklama raqami, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil va 200 dan ortiq loyiha, 25 dan ortiq mutaxassis. Elektronika va asbob do‘konlari bo‘yicha reklama kabinetlarimizda lid-formaning o‘rtacha narxi $0,39 (5 dan ortiq loyiha) — bu reklama raqami, sotuv emas.
 
 Xitoydan tovar olib sotadigan do‘kon uchun xulosa: til sozlamasidan ko‘ra tannarx va mijozga javob muhimroq. Reklamaga pul sarflashdan oldin bitta tovar bo‘yicha kargo, xavf va sof foydani so‘mda hisoblang; arzon lid ham zarar bo‘lib chiqishi mumkin. Reklama hisobingizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

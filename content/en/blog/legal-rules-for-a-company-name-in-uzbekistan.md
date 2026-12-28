@@ -55,7 +55,7 @@ As of December 2026 one BCA is [440,000 soums](https://lex.uz/ru/docs/8283680), 
 
 ## From Level Marketing's experience: the name in advertising
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects behind us. A name repeats everywhere in promotion: in the ad, the page handle, the shop sign and the receipt. So we advise testing it on people as well as on the law. Say three options aloud to five or six likely customers and ask them to write each one down. Where they misspell it, they will also fail to find you in search. Sometimes a founder's or expert's own name pulls harder than a company brand; our [personal brand cases](/en/blog/case-personal-brand/) show examples from lawyers, doctors and experts. We can look at how your brand reads in ads during a [free audit](/en/request/). Keep the chosen name consistent on the sign, profiles and invoices.
+We are a marketing agency in Tashkent, three years old, with more than 200 projects behind us. A name repeats everywhere in promotion: in the ad, the page handle, the shop sign and the receipt. So we advise testing it on people as well as on the law. Say three options aloud to five or six likely customers and ask them to write each one down. Where they misspell it, they will also fail to find you in search. Sometimes a founder's or expert's own name pulls harder than a company brand; our [personal brand cases](/en/blog/case-personal-brand/) show examples from lawyers, doctors and experts. We can look at how your brand reads in ads during a [free audit](/en/request/). Keep the chosen name consistent on the sign, profiles and invoices.
 
 ## Penalties for using another company's name
 

@@ -80,7 +80,7 @@ These options live in your account settings; interface names may change, so chec
 
 ## From Level Marketing's experience: a meeting must produce the next step
 
-Level Marketing is a marketing agency in Tashkent: 25+ specialists (target, SMM, video, analytics), more than 50 projects and over $700,000 of Meta ad budgets managed. Three rules for online meetings follow from that practice, and they work in Zoom or any other tool.
+Level Marketing is a marketing agency in Tashkent: 25+ specialists (target, SMM, video, analytics), more than 200 projects and over $700,000 of Meta ad budgets managed. Three rules for online meetings follow from that practice, and they work in Zoom or any other tool.
 
 **1. A fast reply comes before the meeting.** We reply to a lead within 30 minutes. Across our ad accounts the average lead cost depends heavily on the niche: about $1.59 in education, $0.49 in medicine, $4.39 in furniture and interior. The more expensive the lead, the more it hurts to lose it to a slow reply. Takeaway: when a lead arrives, reply with a ready Zoom link: "today at 16:00, 20 minutes on screen". These are ad numbers, not sales.
 

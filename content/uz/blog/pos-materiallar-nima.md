@@ -60,7 +60,7 @@ Bir do‘konga o‘rtacha 209 000 so‘m tushadi. Qaytimni hisoblash uchun displ
 
 ## Level Marketing tajribasi: reklama va javon bir xil gapirsin
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyiha qildik. Reklama kabinetlarimiz bo‘yicha elektronika va asboblar do‘konlarida o‘rtacha lead-forma lidi $0.39 turadi, muddatli to‘lov taklifi bilan esa narx $0.16 dan $0.47 gacha o‘zgaradi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyiha qildik. Reklama kabinetlarimiz bo‘yicha elektronika va asboblar do‘konlarida o‘rtacha lead-forma lidi $0.39 turadi, muddatli to‘lov taklifi bilan esa narx $0.16 dan $0.47 gacha o‘zgaradi.
 
 Arzon ariza do‘konga olib kelgan odam javonda boshqa rang, boshqa nom yoki boshqa shart ko‘rsa, shubhalanadi. Maslahatimiz: reklamadagi asosiy kadr va taklifni POS materialga aynan ko‘chiring hamda sotuvchiga aksiya shartini bir qatorda yozib bering. Bu yondashuv har qanday nishada ishlatsa bo‘ladi; raqamlar esa faqat reklama arizalariniki. Do‘kon uchun reklama va taklifni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

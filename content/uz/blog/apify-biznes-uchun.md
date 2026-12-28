@@ -70,7 +70,7 @@ Biz taxminan 3 000 ta o‘z reklama videomizni matnga o‘girib, hook rate, hold
 
 Shuning uchun scraping’dan oldin savolga javob bering: «bu jadval qaysi qarorni o‘zgartiradi?» Raqobatchi narxini yig‘asiz — demak qaror: narx, aksiya yoki taklif.
 
-Biz 3 yildan beri ishlaymiz; 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma, 2026-yil noyabrgacha) turli sohada keskin farq qiladi:
+Biz 3 yildan beri ishlaymiz; 25+ mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma, 2026-yil noyabrgacha) turli sohada keskin farq qiladi:
 
 | Soha | O‘rtacha lid narxi |
 |---|---|

@@ -48,7 +48,7 @@ Uzun matnni bo‘lib yuboring: 1–2 sahifadan. Katta faylda model oxirgi qismni
 
 ## Level Marketing tajribasi: bir reklama, ikki yozuv
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha qilgan va 30 dan ziyod brend bilan ishlaydi. Reklama kabinetlarimiz bo‘yicha ko‘p sohalarda faqat Toshkent auditoriyasi butun mamlakat bo‘ylab ko‘rsatishga qaraganda qimmatroq chiqadi: masalan, kurslarda ariza narxi Toshkentda 1,58 dollar, mamlakat bo‘yicha 0,55 dollar. Shunday sohalarda reklamani butun mamlakatga ko‘rsatsangiz, matningizni turli yozuvga o‘rgangan odamlar o‘qishi mumkin.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyiha qilgan va 30 dan ziyod brend bilan ishlaydi. Reklama kabinetlarimiz bo‘yicha ko‘p sohalarda faqat Toshkent auditoriyasi butun mamlakat bo‘ylab ko‘rsatishga qaraganda qimmatroq chiqadi: masalan, kurslarda ariza narxi Toshkentda 1,58 dollar, mamlakat bo‘yicha 0,55 dollar. Shunday sohalarda reklamani butun mamlakatga ko‘rsatsangiz, matningizni turli yozuvga o‘rgangan odamlar o‘qishi mumkin.
 
 Yana bir narsaga qarang: matndagi narx, manzil va aloqa ma’lumoti ikkala variantda bir xil bo‘lsin, aks holda mijoz bir e’londa bir summani, boshqasida boshqasini o‘qiydi.
 

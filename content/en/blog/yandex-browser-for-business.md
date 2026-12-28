@@ -66,7 +66,7 @@ The help describes "Neuroprotect" as a built-in system that protects against mos
 
 ## From Level Marketing's experience: browser discipline when you run many projects
 
-Level Marketing was founded by Aziz Mukhitdinov, who has 6 years in marketing; the agency is 3 years old and has handled more than 50 projects and over $700,000 of ad budgets in Meta accounts. With many projects, browser discipline directly affects mistakes: you can launch or stop ads in the wrong cabinet.
+Level Marketing was founded by Aziz Mukhitdinov, who has 6 years in marketing; the agency is 3 years old and has handled more than 200 projects and over $700,000 of ad budgets in Meta accounts. With many projects, browser discipline directly affects mistakes: you can launch or stop ads in the wrong cabinet.
 
 Our advice: one profile or window per project, passwords only in a password manager and never in a chat. We present the monthly report to the client in person at their office, so every figure needs a clear source: which cabinet and which period.
 

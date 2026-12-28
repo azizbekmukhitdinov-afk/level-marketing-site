@@ -63,7 +63,7 @@ Shartli misol. Mebel saloni yangi oshxona to‘plamini suratga oldi. Sayt va You
 
 ## Level Marketing tajribasi: format reklamadan oldin belgilanadi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassisdan iborat jamoa va 50 dan ortiq loyiha tajribasiga ega. Biz o‘zimizning 3 000 ga yaqin reklama videomizni o‘rganib chiqdik va hook rate, ushlab qolish hamda ariza narxini solishtirdik; davomiylik va boshlanish bo‘yicha qoidalarimiz shu yerdan kelgan.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassisdan iborat jamoa va 200 dan ortiq loyiha tajribasiga ega. Biz o‘zimizning 3 000 ga yaqin reklama videomizni o‘rganib chiqdik va hook rate, ushlab qolish hamda ariza narxini solishtirdik; davomiylik va boshlanish bo‘yicha qoidalarimiz shu yerdan kelgan.
 
 Amaliy maslahatimiz: format haqidagi qarorni suratga olish kunida emas, ssenariy bosqichida qabul qiling. Ssenariyning yoniga «9:16 asosiy, 4:5 qo‘shimcha» deb yozing, operator kadrni shunga qarab quradi. Reelsni 48 soatda tayyorlaydigan ish tartibida qayta suratga olishga vaqt qolmaydi, shuning uchun bitta qator eslatma katta muammoning oldini oladi. Mebel va uy tovarlari bo‘yicha reklama kabinetlarimizda lead-forma arizasi o‘rtacha $4.39 bo‘lgan — bunday nishada har bir kreativning to‘g‘ri ko‘rinishi ayniqsa muhim.
 

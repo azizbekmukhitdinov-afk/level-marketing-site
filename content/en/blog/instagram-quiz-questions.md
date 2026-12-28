@@ -89,7 +89,7 @@ Clinics should avoid questions that hint at a diagnosis. Instead of "Do you have
 
 ## From Level Marketing's experience: a quiz earns attention, not enquiries
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and more than 50 projects behind it. We transcribed about 3,000 of our own ad videos and compared how well their openings held viewers against lead cost, and our rules for hooks grew out of that work. So we advise writing a quiz question that can be understood at a glance.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and more than 200 projects behind it. We transcribed about 3,000 of our own ad videos and compared how well their openings held viewers against lead cost, and our rules for hooks grew out of that work. So we advise writing a quiz question that can be understood at a glance.
 
 A tap on an answer is not yet an enquiry. Across our ad accounts, clinics and medicine averaged about $0.49 per lead-form lead, and education about $1.59, where a free first step such as a trial lesson makes leads several times cheaper. Plan the step after the quiz before you publish it. To see where followers drop off on your profile, [request a free audit](/en/request/).
 

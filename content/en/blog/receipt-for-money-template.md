@@ -47,7 +47,7 @@ It is best if the recipient writes it by hand, which reduces arguments about aut
 
 ## From Level Marketing's experience: writing agreements down
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects. We do not give legal advice, but we recommend one habit from our work: every agreement should have a written result and deadline. In our six-step process from brief to report we compare plan with actual, and we present the monthly report in person at the client's office.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects. We do not give legal advice, but we recommend one habit from our work: every agreement should have a written result and deadline. In our six-step process from brief to report we compare plan with actual, and we present the monthly report in person at the client's office.
 
 The practical tip for a business owner: when you give or receive cash from a partner or customer, record it the same day and keep a copy. Two minutes now are cheaper than arguments later. To bring the same order to marketing spending, [book a free audit](/en/request/).
 

@@ -63,7 +63,7 @@ If the ad has a video, the text should not retell it: do not describe what is on
 
 ## From Level Marketing's experience: the offer matters more than clever copy
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, more than 50 projects and over $700 000 of Meta ad budgets. We have no separate average for dance studios, so we give no numbers for them. The neighbouring niche is education; the figures below are a **neighbouring benchmark, not a dance studio result**.
+Level Marketing is a marketing agency in Tashkent: 3 years old, more than 200 projects and over $700 000 of Meta ad budgets. We have no separate average for dance studios, so we give no numbers for them. The neighbouring niche is education; the figures below are a **neighbouring benchmark, not a dance studio result**.
 
 In education we have 25+ projects, and the average cost per lead in lead-form ads is $1.59 across our ad accounts. The main observation: a free first step (a trial lesson, a master class) makes leads several times cheaper. For a copywriter this means: however well a text is written, if the offer sounds like "buy a pass", a text offering the first class will beat it. That is why seven of the ten texts above are built around the first class.
 

@@ -54,7 +54,7 @@ A company wants to ship on 10 March. The contract is signed on 1 March and the d
 
 ## From Level Marketing's experience: plan export sales too
 
-Level Marketing is a Tashkent marketing agency, three years old, with more than 25 specialists and over 50 projects. We have over 10 B2B and production projects; across our accounts a Meta lead-form enquiry averages $1.89 — $1.33 in the regions and $2.18 in Tashkent. These are advertising figures, not sales.
+Level Marketing is a Tashkent marketing agency, three years old, with more than 25 specialists and over 200 projects. We have over 10 B2B and production projects; across our accounts a Meta lead-form enquiry averages $1.89 — $1.33 in the regions and $2.18 in Tashkent. These are advertising figures, not sales.
 
 Advice: before advertising to a foreign market, prepare the contract, payment routine and documents, or you will not be able to answer when enquiries arrive. Our process starts with a brief and point A, then a plan-versus-actual strategy. To check your channels, [request a free audit](/en/request/).
 

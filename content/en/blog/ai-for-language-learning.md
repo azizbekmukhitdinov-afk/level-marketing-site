@@ -73,7 +73,7 @@ How to measure the result: on day 30 compare a 3-minute recording of your speech
 
 ## From Level Marketing's experience: numbers for a learning centre
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. In education (schools, learning centres, courses, trainers) our portfolio has more than 25 projects.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. In education (schools, learning centres, courses, trainers) our portfolio has more than 25 projects.
 
 Across our ad accounts (Meta lead-form ads, to November 2026):
 

@@ -55,7 +55,7 @@ Confirm Uzbekistan's rules on crypto operations and taxes with official sources 
 
 ## From Level Marketing's experience: the channel itself is an asset
 
-We are a marketing agency in Tashkent, three years old, with over 50 projects behind us. Our advice: do not plan the ad share as your main income; build the channel to sell your own products and services, because one order is often worth more than a month's share.
+We are a marketing agency in Tashkent, three years old, with over 200 projects behind us. Our advice: do not plan the ad share as your main income; build the channel to sell your own products and services, because one order is often worth more than a month's share.
 
 We have a [case on growing a Telegram audience for online courses](/en/blog/case-online-courses-telegram-audience/). In education our ad accounts show an average lead of $1.59: if you pay to gather an audience, calculate what a subscriber will bring later, not only the ad share.
 

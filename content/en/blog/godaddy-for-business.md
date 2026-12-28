@@ -97,7 +97,7 @@ Important: a transfer can usually extend the domain's term by a year, but check 
 
 ## From Level Marketing's experience: domain ownership and ad continuity
 
-Level Marketing is an agency in Tashkent, 3 years in business: 25+ specialists, more than 50 projects, more than $700,000 of ad budgets managed, 30+ brands trust us.
+Level Marketing is an agency in Tashkent, 3 years in business: 25+ specialists, more than 200 projects, more than $700,000 of ad budgets managed, 30+ brands trust us.
 
 A rule from working with ad accounts: ads lead to a website, so if the domain lapses the ad money is wasted. Keep the domain and hosting in the client company's account and give the contractor only the permissions needed. If the contractor changes, the site stays put.
 

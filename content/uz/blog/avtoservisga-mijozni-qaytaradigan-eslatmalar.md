@@ -50,7 +50,7 @@ Uchinchi xabar sotmaydi, ammo ishonchni mustahkamlaydi va muammoni ommaviy sharh
 
 ## Level Marketing tajribasi: reklama bilan kelgan mijozni yo‘qotmaslik
 
-Toshkentdagi marketing agentligimiz 3 yildan beri ishlaydi, portfelimizda 50 dan ortiq loyiha bor va Meta reklama kabinetlarida $700 000 dan ortiq budjetni boshqarganmiz. Avtoservis bo‘yicha alohida lid narxini e’lon qilmaymiz, shuning uchun sizga raqam va’da qilmaymiz.
+Toshkentdagi marketing agentligimiz 3 yildan beri ishlaydi, portfelimizda 200 dan ortiq loyiha bor va Meta reklama kabinetlarida $700 000 dan ortiq budjetni boshqarganmiz. Avtoservis bo‘yicha alohida lid narxini e’lon qilmaymiz, shuning uchun sizga raqam va’da qilmaymiz.
 
 Biroq bitta narsani tavsiya qilamiz: reklamadan kelgan har yangi mijozning mashina ma’lumotini birinchi tashrifda yozib qo‘ying. Aks holda siz u uchun bir marta pul to‘laysiz va ikkinchi marta yana reklama qilasiz. Jarayonimizda avval mijozning hozirgi holati aniqlanadi, keyin reja tuziladi va natija hisobotda ko‘rsatiladi; hisobotni har oy ofisingizda shaxsan taqdim etamiz. Reklamadan qaytuvchi mijozgacha bo‘lgan yo‘lni birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

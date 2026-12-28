@@ -70,7 +70,7 @@ Jadval shartli: sizning kompyuteringizda raqamlar boshqacha bo‘ladi.
 
 ## Level Marketing tajribasi: render ham jadvalga kiradi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Ishimizda Reels 48 soatda tayyorlanadi, shuning uchun maslahatimiz aniq: render va tekshiruvni muddatning oxirgi daqiqasiga qoldirmang.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Ishimizda Reels 48 soatda tayyorlanadi, shuning uchun maslahatimiz aniq: render va tekshiruvni muddatning oxirgi daqiqasiga qoldirmang.
 
 Oddiy tartib: montajchi birinchi qoralamani past sifatda eksport qilib, fikr uchun yuboradi; tuzatishlar yig‘ilgach, yakuniy render bir marta qilinadi. Shunda har kichik o‘zgarishdan keyin og‘ir eksport kutilmaydi. Tasdiqlovchi ham bitta xabarda barcha izohlarni yozsin — uch kishidan uch xil tuzatish kelishi vaqtni renderdan ko‘proq oladi. Yakuniy faylni telefonda oxirigacha ko‘rmasdan reklamaga qo‘ymang. Oylik rejada har bir rolik uchun suratga olish, montaj, tasdiqlash va eksport kunini alohida yozsangiz, qaysi bosqich cho‘zilayotgani darhol ko‘rinadi. Yakuniy fayl nomiga versiya raqamini qo‘shishni ham maslahat beramiz.
 

@@ -39,7 +39,7 @@ Kompaniya mashinasidagi yozuv doimiy ko‘rinish beradi. Yuridik shaxs o‘z tra
 
 ## Level Marketing tajribasi: onlayn bilan birga o‘lchash
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Tashqi reklamaning ta’sirini o‘lchash qiyin, shuning uchun unga alohida promokod yoki telefon raqami berishni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Tashqi reklamaning ta’sirini o‘lchash qiyin, shuning uchun unga alohida promokod yoki telefon raqami berishni maslahat beramiz.
 
 Onlayn tomondan taqqoslash uchun raqam bor: reklama kabinetlarimiz bo‘yicha Meta lid formalarida o‘rtacha narx mebel va interyerda $4,39, ta’limda $1,59, ko‘chmas mulkda $2,02 bo‘lgan. Aksariyat sohalarda faqat Toshkentga qaratilgan auditoriya butun mamlakatdan qimmatroq. Tashqi reklamaga pul ajratishdan oldin shu mahalliy onlayn hajmni ham hisobga oling: bilbord eslatadi, raqamli reklama esa darhol ariza yig‘adi. Bir hududda ham billbord, ham onlayn reklama ishlayotgan bo‘lsa, har biriga alohida taklif yoki promokod bering, aks holda qaysi biri natija berganini bilmaysiz. Ikkalasini birga rejalashtirish uchun [bepul auditga yozing](/ariza/). Shunda keyingi oy byudjetni taxminga emas, raqamga qarab bo‘lasiz.
 

@@ -61,7 +61,7 @@ Scanned contracts and acts vanish if a phone or computer breaks. How long you ca
 
 ## From Level Marketing's experience: order in video and files
 
-When you work with video and layouts, disorder costs money: if the wrong version goes into an ad, the budget is wasted. Level Marketing is a Tashkent agency; 30+ brands trust us, with 25+ specialists (target, SMM, video, analytics) and more than 50 projects delivered. We make Reels in 48 hours, so files have to move fast.
+When you work with video and layouts, disorder costs money: if the wrong version goes into an ad, the budget is wasted. Level Marketing is a Tashkent agency; 30+ brands trust us, with 25+ specialists (target, SMM, video, analytics) and more than 200 projects delivered. We make Reels in 48 hours, so files have to move fast.
 
 Three rules for an owner follow from this:
 1. Tie folder names to the stages of work. Our process has 6 steps: brief and point A, strategy, content, launch, optimisation, report and point B. Copy that order into folder names and you can see who is at which stage.

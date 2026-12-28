@@ -79,7 +79,7 @@ If the model skips the conversion and computes 72² / 10, the result is 518 m, r
 
 ## From Level Marketing's experience: units and geography matter in advertising too
 
-The rule from physics, check the result by units and order of magnitude first, works for advertising arithmetic as well. We are Level Marketing, a Tashkent agency: more than 25 education projects out of 50+ in total, 25+ specialists and long experience with learning centres.
+The rule from physics, check the result by units and order of magnitude first, works for advertising arithmetic as well. We are Level Marketing, a Tashkent agency: more than 25 education projects out of 200+ in total, 25+ specialists and long experience with learning centres.
 
 Across our ad accounts (Meta lead-form ads; these are ad figures, not sales) the average cost of a lead in education is about $1.59. For courses, geography matters a great deal: an audience limited to Tashkent costs about $1.58, a country-wide one about $0.55. So if a tutor or a centre stays inside its own city, each enquiry costs more, while an online format widens the audience.
 

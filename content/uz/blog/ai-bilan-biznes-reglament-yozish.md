@@ -54,7 +54,7 @@ AI bilan ro‘yxat ham tuzsa bo‘ladi: bir oydagi shikoyat va savollarni anonim
 
 ## Level Marketing tajribasi: jarayonni bosqichlarga bo‘lish
 
-Level Marketing Toshkentda 3 yildan beri ishlaydigan agentlik; 50 dan ortiq loyiha bo‘lgan. Har qanday yangi loyihada ishimiz 6 bosqichga bo‘linadi: brif va boshlang‘ich holat, reja bilan haqiqatni taqqoslaydigan strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va yakuniy holat. Har oy hisobotni mijoz ofisida shaxsan taqdim etamiz, mutaxassislarning mukofoti esa mijozning shartnomani uzaytirishiga bog‘liq.
+Level Marketing Toshkentda 3 yildan beri ishlaydigan agentlik; 200 dan ortiq loyiha bo‘lgan. Har qanday yangi loyihada ishimiz 6 bosqichga bo‘linadi: brif va boshlang‘ich holat, reja bilan haqiqatni taqqoslaydigan strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va yakuniy holat. Har oy hisobotni mijoz ofisida shaxsan taqdim etamiz, mutaxassislarning mukofoti esa mijozning shartnomani uzaytirishiga bog‘liq.
 
 Bundan saboq: reglament natijaga bog‘lansa ishlaydi. Har qadamga «natija qayerda ko‘rinadi» ustunini qo‘ying. Reels uchun 48 soatlik muddat va lidga 30 daqiqada javob kabi aniq chegaralar gapni tekshiriladigan qiladi. Bu cheklovlarni avval o‘z jamoangiz imkoniyatiga qarab belgilang, keyin haftalik yig‘ilishda bajarilishini tekshiring. Jarayoningizdagi yo‘qotishlarni reklama tomondan ko‘rish uchun [bepul audit uchun ariza qoldiring](/ariza/).
 

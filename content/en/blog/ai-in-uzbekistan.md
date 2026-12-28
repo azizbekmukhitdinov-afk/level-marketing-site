@@ -68,7 +68,7 @@ Fine: for unlawful processing and distribution of personal data with AI the law 
 
 ## From Level Marketing's experience: business results lead AI, not state programmes
 
-Level Marketing is a marketing agency in Tashkent: 3 years in the market, 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets managed.
+Level Marketing is a marketing agency in Tashkent: 3 years in the market, 25+ specialists (targeting, SMM, video, analytics), 200+ projects and more than $700,000 of ad budgets managed.
 
 State strategies set the direction, but for a small business the deciding question is different: what will AI change in my leads, sales and costs? We tested this in our own work. First, we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost: the machine produced the text, specialists derived the rules. Second, the AI assistant in our CRM checks the quality of sales calls and reminds the team about leads with no call.
 

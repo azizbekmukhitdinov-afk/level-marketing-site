@@ -74,7 +74,7 @@ Ustuvorlik: ko‘p odamda uchragan va arizaga xalaqit beradigan narsa birinchi.
 
 ## Level Marketing tajribasi: qo‘ng‘iroqdan boshlang
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. O‘z CRM tizimimizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan arizalarni eslatadigan AI yordamchi bor.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. O‘z CRM tizimimizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan arizalarni eslatadigan AI yordamchi bor.
 
 Maslahatimiz: UX tadqiqotni faqat sayt bilan cheklamang. Sotuv suhbatlarini ham tinglang: mijoz takror so‘raydigan narsa ko‘pincha sahifada yetishmayotgan ma’lumotdir. Ta’lim sohasida reklama kabinetlarimiz bo‘yicha lead-forma arizasining o‘rtacha narxi $1.59 bo‘lgan, bepul birinchi qadam (sinov darsi, master-klass) esa arizani bir necha barobar arzonlashtirgan. Shuni sinov sifatida o‘z sahifangizda tekshiring, lekin natijani o‘z raqamlaringiz bilan baholang. Har bir qo‘ng‘iroqdan keyin menejer mijozning asosiy savolini bir qatorda yozib borsa, bir oyda tadqiqot uchun tayyor material yig‘iladi.
 

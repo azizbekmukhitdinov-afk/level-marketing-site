@@ -44,7 +44,7 @@ Draft posts, product descriptions, a question-and-answer base, a presentation ou
 
 ## From Level Marketing's experience: where AI helps with content
 
-Level Marketing is a Tashkent marketing agency with more than 25 specialists and over 50 projects. We aim to produce Reels within 48 hours, and generative tools are handy for ideas, script drafts and variants. But after comparing about 3,000 of our own ad videos, we are sure of one thing: audience numbers show what works, not how smooth the copy sounds.
+Level Marketing is a Tashkent marketing agency with more than 25 specialists and over 200 projects. We aim to produce Reels within 48 hours, and generative tools are handy for ideas, script drafts and variants. But after comparing about 3,000 of our own ad videos, we are sure of one thing: audience numbers show what works, not how smooth the copy sounds.
 
 A practical tip: write five openings with AI, test two and compare the lead cost. Across our accounts the average lead is $1.59 in education and $0.39 for electronics shops; compare with your own niche. If an ad uses AI-generated faces or voices of real people, get written consent.
 

@@ -52,7 +52,7 @@ The quickest result often comes from counting losses rather than from expensive 
 
 ## From Level Marketing's experience: how a producer can present savings
 
-Level Marketing is a Tashkent marketing agency, three years old, with more than 50 projects behind it. Energy-saving equipment and materials are mostly sold to other companies, so our B2B figures are the relevant ones here.
+Level Marketing is a Tashkent marketing agency, three years old, with more than 200 projects behind it. Energy-saving equipment and materials are mostly sold to other companies, so our B2B figures are the relevant ones here.
 
 Across our ad accounts, a lead-form lead in B2B and production averages about $1.89: $1.33 in the regions and $2.18 in Tashkent. The practical takeaway is not to limit delivery to the capital, and to test a call button as well as a form, since it often works better for B2B. These are advertising figures, not sales.
 

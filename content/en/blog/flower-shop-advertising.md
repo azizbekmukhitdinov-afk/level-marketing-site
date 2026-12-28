@@ -84,7 +84,7 @@ Pre-orders have three benefits: sales are known in advance, the number of flower
 
 ## From Level Marketing's experience: holiday peaks and a fast reply
 
-Level Marketing is a three-year-old marketing agency in Tashkent: 25+ specialists (target, SMM, video, analytics), 30+ brands, more than 50 projects and over $700 000 of ad budgets managed in Meta accounts. We have no separate figures for flower shops, so we quote none; below are rules confirmed in other niches.
+Level Marketing is a three-year-old marketing agency in Tashkent: 25+ specialists (target, SMM, video, analytics), 30+ brands, more than 200 projects and over $700 000 of ad budgets managed in Meta accounts. We have no separate figures for flower shops, so we quote none; below are rules confirmed in other niches.
 
 First, reply speed. We answer a lead within 30 minutes, and the AI assistant in our own CRM reminds the team about leads nobody called. For flowers the rule is stricter: on a holiday, 30 minutes means the client has already written to another shop. So before ads, decide who replies and during which hours.
 

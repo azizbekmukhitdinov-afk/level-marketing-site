@@ -61,7 +61,7 @@ A crossed rectangle stands for an image and lines for paragraphs, but write real
 
 ## From Level Marketing's experience: draw the lead path first
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects. We consider answering a lead within 30 minutes important, because a request on the page is only the start.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects. We consider answering a lead within 30 minutes important, because a request on the page is only the start.
 
 Our advice is to draw what happens after the tap: what the person sees, where the request goes and who calls and when. Pages are often polished while the next step stays empty. In B2B and manufacturing, lead-form leads across our ad accounts averaged about $1.89, and there a call button can work better than a form. Show both on the wireframe and test. That is an ad cost, not a site conversion rate. Note beside the scheme who handles the request and how fast.
 

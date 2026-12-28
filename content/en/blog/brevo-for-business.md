@@ -85,7 +85,7 @@ Illustrative example (for the calculation, not a real result). The list is 2,000
 
 ## From Level Marketing's experience: a learning centre's list and the role of email
 
-For a learning centre email is the second layer after the request; the first is advertising and a fast reply. Level Marketing is an agency in Tashkent: 3 years, 25+ specialists and 50+ projects, with over $700,000 of budgets in Meta accounts.
+For a learning centre email is the second layer after the request; the first is advertising and a fast reply. Level Marketing is an agency in Tashkent: 3 years, 25+ specialists and 200+ projects, with over $700,000 of budgets in Meta accounts.
 
 Averages for the education niche across our own ad accounts (Meta lead-form ads; these are ad numbers, not sales): average cost of a lead $1.59, $1.27 in Tashkent and $2.13 in the regions; language schools usually $2–4.
 

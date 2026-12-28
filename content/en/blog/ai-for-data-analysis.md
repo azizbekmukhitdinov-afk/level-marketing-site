@@ -82,7 +82,7 @@ Next comes the question of causes: why is Telegram expensive? AI may write "wron
 
 ## From Level Marketing's experience: what hides inside one average
 
-Level Marketing is a marketing agency in Tashkent: 3 years of work, more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta. Analysis is our daily work, so we know that behind one "average" there are often things that cannot be compared.
+Level Marketing is a marketing agency in Tashkent: 3 years of work, more than 25 specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta. Analysis is our daily work, so we know that behind one "average" there are often things that cannot be compared.
 
 Across our ad accounts, the average cost per lead (Meta lead-form ads, up to November 2026), calculated as total spend over total leads:
 

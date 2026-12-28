@@ -45,7 +45,7 @@ Button names may differ between app versions.
 
 ## From Level Marketing's experience: community and enquiries
 
-Level Marketing is a marketing agency in Tashkent; more than 30 brands trust us and we have delivered over 50 projects. Across our ad accounts an education lead averages 1.59 dollars, and a free first step such as a trial lesson or master class makes leads several times cheaper. These are ad figures. Our standard is to reply to a lead within 30 minutes.
+Level Marketing is a marketing agency in Tashkent; more than 30 brands trust us and we have delivered over 200 projects. Across our ad accounts an education lead averages 1.59 dollars, and a free first step such as a trial lesson or master class makes leads several times cheaper. These are ad figures. Our standard is to reply to a lead within 30 minutes.
 
 So do not only post offers: give a free useful step, such as a monthly questions evening. Record a question from the group like a lead and name an owner. To review how group, Page and ads work together, [request a free audit](/en/request/).
 

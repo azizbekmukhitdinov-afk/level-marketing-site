@@ -57,7 +57,7 @@ Illustrative example of a small workshop in Tashkent:
 
 ## From Level Marketing's experience: proof is the strongest page
 
-Level Marketing is a three-year-old marketing agency in Tashkent: more than 30 brands trust us, we have delivered over 50 projects and you can start with a free audit. One of our public cases is about wholesale tools: the [TEH case](/en/blog/case-teh-power-tools/).
+Level Marketing is a three-year-old marketing agency in Tashkent: more than 30 brands trust us, we have delivered over 200 projects and you can start with a free audit. One of our public cases is about wholesale tools: the [TEH case](/en/blog/case-teh-power-tools/).
 
 The advice that follows: replace a "we work with quality" page with something checkable, such as process photos, a certificate with its number or a review published with the client's consent. Across our ad accounts, a call button often works better than a form in B2B, so end the kit with both a phone number and a link for messages. To have us look at your document and ads, [request a free audit](/en/request/).
 

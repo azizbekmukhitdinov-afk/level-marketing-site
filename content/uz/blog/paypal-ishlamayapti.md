@@ -64,7 +64,7 @@ PayPal’ning [ommaviy to‘lovlar davlatlari jadvalida](https://developer.paypa
 
 ## Level Marketing tajribasi: pul oqimini bitta tizimga bog‘lamang
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyiha. Onlayn sotadigan biznes uchun eng qimmat xato — to‘lovni faqat bitta yo‘lga qurish: tizim ishlamasa yoki cheklov qo‘yilsa, reklama ishlaydi, pul esa kelmaydi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyiha. Onlayn sotadigan biznes uchun eng qimmat xato — to‘lovni faqat bitta yo‘lga qurish: tizim ishlamasa yoki cheklov qo‘yilsa, reklama ishlaydi, pul esa kelmaydi.
 
 B2B va ishlab chiqarish loyihalarida reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi taxminan $1,89: shunday lid to‘lov bosqichida yo‘qolsa, butun reklama xarajati bekor ketadi.
 

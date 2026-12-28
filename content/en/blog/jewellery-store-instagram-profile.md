@@ -81,7 +81,7 @@ Pin your three best posts: 1) "How to check gold": hallmark and certificate; 2) 
 
 ## From Level Marketing's experience: profiles in trust-driven niches
 
-We are a 3-year-old marketing agency in Tashkent with 25+ specialists (target, SMM, video, analytics), 30+ brands and more than 50 projects. In niches such as jewellery, clothing and kids' goods we have worked with more than 5 projects. We do not quote an average lead cost for jewellery: we have no reliable figure for this niche, only experience and process.
+We are a 3-year-old marketing agency in Tashkent with 25+ specialists (target, SMM, video, analytics), 30+ brands and more than 200 projects. In niches such as jewellery, clothing and kids' goods we have worked with more than 5 projects. We do not quote an average lead cost for jewellery: we have no reliable figure for this niche, only experience and process.
 
 A rule from practice: for an expensive, rarely bought product the profile is the first screen of the sale. People see an ad and then open the profile, so before the ads, tidy the profile: name, bio, highlights and 9 posts. Our process has six steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. We make Reels in 48 hours and reply to a lead within 30 minutes.
 

@@ -49,7 +49,7 @@ State what, for whom, in what style and what must not appear. For video: "tea be
 
 ## From Level Marketing's experience: does it bring enquiries
 
-Level Marketing is a marketing agency in Tashkent. More than 30 brands trust us and we have run over 50 projects. An AI can give you a page in an evening, but its job is to bring enquiries. So before publishing, fill in the form on your phone and see where the message lands and who reads it. We aim to reply to a lead within 30 minutes, so name the person who receives the notification.
+Level Marketing is a marketing agency in Tashkent. More than 30 brands trust us and we have run over 200 projects. An AI can give you a page in an evening, but its job is to bring enquiries. So before publishing, fill in the form on your phone and see where the message lands and who reads it. We aim to reply to a lead within 30 minutes, so name the person who receives the notification.
 
 When you plan ads, begin with a small budget. For reference, across our ad accounts the average lead-form cost in B2B and production is $1.89. It is an advertising figure, not sales, and yours may differ.
 

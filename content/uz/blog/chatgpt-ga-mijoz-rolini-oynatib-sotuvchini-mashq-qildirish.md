@@ -73,7 +73,7 @@ ChatGPT ko‘pincha mijozdan yumshoqroq bo‘lib qoladi va sotuvchini haddan ort
 
 ## Level Marketing tajribasi: ariza kelgandan keyin ham mashq kerak
 
-Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi, 50 dan ziyod loyiha qilganmiz. O‘z CRM’imizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan AI yordamchi bor va u qo‘ng‘iroqsiz qolgan arizalarni jamoaga eslatadi. Bizning maslahatimiz: mashqni haqiqiy suhbatlardagi e’tirozlardan boshlang, o‘ylab topilgan ssenariydan emas.
+Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi, 200 dan ziyod loyiha qilganmiz. O‘z CRM’imizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan AI yordamchi bor va u qo‘ng‘iroqsiz qolgan arizalarni jamoaga eslatadi. Bizning maslahatimiz: mashqni haqiqiy suhbatlardagi e’tirozlardan boshlang, o‘ylab topilgan ssenariydan emas.
 
 Qo‘ng‘iroq sifatini o‘lchamay turib, reklama qancha yaxshi ishlayotganini ham baholab bo‘lmaydi: arizalar bir xil, natija esa sotuvchiga qarab farq qilishi mumkin.
 

@@ -61,7 +61,7 @@ Ekranlar mintaqaga qarab farq qiladi. Ro‘yxatdan o‘tish ekranlarini o‘zimi
 
 ## Level Marketing tajribasi: xorijlik mijoz «qanday to‘layman?» desa
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyihada qatnashganmiz. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda lid-forma arizasi o‘rtacha $1,89 turadi; bu reklama raqami, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyihada qatnashganmiz. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda lid-forma arizasi o‘rtacha $1,89 turadi; bu reklama raqami, sotuv emas.
 
 Chet ellik arizaga javob kechiksa, shu pul behuda ketadi: arizaga 30 daqiqada javob beramiz. Maslahat: taklifning o‘zida to‘lov yo‘lini yozib qo‘ying, masalan bank o‘tkazmasi va invoys, va sinovdan o‘tmagan usulni reklamada va’da qilmang. Ulgurji biznes onlayn kanalini [TEH keysida](/blog/keys-teh-elektr-asboblar/) ko‘ring. Yo‘lingizni birga tekshirish uchun [bepul auditga ariza](/ariza/) qoldiring.
 

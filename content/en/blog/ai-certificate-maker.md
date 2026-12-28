@@ -83,7 +83,7 @@ That is 60 minutes. For comparison, editing each certificate by hand at 2 minute
 
 ## From Level Marketing's experience: the end of a course is the next point of sale
 
-We are a marketing agency in Tashkent: 3 years of work, 25+ specialists, 50+ projects and more than $700,000 of ad budgets managed in Meta accounts. The numbers below are averages across our ad accounts for lead-form ads; they are ad metrics, not sales.
+We are a marketing agency in Tashkent: 3 years of work, 25+ specialists, 200+ projects and more than $700,000 of ad budgets managed in Meta accounts. The numbers below are averages across our ad accounts for lead-form ads; they are ad metrics, not sales.
 
 | Niche | Average cost per lead |
 |---|---|

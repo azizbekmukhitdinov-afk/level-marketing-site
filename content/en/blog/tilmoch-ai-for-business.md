@@ -79,7 +79,7 @@ Translating a manual or procedure as DOCX saves time because the layout is kept.
 
 ## From Level Marketing's experience: translation and ad copy
 
-Level Marketing is a marketing agency in Tashkent: 3 years in the market, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Across our ad accounts the average cost of a lead-form lead is $0.39 for electronics and tool stores, $1.59 for education and $4.39 for furniture and interior. These are ad numbers, not sales.
+Level Marketing is a marketing agency in Tashkent: 3 years in the market, 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. Across our ad accounts the average cost of a lead-form lead is $0.39 for electronics and tool stores, $1.59 for education and $4.39 for furniture and interior. These are ad numbers, not sales.
 
 A practical rule for translation: the more expensive a lead is in a niche, the stricter the text check. At $0.39 a lead one mistake in a post is cheap; in furniture advertising at $4.39 each imprecise phrase eats budget. Always compare figures, deadlines and prices by hand.
 

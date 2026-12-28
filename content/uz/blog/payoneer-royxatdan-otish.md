@@ -64,7 +64,7 @@ Ro‘yxatdan o‘tgan kompaniyadan rasmiy yordam sahifasiga ko‘ra quyidagilard
 
 ## Level Marketing tajribasi: hisobdan oldin mijoz
 
-Level Marketing — Toshkentdagi 3 yillik agentlik, 50 dan ortiq loyihada ishlaganmiz. To‘lov hisobi o‘zi mijoz olib kelmaydi. Ekspertlar va shaxsiy brend egalari bilan 5 dan ortiq loyihamiz bor, yondashuv [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) sahifasida.
+Level Marketing — Toshkentdagi 3 yillik agentlik, 200 dan ortiq loyihada ishlaganmiz. To‘lov hisobi o‘zi mijoz olib kelmaydi. Ekspertlar va shaxsiy brend egalari bilan 5 dan ortiq loyihamiz bor, yondashuv [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) sahifasida.
 
 Chet ellik buyurtma kutayotgan mutaxassisga maslahat: ariza topshirishdan oldin bitta ochiq sahifa tayyorlang — xizmat tavsifi, 3 ta ish namunasi va aloqa. U Payoneer’dagi «faoliyat havolasi» savoliga ham, mijoz tekshiruviga ham xizmat qiladi. So‘rov kelgach 30 daqiqa ichida javob bering: bizda lid uchun me’yor shunday. O‘z xizmatingizga mijoz oqimini rejalashtirish kerak bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/).
 

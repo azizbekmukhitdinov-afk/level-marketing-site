@@ -54,7 +54,7 @@ A common chain is a form, Excel and Teams. Check connector names in the portal l
 
 ## From Level Marketing's experience: automating the lead reply
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects in 3 years, and replying to a lead within 30 minutes is our own rule. A late reply wastes the money spent on ads, so the first candidate for automation is usually “new enquiry, message to the owner, deadline”.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects in 3 years, and replying to a lead within 30 minutes is our own rule. A late reply wastes the money spent on ads, so the first candidate for automation is usually “new enquiry, message to the owner, deadline”.
 
 Across our ad accounts the average lead costs $1.59 in education and $4.39 in furniture and interiors. At those prices each missed lead is real money. We advise that the flow should not replace the manager: let it remind, and escalate to the head if there is no answer after 30 minutes. To check the path of your enquiries together, [book a free audit](/en/request/). After launch, log the average time to first reply for two weeks: that number shows whether the automation helped.
 

@@ -50,7 +50,7 @@ Fill in the square brackets to fit your case.
 
 ## From Level Marketing's experience: the provider's side
 
-We are a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects, so we sit in the outsourcer's chair every day. Our work runs in six steps: brief and starting point, strategy, content, launch, optimisation and report. It pays to put stages like these into an annex, because the customer can then see what arrives at each one.
+We are a three-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects, so we sit in the outsourcer's chair every day. Our work runs in six steps: brief and starting point, strategy, content, launch, optimisation and report. It pays to put stages like these into an annex, because the customer can then see what arrives at each one.
 
 We present the monthly report in person at the client's office, and a specialist's bonus depends on whether the client renews. Our advice follows from that: write down more than the price. Fix how often and in what form you get reports, how fast leads are answered (we reply within 30 minutes), and who keeps the ad accounts. Also ask how the provider's pay is linked to results. If you are thinking of outsourcing marketing, start with a [free audit](/en/request/) and we will sort out what to hand over and what to keep.
 

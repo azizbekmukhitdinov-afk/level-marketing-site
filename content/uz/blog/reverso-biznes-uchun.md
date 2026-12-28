@@ -81,7 +81,7 @@ Tarjimon narxi shartli: bet uchun 40 000 so‘m deb olsak, 12 bet 480 000 so‘m
 
 ## Level Marketing tajribasi: xorijiy xat va mahalliy mijoz tili
 
-Level Marketing — Toshkentdagi marketing agentligi. 3 yildan beri ishlaymiz, 50 dan ortiq loyihamiz, 25 dan ortiq mutaxassisimiz bor, Meta reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan. Reverso kabi vosita xorijiy hamkorga yoziladigan xat uchun foydali, lekin xaridor bilan muloqotda boshqa qoida ishlaydi: mijoz tushunadigan tilda gapirish.
+Level Marketing — Toshkentdagi marketing agentligi. 3 yildan beri ishlaymiz, 200 dan ortiq loyihamiz, 25 dan ortiq mutaxassisimiz bor, Meta reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan. Reverso kabi vosita xorijiy hamkorga yoziladigan xat uchun foydali, lekin xaridor bilan muloqotda boshqa qoida ishlaydi: mijoz tushunadigan tilda gapirish.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (lid-forma reklamasi, sotuv emas):
 

@@ -49,7 +49,7 @@ Zararsizlik (shartli): doimiy xarajat oyiga 13 000 000 so‘m, marja 35 foiz bo�
 
 ## Level Marketing tajribasi: ota-onaga reklama qanday ko‘rsatiladi
 
-Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Kiyim, bolalar mollari va zargarlik yo‘nalishida 5 dan ortiq loyiha bilan ishlaganmiz, lekin bu sohada ishonchli lid narxi yo‘q, shuning uchun raqam keltirmaymiz.
+Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentligi, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Kiyim, bolalar mollari va zargarlik yo‘nalishida 5 dan ortiq loyiha bilan ishlaganmiz, lekin bu sohada ishonchli lid narxi yo‘q, shuning uchun raqam keltirmaymiz.
 
 Reels videolarini 48 soatda tayyorlaymiz va o‘zimizning 3 000 ga yaqin reklama videomizni tahlil qilganmiz. O‘yinchoq do‘koni uchun maslahatimiz: videoda o‘yinchoqni ishlayotgan holda ko‘rsating, yoshini va narxini ayting. Buyurtmani Telegramda oling va 30 daqiqa ichida javob berishga harakat qiling. Mavsum oldidan reja tuzish uchun [bepul audit](/ariza/)ga yoziling.
 

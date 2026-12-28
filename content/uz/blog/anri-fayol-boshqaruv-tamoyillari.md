@@ -57,7 +57,7 @@ Fayol yirik kon va metallurgiya korxonasini boshqargan davrda ishchilar soni ko�
 
 ## Level Marketing tajribasi: tamoyilni raqam va muddatga aylantirish
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi: 25 dan ortiq mutaxassis, 50 dan ko‘p loyiha. Fayol qoidalari umumiy ko‘rinadi, shuning uchun ularni biz o‘zimizda aniq majburiyat bilan almashtiramiz: lidga 30 daqiqa ichida javob (tartib va intizom), Reels 48 soatda, har oy mijoz ofisida hisobot, mutaxassis bonusi mijoz hamkorlikni uzaytirishiga bog‘liq (mukofot). Mijoz bilan ish esa 6 bosqichdan iborat: A nuqta, strategiya, kontent, ishga tushirish, optimizatsiya, hisobot va B nuqta — bu yo‘nalish birligiga misol.
+Level Marketing Toshkentda 3 yildan beri ishlaydi: 25 dan ortiq mutaxassis, 200 dan ko‘p loyiha. Fayol qoidalari umumiy ko‘rinadi, shuning uchun ularni biz o‘zimizda aniq majburiyat bilan almashtiramiz: lidga 30 daqiqa ichida javob (tartib va intizom), Reels 48 soatda, har oy mijoz ofisida hisobot, mutaxassis bonusi mijoz hamkorlikni uzaytirishiga bog‘liq (mukofot). Mijoz bilan ish esa 6 bosqichdan iborat: A nuqta, strategiya, kontent, ishga tushirish, optimizatsiya, hisobot va B nuqta — bu yo‘nalish birligiga misol.
 
 Sizga maslahatimiz: 14 tamoyildan o‘zingizda eng ko‘p buziladigan ikkitasini tanlang va har biriga bitta o‘lchanadigan qoida yozing. Shunda “intizom” degan so‘z “ertalab 9:00 da ombor ochiq” shakliga kiradi.
 

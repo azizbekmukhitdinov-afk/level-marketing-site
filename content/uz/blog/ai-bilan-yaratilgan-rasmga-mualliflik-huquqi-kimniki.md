@@ -40,7 +40,7 @@ Muallif bo‘lmaslik bir masala, birovning huquqini buzish boshqa masala. AI mav
 
 ## Level Marketing tajribasi: manba fayllarni saqlang
 
-Level Marketing Toshkentdagi marketing agentligi; 3 yil ichida 50 dan ortiq loyiha qildik, Reels’ni 48 soatda tayyorlaymiz. Tez ishlab chiqarishda qaysi kadr qayerdan olingani oson unutiladi, shuning uchun har bir loyiha uchun sodda papka tuzishni maslahat beramiz: asl foto va videolar, promptlar, AI chiqargan variantlar, inson tahriri va foydalanilgan musiqa manbasi.
+Level Marketing Toshkentdagi marketing agentligi; 3 yil ichida 200 dan ortiq loyiha qildik, Reels’ni 48 soatda tayyorlaymiz. Tez ishlab chiqarishda qaysi kadr qayerdan olingani oson unutiladi, shuning uchun har bir loyiha uchun sodda papka tuzishni maslahat beramiz: asl foto va videolar, promptlar, AI chiqargan variantlar, inson tahriri va foydalanilgan musiqa manbasi.
 
 Brendning doimiy belgisi — logotip, personaj, maskot — uchun esa AI natijasini tayyor mahsulot emas, eskiz deb ko‘ring: yakuniy chizmani dizayner qilsin. Kontentingizdagi zaif joylarni ko‘rib chiqish kerakmi, [bepul audit so‘rang](/ariza/).
 

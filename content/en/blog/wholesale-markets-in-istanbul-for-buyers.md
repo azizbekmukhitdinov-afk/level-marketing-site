@@ -54,7 +54,7 @@ With 3,000 dollars of extra cost on 7,000 of goods, every 100 dollars of stock r
 
 ## From Level Marketing's experience: test the range before you travel
 
-Level Marketing is a marketing agency in Tashkent, three years old, with over 50 projects and more than 700,000 dollars of Meta ad budgets managed. We have over five projects in clothing, children's goods and jewellery, but no reliable average lead cost for this niche, so we give no figure.
+Level Marketing is a marketing agency in Tashkent, three years old, with over 200 projects and more than 700,000 dollars of Meta ad budgets managed. We have over five projects in clothing, children's goods and jewellery, but no reliable average lead cost for this niche, so we give no figure.
 
 A general observation: in most niches a Tashkent audience cost more than a country-wide one. If you plan to wholesale to shops, we suggest testing the regions separately. Before the trip, list the models and sizes customers asked for most; during it, post sample photos in your Telegram channel and collect pre-orders. Reply to enquiries fast; our own standard is 30 minutes. We can build a sales plan in a [free audit](/en/request/).
 

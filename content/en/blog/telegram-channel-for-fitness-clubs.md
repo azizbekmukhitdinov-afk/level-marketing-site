@@ -57,7 +57,7 @@ One action per post: "Book", "See the schedule", "Ask a question". Several links
 
 ## From Level Marketing's experience: use the channel to bring people back
 
-A club's channel is mostly a retention tool, and a few facts from our own work explain why. We are a Tashkent marketing agency, three years old, with 25+ specialists across targeting, SMM, video and analytics, more than 50 projects and over $700,000 of ad budgets managed in Meta.
+A club's channel is mostly a retention tool, and a few facts from our own work explain why. We are a Tashkent marketing agency, three years old, with 25+ specialists across targeting, SMM, video and analytics, more than 200 projects and over $700,000 of ad budgets managed in Meta.
 
 **Speed of reply decides the sale.** Our rule is to answer a lead within 30 minutes. A person who booked a trial class can message another club an hour later. So someone has to watch the phone behind the "Trial class" button in your channel.
 

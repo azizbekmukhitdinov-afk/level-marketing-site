@@ -38,7 +38,7 @@ Maqsadni bitta jumlada yozing, masalan: «bir oyda yangi mahalladan 15 ta buyurt
 
 ## Level Marketing tajribasi: kichik sinovdan boshlash
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoamizda 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha qilingan. Ishimiz brifdan hisobotgacha olti qadam bo‘yicha boradi va har bir bosqichda reja bilan natija solishtiriladi.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoamizda 25 dan ortiq mutaxassis bor, 200 dan ortiq loyiha qilingan. Ishimiz brifdan hisobotgacha olti qadam bo‘yicha boradi va har bir bosqichda reja bilan natija solishtiriladi.
 
 Bloger bilan ham katta summani birdaniga sarflamang. Avval 3–5 nafar bilan sinov qiling, har biriga alohida promokod bering, 10 kundan keyin natijani solishtiring. Ishlagan formatni takrorlang, ishlamaganini o‘zgartiring. Har bir sinovdan keyin bitta savolga javob yozing: nima uchun shu post ishladi yoki ishlamadi. Boshqa kanal bilan taqqoslash uchun: reklama kabinetlarimiz bo‘yicha ta’lim sohasida o‘rtacha lid narxi 1,59 dollar chiqqan. Bu bloger lidining narxi emas, har bir kanalni alohida hisoblash kerakligini eslatadi. Kanallarni birga rejalashtirish uchun [bepul audit so‘rang](/ariza/).
 

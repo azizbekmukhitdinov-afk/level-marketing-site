@@ -77,7 +77,7 @@ Ish telefonini xodimga berayotganda qaysi tilda ishlashini oldindan so‘rang: t
 
 ## Level Marketing tajribasi: mijozning tili
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi va 50 dan ortiq loyihada qatnashgan. Til sozlamasi mayda narsa emas: mijoz qaysi tilda o‘qisa, reklama va ilovaga o‘tish shu tilda bo‘lsa, yo‘lda kam uziladi.
+Level Marketing Toshkentda 3 yildan beri ishlaydi va 200 dan ortiq loyihada qatnashgan. Til sozlamasi mayda narsa emas: mijoz qaysi tilda o‘qisa, reklama va ilovaga o‘tish shu tilda bo‘lsa, yo‘lda kam uziladi.
 
 Biz 3 000 ga yaqin o‘z reklama videomizning ilk soniyalari va ariza narxini solishtirganmiz. Amaliy maslahatimiz: o‘z ilovangiz yoki ilova reklamangiz bo‘lsa, Play Market sahifasidagi nom, skrinshot va tavsifni o‘zbek va rus tillarida tayyorlang va reklama videosi bilan bir xil tilda bo‘lsin. Arizaga 30 daqiqa ichida o‘sha tilda javob bering, qo‘ng‘iroq skriptini ham ikki tilda yozib qo‘ying. Qaysi til samaraliroq ekanini o‘z raqamingiz bilan sinang, taxmin bilan emas. Reklamangizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

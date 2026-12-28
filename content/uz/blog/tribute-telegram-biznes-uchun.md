@@ -115,7 +115,7 @@ Boshqa platforma: [Boosty: obuna va donat platformasi](/blog/boosty-biznes-uchun
 
 ## Level Marketing tajribasi: pullik auditoriya reklamadan boshlanadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti.
 
 Pullik kanal egasi uchun bizning tajribadan bitta amaliy xulosa: obunaga to‘lov bosqichidan oldin odamlarni kanalga keltirish va ishontirish kerak. Telegram’da onlayn kurs auditoriyasini noldan o‘stirish keysimizda 35 000 va 25 000 obunachi bor: [Onlayn kurslar keysi: Telegram'da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/). Ekspertlar va shaxsiy brend bo‘yicha ishlar: [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/).
 

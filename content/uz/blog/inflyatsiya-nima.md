@@ -51,7 +51,7 @@ Bundan tashqari aholining «sezilgan» inflyatsiyasi so‘rov orqali o‘lchanad
 
 ## Level Marketing tajribasi: narx oshganda reklama matni
 
-Level Marketing — Toshkentdagi agentlik, portfelimizda 50 dan ortiq loyiha bor. Narxni ko‘targan biznesga eng ko‘p zarar qiladigan narsa — reklama va sotuv bo‘limida eski raqam qolib ketishi: mijoz e’londa bir narxni ko‘rib, telefonda boshqasini eshitadi.
+Level Marketing — Toshkentdagi agentlik, portfelimizda 200 dan ortiq loyiha bor. Narxni ko‘targan biznesga eng ko‘p zarar qiladigan narsa — reklama va sotuv bo‘limida eski raqam qolib ketishi: mijoz e’londa bir narxni ko‘rib, telefonda boshqasini eshitadi.
 
 Maslahatimiz: narx o‘zgargan kuni e’lon matni, lid-forma va sotuvchi skriptini birga yangilang. Keyin ariza narxini alohida kuzating. Reklama kabinetlarimiz bo‘yicha ta’lim sohasida ariza o‘rtacha 1,59 dollar, mebel va interyerda 4,39 dollar turadi; ya’ni qimmatroq arizali sohada har bir yo‘qotilgan mijoz ko‘proq pulga tushadi. Shu sabab arizaga 30 daqiqa ichida javob berishni ish qoidasi qilib olganmiz. Sinov darsi yoki bepul o‘lchov kabi birinchi qadam narx shokini yumshatishi mumkin. Narx o‘zgarishiga reklamangizni moslash uchun [bepul audit](/ariza/) buyurtma qiling.
 

@@ -37,7 +37,7 @@ Valyutani tartibga solish to‘g‘risidagi qonunga ko‘ra, tashqi savdo operat
 
 ## Level Marketing tajribasi: to‘lov va sotuv kalendari
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, biz 50 dan ortiq loyihada qatnashganmiz. Reja-fakt asosidagi jarayonimizda avval A nuqta va maqsad yozib olinadi. Import qilayotgan biznes uchun ham shu mantiq foydali: to‘lov ketgan sana, kutilayotgan yetib kelish sanasi va reklama boshlanadigan sana bitta kalendarda tursin.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, biz 200 dan ortiq loyihada qatnashganmiz. Reja-fakt asosidagi jarayonimizda avval A nuqta va maqsad yozib olinadi. Import qilayotgan biznes uchun ham shu mantiq foydali: to‘lov ketgan sana, kutilayotgan yetib kelish sanasi va reklama boshlanadigan sana bitta kalendarda tursin.
 
 Maslahat: yuk hali yo‘lda bo‘lsa, reklamada «bor» demang, oldindan buyurtma deb ochiq yozing. Elektronika va asbob do‘konlarida kabinetlarimiz bo‘yicha Meta lid-forma murojaati o‘rtacha $0,39; shuncha arzon murojaatlar tovar kelguncha so‘nib qolmasligi uchun javobni 30 daqiqada bering. Rejani birga ko‘rishni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

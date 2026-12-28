@@ -81,7 +81,7 @@ Tekshiruv ro‘yxati:
 
 ## Level Marketing tajribasi: katalog rasmi va elektronika reklamasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarganmiz. Quyidagi raqamlar bizning reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (lid-forma reklamasi); ular sotuv emas, reklama raqamlari.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarganmiz. Quyidagi raqamlar bizning reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (lid-forma reklamasi); ular sotuv emas, reklama raqamlari.
 
 | Nisha | Lid-forma xarajati | Lidlar | O‘rtacha lid narxi |
 |---|---|---|---|

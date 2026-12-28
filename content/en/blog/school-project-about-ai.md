@@ -102,7 +102,7 @@ Format: author, title, site or publication, date, link. Rule: never cite a sourc
 
 ## From Level Marketing's experience: what we see in learning-centre advertising
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists and more than 50 projects behind us. Our portfolio includes 25+ education projects: schools, learning centres, courses and trainers.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists and more than 200 projects behind us. Our portfolio includes 25+ education projects: schools, learning centres, courses and trainers.
 
 Across our ad accounts, one lead in Meta lead-form ads for education costs about $1.59 on average. In Tashkent it is $1.27, in the regions $2.13. These are ad numbers, not sales. Language schools usually sit at $2–4. A free first step (a trial lesson, a master class) made leads several times cheaper.
 

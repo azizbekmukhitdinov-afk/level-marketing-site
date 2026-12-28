@@ -73,7 +73,7 @@ Give your team this template:
 A report like this gets bugs found faster.
 
 ## From Level Marketing's experience: getting ad enquiries into the system
-Level Marketing is a three-year-old Tashkent marketing agency with more than 25 specialists and over 50 projects. Our CRM has an AI assistant that checks sales call quality and reminds the team about leads with no call. So our advice: in the developer's brief, draw the whole path of what happens when an enquiry arrives, who is notified, how fast they answer and where status is recorded. Our rule is to reply to a lead within 30 minutes. To check that ad enquiries reach your system correctly, [book a free audit](/en/request/).
+Level Marketing is a three-year-old Tashkent marketing agency with more than 25 specialists and over 200 projects. Our CRM has an AI assistant that checks sales call quality and reminds the team about leads with no call. So our advice: in the developer's brief, draw the whole path of what happens when an enquiry arrives, who is notified, how fast they answer and where status is recorded. Our rule is to reply to a lead within 30 minutes. To check that ad enquiries reach your system correctly, [book a free audit](/en/request/).
 
 When leads land in several places, some can go unanswered, so agree on one shared place in advance.
 

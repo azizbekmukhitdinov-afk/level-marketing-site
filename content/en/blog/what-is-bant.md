@@ -46,7 +46,7 @@ It is fast, easy to teach and gives the team a shared language. The limit: a buy
 
 ## From Level Marketing's experience: speed first, qualification second
 
-Level Marketing is a three-year-old marketing agency in Tashkent that has taken part in more than 50 projects. Our rule is to answer a lead within 30 minutes, and the AI assistant in our CRM reminds the team about leads with no call. A late answer defeats even the best scorecard.
+Level Marketing is a three-year-old marketing agency in Tashkent that has taken part in more than 200 projects. Our rule is to answer a lead within 30 minutes, and the AI assistant in our CRM reminds the team about leads with no call. A late answer defeats even the best scorecard.
 
 Our advice: with many cheap leads, ask only two questions on the first call, about need and timing, and settle the rest at the meeting. Across our ad accounts an education lead cost $1.59 on average and a furniture lead $4.39, so an expensive lead deserves more time. We can check your funnel in a [free audit](/en/request/).
 

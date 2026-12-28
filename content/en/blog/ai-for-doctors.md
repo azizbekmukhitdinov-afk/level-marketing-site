@@ -82,7 +82,7 @@ The saving is real only if you read the output. One wrong dose left in a note no
 
 ## From Level Marketing's experience: working with doctors and clinics
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, more than 50 projects and more than $700,000 of ad budgets managed. Our team has 25+ specialists across ads, SMM, video and analytics.
+Level Marketing is a marketing agency in Tashkent: 3 years old, more than 200 projects and more than $700,000 of ad budgets managed. Our team has 25+ specialists across ads, SMM, video and analytics.
 
 We have worked on 15+ clinic and medical projects. Averages across our ad accounts (lead-form ads, all periods to November 2026):
 

@@ -54,7 +54,7 @@ Maqtov–tanqid–maqtov «sendvichi»ni mexanik ishlatmang: xodim asosiy gapni 
 
 ## Level Marketing tajribasi: baho odamga emas, raqam va natijaga beriladi
 
-Level Marketing — Toshkentdagi marketing agentligi: bizda 25 dan ortiq mutaxassis ishlaydi va 50 dan ortiq loyiha bajarilgan. Jarayonimiz olti bosqichdan iborat: boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish va hisobot. Oylik hisobot mijozning ofisida shaxsan taqdim etiladi, mutaxassisning bonusi esa mijoz xizmatni davom ettirishiga bog‘liq.
+Level Marketing — Toshkentdagi marketing agentligi: bizda 25 dan ortiq mutaxassis ishlaydi va 200 dan ortiq loyiha bajarilgan. Jarayonimiz olti bosqichdan iborat: boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish va hisobot. Oylik hisobot mijozning ofisida shaxsan taqdim etiladi, mutaxassisning bonusi esa mijoz xizmatni davom ettirishiga bog‘liq.
 
 Rahbar uchun bundan bitta amaliy maslahat: suhbat oldidan «reja nima edi, fakt nima chiqdi» degan ikki ustunni yozib qo‘ying. Masalan, reklamada reja — kuniga 20 ta ariza, fakt — 12 ta bo‘lsa, gap «yomon ishlayapsiz»dan «farq qayerdan chiqdi»ga o‘tadi. Muddatlarni ham oldindan kelishing: bizda arizaga 30 daqiqa ichida javob berish, Reels’ni 48 soatda tayyorlash kabi aniq mezonlar bor, shunday mezon tanqidni shaxsiy fikrdan ajratadi.
 

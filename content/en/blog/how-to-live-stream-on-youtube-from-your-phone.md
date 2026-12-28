@@ -57,7 +57,7 @@ An unlisted test stream is not shown to subscribers, but you check sound and fra
 
 ## From Level Marketing's experience: a stream is raw material
 
-Level Marketing is a marketing agency in Tashkent: three years, over 25 specialists and more than 50 projects. We produce Reels in 48 hours and consider answering a lead within 30 minutes important.
+Level Marketing is a marketing agency in Tashkent: three years, over 25 specialists and more than 200 projects. We produce Reels in 48 hours and consider answering a lead within 30 minutes important.
 
 Our advice: treat the stream as a source of material. Cut two or three moments with the most common questions afterwards. Agree beforehand who writes to someone who asks about price in chat, or interest fades. Phone stream quality depends on light and sound, so test them in a trial recording. After each stream write down three numbers: peak concurrent viewers, chat questions and enquiries received. Comparing several streams shows from your own data which topic holds people and which hour suits them. To look at your video results together, [book a free audit](/en/request/).
 

@@ -60,7 +60,7 @@ Before signing, read about [commercial leases](/en/blog/commercial-lease-tips/),
 
 ## From Level Marketing's experience: test demand before opening
 
-Level Marketing is a marketing agency in Tashkent with 3 years of work, over 30 brands and more than 50 projects. We have worked with more than 10 restaurant, food and hotel businesses. We do not have a reliable average lead cost for this niche, so we will not promise you a figure for a sushi bar.
+Level Marketing is a marketing agency in Tashkent with 3 years of work, over 30 brands and more than 200 projects. We have worked with more than 10 restaurant, food and hotel businesses. We do not have a reliable average lead cost for this niche, so we will not promise you a figure for a sushi bar.
 
 Our practical advice is to run a small test before opening. Put photos and short videos of three or four rolls into Instagram ads and see which district writes to you and which set draws questions. We aim to produce Reels within 48 hours, and a new venue needs quick content more than most. Also answer enquiries within 30 minutes: a hungry customer will not wait and will message someone else.
 

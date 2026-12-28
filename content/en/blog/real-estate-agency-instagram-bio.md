@@ -70,7 +70,7 @@ How to choose: variants 2, 7 and 9 suit owners, 3 and 6 suit buyers, the rest ar
 
 ## From Level Marketing's experience: what works in a real estate profile
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (target, SMM, video, analytics) and more than 50 projects behind us. In real estate and construction we have 10+ projects. Across our ad accounts, an average lead from a lead-form ad costs about $2.02 (an advertising figure, not sales): $1.29 for the whole country and $2.75 for the regions.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (target, SMM, video, analytics) and more than 200 projects behind us. In real estate and construction we have 10+ projects. Across our ad accounts, an average lead from a lead-form ad costs about $2.02 (an advertising figure, not sales): $1.29 for the whole country and $2.75 for the regions.
 
 That gives a practical rule for the profile: ads bring a person, but if within five seconds they cannot tell who you are, where you work and how to start, the paid click is lost. Before launching ads, check your profile against the table: name, bio, link and three pinned posts.
 

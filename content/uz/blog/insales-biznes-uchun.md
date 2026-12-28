@@ -75,7 +75,7 @@ Natijani chop etishdan oldin raqam va o‘lchamlarni o‘zingiz tekshiring: AI f
 
 ## Level Marketing tajribasi: platforma emas, buyurtma yo‘li hal qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 30 dan ortiq brend va 50 dan ortiq loyiha bilan ishlagan, Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Onlayn-do‘kon savdosiga yaqin bo‘lgan elektronika va asbob-uskuna do‘konlari bizning kabinetlarimizda 5 dan ortiq loyihani tashkil qiladi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 30 dan ortiq brend va 200 dan ortiq loyiha bilan ishlagan, Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Onlayn-do‘kon savdosiga yaqin bo‘lgan elektronika va asbob-uskuna do‘konlari bizning kabinetlarimizda 5 dan ortiq loyihani tashkil qiladi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (lead-forma reklamasi, 2026-yil noyabrgacha):
 

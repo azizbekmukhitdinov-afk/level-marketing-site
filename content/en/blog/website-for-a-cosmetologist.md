@@ -103,7 +103,7 @@ Procedures sit near the edge of medicine, so advertising rules may apply to site
 
 ## From Level Marketing's experience: a site for a doctor or expert
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, more than 50 projects, and over $700,000 of ad budgets managed in Meta accounts.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, more than 200 projects, and over $700,000 of ad budgets managed in Meta accounts.
 
 We have worked on more than 5 projects with experts, doctors and personal brands, and one practical rule for a site follows: the specialist's face, education and real photos sell the service. So on the site write "I, the specialist" rather than "we": a personal story, education and work. This approach is shown in [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/).
 

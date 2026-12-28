@@ -63,7 +63,7 @@ If losses fall by 3 million, net saving is 3 − 0.9 = 2.1 million a month and t
 
 ## From Level Marketing's experience: point A first
 
-We are a marketing agency in Tashkent; founder Aziz Mukhitdinov has six years in marketing and we have done more than 50 projects. Our process starts with a brief and point A: we write down what the client has today, then set plan and actual in the strategy, and report on point B at the end.
+We are a marketing agency in Tashkent; founder Aziz Mukhitdinov has six years in marketing and we have done more than 200 projects. Our process starts with a brief and point A: we write down what the client has today, then set plan and actual in the strategy, and report on point B at the end.
 
 Solution selling needs the same discipline. Tip: before proposing, agree one number with the customer, what the problem costs today. Without it "too expensive" is hard to answer. After sending, do not go quiet: schedule the [proposal follow-up](/en/blog/b2b-proposal-follow-up/) in advance.
 

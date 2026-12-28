@@ -40,7 +40,7 @@ A job post you can copy:
 
 ## From Level Marketing's experience: a vacancy is ad copy too
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects in 3 years. We have targeting, SMM, video and analytics roles in the team, so from our own work we know a good job post answers a candidate's questions concretely.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects in 3 years. We have targeting, SMM, video and analytics roles in the team, so from our own work we know a good job post answers a candidate's questions concretely.
 
 Our process has 6 steps: brief and starting point, strategy, content, launch, optimisation, and report with the end point. We advise the same order for hiring: write down why you need the person, test two different headlines, count separately which channel each application came from, and answer quickly. We reply to client leads within 30 minutes, and candidates should not be kept waiting either. If you need an audience for a vacancy or want to show your employer brand, [request a free audit](/en/request/).
 

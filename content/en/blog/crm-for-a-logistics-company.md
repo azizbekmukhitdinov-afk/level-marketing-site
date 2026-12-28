@@ -43,7 +43,7 @@ For the conversation that collects these details, see [Sales script for logistic
 
 ## From Level Marketing's experience: B2B enquiries
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects behind it. Across our ad accounts in B2B and manufacturing, a lead-form enquiry averages $1.89: $1.33 in the regions and $2.18 in Tashkent. For B2B, a call button often works better than a form.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects behind it. Across our ad accounts in B2B and manufacturing, a lead-form enquiry averages $1.89: $1.33 in the regions and $2.18 in Tashkent. For B2B, a call button often works better than a form.
 
 For freight companies this means many enquiries arrive by phone, so the CRM should log calls and remind the team about missed ones rather than handle forms only. A wholesaler going online is shown in the [TEH power tools case](/en/blog/case-teh-power-tools/). If you want the path from advert to deal checked, [ask for a free audit](/en/request/).
 

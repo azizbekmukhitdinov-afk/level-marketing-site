@@ -63,7 +63,7 @@ Rasmiy narx sahifasi va hujjatlarda hamma uchun ochiq promo kod topmadik. “v0 
 
 ## Level Marketing tajribasi: avval taklif, keyin ekran
 
-Level Marketing — Toshkent agentligi: 3 yillik tajriba, 50 dan ortiq loyiha. O‘zimizning 3 000 ga yaqin reklama videomizni tahlil qilib, birinchi soniyalar va lid narxini solishtirganmiz.
+Level Marketing — Toshkent agentligi: 3 yillik tajriba, 200 dan ortiq loyiha. O‘zimizning 3 000 ga yaqin reklama videomizni tahlil qilib, birinchi soniyalar va lid narxini solishtirganmiz.
 
 Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarganmiz, shuning uchun sahifaga “chiroyli” emas, “ariza keltiradimi” deb qaraymiz.
 

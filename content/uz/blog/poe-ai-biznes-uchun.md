@@ -74,7 +74,7 @@ Bu bot ichki xodimlar uchun javob qoralamalari tayyorlashga yaxshi. Lekin uni mi
 
 ## Level Marketing tajribasi: bir nechta AI’ni qanday tanlaymiz
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha. Biz Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjetni boshqarganmiz, shuning uchun har bir xarajatni natija bilan solishtirishga odatlanganmiz. AI obunalariga ham shu yondashuv.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 200 dan ortiq loyiha. Biz Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjetni boshqarganmiz, shuning uchun har bir xarajatni natija bilan solishtirishga odatlanganmiz. AI obunalariga ham shu yondashuv.
 
 O‘zimiz reklama videolarining 3 000 ga yaqinini matnga aylantirib, hook, ushlab turish va lid narxini solishtirganmiz. Maslahatimiz: turli vazifalar uchun turli modellar kerak bo‘ladi: ba’zan matnni tuzatish, ba’zan uzun transkriptni qisqartirish, ba’zan rasm. Aggregator tajriba uchun qulay, barqaror ish uchun esa alohida tarif ma’qul.
 

@@ -55,7 +55,7 @@ Kofeynada kuniga 120 chek chiqadi deylik. Shartli misol: kassadagi stikerga har 
 
 ## Level Marketing tajribasi: tekkizishdan keyin nima bo‘ladi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 25 dan ortiq mutaxassisimiz bor va 50 dan ortiq loyihada ishlaganmiz. NFC o‘zi mijoz olib kelmaydi: u faqat eshikni ochadi. Eshik ortida nima turgani muhim.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 25 dan ortiq mutaxassisimiz bor va 200 dan ortiq loyihada ishlaganmiz. NFC o‘zi mijoz olib kelmaydi: u faqat eshikni ochadi. Eshik ortida nima turgani muhim.
 
 Reklama kabinetlarimizda ko‘pincha lid-forma bilan ishlaymiz va bir qoidani qattiq tavsiya qilamiz: arizaga 30 daqiqa ichida javob bering. Stikerdan kelgan so‘rov ham shunday: odam hozir do‘koningizda yoki hozir qiziqib turibdi. Javob ertaga borsa, tekkizishning tezligidan foyda qolmaydi. CRM tizimimizda qo‘ng‘iroqsiz qolgan arizalarni eslatadigan AI yordamchi bor, lekin kichik biznesda bu ishni oddiy jadval va mas’ul xodim ham bajara oladi.
 

@@ -68,7 +68,7 @@ Ta’lim muassasasi emaili bor talaba yoki o‘qituvchi bir a’zoli **Education
 
 ## Level Marketing tajribasi: bepul tarifni sinov sifatida ishlating
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Ishni olti bosqichda yuritamiz: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Ishni olti bosqichda yuritamiz: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot.
 
 Maslahatimiz: Notion’ni jamoaga joriy qilishdan oldin bitta bosqichni, masalan brif shablonini, bepul tarifda ikki hafta ishlating. Jamoa uni ochib, to‘ldirsa, keyin o‘rin sonini hisoblang. Lid va mijoz raqamlarini esa sahifada saqlamang: ularning joyi CRM, chunki qo‘ng‘iroq vaqti va mas’ul ko‘rinib turishi kerak. Xodim ketganda uning kirishini shu kuni yoping va ish maydoni egasi kompaniya pochtasiga biriktirilgan bo‘lsin. Savdo jarayonini tartibga solishda yordam kerak bo‘lsa, [bepul auditga ariza qoldiring](/ariza/).
 

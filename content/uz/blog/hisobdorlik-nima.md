@@ -63,7 +63,7 @@ Maqsad formulasi uchun [SMART maqsad](/blog/smart-maqsad/), ishlarni kunlarga ta
 
 ## Level Marketing tajribasi: hisob mijoz oldida beriladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil ichida 50 dan ortiq loyihada ishlaganmiz, Meta reklama kabinetlarida boshqarilgan byudjet 700 000 dollardan oshgan. Ish jarayonimiz olti bosqichli: brief, strategiya (reja va fakt), kontent, ishga tushirish, optimizatsiya va hisobot. Oylik hisobot mijoz ofisida yuzma-yuz topshiriladi, mutaxassis bonusi esa mijoz hamkorlikni davom ettirishiga bog‘liq. Bu ikki qoida hisobdorlikni qog‘ozdan amaliyotga ko‘chiradi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil ichida 200 dan ortiq loyihada ishlaganmiz, Meta reklama kabinetlarida boshqarilgan byudjet 700 000 dollardan oshgan. Ish jarayonimiz olti bosqichli: brief, strategiya (reja va fakt), kontent, ishga tushirish, optimizatsiya va hisobot. Oylik hisobot mijoz ofisida yuzma-yuz topshiriladi, mutaxassis bonusi esa mijoz hamkorlikni davom ettirishiga bog‘liq. Bu ikki qoida hisobdorlikni qog‘ozdan amaliyotga ko‘chiradi.
 
 Maslahat: pudratchi yoki xodim bilan ish boshlashdan oldin hisobotda qaysi uch raqam bo‘lishini yozib qo‘ying va «reja» ustunini oldindan to‘ldiring. Raqamlar keyin tanlansa, har doim qulayi topiladi. Reklamangiz bo‘yicha qaysi raqamlarni kuzatishni aniqlab olish uchun [bepul auditga yoziling](/ariza/). Raqamlar har ikki tomonga bir xil ko‘rinsa, bahs ham, ishonchsizlik ham kamayadi, qaror esa tezroq qabul qilinadi.
 

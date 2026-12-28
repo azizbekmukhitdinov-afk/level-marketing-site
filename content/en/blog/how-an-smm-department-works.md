@@ -54,7 +54,7 @@ One rule saves a lot of time: every piece has a status in a shared sheet, such a
 
 ## From Level Marketing's experience: who owns the result
 
-Level Marketing is a Tashkent agency with more than 25 specialists across targeting, SMM, video and analytics; over 30 brands trust us and we have done more than 50 projects. For anyone building a team, here are three rules we work by.
+Level Marketing is a Tashkent agency with more than 25 specialists across targeting, SMM, video and analytics; over 30 brands trust us and we have done more than 200 projects. For anyone building a team, here are three rules we work by.
 
 First, a specialist's bonus depends on the client renewing. The in-house equivalent is to tie bonuses to results that last instead of the number of posts. Second, we produce Reels in 48 hours, because without a firm deadline the editing queue stalls the whole plan. Third, we reply to a lead within 30 minutes, and the assistant in our CRM reminds the team about leads that never got a call. If nobody in your department clearly owns the reply to a customer, good content goes to waste. We can go through your structure together in a [free audit](/en/request/).
 

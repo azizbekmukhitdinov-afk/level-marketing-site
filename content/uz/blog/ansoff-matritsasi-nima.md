@@ -59,7 +59,7 @@ Odatda eng arzon katakdan boshlash ma’qul. [Diversifikatsiya](/blog/diversifik
 
 ## Level Marketing tajribasi: har bir katak uchun alohida reklama
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Ta’lim sohasi portfelimizda 25 dan ortiq loyiha bilan eng katta yo‘nalishlardan biri. Reklama kabinetlarimiz bo‘yicha ta’limda o‘rtacha lid narxi $1,59: Toshkentda $1,27, viloyatlarda $2,13. Til maktablarida u odatda $2–4, bepul birinchi qadam (sinov darsi, master-klass) esa lidni bir necha barobar arzonlashtiradi. Bu reklama ko‘rsatkichlari.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Ta’lim sohasi portfelimizda 25 dan ortiq loyiha bilan eng katta yo‘nalishlardan biri. Reklama kabinetlarimiz bo‘yicha ta’limda o‘rtacha lid narxi $1,59: Toshkentda $1,27, viloyatlarda $2,13. Til maktablarida u odatda $2–4, bepul birinchi qadam (sinov darsi, master-klass) esa lidni bir necha barobar arzonlashtiradi. Bu reklama ko‘rsatkichlari.
 
 Ansoff jadvaliga bog‘lasak: yangi shaharga chiqishda Toshkent raqamini ko‘chirib bo‘lmaydi, yangi kursni esa bepul dars bilan sinash arzonroq. Har bir katakka alohida byudjet va hisobot ajrating, aks holda qaysi strategiya ishlaganini bilmaysiz.
 

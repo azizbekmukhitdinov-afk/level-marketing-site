@@ -58,7 +58,7 @@ Ko‘p Android galereyalarida obyektni ushlab ajratish funksiyasi bor, lekin mod
 
 ## Level Marketing tajribasi: mahsulot rasmida nima tekshiriladi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyiha qilganmiz. Fonni olib tashlagandan keyin rasmni reklamaga qo‘yishdan oldin maslahatimiz: 100 % kattalashtirib, uchta joyni tekshiring — cheti, soyasi va rangi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyiha qilganmiz. Fonni olib tashlagandan keyin rasmni reklamaga qo‘yishdan oldin maslahatimiz: 100 % kattalashtirib, uchta joyni tekshiring — cheti, soyasi va rangi.
 
 Shisha, zanjir va soch kabi mayda yoki shaffof detallarda avtomatik vosita ko‘p adashadi. Bunday mahsulotni kontrast fonda qayta suratga olish ko‘pincha tezroq. Mebel kabi qimmat mahsulotda oq fon kifoya qilmaydi: xaridor uni xonada ko‘rishni istaydi. Katalogga 20–30 ta mahsulot kiritishdan oldin ikkitasida to‘liq sinov qiling: fonni olib tashlang, kartochkaga qo‘ying va telefondan qarang. Kichik ekranda ko‘rinmagan xato monitorda ham qidirilmaydi, lekin xaridor aynan telefondan qaraydi. Reklama rasmini birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

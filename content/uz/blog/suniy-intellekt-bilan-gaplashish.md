@@ -105,7 +105,7 @@ Batafsil: [AI va maxfiy ma’lumotlar: nimani kiritmaslik va qaysi tarif](/blog/
 
 ## Level Marketing tajribasi: aniq topshiriq va tez javob
 
-Brief — bizning olti qadamli ish jarayonimizning birinchi qadami (brief va «A nuqtasi», so‘ng strategiya, kontent, ishga tushirish, optimallashtirish va hisobot). Level Marketing — Toshkentdagi 3 yoshli agentlik: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, 700 000 dollardan ortiq boshqarilgan reklama byudjeti. Shu tajribadan chiqadigan qoida AI bilan suhbatga ham to‘g‘ri keladi: natija topshiriq aniqligiga bog‘liq.
+Brief — bizning olti qadamli ish jarayonimizning birinchi qadami (brief va «A nuqtasi», so‘ng strategiya, kontent, ishga tushirish, optimallashtirish va hisobot). Level Marketing — Toshkentdagi 3 yoshli agentlik: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, 700 000 dollardan ortiq boshqarilgan reklama byudjeti. Shu tajribadan chiqadigan qoida AI bilan suhbatga ham to‘g‘ri keladi: natija topshiriq aniqligiga bog‘liq.
 
 Reklama videolarini tahlil qilish misolida: biz taxminan 3 000 ta o‘z reklama videomizni matnga aylantirib, birinchi soniyalardagi e’tibor ushlash va lid narxini solishtirdik. Shunga o‘xshash ishni AI bilan o‘z videolaringizda qilmoqchi bo‘lsangiz, «videolarni tahlil qil» degan topshiriq kam narsa beradi, «har bir videoning birinchi jumlasini yoz va uni turi bo‘yicha guruhla» esa tekshirsa bo‘ladigan natija beradi. Aniq vazifa — aniq natija. Siz ham AI’ga shunday gapiring: bitta suhbat — bitta vazifa, o‘lchanadigan format.
 

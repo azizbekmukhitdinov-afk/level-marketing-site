@@ -86,7 +86,7 @@ Pro narxi [Google One sahifasidan](https://one.google.com/about/google-ai-plans/
 
 ## Level Marketing tajribasi: avval hook, keyin qolgan kadrlar
 
-Level Marketing Toshkentdagi 3 yillik marketing agentligi: 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. O‘z reklama videolarimizdan taxminan 3 000 tasini matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz.
+Level Marketing Toshkentdagi 3 yillik marketing agentligi: 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. O‘z reklama videolarimizdan taxminan 3 000 tasini matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz.
 
 Shu tajribadan Veo bilan ishlaydiganlarga maslahatimiz: 12 urinishni to‘rt kadrga teng bo‘lmang. Birinchi kadrga ko‘proq urinish bering, chunki tomoshabin aynan o‘sha yerda qoladi yoki o‘tib ketadi. Ikki xil hook yasab, qolgan kadrlarni bir xil qoldiring va ikkalasini kichik byudjetda sinang: farq qaysi ochilish ishlaganini ko‘rsatadi. Qarorni «chiroyli chiqdi» degan hisga emas, ariza narxiga qarab qabul qiling.
 

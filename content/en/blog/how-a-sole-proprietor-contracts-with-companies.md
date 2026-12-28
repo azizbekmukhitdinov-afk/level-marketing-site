@@ -63,7 +63,7 @@ Turnover tax is due by the 15th of the next month, your own social tax by the 15
 
 ## From Level Marketing's experience: put agreements in writing
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects in the portfolio. Our process has six steps: brief and point A, strategy, content, launch, optimisation, report and point B. A service provider can copy the logic into a contract: where we start, what is delivered and how it is measured. We advise replacing "everything turnkey" with a specific list and stating the number of revisions. How experts attract corporate clients is shown in our [personal brand cases](/en/blog/case-personal-brand/). We can go through your client search and advertising in a [free audit](/en/request/).
+We are a marketing agency in Tashkent, three years old, with more than 200 projects in the portfolio. Our process has six steps: brief and point A, strategy, content, launch, optimisation, report and point B. A service provider can copy the logic into a contract: where we start, what is delivered and how it is measured. We advise replacing "everything turnkey" with a specific list and stating the number of revisions. How experts attract corporate clients is shown in our [personal brand cases](/en/blog/case-personal-brand/). We can go through your client search and advertising in a [free audit](/en/request/).
 
 One more tip: send a company one file with a draft contract, your requisites and work samples. Procurement has nothing to come back about, so the decision is quicker. Mark corporate enquiries from ads separately, since their reply is longer and more documented than one to a private person.
 

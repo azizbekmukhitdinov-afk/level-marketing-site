@@ -57,7 +57,7 @@ Uzbek adds its own difficulties: the letters o‘ and g‘, the glottal mark (�
 
 ## From Level Marketing's experience: from a document to the CRM
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists, over 50 projects and more than $700,000 of ad budgets managed. Three practical conclusions about recognition.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists, over 200 projects and more than $700,000 of ad budgets managed. Three practical conclusions about recognition.
 
 First, the point of turning a photo of a business card or form into text is to put the contact in a system and reply quickly. We reply to a lead within 30 minutes. If one digit in the phone number from the card is wrong, all that 30-minute work is wasted: the lead is lost. So always check phone and e-mail twice.
 

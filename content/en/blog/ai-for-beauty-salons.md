@@ -69,7 +69,7 @@ Put the finished text into the structure from [Price list template](/en/blog/pri
 
 ## From Level Marketing's experience: where AI actually helps a salon
 
-Level Marketing is a three-year-old marketing agency in Tashkent: 25+ specialists, more than 50 projects, over $700,000 of ad budgets managed in Meta ad accounts. Below is what carries over from our practice to a salon that starts using AI.
+Level Marketing is a three-year-old marketing agency in Tashkent: 25+ specialists, more than 200 projects, over $700,000 of ad budgets managed in Meta ad accounts. Below is what carries over from our practice to a salon that starts using AI.
 
 Three practical takeaways:
 

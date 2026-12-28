@@ -79,7 +79,7 @@ If internal rules (leave, dress code, the client-communication script) sit in on
 
 ## From Level Marketing's experience: where AI over internal documents helps in B2B
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, 50+ projects and more than $700,000 of Meta ad budgets. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. What follows is practitioner advice on where private AI helps a sales process.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, 200+ projects and more than $700,000 of Meta ad budgets. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. What follows is practitioner advice on where private AI helps a sales process.
 
 Across our ad accounts, in the B2B and production niche (these are ad metrics, not sales):
 

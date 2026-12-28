@@ -49,7 +49,7 @@ If better order cuts searching from 25 to 10 minutes, about 975,000 soum of time
 
 ## From Level Marketing's experience: order where the lead arrives
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind it, over 10 of them in B2B and production. Across our ad accounts, a lead-form lead in that niche has averaged $1.89: $1.33 in the regions and $2.18 in Tashkent. In B2B a call button often works better than a form.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind it, over 10 of them in B2B and production. Across our ad accounts, a lead-form lead in that niche has averaged $1.89: $1.33 in the regions and $2.18 in Tashkent. In B2B a call button often works better than a form.
 
 For a producer the practical point is this: when an ad brings a phone call, the salesperson should not be hunting for the price list, stock figures and samples. We keep our own rule of replying to a lead within 30 minutes, and we advise clients to set up the sales desk the 5S way, with current prices, the catalogue, delivery terms and the call script in one place. You can see a wholesale example in the [power tools case](/en/blog/case-teh-power-tools/). To have your enquiry handling checked, [request a free audit](/en/request/).
 

@@ -60,7 +60,7 @@ That is 209,000 soums per shop. To judge the return, compare two weeks of sales 
 
 ## From Level Marketing's experience: the shelf should match the ad
 
-Level Marketing is a marketing agency in Tashkent, three years old, trusted by over 30 brands with more than 50 projects. Across our ad accounts the average lead-form lead for electronics and tool shops costs $0.39; with instalments in the offer the lead cost ranges from $0.16 to $0.47.
+Level Marketing is a marketing agency in Tashkent, three years old, trusted by over 30 brands with more than 200 projects. Across our ad accounts the average lead-form lead for electronics and tool shops costs $0.39; with instalments in the offer the lead cost ranges from $0.16 to $0.47.
 
 Someone who arrives after such an enquiry and sees a different colour, name or condition on the shelf starts to doubt. We advise copying the key visual and offer from the ad onto the POS material unchanged, and giving the salesperson the promotion condition in one line. This applies in any niche; the figures themselves are advertising enquiries only. To go through the offer for your shop together, [request a free audit](/en/request/).
 

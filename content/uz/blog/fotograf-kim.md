@@ -48,7 +48,7 @@ Syomka turi, davomiyligi, kadr soni, retush hajmi, joy va studiya xarajati, foyd
 
 ## Level Marketing tajribasi: surat reklama uchun ishlasin
 
-Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimiz bo‘yicha mebel va interyer yo‘nalishida lid-forma orqali o‘rtacha ariza narxi 4,39 dollar; tayyor mebel va matraslar 0,2–3 dollar oralig‘ida, interyer dizayni esa eng qimmati.
+Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimiz bo‘yicha mebel va interyer yo‘nalishida lid-forma orqali o‘rtacha ariza narxi 4,39 dollar; tayyor mebel va matraslar 0,2–3 dollar oralig‘ida, interyer dizayni esa eng qimmati.
 
 Bunday nishada bitta yaxshi surat yoki video tanlovi ariza narxini o‘zgartirishi mumkin, shuning uchun maslahatimiz: syomkadan oldin fotografga reklama qayerda va qaysi o‘lchamda ko‘rinishini ayting va bir mahsulotga bir nechta rakurs buyurtma qiling. Keyin variantlarni reklamada sinab, qaysi biri yaxshi ishlaganini raqamdan aniqlang. Reklama materiallaringizni birga ko‘rish uchun [bepul audit so‘rang](/ariza/).
 

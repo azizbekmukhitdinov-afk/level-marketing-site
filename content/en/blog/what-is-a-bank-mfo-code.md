@@ -70,7 +70,7 @@ The payment may stop at checking, come back or be delayed. If you notice after s
 
 ## From Level Marketing's experience: payment details are part of service
 
-Level Marketing is a marketing agency in Tashkent with three years of work and more than 50 projects. We see the path from enquiry to payment as a continuation of advertising. When a customer asks for payment details, a manager should not spend half a day looking.
+Level Marketing is a marketing agency in Tashkent with three years of work and more than 200 projects. We see the path from enquiry to payment as a continuation of advertising. When a customer asks for payment details, a manager should not spend half a day looking.
 
 Keep the details sheet, the offer and the price list in one shared folder, and answer a new lead within 30 minutes, a rule we follow ourselves. In our ad accounts a lead in B2B and manufacturing costs $1.89 on average, and every unanswered enquiry wastes that money. These are ad leads, not sales. You can check your own path from message to invoice at a [free audit](/en/request/).
 

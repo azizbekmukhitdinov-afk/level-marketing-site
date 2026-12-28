@@ -68,7 +68,7 @@ Upload the file to hosting or a platform and connect the domain. The steps depen
 
 ## From Level Marketing's experience: the site works with the ads
 
-Level Marketing is a marketing agency in Tashkent, three years old, with over 50 projects and 30+ brands. Once advertising starts, the job of the site is simple: the visitor should take one action. We hold ourselves to replying to a lead within 30 minutes, so before launch test whom the form notifies and how.
+Level Marketing is a marketing agency in Tashkent, three years old, with over 200 projects and 30+ brands. Once advertising starts, the job of the site is simple: the visitor should take one action. We hold ourselves to replying to a lead within 30 minutes, so before launch test whom the form notifies and how.
 
 A practical tip: in B2B and production our ad accounts show an average lead cost of $1.89, and a call button often works better than a form. Put both on the page and count which brings more. We will go through the ad-to-site chain in a [free audit](/en/request/).
 

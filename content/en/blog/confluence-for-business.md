@@ -92,7 +92,7 @@ If a mentor's hour is illustratively 60,000 soums, the saving is about 1,440,000
 
 ## From Level Marketing's experience: order in knowledge inside an agency
 
-We are Level Marketing, a Tashkent agency: 3 years of experience, 25+ specialists (target, SMM, video, analytics) and more than 50 projects. One rule from experience: a written process can be repeated and checked. We split work into 6 steps: brief and point A, strategy, content, launch, optimisation, report and point B.
+We are Level Marketing, a Tashkent agency: 3 years of experience, 25+ specialists (target, SMM, video, analytics) and more than 200 projects. One rule from experience: a written process can be repeated and checked. We split work into 6 steps: brief and point A, strategy, content, launch, optimisation, report and point B.
 
 The same steps fit your wiki tree: each stage has its own page and an owner. Three practical conclusions follow:
 

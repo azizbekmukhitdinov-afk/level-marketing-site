@@ -68,7 +68,7 @@ Do you need emoji? One or two are enough: they separate lines but do not replace
 
 ## From Level Marketing's experience: the profile is where the guest decides
 
-We are a marketing agency in Tashkent, three years old: more than 50 projects, 30+ brands and over $700,000 of ad budgets managed in Meta ad accounts. Among our clients are more than 10 restaurant, food and hotel businesses, so we keep seeing the same thing on restaurant profiles: an ad or a Reel brings the person in, but the bio makes the decision.
+We are a marketing agency in Tashkent, three years old: more than 200 projects, 30+ brands and over $700,000 of ad budgets managed in Meta ad accounts. Among our clients are more than 10 restaurant, food and hotel businesses, so we keep seeing the same thing on restaurant profiles: an ad or a Reel brings the person in, but the bio makes the decision.
 
 Three rules from practice:
 

@@ -132,7 +132,7 @@ Bu raqamlar shartli, o‘z salon narxingizni qo‘ying. Ish vaqti va dam olish k
 
 ## Level Marketing tajribasi: profil nega reklamaning bir qismi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Gruming salonlari bo‘yicha lid narxi raqamini keltirmaymiz, chunki bu nisha bo‘yicha ishonchli statistikamiz yo‘q.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Gruming salonlari bo‘yicha lid narxi raqamini keltirmaymiz, chunki bu nisha bo‘yicha ishonchli statistikamiz yo‘q.
 
 Profil haqida o‘zimiz aytib bera oladigan amaliy jihatlar:
 

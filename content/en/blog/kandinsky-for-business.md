@@ -73,7 +73,7 @@ Do not trust the product itself to the model: it changes colour, shape and label
 
 ## From Level Marketing's experience: the ad report judges the visual
 
-We are Level Marketing, a Tashkent agency of 25+ specialists (targeting, SMM, video, analytics). In three years we have run more than 50 projects and managed over $700,000 of ad budgets in Meta accounts, so we see every day which visuals an ad report rewards.
+We are Level Marketing, a Tashkent agency of 25+ specialists (targeting, SMM, video, analytics). In three years we have run more than 200 projects and managed over $700,000 of ad budgets in Meta accounts, so we see every day which visuals an ad report rewards.
 
 Our main lesson about visuals: a pretty picture does not sell, the right offer does. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules on hooks and length grew out of that work. We recommend using AI frames as b-roll and background, keeping the real product, a real person and a clear offer in the centre, and showing something concrete in the first seconds rather than "a beautiful atmosphere".
 

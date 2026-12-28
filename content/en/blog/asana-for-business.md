@@ -88,7 +88,7 @@ Most tasks end up "not done" because the assignee does not know what exactly is 
 
 ## From Level Marketing's experience: a task system and advertising results
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, more than 50 projects and more than $700,000 of ad budgets managed in Meta ad accounts.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, more than 200 projects and more than $700,000 of ad budgets managed in Meta ad accounts.
 
 Three rules follow from agency practice. First, the stage names in your task system should repeat the sequence of your process. Ours has 6 steps: brief / point A → strategy (plan vs actual) → content → launch → optimisation → report / point B. Yours should also have 5–6 stages, not more.
 

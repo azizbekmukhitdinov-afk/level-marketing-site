@@ -40,7 +40,7 @@ Vosita nomidan ko‘ra qoidalar ro‘yxati muhimroq: qoida bo‘lmasa, kutubxona
 
 ## Level Marketing tajribasi: AI qayerda yordam beradi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz. O‘z CRM’imizdagi AI yordamchisi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlar haqida eslatadi — ya’ni u odam o‘rnida gapirmaydi, ishni ko‘rsatib turadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 200 dan ortiq loyihada qatnashganmiz. O‘z CRM’imizdagi AI yordamchisi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlar haqida eslatadi — ya’ni u odam o‘rnida gapirmaydi, ishni ko‘rsatib turadi.
 
 Maslahatimiz: chatbot yoki AI yordamchini joriy qilayotganda birinchi versiyada unga faqat tasdiqlangan ma’lumot bering va va’da, chegirma, kafolat kabi mavzularni menejerga o‘tkazing. Javob tezligi ham muhim: agentligimizda lidga 30 daqiqa ichida javob berish qoidasi bor, AI bu yerda odamni chaqirishi kerak, uni almashtirishi emas. Chat va reklama oqimingizni ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

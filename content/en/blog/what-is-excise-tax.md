@@ -61,7 +61,7 @@ An everyday case: the retail-stage excise in 40 litres of AI-91 petrol is 40 × 
 
 ## From Level Marketing's experience: excise, price and ad budget
 
-We are a marketing agency in Tashkent. Over three years we have worked on more than 50 projects and managed over $700,000 of advertising budgets in Meta ad accounts. Our process starts at point A with a brief and numbers, moves to a plan-versus-actual strategy, and only then to content and launch.
+We are a marketing agency in Tashkent. Over three years we have worked on more than 200 projects and managed over $700,000 of advertising budgets in Meta ad accounts. Our process starts at point A with a brief and numbers, moves to a plan-versus-actual strategy, and only then to content and launch.
 
 If your product carries excise, our advice is to set the ad budget from the margin left after all taxes and production costs, not from revenue. Until you know how many so‘m per bottle or pack can go to acquisition, even a cheap lead may lose money. There is also a legal limit to consider: alcohol and tobacco advertising is restricted, so check the current advertising law before planning a campaign. For drinks and snacks, settle your [pricing method](/en/blog/how-to-set-prices/) first and discuss reach afterwards. If you want a second pair of eyes on your numbers and ads, [request a free audit](/en/request/).
 

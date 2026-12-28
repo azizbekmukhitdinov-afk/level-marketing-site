@@ -59,7 +59,7 @@ The table is illustrative, but the logic is clear: the top-scoring topic is clos
 
 ## From Level Marketing's experience: deed first, content second
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; founder Aziz Mukhitdinov has 6 years in marketing, and the team has more than 25 specialists. We have worked on over 50 projects, and our advice is that a post about an initiative should never look bigger than the initiative itself.
+Level Marketing is a marketing agency in Tashkent, 3 years old; founder Aziz Mukhitdinov has 6 years in marketing, and the team has more than 25 specialists. We have worked on over 200 projects, and our advice is that a post about an initiative should never look bigger than the initiative itself.
 
 We produce Reels in 48 hours. That speed helps CSR too: a short, natural clip filmed on the day feels more convincing than a formal statement a month later.
 

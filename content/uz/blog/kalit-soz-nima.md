@@ -46,7 +46,7 @@ Reklamada har bir kalit so‘zga moslik turi beriladi: keng, ibora yoki aniq. Ul
 
 ## Level Marketing tajribasi: so‘zdan lidgacha kuzating
 
-Level Marketing — Toshkentdagi marketing agentligi, agentligimiz 3 yoshda, 25 dan ortiq mutaxassis bilan ishlaymiz va 50 dan ortiq loyihada qatnashganmiz. Bizning ish tartibimiz olti bosqichli: brif va boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish va yakuniy hisobot.
+Level Marketing — Toshkentdagi marketing agentligi, agentligimiz 3 yoshda, 25 dan ortiq mutaxassis bilan ishlaymiz va 200 dan ortiq loyihada qatnashganmiz. Bizning ish tartibimiz olti bosqichli: brif va boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish va yakuniy hisobot.
 
 Kalit so‘zlar ham shu tartibga tushadi: avval mijoz qanday gapirishini brifda yozib olamiz, keyin reja bilan faktni solishtiramiz. Maslahatimiz — so‘zni bosish soniga qarab emas, undan kelgan lidning sifatiga qarab baholang. Buning uchun qo‘ng‘iroqlarni kuzating: o‘z CRM’imizda savdo qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroq qilinmagan lidlarni eslatadigan AI yordamchi bor. Lidga 30 daqiqa ichida javob berishni ham qoida qilib oling.
 

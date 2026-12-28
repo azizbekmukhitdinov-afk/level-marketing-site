@@ -65,7 +65,7 @@ Demak, oyiga taxminan 5 soat tejash narxni qoplaydi. Muhimi, haqiqatan tejashni 
 
 ## Level Marketing tajribasi: AI xarajatini natijaga bog‘lash
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 50 dan ortiq loyiha, 700 000 dollardan ko‘p reklama byudjeti boshqarilgan, 25+ mutaxassis (target, SMM, video, analitika).
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 200 dan ortiq loyiha, 700 000 dollardan ko‘p reklama byudjeti boshqarilgan, 25+ mutaxassis (target, SMM, video, analitika).
 
 Biz har bir vositani bitta savol bilan baholaymiz: u natijani o‘lchanadigan darajada yaxshilaydimi? Ish jarayonimizda har qadam (brif, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot) reja va faktni solishtirishga asoslangan, AI vositalariga ham shu yondashuv kerak: “tejadi” deb his qilish emas, raqam bilan isbot. Shu sababli yuqoridagi zararsizlik formulasi bilan har bir o‘rin narxini hisoblashni tavsiya qilamiz.
 

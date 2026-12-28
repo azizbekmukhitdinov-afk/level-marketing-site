@@ -54,7 +54,7 @@ Here the normal 12% is cheaper because purchases are large. With few purchases 6
 
 ## From Level Marketing's experience: use one basis
 
-Level Marketing is a Tashkent marketing agency, three years old, with more than 50 projects. When planning ads, do not count revenue with VAT and costs differently, or profit will look bigger than it is. Across our ad accounts a lead in furniture and interiors averages $4.39 and in B2B and manufacturing $1.89. That is the price of an enquiry, not a sale.
+Level Marketing is a Tashkent marketing agency, three years old, with more than 200 projects. When planning ads, do not count revenue with VAT and costs differently, or profit will look bigger than it is. Across our ad accounts a lead in furniture and interiors averages $4.39 and in B2B and manufacturing $1.89. That is the price of an enquiry, not a sale.
 
 Advice: when comparing lead cost with profit, count revenue, cost of goods and advertising on the same basis, without VAT. We can go through your numbers in a [free audit](/en/request/).
 

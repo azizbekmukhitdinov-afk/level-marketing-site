@@ -41,7 +41,7 @@ Put the table where light is good but the lamp does not shine into the client's 
 
 ## From Level Marketing's experience: advertising a small studio
 
-Level Marketing is a Tashkent agency trusted by more than 30 brands, with over 50 projects. A one- or two-table studio needs an honest portfolio more than a large budget. Photograph every set on the same background and light so shape and finish can be compared. We compared about 3,000 of our own ad videos and pay close attention to the first seconds, so open on the finished result.
+Level Marketing is a Tashkent agency trusted by more than 30 brands, with over 200 projects. A one- or two-table studio needs an honest portfolio more than a large budget. Photograph every set on the same background and light so shape and finish can be compared. We compared about 3,000 of our own ad videos and pay close attention to the first seconds, so open on the finished result.
 
 Target a radius around your studio and reply fast: our rule is to answer a lead within 30 minutes. Nail clients want a free slot immediately, so offer two specific times. We can check your profile and ads in a free audit: [send a request](/en/request/).
 

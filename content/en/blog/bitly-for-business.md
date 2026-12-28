@@ -81,7 +81,7 @@ The takeaway: the highest scan count is not what matters, the cheapest lead is. 
 
 ## From Level Marketing's experience: keeping ad numbers and offline numbers apart
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 50+ projects, 30+ brands, and more than $700,000 of ad budgets managed in Meta ad accounts. The numbers below are ad numbers for lead-form ads, not sales.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 200+ projects, 30+ brands, and more than $700,000 of ad budgets managed in Meta ad accounts. The numbers below are ad numbers for lead-form ads, not sales.
 
 In real estate and construction, across our ad accounts a lead from a lead form costs about $2.02 on average: $1.29 for the whole country and $2.75 in the regions. What does that mean for you? It is a yardstick. If a lead from a banner costs much more than an online lead, the banner may be doing brand work but is expensive as a lead source. Such a banner needs a different goal: not "how many leads" but "how many views".
 

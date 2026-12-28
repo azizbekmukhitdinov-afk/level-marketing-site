@@ -52,7 +52,7 @@ Keyingi qadamni bilmasangiz, buyurtmani qayta rasmiylashtirmang: ikki marta to�
 
 ## Level Marketing tajribasi: platforma to‘xtaganda sotuvchi nima qiladi
 
-Level Marketing — poytaxtda ishlaydigan marketing agentligi bo‘lib, portfelimizda 30 dan ortiq brend va 50 dan ortiq loyiha bor. Meta reklama kabinetlarimizda elektronika va asbob do‘konlarida lid o‘rtacha $0,39 ga tushadi; bu reklama raqami, sotuv emas. Ammo mijozni bitta marketpleysga bog‘lab qo‘ygan biznes nosozlik kuni kutishdan boshqa ish qilolmaydi.
+Level Marketing — poytaxtda ishlaydigan marketing agentligi bo‘lib, portfelimizda 30 dan ortiq brend va 200 dan ortiq loyiha bor. Meta reklama kabinetlarimizda elektronika va asbob do‘konlarida lid o‘rtacha $0,39 ga tushadi; bu reklama raqami, sotuv emas. Ammo mijozni bitta marketpleysga bog‘lab qo‘ygan biznes nosozlik kuni kutishdan boshqa ish qilolmaydi.
 
 Shuning uchun sotuvchilarga amaliy maslahat:
 

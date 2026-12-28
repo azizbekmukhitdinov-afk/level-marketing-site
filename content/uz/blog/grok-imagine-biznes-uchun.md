@@ -67,7 +67,7 @@ Bunday kontent ommaviy auditoriya uchun, lekin sotuv yaratishi uchun unda taklif
 
 ## Level Marketing tajribasi: AI kadr reklamada nimaga yarashi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
 
 Biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga o‘girib, hook rate (birinchi soniyalarda to‘xtatish), hold rate (ushlab turish) va lid narxini solishtirganmiz. Shundan amaliy qoida: videoni chiroyliligi bilan emas, shu uchta ko‘rsatkich bilan baholang. AI yasagan chiroyli kadr birinchi soniyada to‘xtatmasa, uning hech qanday ahamiyati yo‘q.
 

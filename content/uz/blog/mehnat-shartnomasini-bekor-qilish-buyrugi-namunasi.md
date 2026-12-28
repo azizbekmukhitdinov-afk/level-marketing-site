@@ -55,7 +55,7 @@ Kelishuv bilan tugatishda 2-bandga asos sifatida qo‘shimcha kelishuv sanasi yo
 
 ## Level Marketing tajribasi: hujjat va kirishlar birga yopiladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 3 yil ichida 50 dan ortiq loyiha. Bizning ishimizda reklama kabineti, sahifa, CRM va kontent papkalari kabi kirishlar ko‘p, shuning uchun xodim ketganda hujjat bilan texnik yopilishni bir ro‘yxatda ko‘rish foydali.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 3 yil ichida 200 dan ortiq loyiha. Bizning ishimizda reklama kabineti, sahifa, CRM va kontent papkalari kabi kirishlar ko‘p, shuning uchun xodim ketganda hujjat bilan texnik yopilishni bir ro‘yxatda ko‘rish foydali.
 
 Maslahatimiz: buyruqqa ilova sifatida topshirish ro‘yxatini tuzing — qaysi kirishlar o‘chirildi, qaysi fayllar qabul qilindi, javob berilmagan arizalar kimga o‘tdi. CRM’imizda qo‘ng‘iroq qilinmagan lidlarni eslatadigan AI-yordamchi bor, shu eslatmalar almashinuv davrida ayniqsa asqotadi. Marketing jarayonlaringizni ko‘rib chiqishimizni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

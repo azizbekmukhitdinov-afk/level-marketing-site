@@ -59,7 +59,7 @@ Do not stop at "you are not a fit". Tie the reason to a measurable criterion.
 
 ## From Level Marketing's experience: criteria start with the vacancy
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, with more than 25 specialists and over 50 projects delivered. Our advice for hiring is to write the criteria before the interview and score every candidate on the same sheet. Build the vacancy text from the same criteria, so it is clear who applies and why one person was chosen.
+Level Marketing is a marketing agency in Tashkent: 3 years old, with more than 25 specialists and over 200 projects delivered. Our advice for hiring is to write the criteria before the interview and score every candidate on the same sheet. Build the vacancy text from the same criteria, so it is clear who applies and why one person was chosen.
 
 We can check the vacancy text together with your advertising: [request a free audit](/en/request/). Take labour disputes to a lawyer. See also [job interview questions](/en/blog/job-interview-questions/) and the [employee questionnaire template](/en/blog/employee-questionnaire-template/).
 

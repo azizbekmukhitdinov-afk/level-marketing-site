@@ -55,7 +55,7 @@ Natijani har bir cheklov bo‘yicha alohida tekshiring: so‘z soni, narx yo‘q
 
 ## Level Marketing tajribasi: kontekstni brifdan oling
 
-Level Marketing Toshkentdagi marketing agentligi; 3 yillik faoliyatimizda 50 dan ortiq loyiha bo‘ldi. Ish jarayonimiz 6 qadamdan iborat va birinchisi — brif, ya’ni «A nuqta». AI bilan ishlashda ham shu tartibni maslahat beramiz: prompt yozishdan oldin hozirgi holat va maqsadni bir varaqqa yozib oling, keyin har so‘rovga shu varaqdan kerakli qismni ko‘chiring.
+Level Marketing Toshkentdagi marketing agentligi; 3 yillik faoliyatimizda 200 dan ortiq loyiha bo‘ldi. Ish jarayonimiz 6 qadamdan iborat va birinchisi — brif, ya’ni «A nuqta». AI bilan ishlashda ham shu tartibni maslahat beramiz: prompt yozishdan oldin hozirgi holat va maqsadni bir varaqqa yozib oling, keyin har so‘rovga shu varaqdan kerakli qismni ko‘chiring.
 
 Cheklovlar uchun auditoriya hududi muhim. Reklama kabinetlarimiz bo‘yicha ta’lim sohasida forma orqali lidning o‘rtacha narxi Toshkentda $1,27, viloyatlarda $2,13. Bu reklama raqami, sotuv emas; lekin undan bitta amaliy xulosa chiqadi: promptda «O‘zbekiston bo‘ylab» bilan «faqat Toshkent» farqini yozing, chunki matndagi manzil, dars vaqti va taklif shunga bog‘liq. [Bepul audit](/ariza/) so‘rasangiz, shu «A nuqta»ni birga ko‘rib chiqamiz.
 

@@ -105,7 +105,7 @@ More on Canva: [Canva for business](/en/blog/canva-for-business/). If you mostly
 
 ## From Level Marketing's experience: animation or live video
 
-We are a marketing agency in Tashkent: 3 years of work, 25+ specialists (ads, SMM, video, analytics), more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. We produce Reels in 48 hours.
+We are a marketing agency in Tashkent: 3 years of work, 25+ specialists (ads, SMM, video, analytics), more than 200 projects and more than $700,000 of ad budgets managed in Meta accounts. We produce Reels in 48 hours.
 
 The main lesson on video: we transcribed about 3,000 of our own ad videos and compared hook rate (do people stop in the first seconds), hold rate (do they watch on) and lead cost. The practical rule that follows: before choosing animation or live filming, write the sentence of the first 3 seconds. If it is weak, even the neatest character will not hold the view.
 

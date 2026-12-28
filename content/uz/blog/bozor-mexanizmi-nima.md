@@ -44,7 +44,7 @@ Muvozanat narx 18 000 so‘m: xaridor olmoqchi bo‘lgan miqdor sotuvchi tayyorl
 
 ## Level Marketing tajribasi: reklama auktsionida bozor mexanizmi
 
-Level Marketing Toshkentda uch yildan beri ishlaydi va 50 dan ortiq loyiha bilan ishlagan. Bozor mexanizmi reklama kabinetida ham yaqqol ko‘rinadi: ko‘rsatuv uchun reklama beruvchilar raqobatlashadi, shu sabab bir xil ariza turli auditoriyada turlicha turadi.
+Level Marketing Toshkentda uch yildan beri ishlaydi va 200 dan ortiq loyiha bilan ishlagan. Bozor mexanizmi reklama kabinetida ham yaqqol ko‘rinadi: ko‘rsatuv uchun reklama beruvchilar raqobatlashadi, shu sabab bir xil ariza turli auditoriyada turlicha turadi.
 
 Kabinetlarimiz bo‘yicha aksariyat sohalarda faqat Toshkent auditoriyasi butun mamlakatga nisbatan qimmatroq: asboblar do‘konida ariza 0,68 dollar va 0,45 dollar, kurslarda 1,58 va 0,55 dollar. Tibbiyot bundan mustasno, u yerda farq deyarli yo‘q. Bular reklama ko‘rsatkichlari. Shuning uchun maslahatimiz: hududga yetkazib bera olsangiz, Toshkent bilan viloyatlarni alohida sinab ko‘ring va qaysi ariza sotuvga aylanishini tekshiring. O‘z bozoringiz uchun qayerdan boshlashni bilmasangiz, [bepul auditga yoziling](/ariza/). Har bir sinovni kamida bir hafta yurgizib, natijani yozib boring.
 

@@ -69,7 +69,7 @@ E’tibor bering: sotuvchi bitta nafasda o‘nta xususiyat sanamadi. Har javob b
 
 ## Level Marketing tajribasi: foydani reklamadan qo‘ng‘iroqqa olib o‘tish
 
-Level Marketing — Toshkentdagi marketing agentligi: bizda 25 dan ortiq mutaxassis ishlaydi, 50 dan ko‘p loyiha qilganmiz. Reklama kabinetlarimizdagi lid narxlari sohaga qarab keskin farq qiladi: mebel va interyerda o‘rtacha $4,39, elektronika va asbob do‘konlarida $0,39. Qimmat lidda har bir suhbat qadrliroq: mijozga xususiyatlar ro‘yxatini o‘qib berish bilan uni yo‘qotish tez bo‘ladi.
+Level Marketing — Toshkentdagi marketing agentligi: bizda 25 dan ortiq mutaxassis ishlaydi, 200 dan ko‘p loyiha qilganmiz. Reklama kabinetlarimizdagi lid narxlari sohaga qarab keskin farq qiladi: mebel va interyerda o‘rtacha $4,39, elektronika va asbob do‘konlarida $0,39. Qimmat lidda har bir suhbat qadrliroq: mijozga xususiyatlar ro‘yxatini o‘qib berish bilan uni yo‘qotish tez bo‘ladi.
 
 Shuning uchun maslahatimiz: e’londa va’da qilingan foyda sotuvchining birinchi FAB gapida ham takrorlansin. Reklamada «kichik xonaga sig‘adigan divan» deyilgan bo‘lsa, qo‘ng‘iroqda avval xona o‘lchami so‘ralsin, keyin mexanizm haqida gapirilsin. Ulgurji savdoda natija qanday ko‘rinishini [TEH keysi](/blog/keys-teh-elektr-asboblar/) sahifasida ko‘rish mumkin. CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi; sizda bunday vosita bo‘lmasa, haftada beshta yozuvni eshitib, nechtasida foyda aytilganini belgilang. Reklama va sotuv gapi mos kelishini tekshirish uchun [bepul audit](/ariza/) so‘rashingiz mumkin.
 

@@ -64,7 +64,7 @@ Bog‘liq vositalar: [Glide Apps nima: Google Sheets’dan ilova, narxi va 6 qad
 
 ## Level Marketing tajribasi: avval jarayon, keyin ilova
 
-Level Marketing — 3 yillik Toshkent marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. O‘z CRM tizimimizda AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi. Lidga 30 daqiqada javob berish ham bizning qoidamiz.
+Level Marketing — 3 yillik Toshkent marketing agentligi, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. O‘z CRM tizimimizda AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi. Lidga 30 daqiqada javob berish ham bizning qoidamiz.
 
 Kichik biznes uchun foydali ilova juda oddiy bo‘lishi mumkin: murojaat, mas’ul, holat va muddat. Shu to‘rt maydon bo‘lmasa, chiroyli ekran ham yordam bermaydi. Reklamadan kelgan so‘rovlar uchun «manba» maydonini ham qo‘shing: keyin qaysi e’lon ishlayotgani ko‘rinadi.
 

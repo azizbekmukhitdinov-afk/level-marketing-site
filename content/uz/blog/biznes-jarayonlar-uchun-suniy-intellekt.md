@@ -81,7 +81,7 @@ Bu raqamlar sotuvni kafolatlamaydi, lekin kutish vaqtini qisqartirish aynan siz 
 
 ## Level Marketing tajribasi: jarayon, reglament va lid bilan ishlash
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Biz uchun jarayon — bu aniq qadamlar zanjiri: brif va «A nuqta» → strategiya (reja va fakt) → kontent → ishga tushirish → optimallashtirish → hisobot va «B nuqta».
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Biz uchun jarayon — bu aniq qadamlar zanjiri: brif va «A nuqta» → strategiya (reja va fakt) → kontent → ishga tushirish → optimallashtirish → hisobot va «B nuqta».
 
 Mijozlar lidi bilan ishlashda bir qoida muhim: lidga 30 daqiqa ichida javob berish. Sovigan so‘rov deyarli sotuvga aylanmaydi, shuning uchun sxemangizdagi birinchi aloqa qadamiga aniq muddat yozing, «tez» so‘zi bilan chegaralanmang.
 

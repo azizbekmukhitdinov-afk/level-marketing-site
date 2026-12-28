@@ -86,7 +86,7 @@ The numbers must be yours. If you do not remember an exact figure, do not guess:
 
 ## From Level Marketing's experience: a number beats an adjective
 
-We are a marketing agency in Tashkent: 3 years in business, a team of more than 25 specialists (targeting, SMM, video, analytics) and more than 50 projects. The resume topic is close to us, because in marketing "we did a great job" proves nothing either.
+We are a marketing agency in Tashkent: 3 years in business, a team of more than 25 specialists (targeting, SMM, video, analytics) and more than 200 projects. The resume topic is close to us, because in marketing "we did a great job" proves nothing either.
 
 We transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost side by side. The lesson is plain: quality is measured with a number, not with an adjective. A resume works the same way: "proactive" and "responsible" measure nothing, while "40 meetings a month" does.
 

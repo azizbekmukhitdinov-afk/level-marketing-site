@@ -52,7 +52,7 @@ Alohida yangilash fayli yo‘q: sayt brauzer ichida yangilanadi. Sahifa eski ko�
 
 ## Level Marketing tajribasi: ikonka va javob vaqti
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yilda 50 dan ortiq loyiha qilganmiz, jamoada 25 dan ortiq mutaxassis bor. Biznesda muhim savol dastur qaysi ekani emas, yozgan odamga kim va qancha vaqtda javob berishi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yilda 200 dan ortiq loyiha qilganmiz, jamoada 25 dan ortiq mutaxassis bor. Biznesda muhim savol dastur qaysi ekani emas, yozgan odamga kim va qancha vaqtda javob berishi.
 
 Maslahatimiz: sotuv kompyuterida Web’ni ish stoliga ikonka qilib qo‘ying va bildirishnomaga ruxsat bering, aks holda yopiq varaq xabarni o‘tkazib yuboradi. Arizaga 30 daqiqa ichida javob berishni o‘zimiz uchun mo‘ljal qilib olganmiz; o‘z jamoangizga ham aniq muddat belgilang va haftada bir tekshiring. Umumiy kompyuterda esa ikonka qoldirmang: kim bossa, chatga kiradi. Arizalar qayerda yo‘qolayotganini ko‘rmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

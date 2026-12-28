@@ -50,7 +50,7 @@ Ilova o‘rnatish bepul, ichida pullik xaridlar bor. Bepul token limiti va huquq
 
 ## Level Marketing tajribasi: generatsiya qilingan rasm ham test talab qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz. O‘zimizning 3 000 ga yaqin reklama videomizni tahlil qilish bizga bir narsani o‘rgatdi: chiroyli kadr hali natija emas, uni raqam bilan tekshirish kerak.
+Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz va 200 dan ortiq loyihada qatnashganmiz. O‘zimizning 3 000 ga yaqin reklama videomizni tahlil qilish bizga bir narsani o‘rgatdi: chiroyli kadr hali natija emas, uni raqam bilan tekshirish kerak.
 
 AI rasm bilan ham shunday qiling. Ikki-uch variant tayyorlang, har birida bitta narsani o‘zgartiring: fon, yorug‘lik yoki yozuv joyi. Mahsulot shakli, logotipi va narxi o‘zgarmaganini ko‘z bilan tekshiring, AI mayda detallarni o‘zicha chizishi mumkin. Haqiqiy mahsulot suratini almashtirmaydi: mijoz olgan narsa rasmga o‘xshashi kerak. Reklamaga chiqqach, ariza narxini solishtiring. Jarayonni tizimga solmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

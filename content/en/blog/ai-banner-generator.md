@@ -85,7 +85,7 @@ On Meta placements: [Meta ad placements](/en/blog/meta-ad-placements/). On YouTu
 
 ## From Level Marketing's experience: creative and lead cost
 
-Level Marketing is a marketing agency in Tashkent: 3 years, more than 25 specialists (target, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets (Meta accounts).
+Level Marketing is a marketing agency in Tashkent: 3 years, more than 25 specialists (target, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets (Meta accounts).
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. For a banner that means the first glance decides, so one clear offer and one visual are enough. Lead cost depends heavily on the niche. Across our ad accounts, lead-form ads average:
 

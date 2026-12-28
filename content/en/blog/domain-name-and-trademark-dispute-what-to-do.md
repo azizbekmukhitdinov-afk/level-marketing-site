@@ -67,7 +67,7 @@ This is an example: agree the deadline and demands with a lawyer.
 
 ## From Level Marketing's experience: the domain belongs in the ad plan
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects behind it. When the brand name, website and ad link match, people trust the enquiry form more.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects behind it. When the brand name, website and ad link match, people trust the enquiry form more.
 
 Our advice is to reserve the brand name together with the .uz and .com domains before launching a campaign, and to check whose name they are registered in. The domain should belong to the company, not a freelancer or an employee. If a look-alike domain already exists, state the official website in your ads and watch pages that may mislead customers.
 

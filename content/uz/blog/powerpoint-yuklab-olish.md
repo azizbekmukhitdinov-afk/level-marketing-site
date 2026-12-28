@@ -55,7 +55,7 @@ Microsoft’ning AQSH sahifasida (2026-yil dekabr holatiga): Microsoft 365 Perso
 
 ## Level Marketing tajribasi: taqdimotni fayl emas, suhbat uchun qiling
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yilda 50 dan ortiq loyiha. Mijozga har oylik hisobotni uning ofisida shaxsan taqdim etamiz, shuning uchun bitta qoidani maslahat qilamiz: slaydni o‘qish uchun emas, gaplashish uchun tayyorlang.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yilda 200 dan ortiq loyiha. Mijozga har oylik hisobotni uning ofisida shaxsan taqdim etamiz, shuning uchun bitta qoidani maslahat qilamiz: slaydni o‘qish uchun emas, gaplashish uchun tayyorlang.
 
 Amalda: bitta slaydda bitta xulosa, raqam yonida nima qilish kerakligi, matn kichraymasin. Hisobot slaydlarida «nima bo‘ldi», «nega» va «keyingi oy nima qilamiz» degan uch savol kifoya. Yuborishdan oldin faylni telefonda ochib ko‘ring: rahbar ko‘pincha aynan shunday ko‘radi. Sotuv taqdimoti mijoz olib kelmasa, [bepul auditga yoziling](/ariza/).
 

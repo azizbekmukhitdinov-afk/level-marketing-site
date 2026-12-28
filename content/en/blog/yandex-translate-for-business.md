@@ -92,7 +92,7 @@ A ready check prompt (paste into ChatGPT, Claude or Gemini): "Below are the orig
 
 ## From Level Marketing's experience: two-language ads and translation control
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists; we have run more than 50 projects and managed over $700,000 in ad budgets. In Uzbekistan a customer writes in both Uzbek and Russian, so the translation question comes up every day.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists; we have run more than 200 projects and managed over $700,000 in ad budgets. In Uzbekistan a customer writes in both Uzbek and Russian, so the translation question comes up every day.
 
 A rule for you: write a separate text for each language and use translation only as a draft. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules for hooks and video length come from that work. So do not leave the first line of an ad to machine translation: rewrite it in the customer's own language.
 

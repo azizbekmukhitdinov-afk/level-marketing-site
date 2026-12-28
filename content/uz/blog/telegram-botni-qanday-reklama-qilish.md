@@ -69,7 +69,7 @@ Post A ko‘proq odam olib keldi, lekin ariza B da arzon. Demak pul B ga o‘tad
 
 ## Level Marketing tajribasi: botdan keyingi javob
 
-Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. O‘z CRM tizimimizda sun’iy intellektli yordamchi bor, u sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi. Botda ham xuddi shunday zaif joy bor: odam ariza qoldirdi, keyin javob yo‘q.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. O‘z CRM tizimimizda sun’iy intellektli yordamchi bor, u sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi. Botda ham xuddi shunday zaif joy bor: odam ariza qoldirdi, keyin javob yo‘q.
 
 Shu sabab bizda arizaga 30 daqiqa ichida javob berishga intilish qoida. Maslahatimiz: botni ishga tushirishdan oldin ariza kimga borishi va kim javob berishini belgilang, aks holda reklama puli jimlikka ketadi. Ish vaqtidan tashqarida bot «ertaga soat nechada bog‘lanamiz» deb aniq aytsin, ertalab esa shu ro‘yxat birinchi bo‘lib ko‘rilsin. Telegram auditoriyasi bilan qanday ishlaganimiz [Onlayn kurslar keysi: Telegram'da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/) sahifasida. Bot reklamangizni bepul ko‘rib chiqamiz: [ariza qoldiring](/ariza/).
 

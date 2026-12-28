@@ -56,7 +56,7 @@ Ichki bozorda xuddi shu 500 million so‘mlik sotuvga 60 million so‘m QQS hiso
 
 ## Level Marketing tajribasi: eksportchiga xaridor kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Ishlab chiqarish va B2B yo‘nalishida 10 dan ortiq loyihamiz bor. Meta kabinetlarimiz bo‘yicha bu yo‘nalishda o‘rtacha lid narxi 1,89 dollar, viloyatlarda 1,33, Toshkentda 2,18 dollar bo‘lgan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Ishlab chiqarish va B2B yo‘nalishida 10 dan ortiq loyihamiz bor. Meta kabinetlarimiz bo‘yicha bu yo‘nalishda o‘rtacha lid narxi 1,89 dollar, viloyatlarda 1,33, Toshkentda 2,18 dollar bo‘lgan.
 
 Bu raqamlar ichki bozordagi arizalarga tegishli, xorijiy bozor uchun va’da emas. Lekin eksportchiga maslahatimiz shu: soliq foydasi faqat sotuv bo‘lsa ishlaydi, shuning uchun hujjatlar bilan bir vaqtda xaridor qidiruvini ham rejalashtiring — mahsulot sahifasi ingliz va rus tilida, narx va minimal partiya aniq, so‘rovlarga tez javob. O‘zimiz lidga 30 daqiqada javob berishni qoida qilganmiz. B2B auditoriyada qo‘ng‘iroq tugmasi formadan yaxshiroq ishlashi mumkin. Shu rejani [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

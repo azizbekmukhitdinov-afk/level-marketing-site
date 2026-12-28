@@ -38,7 +38,7 @@ Birinchisi — loyiha rahbari: muddat va bog‘liqlikni ko‘radi. Ikkinchisi �
 
 ## Level Marketing tajribasi: kampaniya rejasini bosqichlarga bo‘lish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil ichida 50 dan ortiq loyiha qilganmiz. Jarayonimiz brifdan yakuniy hisobotgacha olti bosqich: brif, strategiya (reja va fakt), kontent, ishga tushirish, optimizatsiya, hisobot. Shu tartib istalgan boshqaruv jadvaliga bosqich ustuni bo‘lib ko‘chadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil ichida 200 dan ortiq loyiha qilganmiz. Jarayonimiz brifdan yakuniy hisobotgacha olti bosqich: brif, strategiya (reja va fakt), kontent, ishga tushirish, optimizatsiya, hisobot. Shu tartib istalgan boshqaruv jadvaliga bosqich ustuni bo‘lib ko‘chadi.
 
 Amaliy maslahat: har bir qatorda bitta natija va bitta mas’ul bo‘lsin. Reklama kampaniyasida video suratga olish kechiksa, ishga tushirish ham suriladi, shuning uchun bog‘liqlikni ko‘rsating. Bizda Reels 48 soatda tayyorlanadi — siz ham o‘z jamoangizning real muddatini yozing, istagan muddatni emas. Reklama rejangizni tashqi ko‘z bilan tekshirtirmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

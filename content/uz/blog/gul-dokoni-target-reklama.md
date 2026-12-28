@@ -74,7 +74,7 @@ Javob tezligi buyurtmaning yarmini hal qiladi: [Arizaga javob berish tezligi](/b
 
 ## Level Marketing tajribasi: mavsumiy savdo va javob tezligi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Gul do‘konlari bo‘yicha alohida lid narxi jadvali bizda yo‘q, shuning uchun bu yerda raqam keltirmaymiz; quyida umumiy tajribamizdan nimani olib o‘tamiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Gul do‘konlari bo‘yicha alohida lid narxi jadvali bizda yo‘q, shuning uchun bu yerda raqam keltirmaymiz; quyida umumiy tajribamizdan nimani olib o‘tamiz.
 
 - **Mijozga 30 daqiqada javob.** Agentlik sifatida har bir lidga 30 daqiqada javob berishni qoida qilganmiz. Gulda bu muddat qisqaroq: bayram oldi mijoz bir vaqtda 3–4 do‘konga yozadi va birinchi javob bergan sotadi.
 - **3 000 ta o‘z reklama videomizni tahlil qilganmiz.** Ularning har birining dastlabki soniyalari, oxirigacha ko‘rilishi va lid narxini solishtirganmiz. Hook va video uzunligi bo‘yicha qoidalarimiz shundan kelib chiqqan. Gulga biz buni shunday qo‘llaymiz: birinchi 2 soniyada tayyor buket va narx.

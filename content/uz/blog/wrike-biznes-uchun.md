@@ -87,7 +87,7 @@ Bog‘liqlik tufayli matnlar 2 kunga kechiksa, dizayn va keyingi bosqichlar ham 
 
 ## Level Marketing tajribasi: ko‘p mutaxassisli jamoada muddat va mas’ul
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri bozorda. Bizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, 30 dan ortiq brend va 50 dan ortiq loyiha bilan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri bozorda. Bizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, 30 dan ortiq brend va 200 dan ortiq loyiha bilan.
 
 Ko‘p mutaxassisli jamoada eng ko‘p buziladigan joy vositada emas, kelishuvda: har bir vazifaga bitta mas’ul va bitta muddat bo‘lishi kerak. Bizning ish jarayonimiz 6 bosqichdan iborat: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Bu bosqichlarni vazifa ro‘yxatiga o‘tkazganda, har bosqich uchun natija ("brif imzolandi", "reja tasdiqlandi") va tekshiruvchi odamni yozing.
 

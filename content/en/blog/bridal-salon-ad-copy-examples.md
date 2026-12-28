@@ -139,7 +139,7 @@ More on handling doubts in [handling objections](/en/blog/handling-objections/).
 
 ## From Level Marketing's experience: copy and video work together
 
-We are Level Marketing, a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. In clothing, kids' goods and jewellery we have 5+ projects. We do not quote a lead cost for bridal salons: there is no reliable data, and a number from a neighbouring niche cannot be substituted.
+We are Level Marketing, a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. In clothing, kids' goods and jewellery we have 5+ projects. We do not quote a lead cost for bridal salons: there is no reliable data, and a number from a neighbouring niche cannot be substituted.
 
 Our rules about copy come from that experience:
 

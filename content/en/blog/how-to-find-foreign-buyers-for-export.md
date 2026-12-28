@@ -66,7 +66,7 @@ Score each from 1 to 5 and work with the top three.
 
 ## From Level Marketing's experience: do not lose the enquiry
 
-Level Marketing is a Tashkent marketing agency, three years old, with over 25 specialists and more than 50 projects. We have more than ten projects in manufacturing and B2B. In our Meta accounts the average lead there cost 1.89 dollars, 1.33 in the regions and 2.18 in Tashkent; that is the domestic market, so do not apply it abroad.
+Level Marketing is a Tashkent marketing agency, three years old, with over 25 specialists and more than 200 projects. We have more than ten projects in manufacturing and B2B. In our Meta accounts the average lead there cost 1.89 dollars, 1.33 in the regions and 2.18 in Tashkent; that is the domestic market, so do not apply it abroad.
 
 Our suggestion: give foreign enquiries one owner and one table or CRM, and reply as fast as you can, first thing in the morning given time differences. We use an AI assistant in our CRM that reminds us of leads without a call. In B2B a call button often works better than a form. We can review the advertising and catalogue plan in a [free audit](/en/request/). General methods are in [Finding B2B clients: 9 channels for reaching companies](/en/blog/finding-b2b-clients/).
 

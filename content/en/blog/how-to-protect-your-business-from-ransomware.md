@@ -45,7 +45,7 @@ Treat this as an illustrative plan. Fill in names and phone numbers and keep a p
 
 ## From Level Marketing's experience: know where your customer list lives
 
-Level Marketing is a marketing agency in Tashkent. We have been working for 3 years, with more than 25 specialists and more than 50 projects behind us. In marketing, customer contacts spread across lead forms, spreadsheets, a CRM and managers' phones. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads nobody has called, so we know how much daily work depends on that list.
+Level Marketing is a marketing agency in Tashkent. We have been working for 3 years, with more than 25 specialists and more than 200 projects behind us. In marketing, customer contacts spread across lead forms, spreadsheets, a CRM and managers' phones. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads nobody has called, so we know how much daily work depends on that list.
 
 Our advice: on one page, write down every place where leads arrive and answer three questions next to each: who has access, where the copy is, who holds the password. A line without an answer is the first thing to fix. If you want a second pair of eyes on the path from ad to sales call, [request a free audit](/en/request/).
 

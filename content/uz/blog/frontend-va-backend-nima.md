@@ -52,7 +52,7 @@ Shartli misol: oddiy landingga backend deyarli kerak emas, forma tayyor xizmatga
 
 ## Level Marketing tajribasi: reklama arizasi ikki tomondan o‘tadi
 
-Level Marketing Toshkentda joylashgan marketing agentligi bo‘lib, hisobimizda 50 dan ortiq loyiha bor. Reklamadan kelgan odam avval frontendni ko‘radi: sahifa tez ochiladimi, forma telefonda qulaymi. Keyin backend ishlaydi: ariza saqlanib, menejerga yetib bordimi. Ikkalasidan biri ishlamasa, reklama puli kuyadi.
+Level Marketing Toshkentda joylashgan marketing agentligi bo‘lib, hisobimizda 200 dan ortiq loyiha bor. Reklamadan kelgan odam avval frontendni ko‘radi: sahifa tez ochiladimi, forma telefonda qulaymi. Keyin backend ishlaydi: ariza saqlanib, menejerga yetib bordimi. Ikkalasidan biri ishlamasa, reklama puli kuyadi.
 
 Bizda oltita bosqichli jarayon bor: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Sayt ham shu zanjirning bir bo‘g‘ini, shuning uchun brif paytida ariza qayerga tushishi va uni kim qabul qilishini yozib olishni maslahat beramiz. Dasturchiga shu javobni topshiriq bilan birga bering, keyin qayta ishlash kamayadi.
 

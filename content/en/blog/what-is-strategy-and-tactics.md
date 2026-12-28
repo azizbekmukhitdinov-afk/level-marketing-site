@@ -47,7 +47,7 @@ If ads get more expensive, you change the tactics: the creative, the video, the 
 
 ## From Level Marketing's experience: turning a plan into actions
 
-We are a marketing agency in Tashkent with more than 25 specialists and over 50 projects behind us. Our process has six steps: brief and point A, strategy with plan versus actual, content, launch, optimisation, and a report with point B. Strategy is a separate stage, and ads go live only after it.
+We are a marketing agency in Tashkent with more than 25 specialists and over 200 projects behind us. Our process has six steps: brief and point A, strategy with plan versus actual, content, launch, optimisation, and a report with point B. Strategy is a separate stage, and ads go live only after it.
 
 Averages across our ad accounts show how much tactics depend on the strategic choice. In education, a lead from Tashkent cost about $1.27 and a lead from the regions about $2.13, while a free first step such as a trial lesson or master class made leads several times cheaper. Our advice is to settle who you sell to and where before you pick an offer and ad settings. These figures are costs of lead-form leads, not sales. If you would like a second pair of eyes on your plan, [book a free audit](/en/request/).
 

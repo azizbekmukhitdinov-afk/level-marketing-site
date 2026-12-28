@@ -53,7 +53,7 @@ At 40% the commission would be 480,000 soums and only 120,000 would remain, with
 
 ## From Level Marketing's experience: partner leads go cold too
 
-We are a marketing agency in Tashkent with more than 50 projects behind us and 30+ brands that trust us. Our ad accounts show that lead cost depends on the niche: about 1.59 dollars on average for courses and learning centres and 0.49 for clinics. Figures like these help you judge whether a customer from a partner is cheaper or dearer than one from ads.
+We are a marketing agency in Tashkent with more than 200 projects behind us and 30+ brands that trust us. Our ad accounts show that lead cost depends on the niche: about 1.59 dollars on average for courses and learning centres and 0.49 for clinics. Figures like these help you judge whether a customer from a partner is cheaper or dearer than one from ads.
 
 A second rule: if an enquiry is not handled within 30 minutes, the partner's customer is lost and the partner concludes that sales are not being counted. For audience building for a course, see [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/). To weigh a partner channel alongside paid ads, [request a free audit](/en/request/).
 

@@ -60,7 +60,7 @@ Aralash (o‘zbekcha + ruscha) suhbatda sifat pasayishi ehtimoli bor; xulosani d
 
 ## Level Marketing tajribasi: qo‘ng‘iroq, xulosa va javob tezligi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ko‘p reklama byudjeti. Reklama arizani olib keladi, sotuv esa keyingi qo‘ng‘iroqda hal bo‘ladi, shuning uchun qo‘ng‘iroq sifati biz uchun alohida ahamiyatli.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ko‘p reklama byudjeti. Reklama arizani olib keladi, sotuv esa keyingi qo‘ng‘iroqda hal bo‘ladi, shuning uchun qo‘ng‘iroq sifati biz uchun alohida ahamiyatli.
 
 O‘z CRM tizimimizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘irog‘i yo‘q lidlarni eslatadigan AI yordamchi bor. Undan chiqargan qoidamiz uchrashuv xulosalariga ham tegishli: xulosa foydali bo‘lishi uchun u sotuv bosqichi va keyingi qadam bilan bog‘lanishi kerak. Shuningdek, lidga 30 daqiqa ichida javob berishni qoida qilganmiz: tez javobsiz eng yaxshi xulosa ham foydasiz.
 

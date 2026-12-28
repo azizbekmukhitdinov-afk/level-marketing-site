@@ -71,7 +71,7 @@ Konstruktor imkoniyatlari va narxi o‘zgarib turadi: tarifni rasmiy saytdan jor
 
 ## Level Marketing tajribasi: ko‘chmas mulk saytiga trafik
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq reklama byudjeti. Ko‘chmas mulk va qurilish bo‘yicha 10 dan ortiq loyiha bilan ishlaganmiz. Shu tajribadan uchta amaliy xulosa.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis, 200 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq reklama byudjeti. Ko‘chmas mulk va qurilish bo‘yicha 10 dan ortiq loyiha bilan ishlaganmiz. Shu tajribadan uchta amaliy xulosa.
 
 Birinchi: sayt va reklama bir-biriga bog‘liq. Reklama kabinetlarimiz bo‘yicha o‘rtacha lead-forma narxi shu sohada taxminan 2,02 dollar (butun mamlakat bo‘yicha 1,29, viloyatlarda 2,75). Bu reklama raqami, sotuv emas. Lid arzon bo‘lishi mumkin, lekin sayt sekin yoki forma noqulay bo‘lsa, ariza yo‘qoladi.
 

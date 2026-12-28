@@ -89,7 +89,7 @@ The platform is only about 18% of the cost (35.99 ÷ 194.99); most of it is brin
 
 ## From Level Marketing's experience: bringing viewers to a webinar or master class
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 50+ projects and more than $700,000 of Meta ad budgets managed. In education (schools, learning centres, courses, trainers) we have 25+ projects.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 200+ projects and more than $700,000 of Meta ad budgets managed. In education (schools, learning centres, courses, trainers) we have 25+ projects.
 
 Across our ad accounts, the average lead from a lead form in education costs $1.59: $1.27 in Tashkent and $2.13 in the regions. Language schools usually pay $2–4. The practical conclusion from these numbers: a free first step (a trial lesson or a master class) makes a lead several times cheaper. A live webinar can be exactly that first step, but only if it leads to one clear offer.
 

@@ -68,7 +68,7 @@ Likvidlik alohida e’tiborga loyiq: kam savdo qilinadigan qog‘ozni istagan na
 
 ## Level Marketing tajribasi: moliyaviy xizmatda va’da emas, tushuntirish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil va 50 dan ortiq loyiha, shu jumladan biznes xizmatlari bo‘yicha beshdan ortiq kompaniya. Moliyaviy xizmat reklamasida maslahatimiz: daromad raqamini va’da qilmang, mahsulot qanday ishlashini va xavfini tushuntiring. Bu auditoriyaga halol va platforma qoidalariga mos.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil va 200 dan ortiq loyiha, shu jumladan biznes xizmatlari bo‘yicha beshdan ortiq kompaniya. Moliyaviy xizmat reklamasida maslahatimiz: daromad raqamini va’da qilmang, mahsulot qanday ishlashini va xavfini tushuntiring. Bu auditoriyaga halol va platforma qoidalariga mos.
 
 Ta’lim kontenti shu yerda yaxshi ishlaydi: qisqa video «obligatsiya nima» degan bitta savolga javob bersin. Ta’lim yo‘nalishida kabinetlarimizdagi o‘rtacha ariza narxi $1,59, bepul birinchi qadam esa uni yanada arzonlashtiradi. Arizaga 30 daqiqa ichida javob berishga intiling. Kontent rejangizni ko‘rib chiqish uchun [bepul audit](/ariza/) so‘rang. Qisqa video ostiga manba va sanani yozish ham ishonchni oshiradi. Savollarga ochiq javob berish esa obunachini mijozga aylantirishga yordam beradi.
 

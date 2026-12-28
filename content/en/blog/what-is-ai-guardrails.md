@@ -40,7 +40,7 @@ The list of rules matters more than the tool: without rules a library does not k
 
 ## From Level Marketing's experience: where AI helps
 
-Level Marketing is a marketing agency in Tashkent, working for 3 years and involved in more than 50 projects. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads nobody has called. It does not speak instead of a person; it shows where work is needed.
+Level Marketing is a marketing agency in Tashkent, working for 3 years and involved in more than 200 projects. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads nobody has called. It does not speak instead of a person; it shows where work is needed.
 
 Our advice: in the first version give a chatbot only confirmed data and pass promises, discounts and guarantees to a manager. Speed matters too: our agency has a rule to reply to a lead within 30 minutes, and here AI should call a human, not replace one. To review your chat and ad flow, [request a free audit](/en/request/).
 

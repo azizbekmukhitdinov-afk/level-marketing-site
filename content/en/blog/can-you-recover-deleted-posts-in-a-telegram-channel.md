@@ -55,7 +55,7 @@ The log may show which admin removed the message. Do not give delete rights to p
 
 ## From Level Marketing's experience: keep the archive yourself
 
-A word about who is advising: Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects. We produce Reels in 48 hours and have analysed transcripts of about 3,000 of our own ad videos.
+A word about who is advising: Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects. We produce Reels in 48 hours and have analysed transcripts of about 3,000 of our own ad videos.
 
 Our advice: Telegram is a shop window, not an archive. Every post should sit in the content plan with text, file and link before publishing. One row is enough: date, text, file link, price, approver. A deleted post is then back in five minutes, and the table shows which posts bring leads. We favour answering leads within 30 minutes, so restore contact details quickly.
 

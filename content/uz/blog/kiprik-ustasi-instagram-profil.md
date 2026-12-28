@@ -77,7 +77,7 @@ Bio qisqa gapiradi, aktual to‘liq javob beradi. Muqovalar uchun [aktual Storie
 
 ## Level Marketing tajribasi: kiprik ustasi uchun uch qoida
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Shu amaliyotdan kiprik ustasiga foydali bo‘lgan uch qoidani aytamiz.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend va 200 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Shu amaliyotdan kiprik ustasiga foydali bo‘lgan uch qoidani aytamiz.
 
 Birinchi qoida — javob tezligi. Lid formasi yoki Direct orqali kelgan arizaga biz 30 daqiqa ichida javob berishni qoida deb hisoblaymiz: kiprik ustasi seans paytida telefonga qaray olmaydi, shuning uchun salomlashuv matni va bo‘sh vaqtlar ro‘yxati oldindan tayyor tursin. Kechikkan javob ko‘pincha boshqa ustaga ketgan mijoz degani.
 

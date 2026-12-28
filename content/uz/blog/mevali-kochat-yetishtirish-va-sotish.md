@@ -48,7 +48,7 @@ Bir ko‘chat tannarxi: 18 000 000 / 1 000 = 18 000 so‘m. Agar faqat 600 dona 
 
 ## Level Marketing tajribasi: mavsumiy tovarni oldindan sotish
 
-Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Ko‘chat bo‘yicha alohida raqamimiz yo‘q, shuning uchun uni o‘ylab topmaymiz. Meta reklama kabinetlarimizda ishlab chiqarish va B2B yo‘nalishida lid-forma orqali bitta murojaat o‘rtacha $1,89 turadi, viloyatlarda $1,33, Toshkentda $2,18. Bu sotuv emas, ariza narxi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Ko‘chat bo‘yicha alohida raqamimiz yo‘q, shuning uchun uni o‘ylab topmaymiz. Meta reklama kabinetlarimizda ishlab chiqarish va B2B yo‘nalishida lid-forma orqali bitta murojaat o‘rtacha $1,89 turadi, viloyatlarda $1,33, Toshkentda $2,18. Bu sotuv emas, ariza narxi.
 
 Ko‘chatchi uchun bundan amaliy xulosa: katta bog‘dor va fermerga oddiy shakl emas, qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi, chunki u nav, muddat va miqdorni gaplashib olishni xohlaydi. Maslahatimiz — reklamani kovlash mavsumidan kamida ikki oy oldin yoqing va har bir arizada uchta narsani so‘rang: nav, soni, tumani. Shunda kuzda qaysi qatordan qancha kerakligini bilasiz. Reklama va sotuv rejasini tekshirib olmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 

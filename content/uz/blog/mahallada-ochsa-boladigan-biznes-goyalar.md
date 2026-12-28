@@ -60,7 +60,7 @@ Bir buyurtmadan 35 833 so‘m qoladi. Agar buyurtma 2 soat vaqt olsa, soatiga ta
 
 ## Level Marketing tajribasi: yaqin auditoriyaga reklama
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil ichida 50 dan ortiq loyiha bilan ishlagan, jamoada 25 dan ortiq mutaxassis bor. Mahalla nuqtasi uchun katta byudjet shart emas, lekin ikki faktni bilish foydali. Meta reklama kabinetlarimizda ko‘p nishalarda faqat Toshkent bo‘yicha auditoriya butun mamlakatga nisbatan qimmatroq chiqadi. Ta’lim yo‘nalishida bepul birinchi qadam (sinov darsi, master-klass) murojaatni bir necha barobar arzonlashtiradi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil ichida 200 dan ortiq loyiha bilan ishlagan, jamoada 25 dan ortiq mutaxassis bor. Mahalla nuqtasi uchun katta byudjet shart emas, lekin ikki faktni bilish foydali. Meta reklama kabinetlarimizda ko‘p nishalarda faqat Toshkent bo‘yicha auditoriya butun mamlakatga nisbatan qimmatroq chiqadi. Ta’lim yo‘nalishida bepul birinchi qadam (sinov darsi, master-klass) murojaatni bir necha barobar arzonlashtiradi.
 
 Shundan kelib chiqib maslahatimiz: repetitor yoki to‘garak ochsangiz, birinchi darsni bepul qiling; pishiriq yoki ta’mir bo‘lsa, namuna va oldin-keyin suratlarini ko‘rsating. Qo‘shnilarga yetib borish uchun avval mahalla guruhi va vizitka yetarli, pullik reklamani buyurtma tizimi ishlaganidan keyin yoqing. Javobni 30 daqiqadan kechiktirmang. Rejangizni tekshirtirish uchun [bepul auditga yoziling](/ariza/).
 

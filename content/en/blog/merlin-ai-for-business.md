@@ -64,7 +64,7 @@ This holds only if you do not skip the check: one wrong price or date in a summa
 
 ## From Level Marketing's experience: where to switch a browser extension off
 
-We are a marketing agency in Tashkent: 3 years, 50+ projects, 30+ brands, more than $700,000 of ad budgets in Meta accounts. We have 25+ specialists (targeting, SMM, video, analytics). For any team that keeps ad accounts, a CRM and reports open in the browser, our advice on extensions is simple.
+We are a marketing agency in Tashkent: 3 years, 200+ projects, 30+ brands, more than $700,000 of ad budgets in Meta accounts. We have 25+ specialists (targeting, SMM, video, analytics). For any team that keeps ad accounts, a CRM and reports open in the browser, our advice on extensions is simple.
 
 Practical rules:
 

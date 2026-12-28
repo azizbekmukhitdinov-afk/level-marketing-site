@@ -45,7 +45,7 @@ Shartli misol: 30 soniyalik rolik 10 Mbit/s da eksport qilinsa, hajmi 10 × 30 :
 
 ## Level Marketing tajribasi: eksport sozlamasi bir marta yozilsin
 
-Level Marketing Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassisimiz orasida videochilar, targetologlar va SMM xodimlari bor, portfelimizda 50 dan ortiq loyiha bo‘lgan. Video bir odamdan ikkinchisiga, keyin reklama kabinetiga o‘tadi — va format kelishilmagan bo‘lsa, aynan shu o‘tishlarda vaqt yo‘qoladi.
+Level Marketing Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassisimiz orasida videochilar, targetologlar va SMM xodimlari bor, portfelimizda 200 dan ortiq loyiha bo‘lgan. Video bir odamdan ikkinchisiga, keyin reklama kabinetiga o‘tadi — va format kelishilmagan bo‘lsa, aynan shu o‘tishlarda vaqt yo‘qoladi.
 
 Maslahatimiz: jamoa uchun bitta “eksport pasporti” tuzing. Unda format, kodek, o‘lcham, kadr tezligi va fayl nomi qolipi yozilsin, masalan: “mijoz_mahsulot_9x16_v2.mp4”. Xom materialni alohida papkada saqlang, chunki siqilgan fayldan qayta montaj qilish sifatni pasaytiradi. Reklama kreativlaringiz va ularning natijasini ko‘rib chiqishni istasangiz, [bepul audit uchun yozing](/ariza/).
 

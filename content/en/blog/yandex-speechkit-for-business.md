@@ -81,7 +81,7 @@ A voice-over for Reels or a review video. Test: take one 20-second text, listen 
 
 ## From Level Marketing's experience: why turn speech into text
 
-We are a marketing agency in Tashkent, three years old, with more than 30 brands and more than 50 projects. In that time we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The lesson: once speech becomes text, you can count it, compare it and derive rules from it. For sales calls the logic is the same.
+We are a marketing agency in Tashkent, three years old, with more than 30 brands and more than 200 projects. In that time we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The lesson: once speech becomes text, you can count it, compare it and derive rules from it. For sales calls the logic is the same.
 
 Our rule: we reply to a lead within 30 minutes. So the first benefit of transcribing calls is visibility: how fast each lead was answered and what was said in the conversation.
 

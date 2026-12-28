@@ -48,7 +48,7 @@ Paketlarni qurishda [narx psixologiyasi](/blog/narx-psixologiyasi/) maqolasi yor
 
 ## Level Marketing tajribasi: reklamada bitta aniq taklif
 
-Level Marketing Toshkentdagi marketing agentligi; 50 dan ortiq loyiha bajarilgan, reklama kabinetlarimizda elektronika va asbob-uskuna do‘konlari bo‘yicha o‘rtacha lid narxi 0,39 dollar, bo‘lib to‘lash bilan esa 0,16–0,47 dollar oralig‘ida bo‘ladi. Bu lid-forma raqamlari, sotuv emas.
+Level Marketing Toshkentdagi marketing agentligi; 200 dan ortiq loyiha bajarilgan, reklama kabinetlarimizda elektronika va asbob-uskuna do‘konlari bo‘yicha o‘rtacha lid narxi 0,39 dollar, bo‘lib to‘lash bilan esa 0,16–0,47 dollar oralig‘ida bo‘ladi. Bu lid-forma raqamlari, sotuv emas.
 
 Assortimenti katta do‘konga maslahatimiz: reklamada butun katalogni emas, bitta vaziyat va bitta-ikki mahsulotni ko‘rsating, qolgan tanlovni suhbatda yoki sahifada oching. Lekin buni qoida deb emas, sinov deb oling: keng to‘plamli va tor taklifli kreativni bir xil byudjetda yonma-yon qo‘ying, ariza narxi bilan birga sifatini ham solishtiring. Reklamangizdagi takliflarni ko‘rib chiqishimizni istasangiz, [bepul auditga yoziling](/ariza/).
 

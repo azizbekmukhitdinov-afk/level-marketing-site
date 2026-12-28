@@ -53,7 +53,7 @@ With 30 million so‘m of monthly fixed costs and a 35% margin after materials, 
 
 Our accounts have had more than 10 B2B and manufacturing projects: about $37,000 of spend and roughly 20,000 leads, $1.89 on average, with $1.33 in the regions and $2.18 in Tashkent. These are B2B averages, not figures specific to printing. In B2B a call button often works better than a lead form.
 
-The practical takeaway: run separate ads for segments such as restaurants, pharmacies and manufacturers, showing run size, turnaround and samples. Answer calls quickly and follow up repeat orders with reminders. We have worked on more than 50 projects and can discuss your plan in a [free audit](/en/request/).
+The practical takeaway: run separate ads for segments such as restaurants, pharmacies and manufacturers, showing run size, turnaround and samples. Answer calls quickly and follow up repeat orders with reminders. We have worked on more than 200 projects and can discuss your plan in a [free audit](/en/request/).
 
 One more tip: log quote requests in one table and follow up after a day. A company buyer usually compares several offers, so deadlines and samples matter as much as price.
 

@@ -55,7 +55,7 @@ An exit question, "what is still unclear", helps plan the next lesson.
 
 ## From Level Marketing's experience: lively lessons and centre advertising
 
-Level Marketing is a marketing agency in Tashkent with 3 years of work and over 50 projects. In education (schools, learning centres, courses, trainers) we have more than 25 projects. Across our Meta ad accounts the average lead costs 1.59 dollars: 1.27 in Tashkent, 2.13 in the regions, usually 2 to 4 for language schools. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent with 3 years of work and over 200 projects. In education (schools, learning centres, courses, trainers) we have more than 25 projects. Across our Meta ad accounts the average lead costs 1.59 dollars: 1.27 in Tashkent, 2.13 in the regions, usually 2 to 4 for language schools. These are advertising figures, not sales.
 
 A free trial lesson or master class makes leads several times cheaper. So we advise learning centres to make the trial lesson lively and interactive so the guest feels part of it, then offer a next step and decide who receives the enquiry. To discuss leads for trial lessons, [request a free audit](/en/request/). After the trial lesson ask guests what they liked and what stayed unclear. The answers improve both the lesson and the ad copy. Count how many come to a trial and how many enrol after it, to see where the funnel breaks.
 

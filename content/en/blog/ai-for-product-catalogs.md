@@ -109,7 +109,7 @@ The saving is about half, but one part cannot be cut: checking. Comparing 120 de
 
 ## From Level Marketing's experience: catalog numbers and ads
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. We have worked with many catalog-style businesses, including electronics and tool stores.
+Level Marketing is a marketing agency in Tashkent: 3 years old, more than 200 projects and more than $700,000 of ad budgets managed in Meta accounts. We have worked with many catalog-style businesses, including electronics and tool stores.
 
 Across our ad accounts, on average: in electronics and tool stores one lead-form lead costs about $0.39 (roughly 30,000 leads on about $12,000 of spend). In ads that offered installments, the figure was $0.16–0.47. These are ad numbers, not sales.
 

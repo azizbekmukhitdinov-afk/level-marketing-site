@@ -51,7 +51,7 @@ Record each week in a [weekly report](/en/blog/weekly-report-template/). For sal
 
 ## From Level Marketing's experience: plan next to actual
 
-Level Marketing is a Tashkent agency with three years of work, 25+ specialists, 50+ projects and 30+ brands that trust us. Each project starts with a brief and a starting point, then a strategy that sets plan beside actual, followed by content, launch, optimisation and a report on the finishing point. Our practical advice for a monthly plan: on day one, write down your starting figures. Compare the same measures at month end and there is little to argue about. If video is in the plan, add a production deadline; our reels are made in 48 hours. To go through your plan together, [ask for a free audit](/en/request/).
+Level Marketing is a Tashkent agency with three years of work, 25+ specialists, 200+ projects and 30+ brands that trust us. Each project starts with a brief and a starting point, then a strategy that sets plan beside actual, followed by content, launch, optimisation and a report on the finishing point. Our practical advice for a monthly plan: on day one, write down your starting figures. Compare the same measures at month end and there is little to argue about. If video is in the plan, add a production deadline; our reels are made in 48 hours. To go through your plan together, [ask for a free audit](/en/request/).
 
 When the plan fits on one page the team actually reads it. Keep details in a separate task list.
 

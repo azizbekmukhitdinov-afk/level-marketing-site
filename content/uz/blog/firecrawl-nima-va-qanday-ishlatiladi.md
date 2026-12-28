@@ -45,7 +45,7 @@ Shartli misol: Toshkentdagi elektronika do‘koni har kuni 30 ta ochiq narx sahi
 
 ## Level Marketing tajribasi: ma’lumot yig‘ishdan oldin savol
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi nishaga qarab keskin farq qiladi: elektronika va asbob do‘konlarida taxminan 0,39 dollar, mebel va interyerda 4,39 dollar. Bu reklama raqami, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi nishaga qarab keskin farq qiladi: elektronika va asbob do‘konlarida taxminan 0,39 dollar, mebel va interyerda 4,39 dollar. Bu reklama raqami, sotuv emas.
 
 Shundan amaliy xulosa chiqadi: raqobatchi narxini kuzatish foydali, ammo u qarorga aylansagina. Yig‘ishni boshlashdan oldin uchta savolga javob bering: qaysi ko‘rsatkich o‘zgarsa nima qilasiz, uni kim ko‘radi va qanchalik tez-tez kerak. Javob bo‘lmasa, haftada bir marta qo‘lda tekshirish ham yetadi. Reklama va saytingizdagi taklif qayerda yo‘qotayotganini bilmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 

@@ -84,7 +84,7 @@ The most common mistake is dumping everything in "New folder" and finding nothin
 
 ## From Level Marketing's experience: file order and ad results
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists (targeting, SMM, video, analytics). We have worked on more than 50 projects and managed over 700,000 dollars of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists (targeting, SMM, video, analytics). We have worked on more than 200 projects and managed over 700,000 dollars of ad budgets in Meta accounts.
 
 From that comes a rule about file storage. Our process has 6 steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. A file appears at each step: brief, content plan, video, report. If they sit in one place under clear names, moving between steps is faster.
 

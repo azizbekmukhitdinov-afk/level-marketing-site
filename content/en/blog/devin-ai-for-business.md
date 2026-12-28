@@ -87,7 +87,7 @@ Illustrative example (not real prices). A company has an in-house developer with
 
 ## From Level Marketing's experience: the brief and the measurement decide, not the tool
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, 50+ projects and more than $700,000 of ad budgets managed in Meta accounts. We are not a software studio, so we speak about Devin from a marketing angle: it belongs to the stage after advertising, the website and internal tools.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, 200+ projects and more than $700,000 of ad budgets managed in Meta accounts. We are not a software studio, so we speak about Devin from a marketing angle: it belongs to the stage after advertising, the website and internal tools.
 
 Three conclusions from our practice:
 

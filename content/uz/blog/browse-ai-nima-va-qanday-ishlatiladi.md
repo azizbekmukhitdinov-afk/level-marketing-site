@@ -61,7 +61,7 @@ Chastotani kamaytiring: kuniga bir marta ko‘pincha yetadi va saytga ortiqcha y
 
 ## Level Marketing tajribasi: ma’lumot qaror uchun yig‘iladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qildik. Browse AI bo‘yicha xizmat ko‘rsatmaymiz, lekin tahlilga munosabatimiz aniq: taxminan 3 000 ta o‘z reklama videomizni solishtirib, video uzunligi va birinchi soniyalar bo‘yicha qoidalar chiqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 200 dan ortiq loyiha qildik. Browse AI bo‘yicha xizmat ko‘rsatmaymiz, lekin tahlilga munosabatimiz aniq: taxminan 3 000 ta o‘z reklama videomizni solishtirib, video uzunligi va birinchi soniyalar bo‘yicha qoidalar chiqarganmiz.
 
 Shundan maslahat: minglab qator yig‘ishdan oldin qaysi qarorni o‘zgartirmoqchi ekaningizni yozing. Masalan, raqobatchi narxini kuzatsangiz, natija reklama taklifiga ta’sir qiladimi? Reklama kabinetlarimiz bo‘yicha Meta lid formasida elektronika va asboblar do‘konlarida o‘rtacha lid narxi $0,39, muddatli to‘lov bilan $0,16–0,47 — bu reklama raqamlari, sotuv emas. Taklif sharti ko‘pincha narxdan ham muhim. Ma’lumot qarorni o‘zgartirmasa, uni yig‘ishni to‘xtatgan ma’qul. Ko‘rsatkichlaringizni birga ko‘rish uchun [bepul auditga yoziling](/ariza/). Buni bir oydan keyin baholang.
 

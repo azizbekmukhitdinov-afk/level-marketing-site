@@ -83,7 +83,7 @@ Manzil, sana va taklifni o‘zingizniki bilan almashtiring. CTA — forma yoki h
 
 ## Level Marketing tajribasi: ta’lim va ota-onalar auditoriyasi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti.
 
 Ta’lim sohasida (maktablar, o‘quv markazlari, kurslar, trenerlar) portfelimizda 25 dan ortiq loyiha bor. Bog‘cha ham shu sohaga kiradi; ta’lim bo‘yicha reklama kabinetlarimizdagi (lid-forma reklamalari) o‘rtacha ko‘rsatkichlar:
 

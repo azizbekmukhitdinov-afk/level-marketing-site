@@ -65,7 +65,7 @@ Illustrative example of a yearly estimate for one venue: licence and hardware ar
 
 ## From Level Marketing's experience: tying ads to till data
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; we have run more than 50 projects and managed over $700 000 of ad budgets in Meta ad accounts. Our projects include more than 10 restaurants, cafes, food businesses and hotels. We do not have a reliable average lead cost for this niche, so we give no figure: for a restaurant a filled table matters more than a form submission.
+Level Marketing is a marketing agency in Tashkent, 3 years old; we have run more than 200 projects and managed over $700 000 of ad budgets in Meta ad accounts. Our projects include more than 10 restaurants, cafes, food businesses and hotels. We do not have a reliable average lead cost for this niche, so we give no figure: for a restaurant a filled table matters more than a form submission.
 
 What follows from our practice for an owner with r_keeper:
 

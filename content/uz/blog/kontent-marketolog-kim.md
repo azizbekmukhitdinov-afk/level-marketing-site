@@ -54,7 +54,7 @@ Yaxshi topshiriq natijani belgilaydi, matnni emas. Kontent-marketologga quyidagi
 
 ## Level Marketing tajribasi: kontentni raqam bilan tanlash
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoamizda target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, loyihalarimiz soni 50 dan oshgan. Kontent bilan ishlashda bir narsani o‘rgandik: «yoqdi» degan hissiyotga emas, raqamga qarash kerak. Shuning uchun o‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, birinchi soniyalarda ushlab qolish, oxirigacha ko‘rish va lid narxi bo‘yicha taqqosladik.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoamizda target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, loyihalarimiz soni 200 dan oshgan. Kontent bilan ishlashda bir narsani o‘rgandik: «yoqdi» degan hissiyotga emas, raqamga qarash kerak. Shuning uchun o‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, birinchi soniyalarda ushlab qolish, oxirigacha ko‘rish va lid narxi bo‘yicha taqqosladik.
 
 Kontent-marketologga bizning maslahatimiz: har material yoniga uch ustun qo‘shing — nimani sinayapsiz, qaysi ko‘rsatkich, qaror qachon. Ko‘rish ko‘p, ariza yo‘q bo‘lsa, mavzuni emas, taklif va keyingi qadamni o‘zgartiring. Jamoamiz Reels’ni 48 soatda tayyorlaydi va oylik hisobotni mijoz ofisida shaxsan taqdim etadi. Kontentingiz qayerda uzilayotganini ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

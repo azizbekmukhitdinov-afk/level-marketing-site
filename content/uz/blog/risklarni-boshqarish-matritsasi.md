@@ -64,7 +64,7 @@ Har bir katakka risk raqamini yozing. O‘ng yuqori burchakdagilar — birinchi 
 
 ## Level Marketing tajribasi: marketingdagi xavflarni raqam bilan ko‘rish
 
-Level Marketing — Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis, 50 dan ko‘p loyiha, 700 000 dollardan oshiq boshqarilgan reklama byudjeti. Reklama loyihasidagi eng oddiy xavf — lid narxi kutilganidan yuqori chiqishi. Kabinetlarimizdagi o‘rtachalar nishaga qarab farq qiladi: klinikalarda 0,49 dollar, ko‘chmas mulkda 2,02 dollar, mebelda 4,39 dollar. Shuning uchun byudjet matritsasiga o‘z nishangiz uchun yomon ssenariyni ham qo‘shing.
+Level Marketing — Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis, 200 dan ko‘p loyiha, 700 000 dollardan oshiq boshqarilgan reklama byudjeti. Reklama loyihasidagi eng oddiy xavf — lid narxi kutilganidan yuqori chiqishi. Kabinetlarimizdagi o‘rtachalar nishaga qarab farq qiladi: klinikalarda 0,49 dollar, ko‘chmas mulkda 2,02 dollar, mebelda 4,39 dollar. Shuning uchun byudjet matritsasiga o‘z nishangiz uchun yomon ssenariyni ham qo‘shing.
 
 Ikkinchi xavf — javobsiz lid. Biz lidga 30 daqiqada javob beramiz, o‘z CRM’imizdagi AI yordamchi qo‘ng‘iroqsiz qolgan lidlarni eslatadi. Siz ham “ariza javobsiz qoladi” riskini yozib, unga egasi va nazorat usulini belgilang. Bu raqamlar reklama ko‘rsatkichlari, sotuv emas.
 

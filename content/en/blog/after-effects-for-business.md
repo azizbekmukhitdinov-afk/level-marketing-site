@@ -48,7 +48,7 @@ Prices and features of each are in separate articles: [Premiere Pro](/en/blog/pr
 
 ## From Level Marketing's experience: animation must serve the ad
 
-Our best school was studying our own ad videos: we transcribed about 3,000 of them and compared hook rate, hold rate and lead cost. Our rules for hooks and video length come from that work. Level Marketing is a Tashkent agency, three years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands and more than 50 projects.
+Our best school was studying our own ad videos: we transcribed about 3,000 of them and compared hook rate, hold rate and lead cost. Our rules for hooks and video length come from that work. Level Marketing is a Tashkent agency, three years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands and more than 200 projects.
 
 Our practical advice on After Effects: animation must obey the job of the video. If a logo sting comes before the message and makes the viewer wait, you lose them in the most expensive seconds. So tell the animator where in the video the animation sits (start, middle, end) and why it is needed.
 

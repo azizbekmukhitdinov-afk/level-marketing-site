@@ -108,7 +108,7 @@ The numbers below are an **illustrative example**, not real results. The lead co
 
 ## From Level Marketing's experience: ads in the clothing and wedding niche
 
-We are Level Marketing, a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. In clothing, kids' goods and jewellery we have 5+ projects. We do not quote a lead-cost figure for bridal salons: there is too little data, and carrying a number over from a neighbouring niche would be wrong.
+We are Level Marketing, a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. In clothing, kids' goods and jewellery we have 5+ projects. We do not quote a lead-cost figure for bridal salons: there is too little data, and carrying a number over from a neighbouring niche would be wrong.
 
 What we can say for sure:
 

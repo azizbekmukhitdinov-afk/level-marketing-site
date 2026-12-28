@@ -38,7 +38,7 @@ Uchalasi bir zanjir. TLS — ulanishni shifrlaydigan protokol, SSL uning eskirga
 
 ## Level Marketing tajribasi: reklama sahifasi uchun HTTPS
 
-Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis bilan 50 dan ko‘p loyihada ishlagan. Reklama qilgan saytingizga kirgan odam brauzerda «xavfsiz emas» ogohlantirishini ko‘rsa, forma to‘ldirmaydi: reklama puli bekorga ketadi.
+Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis bilan 200 dan ko‘p loyihada ishlagan. Reklama qilgan saytingizga kirgan odam brauzerda «xavfsiz emas» ogohlantirishini ko‘rsa, forma to‘ldirmaydi: reklama puli bekorga ketadi.
 
 Maslahat: kampaniya ishga tushishidan oldin beshta narsani tekshiring — HTTPS ochiladimi, http manzil avtomatik yo‘naltiriladimi, sertifikat muddati, telefonda sahifa va forma yuborilishi. Lid kelgach 30 daqiqa ichida javob berishni ham nazorat qiling. Ta’lim sohasida reklama kabinetlarimizda o‘rtacha lid narxi taxminan $1,59 bo‘lgan: har bir yo‘qolgan forma pul. Saytingiz va reklamangizni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

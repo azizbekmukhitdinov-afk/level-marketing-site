@@ -50,7 +50,7 @@ Keeping 18 months, the net saving is 14,167,000 − 10,987,000 − 1,200,000 = 1
 
 ## From Level Marketing's experience: where to put the freed cash
 
-We have worked in marketing in Tashkent for three years, on more than 50 projects. When refinancing frees money each month, owners often want to move it into ads. Look at your niche first. Across our ad accounts a lead in B2B and production averages $1.89, with $1.33 in the regions against $2.18 in Tashkent; medicine averages $0.49, furniture and interior $4.39.
+We have worked in marketing in Tashkent for three years, on more than 200 projects. When refinancing frees money each month, owners often want to move it into ads. Look at your niche first. Across our ad accounts a lead in B2B and production averages $1.89, with $1.33 in the regions against $2.18 in Tashkent; medicine averages $0.49, furniture and interior $4.39.
 
 We suggest not putting the whole freed amount in at once. Test a small slice for two weeks, record lead cost and conversion to purchase, then scale. Ad income is never guaranteed, while the loan payment arrives on a fixed date. In a [free audit](/en/request/) we show where clients in your niche are likely to cost less.
 

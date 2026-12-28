@@ -48,7 +48,7 @@ A good prompt states the goal, the format and what is forbidden.
 
 ## From Level Marketing's experience: turn a video into a testable rule
 
-We are Level Marketing, a marketing agency in Tashkent, three years old with more than 50 projects behind us. We treat video as data: we transcribed about 3,000 of our own ad videos and compared how they hook viewers in the first seconds, how long they hold attention and what a lead costs. Our rules on hooks and video length come from that work.
+We are Level Marketing, a marketing agency in Tashkent, three years old with more than 200 projects behind us. We treat video as data: we transcribed about 3,000 of our own ad videos and compared how they hook viewers in the first seconds, how long they hold attention and what a lead costs. Our rules on hooks and video length come from that work.
 
 The practical lesson for you is this: a summary of someone else's video gives you an idea, while your own numbers make the decision. Write each idea down as a small test, naming what changes, which metric judges it and how many days it runs. For example, the advice to open with the customer's problem can be compared on two ads by cost per enquiry. Your niche, city and offer differ from the speaker's, so do not copy their benchmarks into a plan. If you are not sure where your video ads lose money, [request a free audit](/en/request/) and we will go through the account figures together.
 

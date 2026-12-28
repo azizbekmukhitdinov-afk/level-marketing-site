@@ -55,7 +55,7 @@ The costliest mistake is changing addresses without a plan. [Google Search Centr
 
 ## From Level Marketing's experience: point A before design
 
-Level Marketing is a marketing agency with three years of experience and more than 50 projects.
+Level Marketing is a marketing agency with three years of experience and more than 200 projects.
 
 We start every job with a brief and point A and then compare plan with actual. We suggest the same for a redesign: note today's monthly visits and enquiries first, or you cannot show the new site is better. One more tip for advertisers: before sending traffic, complete the enquiry form yourself and name a person who replies to leads within 30 minutes.
 

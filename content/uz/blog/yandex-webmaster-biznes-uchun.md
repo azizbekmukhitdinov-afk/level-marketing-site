@@ -69,7 +69,7 @@ Shartli misol: stomatologiya sahifasi oyiga 12 000 ko‘rsatish va 360 klik olad
 
 ## Level Marketing tajribasi: qidiruv vositalariga amaliyotchi nigohi
 
-Level Marketing — Toshkentdagi marketing agentligi. Biz 3 yoshdamiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 50 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi. Biz 3 yoshdamiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 200 dan ortiq loyihamiz bor.
 
 Jarayonimiz olti bosqichdan iborat: brif va A nuqtasi, reja va fakt bilan strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqtasi. Yandex Webmaster kabi vosita birinchi va oxirgi bosqichda eng foydali. Boshida u boshlang‘ich nuqtani beradi: indeksda nechta sahifa bor, qaysi so‘rovlar allaqachon ko‘rsatish olib kelmoqda. Oxirida esa birovning fikriga bog‘liq bo‘lmagan taqqoslashni beradi.
 

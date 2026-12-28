@@ -56,7 +56,7 @@ State with the rate what is and is not included: loading, waiting time, insuranc
 
 ## From Level Marketing's experience: B2B enquiries
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects, including over 10 B2B and manufacturing businesses. Across our ad accounts the average lead-form cost in this group is $1.89: $2.18 in Tashkent and $1.33 in the regions. It is not a logistics-specific figure or a sales figure.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects, including over 10 B2B and manufacturing businesses. Across our ad accounts the average lead-form cost in this group is $1.89: $2.18 in Tashkent and $1.33 in the regions. It is not a logistics-specific figure or a sales figure.
 
 In B2B a call button often works better than a form, because a shipper in a hurry wants to talk at once. Reply within 30 minutes and record which ad brought each lead. To review ads and script together, [request a free audit](/en/request/).
 

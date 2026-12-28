@@ -48,7 +48,7 @@ Yaxlitlasak, bir ko‘ylak tannarxi 158 500 so‘m. Ishlab chiqarish 400 donaga 
 
 ## Level Marketing tajribasi: tannarxdan keyin arizaning narxini qo‘shish
 
-Sex tannarxni bilgach, sotish xarajatini ham hisobga olishi kerak. Biz Toshkentdagi marketing agentlikmiz, 50 dan ortiq loyihada ishlaganmiz; portfelimizda kiyim, bolalar mahsuloti va zargarlik yo‘nalishidagi 5 dan ortiq biznes bor. Bu nisha bo‘yicha e’lon qiladigan ishonchli lid narximiz yo‘q, shuning uchun raqam o‘ylab topmaymiz. B2B va ishlab chiqarishda esa kabinetlarimiz bo‘yicha o‘rtacha lid narxi $1,89: viloyatlarda $1,33, Toshkentda $2,18, va ko‘pincha forma emas, qo‘ng‘iroq tugmasi yaxshiroq ishlaydi.
+Sex tannarxni bilgach, sotish xarajatini ham hisobga olishi kerak. Biz Toshkentdagi marketing agentlikmiz, 200 dan ortiq loyihada ishlaganmiz; portfelimizda kiyim, bolalar mahsuloti va zargarlik yo‘nalishidagi 5 dan ortiq biznes bor. Bu nisha bo‘yicha e’lon qiladigan ishonchli lid narximiz yo‘q, shuning uchun raqam o‘ylab topmaymiz. B2B va ishlab chiqarishda esa kabinetlarimiz bo‘yicha o‘rtacha lid narxi $1,89: viloyatlarda $1,33, Toshkentda $2,18, va ko‘pincha forma emas, qo‘ng‘iroq tugmasi yaxshiroq ishlaydi.
 
 Ulgurji xaridor izlayotgan bo‘lsangiz, kichik sinov byudjeti bilan o‘z lid narxingizni o‘lchang va uni bir buyurtmaga bo‘lib tannarxga qo‘shing. Boshlashdan oldin [bepul auditga yoziling](/ariza/).
 

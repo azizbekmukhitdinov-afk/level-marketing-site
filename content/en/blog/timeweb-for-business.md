@@ -59,7 +59,7 @@ The official page lists a free 10-day test. Use it like this:
 
 ## From Level Marketing's experience: how your hosting choice affects ad results
 
-A person who arrives from an ad will not wait long for the page; if it does not load, the ad money is wasted. We are a marketing agency in Tashkent: three years, more than 50 projects, more than $700,000 of ad budgets in Meta accounts.
+A person who arrives from an ad will not wait long for the page; if it does not load, the ad money is wasted. We are a marketing agency in Tashkent: three years, more than 200 projects, more than $700,000 of ad budgets in Meta accounts.
 
 Average lead cost across our ad accounts: real estate and construction $2.02 (whole country $1.29, regions $2.75); education $1.59; electronics and tool stores $0.39. These are ad numbers, not sales. The conclusion: what you save on hosting is tiny next to the leads lost to a slow page.
 

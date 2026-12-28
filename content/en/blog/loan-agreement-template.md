@@ -68,7 +68,7 @@ The borrower may repay an interest-free loan early (Article 735).
 
 ## From Level Marketing's experience: see cash flow before spending
 
-Level Marketing is a Tashkent agency with more than 50 projects behind it. We do not give financial advice, but when planning an advertising budget we suggest one habit: link every advertising sum to an expected number of enquiries and compare it with reality each month. We present our report in person at the client’s office, where plan and result sit side by side.
+Level Marketing is a Tashkent agency with more than 200 projects behind it. We do not give financial advice, but when planning an advertising budget we suggest one habit: link every advertising sum to an expected number of enquiries and compare it with reality each month. We present our report in person at the client’s office, where plan and result sit side by side.
 
 Be especially careful about borrowing to fund ads. A lead cost in an ad account is not a sale and it varies sharply by niche: clinics average $0.49 and furniture $4.39. Work out from your own numbers how many enquiries become sales. If you would like us to review your marketing plan, [request a free audit](/en/request/).
 

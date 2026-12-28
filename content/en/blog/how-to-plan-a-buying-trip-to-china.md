@@ -62,7 +62,7 @@ Spend 20 minutes each evening filling in your sheet. Ask suppliers about Chinese
 
 ## From Level Marketing's experience: test demand before the big order
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind it. From an advertising point of view a new product is a hypothesis. In our ad accounts a Meta lead-form lead averaged $0.39 for electronics and tools stores and $4.39 for furniture and interiors, so the testing budget depends on the niche.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind it. From an advertising point of view a new product is a hypothesis. In our ad accounts a Meta lead-form lead averaged $0.39 for electronics and tools stores and $4.39 for furniture and interiors, so the testing budget depends on the niche.
 
 We advise bringing samples and checking, with a small ad budget, who asks and at what price before placing a large order. That measures interest, not sales. A wholesale tools example is the [TEH case study](/en/blog/case-teh-power-tools/). If you need a demand test for a new item, [request a free audit](/en/request/).
 

@@ -96,7 +96,7 @@ If you do not yet have a written definition of the work, answer three questions 
 
 ## From Level Marketing's experience: the developer's board and advertising money
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $700,000 of ad budgets managed in Meta ad accounts.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and more than $700,000 of ad budgets managed in Meta ad accounts.
 
 A practical conclusion for an owner who works with a developer. The page that receives ad traffic (form, bot, site) either earns or loses money every day, so put bugs on it first on the board. Across our ad accounts the average lead-form lead cost depends on the niche, from $0.39 to $4.39, and about $1.89 in B2B and production. Say 20 leads arrive a day and the form is broken for the whole day: you lose all those enquiries and still pay for the ads.
 

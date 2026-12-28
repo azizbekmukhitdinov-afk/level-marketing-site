@@ -77,7 +77,7 @@ Narx va muddatni o‘zing o‘ylab topma, o‘rnida [narx] belgisini qoldir.
 
 ## Level Marketing tajribasi: bitta inbox javob tezligini o‘lchaganda foyda beradi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 50 dan ortiq loyihada $700 000 dan ortiq reklama byudjetini boshqargan. Biz lidga 30 daqiqa ichida javob beramiz va bu qoidani inboxsiz nazorat qilib bo‘lmasligini yaxshi bilamiz: ariza bir nechta messenjerga tarqalsa, kim javob bergani, kim kechikkani ko‘rinmaydi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 200 dan ortiq loyihada $700 000 dan ortiq reklama byudjetini boshqargan. Biz lidga 30 daqiqa ichida javob beramiz va bu qoidani inboxsiz nazorat qilib bo‘lmasligini yaxshi bilamiz: ariza bir nechta messenjerga tarqalsa, kim javob bergani, kim kechikkani ko‘rinmaydi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma lidi narxi: elektronika va asbob-uskuna do‘konlarida $0,39, ta’limda $1,59, B2B’da $1,89, ko‘chmas mulkda $2,02. Bu reklama raqamlari, sotuv emas. Lid qancha arzon bo‘lsa, oqim shuncha katta, va bitta menejerning telefonidagi WhatsApp bunga chidamaydi. Shuning uchun amaliy tartib: avval hamma kanalni bitta inboxga yig‘ing, keyin har bir xodim uchun «birinchi javob vaqti»ni haftalik ko‘ring, so‘ng bu ko‘rsatkichni menejer rag‘bati bilan bog‘lang. Biz mijozga oylik hisobotni ofisida shaxsan taqdim etamiz, shuning uchun birinchi javob tezligi kabi aniq ko‘rsatkich suhbatni ancha oson qiladi.
 

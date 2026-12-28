@@ -36,7 +36,7 @@ You cannot control review speed, but you can control how often you resubmit. Che
 
 ## From Level Marketing's experience: count backwards from the date
 
-Level Marketing has worked in Tashkent for 3 years and taken part in more than 50 projects. Two of our own standards are relevant here: Reels are produced in 48 hours and leads get a reply within 30 minutes. The first is a reminder to know your creative production time in advance, the second that someone must be ready to answer when the ad goes live.
+Level Marketing has worked in Tashkent for 3 years and taken part in more than 200 projects. Two of our own standards are relevant here: Reels are produced in 48 hours and leads get a reply within 30 minutes. The first is a reminder to know your creative production time in advance, the second that someone must be ready to answer when the ad goes live.
 
 Plan backwards from launch day: destination first, then copy, then submission, then a buffer. Because no review time is promised, do not trim the buffer. Decide who replies to the first messages if the ad is activated in the evening. One of our Telegram projects is described in [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/). We can walk through your launch plan in a [free audit](/en/request/).
 

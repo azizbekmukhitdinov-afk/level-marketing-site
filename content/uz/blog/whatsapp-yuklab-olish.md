@@ -53,7 +53,7 @@ Qayta o‘rnatishdan oldin suhbatlarning zaxira nusxasini yarating (sozlamalar �
 
 ## Level Marketing tajribasi: ilova o‘rnatilgandan keyin
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Reklama odamni yozishmaga olib kelganda, birinchi javob tezligi sotuvga bevosita ta’sir qiladi, shuning uchun bizda arizaga 30 daqiqa ichida javob beriladi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Reklama odamni yozishmaga olib kelganda, birinchi javob tezligi sotuvga bevosita ta’sir qiladi, shuning uchun bizda arizaga 30 daqiqa ichida javob beriladi.
 
 Do‘kon yoki xizmat uchun WhatsApp o‘rnatayotgan bo‘lsangiz, maslahatimiz: xodimning shaxsiy raqamini ishlatmang, kompaniya raqamini oching va [WhatsApp Business](/blog/whatsapp-business/) kerak-kerakmasligini avval hal qiling. Salomlashuv matnida ish vaqti va narxni qayerdan bilish mumkinligini yozing. Raqam reklamaga ulanadigan bo‘lsa, [WhatsApp’ga reklama](/blog/whatsapp-ga-reklama/) maqolasidagi sozlamalarni tekshiring. Javobsiz qolayotgan arizalarni birga ko‘rib chiqishni xohlasangiz, [bepul auditga yoziling](/ariza/).
 

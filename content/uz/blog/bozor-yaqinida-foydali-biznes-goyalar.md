@@ -55,7 +55,7 @@ Bilib qo‘ying: ta’lim, sport va diniy tashkilotlar hududidan to‘g‘ri chi
 
 ## Level Marketing tajribasi: sotuvchilar uchun B2B yondashuv
 
-Level Marketing — Toshkentdagi marketing agentligi, jamoada 25 dan ortiq mutaxassis, ortda 50 dan ortiq loyiha. Bozor sotuvchisiga xizmat ko‘rsatsangiz, mijozingiz biznes egasi bo‘ladi. Meta reklama kabinetlarimizda ishlab chiqarish va B2B yo‘nalishida lid-forma murojaati o‘rtacha $1,89, Toshkentda $2,18, viloyatlarda $1,33. Bu yo‘nalishda qo‘ng‘iroq tugmasi ko‘pincha formadan yaxshiroq ishlaydi.
+Level Marketing — Toshkentdagi marketing agentligi, jamoada 25 dan ortiq mutaxassis, ortda 200 dan ortiq loyiha. Bozor sotuvchisiga xizmat ko‘rsatsangiz, mijozingiz biznes egasi bo‘ladi. Meta reklama kabinetlarimizda ishlab chiqarish va B2B yo‘nalishida lid-forma murojaati o‘rtacha $1,89, Toshkentda $2,18, viloyatlarda $1,33. Bu yo‘nalishda qo‘ng‘iroq tugmasi ko‘pincha formadan yaxshiroq ishlaydi.
 
 Ulgurji qadoq savdosi uchun maslahatimiz: reklamadan oldin yonidagi 30 sotuvchini shaxsan aylaning, ehtiyojini va buyurtma davriyligini yozing. Keyin Telegram’da narx ro‘yxati va yetkazish vaqtini yuboring. Pullik reklama aynan bozordan tashqari, boshqa savdo nuqtalariga yetish uchun kerak bo‘ladi. Buyurtmalarga 30 daqiqa ichida javob bering. Har bir murojaatni daftarga yozib, qaysi usul buyurtma keltirganini belgilang. Bir oydan keyin kuchsiz kanalni to‘xtating. Rejangizni tekshirishni istasangiz, [bepul auditga yoziling](/ariza/).
 

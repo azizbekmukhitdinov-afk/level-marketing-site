@@ -71,7 +71,7 @@ One idea per post. Open with the reader's situation, give the answer and an exam
 
 ## From Level Marketing's experience: a blog needs a face
 
-Level Marketing has worked in Tashkent for three years with more than 25 specialists and over 50 projects. Our portfolio includes more than five expert and personal brand projects; one is described in the [personal brand case](/en/blog/case-personal-brand/). We advise beginners to give one precise answer to one reader problem, in simple words, before anything else.
+Level Marketing has worked in Tashkent for three years with more than 25 specialists and over 200 projects. Our portfolio includes more than five expert and personal brand projects; one is described in the [personal brand case](/en/blog/case-personal-brand/). We advise beginners to give one precise answer to one reader problem, in simple words, before anything else.
 
 While studying our ad videos we compared early retention with lead cost. A video blog follows the same principle: shorten the introduction and state the question in the first second. We can show how to turn an expert blog into a source of clients in a [free audit](/en/request/).
 

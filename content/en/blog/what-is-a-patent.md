@@ -51,7 +51,7 @@ Check each row separately; one filing does not cover everything.
 
 ## From Level Marketing's experience: protect first, launch loudly later
 
-Level Marketing is a three-year-old Tashkent agency that has worked on more than 50 projects. We do not file patents, but we give founders launching something new one practical tip: show it to a patent specialist before it appears in a public video.
+Level Marketing is a three-year-old Tashkent agency that has worked on more than 200 projects. We do not file patents, but we give founders launching something new one practical tip: show it to a patent specialist before it appears in a public video.
 
 The law says disclosure by the author does not destroy novelty if the application follows within six months, but the applicant has to prove it, so do not rely on that. In our ad accounts the average production and B2B lead costs USD 1.89, so a test ad looks cheap, yet competitors will see the technical details in it too. Show the benefit and the result in the test and keep the mechanism private. We can review your launch plan in a [free audit](/en/request/).
 

@@ -57,7 +57,7 @@ Give each video one main route; you do not need all four slots. Leave a calm bac
 
 ## From Level Marketing's experience: every video needs a next step
 
-Level Marketing is a Tashkent marketing agency with more than 25 specialists and over 50 projects in three years. We present monthly reports in person at the client's office. With video, we advise asking what happened after the view, not only how many views there were.
+Level Marketing is a Tashkent marketing agency with more than 25 specialists and over 200 projects in three years. We present monthly reports in person at the client's office. With video, we advise asking what happened after the view, not only how many views there were.
 
 We advise planning the end screen before filming. Let the presenter name one action in the last sentence and put exactly that element on screen. If you want enquiries, repeat the phone or Telegram handle in the first line of the description, since external links are not open to every channel.
 

@@ -63,7 +63,7 @@ Setup and budget guidance are in [Targeted ads for a tutor: setup, budget and 5 
 
 ## From Level Marketing's experience: lead cost in education
 
-We are a marketing agency in Tashkent: three years in business, 50+ projects and more than $700,000 of ad budgets managed in Meta accounts. Our team has 25+ specialists (targeting, SMM, video, analytics). Below are averages across our ad accounts for Meta lead-form ads (ad numbers, not sales). In education we have 25+ projects: schools, learning centres, courses and trainers.
+We are a marketing agency in Tashkent: three years in business, 200+ projects and more than $700,000 of ad budgets managed in Meta accounts. Our team has 25+ specialists (targeting, SMM, video, analytics). Below are averages across our ad accounts for Meta lead-form ads (ad numbers, not sales). In education we have 25+ projects: schools, learning centres, courses and trainers.
 
 | Education, average | Value |
 |---|---|

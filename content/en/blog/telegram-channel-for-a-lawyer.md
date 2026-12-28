@@ -74,7 +74,7 @@ The table is an example; write the legal substance of each topic from your own p
 
 ## From Level Marketing's experience: a legal channel and trust
 
-Level Marketing is a marketing agency in Tashkent, working for 3 years. We have 25+ specialists, and of our more than 50 projects, 5+ were in legal, accounting and business services.
+Level Marketing is a marketing agency in Tashkent, working for 3 years. We have 25+ specialists, and of our more than 200 projects, 5+ were in legal, accounting and business services.
 
 Three practical tips for a lawyer's channel.
 

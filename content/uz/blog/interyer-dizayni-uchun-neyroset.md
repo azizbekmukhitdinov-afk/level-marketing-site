@@ -70,7 +70,7 @@ Raqamlar shartli. Studiya mijozga uchta uslub konsepti ko‘rsatadi. Qo‘lda: h
 
 ## Level Marketing tajribasi: interyer va mebel reklamasi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, 700 000 dollardan ortiq reklama byudjeti. Mebel va interyer yo‘nalishida 20 dan ortiq loyiha (uy jihozlari bilan birga) bilan ishlaganmiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, 700 000 dollardan ortiq reklama byudjeti. Mebel va interyer yo‘nalishida 20 dan ortiq loyiha (uy jihozlari bilan birga) bilan ishlaganmiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma, 2026-yil noyabrgacha): mebel va interyerda taxminan 20 000 dollar sarflab, 4 600 ga yaqin lid olingan, o‘rtacha lid 4,39 dollar. Interyer dizayni shu yo‘nalishdagi eng qimmat: tayyor mebel va matraslarda lid 0,2–3 dollar, DM’ga xabar esa taxminan 1,2 dollar.
 

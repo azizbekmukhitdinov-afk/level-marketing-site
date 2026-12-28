@@ -54,7 +54,7 @@ Tur tugagach mijozlardan 3 ta savol so‘rang: nima yoqdi, nima halaqit berdi, y
 
 ## Level Marketing tajribasi: turizm va AI
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor. 50 dan ortiq loyihada Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Turizm yo‘nalishida 5 ta loyiha bilan ishlaganmiz, shuning uchun bu nishada ishonchli o‘rtacha lid narxini keltirmaymiz — faqat tajribamizni aytamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor. 200 dan ortiq loyihada Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Turizm yo‘nalishida 5 ta loyiha bilan ishlaganmiz, shuning uchun bu nishada ishonchli o‘rtacha lid narxini keltirmaymiz — faqat tajribamizni aytamiz.
 
 Turizmda biz ko‘rgan asosiy qoida: mijoz bir nechta agentlikka bir vaqtda yozadi va birinchi aniq javob bergan bilan gaplashadi. Shuning uchun bizda arizaga 30 daqiqa ichida javob qoidasi bor. AI bu yerda qoralama tayyorlab vaqtni qisqartiradi, ammo yuborishdan oldin odam narx va sanani tekshiradi.
 

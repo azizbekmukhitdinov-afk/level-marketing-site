@@ -73,7 +73,7 @@ Oylik hisobot bir sahifaga sig‘sin: nima qilindi, qanday natija, nima o‘rgan
 
 ## Level Marketing tajribasi: nimani mashq qilish kerak
 
-Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentligi; 25 dan ortiq mutaxassisimiz va 50 dan ortiq loyihamiz bor. Biz 3 000 atrofida o‘z reklama videolarimizni matnga aylantirib, dastlabki soniyalarda ushlab qolish va ariza narxini solishtirib chiqqanmiz. Shu sababli yangi mutaxassisga maslahatimiz: chiroyli dizayndan oldin birinchi jumlani mashq qiling va har bir rolikni kamida ikki xil boshlanish bilan sinab ko‘ring.
+Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentligi; 25 dan ortiq mutaxassisimiz va 200 dan ortiq loyihamiz bor. Biz 3 000 atrofida o‘z reklama videolarimizni matnga aylantirib, dastlabki soniyalarda ushlab qolish va ariza narxini solishtirib chiqqanmiz. Shu sababli yangi mutaxassisga maslahatimiz: chiroyli dizayndan oldin birinchi jumlani mashq qiling va har bir rolikni kamida ikki xil boshlanish bilan sinab ko‘ring.
 
 Ishimiz olti bosqichdan iborat: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimallashtirish va yakuniy hisobot. O‘rganayotgan odam ham shu tartibni kichik hajmda takrorlashi foydali: maqsadsiz kontent o‘lchab bo‘lmaydi. O‘z biznesingiz uchun SMM holatini [bepul auditda](/ariza/) ko‘rib beramiz.
 

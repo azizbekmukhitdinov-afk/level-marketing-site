@@ -70,7 +70,7 @@ On cover design see [Instagram Highlights design: covers, order and what goes in
 
 ## From Level Marketing's experience: why the profile comes before the ads
 
-Level Marketing is a marketing agency in Tashkent with 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta accounts. We do not quote a cost per lead for tattoo studios: we have no reliable average for this niche.
+Level Marketing is a marketing agency in Tashkent with 25+ specialists, more than 200 projects and over $700,000 of ad budgets in Meta accounts. We do not quote a cost per lead for tattoo studios: we have no reliable average for this niche.
 
 Our experience with profiles is simple but important:
 

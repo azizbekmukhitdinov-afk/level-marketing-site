@@ -57,7 +57,7 @@ Sinov efirini «unlisted» qilib o‘tkazsangiz, obunachilarga ko‘rinmaydi, le
 
 ## Level Marketing tajribasi: efir — kontent xomashyosi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha; Reels’ni 48 soat ichida tayyorlaymiz va lidga 30 daqiqada javob berishni muhim deb bilamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha; Reels’ni 48 soat ichida tayyorlaymiz va lidga 30 daqiqada javob berishni muhim deb bilamiz.
 
 Maslahatimiz: efirni bir martalik voqea emas, manba deb ko‘ring. Tugagach, eng ko‘p savol bo‘lgan 2–3 lahzani kesib qisqa video qiling. Efir paytida chatda narx so‘ragan odamga kim yozishini oldindan kelishing, aks holda qiziqish so‘nadi. Telefondan efir sifati yorug‘lik va ovozga bog‘liq, ularni sinov yozuvida tekshiring. Har efirdan keyin uch raqamni yozing: bir vaqtdagi eng ko‘p tomoshabin, chatdagi savollar va kelgan murojaatlar. Bir necha efirni solishtirsangiz, qaysi mavzu odamlarni ushlab turgani va qaysi soat qulayligini o‘z ma’lumotingizdan bilasiz. Videongiz natijasini birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

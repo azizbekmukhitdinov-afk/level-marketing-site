@@ -72,7 +72,7 @@ Before sending, show the text to someone who reads Chinese or check it with anot
 
 ## From Level Marketing's experience: getting an imported product ready to sell
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 50+ projects and more than $700,000 of ad budgets managed in Meta accounts. For a business that imports from China, finding the product is half the work and selling it is the other half. Understanding the language lowers costs, but it does not bring leads.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 200+ projects and more than $700,000 of ad budgets managed in Meta accounts. For a business that imports from China, finding the product is half the work and selling it is the other half. Understanding the language lowers costs, but it does not bring leads.
 
 Averages across our ad accounts (lead-form ads, up to November 2026; these are ad numbers, not sales):
 

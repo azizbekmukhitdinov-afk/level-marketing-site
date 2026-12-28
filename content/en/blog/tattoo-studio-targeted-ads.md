@@ -62,7 +62,7 @@ Pressure such as "book now" does not work for a tattoo. The first step must be s
 
 ## From Level Marketing's experience: running ads for a service niche
 
-Level Marketing is a marketing agency in Tashkent with 25+ specialists (target, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. For tattoo studios we do not publish a cost-per-lead figure: there is no reliable average for this niche in our data, and borrowing a neighbouring niche's number would be misleading.
+Level Marketing is a marketing agency in Tashkent with 25+ specialists (target, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. For tattoo studios we do not publish a cost-per-lead figure: there is no reliable average for this niche in our data, and borrowing a neighbouring niche's number would be misleading.
 
 Some parts of how we work apply directly to your studio:
 

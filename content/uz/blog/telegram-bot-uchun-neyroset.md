@@ -59,7 +59,7 @@ Nima tekshiriladi: har bir kutubxona funksiyasi hozirgi versiyada bor-yo‘qligi
 
 ## Level Marketing tajribasi: botdan ariza oqimigacha
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan. Bot ariza yo‘lining bir bo‘lagi, shuning uchun bu yerda reklama raqamlariga tayangan amaliy qoidalarni beramiz.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan. Bot ariza yo‘lining bir bo‘lagi, shuning uchun bu yerda reklama raqamlariga tayangan amaliy qoidalarni beramiz.
 
 Birinchi qoida: bot lidni yo‘qotmasligi kerak. Bizda lidga 30 daqiqa ichida javob berish qoidasi bor, chunki sovigan ariza qimmatga tushadi: reklama kabinetlarimiz bo‘yicha o‘rtacha bitta lid ta’lim sohasida $1,59, tibbiyotda $0,49, mebel va interyerda $4,39 turadi (bular reklama raqamlari, sotuv emas). Agar bitta lid $1,59 bo‘lsa va botingiz yarim kechadagi 10 ta arizadan 3 tasini javobsiz qoldirsa, siz ko‘rinmas zarar ko‘rasiz. Shuning uchun botning birinchi vazifasi: tez tasdiq va savollarga javob, ikkinchisi: arizani sotuvchiga uzatish.
 

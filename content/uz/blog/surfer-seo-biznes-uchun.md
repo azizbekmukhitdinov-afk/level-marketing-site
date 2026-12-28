@@ -60,7 +60,7 @@ Shartli misol: «implant narxi Toshkent» sahifasi. Surfer taklif qiladi: uzunli
 
 ## Level Marketing tajribasi: raqibni ko‘rish va o‘z kontentini yozish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq boshqarilgan reklama byudjeti. Bizning asosiy ishimiz — reklama va kontent, shuning uchun Surfer kabi vositaga biz «ma’lumotni o‘qish asbobi» deb qaraymiz, nuqta.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq boshqarilgan reklama byudjeti. Bizning asosiy ishimiz — reklama va kontent, shuning uchun Surfer kabi vositaga biz «ma’lumotni o‘qish asbobi» deb qaraymiz, nuqta.
 
 Bizda taxminan 3 000 ta o‘z reklama videomiz transkripsiya qilingan va hook rate, hold rate hamda lid narxi solishtirilgan. Bundan chiqarilgan dars Surfer’ga ham tegishli: raqamga (ball yoki hook rate) qarab, matn yozilmaydi; avval nima ishlashini o‘lchaysiz, keyin qoida chiqarasiz. Bizning videolar uchun qoidalar o‘lchovdan chiqqan, «go‘zal ko‘rinadigan» formuladan emas.
 

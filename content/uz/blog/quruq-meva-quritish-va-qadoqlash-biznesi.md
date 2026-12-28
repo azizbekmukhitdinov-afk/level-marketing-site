@@ -49,7 +49,7 @@ Quyidagilar shartli misol, o‘rik uchun 1 kg quruq mahsulotga 4 kg ho‘l meva 
 
 ## Level Marketing tajribasi: qadoqlangan mevani sotish
 
-Level Marketing Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi va 50 dan ortiq loyiha qilgan. Oziq-ovqat, restoran va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz, ammo bu sohada ishonchli o‘rtacha lid narximiz yo‘q, shuning uchun raqam keltirmaymiz. Ishlab chiqarish va B2B loyihalarimizda esa reklama kabinetlarimiz bo‘yicha lid o‘rtacha 1,89 dollarga tushgan, hududlarda 1,33 dollar.
+Level Marketing Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi va 200 dan ortiq loyiha qilgan. Oziq-ovqat, restoran va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz, ammo bu sohada ishonchli o‘rtacha lid narximiz yo‘q, shuning uchun raqam keltirmaymiz. Ishlab chiqarish va B2B loyihalarimizda esa reklama kabinetlarimiz bo‘yicha lid o‘rtacha 1,89 dollarga tushgan, hududlarda 1,33 dollar.
 
 Quruq meva ikki xil xaridorga sotiladi va ular uchun ikki xil xabar kerak: oilaga sovg‘a qutisi va tabiiy tarkib, korxonaga esa bayram to‘plami, minimal miqdor va yetkazish muddati. Videoda saralash stolini va yopiq quritgichni ko‘rsating — xaridor tozalikni ko‘z bilan ko‘radi. Hayit va Yangi yil oldidan reklamani kech boshlamang. Rejani [bepul auditda](/ariza/) birga ko‘rib chiqamiz.
 

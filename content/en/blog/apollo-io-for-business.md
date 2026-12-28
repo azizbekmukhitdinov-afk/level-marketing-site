@@ -74,7 +74,7 @@ We have 10+ B2B projects. Across our ad accounts, B2B and production lead-form a
 
 First conclusion: in B2B a call button often works better than a form. So in a cold email, too, leave one clear action: a 15-minute call or a single link. Second: before buying a database, check your internal one: who has already asked, who was sent a price.
 
-Third: we have 25+ specialists, 30+ brands and more than 50 projects, and work with a client in 6 steps: brief and point A, strategy, content, launch, optimisation, report and point B. In cold outreach the logic is the same: write down point A (today's reply rate) and you can measure point B. We answer a lead within 30 minutes; answer a reply to your email the same way.
+Third: we have 25+ specialists, 30+ brands and more than 200 projects, and work with a client in 6 steps: brief and point A, strategy, content, launch, optimisation, report and point B. In cold outreach the logic is the same: write down point A (today's reply rate) and you can measure point B. We answer a lead within 30 minutes; answer a reply to your email the same way.
 
 An example of wholesale B2B: [TEH case: a power tools wholesaler goes online — 18,661 enquiries at $0.51 each](/en/blog/case-teh-power-tools/). To review your B2B sales, [request a free audit](/en/request/).
 

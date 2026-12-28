@@ -59,7 +59,7 @@ Prompt 3 (FAQ): «Mana o‘quvchilarning 15 ta savoli: [ro‘yxat]. 5 guruhga aj
 
 ## Level Marketing tajribasi: ta’lim va avtomaktab raqamlari
 
-Toshkentdagi Level Marketing agentligi 3 yildan beri ishlaydi: 50 dan ortiq loyiha, 30 dan ortiq brend va Meta reklama kabinetlarida 700 000 dollardan ortiq boshqarilgan byudjet. Avtomaktab biz uchun ta’lim yo‘nalishining bir qismi, shu sababli quyidagi raqamlar aynan shu yo‘nalishdan olingan.
+Toshkentdagi Level Marketing agentligi 3 yildan beri ishlaydi: 200 dan ortiq loyiha, 30 dan ortiq brend va Meta reklama kabinetlarida 700 000 dollardan ortiq boshqarilgan byudjet. Avtomaktab biz uchun ta’lim yo‘nalishining bir qismi, shu sababli quyidagi raqamlar aynan shu yo‘nalishdan olingan.
 
 Ta’lim sohasida (maktablar, o‘quv markazlari, kurslar) portfelimizda 25 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 1,59 dollar (Meta lead-form reklamasi, 2026-yil noyabrgacha); Toshkentda 1,27 dollar, viloyatlarda 2,13 dollar. Bepul birinchi qadam (sinov darsi, ochiq dars) lid narxini bir necha barobar kamaytiradi.
 

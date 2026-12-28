@@ -66,7 +66,7 @@ Ko‘rgazma bo‘yicha foizni biz aytmaymiz: u dastur va qaroriga bog‘liq. Byu
 
 ## Level Marketing tajribasi: yordamni marketing bilan birga rejalang
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha. Ishlab chiqarish va B2B yo‘nalishida 10 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha. Ishlab chiqarish va B2B yo‘nalishida 10 dan ortiq loyihamiz bor.
 
 Maslahatimiz: ko‘rgazma yoki xorij safari uchun grant kutayotganingizda ham katalog, inglizcha sahifa va reklama materiallarini tayyorlang. Ko‘rgazmadan keyin kontaktlarga 30 daqiqalik qoidadagi kabi tez javob berish kerak, aks holda stenddagi tashriflar unutiladi. Har lidni yozib, kim javobgar ekanini belgilang — biz CRM ichida qo‘ng‘iroqsiz qolgan lidlarni eslatib turuvchi AI yordamchidan foydalanamiz. Grant kelmasa ham sotuv to‘xtamasligi uchun marketing byudjetini alohida rejalang va har oy qaysi kanaldan so‘rov kelganini solishtiring. Yordam puli ko‘pincha xarajat qilingandan keyin keladi, shuning uchun aylanma mablag‘ni shunga qarab hisoblang. Rejani [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

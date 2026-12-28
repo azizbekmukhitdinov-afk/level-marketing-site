@@ -55,7 +55,7 @@ Muhim: AI-prompt kuzatuvi tariflarda kuniga prompt soni bilan cheklangan; o‘zb
 
 ## Level Marketing tajribasi: kalit so‘zdan lid narxiga
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Biz har oy hisobotni mijoz ofisida yuzma-yuz taqdim etamiz, shuning uchun «trafik» raqami bilan «lid» raqami o‘rtasidagi farqni yaxshi bilamiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Biz har oy hisobotni mijoz ofisida yuzma-yuz taqdim etamiz, shuning uchun «trafik» raqami bilan «lid» raqami o‘rtasidagi farqni yaxshi bilamiz.
 
 SEO vositasidan olingan hajm — qiziqish o‘lchovi, pul o‘lchovi emas. Shuning uchun har bir kalit so‘zni reklama raqami bilan solishtiring. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamalari, 2026-yil noyabrgacha): ta’lim — $1,59, klinikalar — $0,49, B2B va ishlab chiqarish — $1,89, mebel va interyer — $4,39. Bular reklama raqamlari, sotuv emas.
 

@@ -57,7 +57,7 @@ Fayol ran a large mining and metallurgical company with many workers and slow co
 
 ## From Level Marketing's experience: turning principles into deadlines
 
-Level Marketing has worked in Tashkent for 3 years with more than 25 specialists and over 50 projects. Fayol's words are broad, so we rely on concrete commitments: reply to a lead within 30 minutes (order and discipline), produce Reels in 48 hours, present a monthly report at the client's office, and tie specialist bonuses to clients renewing (remuneration). Client work follows 6 steps, from point A through strategy, content, launch and optimisation to the report and point B, an example of unity of direction.
+Level Marketing has worked in Tashkent for 3 years with more than 25 specialists and over 200 projects. Fayol's words are broad, so we rely on concrete commitments: reply to a lead within 30 minutes (order and discipline), produce Reels in 48 hours, present a monthly report at the client's office, and tie specialist bonuses to clients renewing (remuneration). Client work follows 6 steps, from point A through strategy, content, launch and optimisation to the report and point B, an example of unity of direction.
 
 Our advice: pick the two principles most often broken in your company and write one measurable rule for each. "Discipline" then becomes something like "the stockroom is open at 9:00".
 

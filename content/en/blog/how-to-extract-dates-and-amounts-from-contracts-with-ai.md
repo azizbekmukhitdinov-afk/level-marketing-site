@@ -72,7 +72,7 @@ After the first table ask: "Compare this table with the contract text. List miss
 
 ## From Level Marketing's experience: a date without a reminder is useless
 
-Level Marketing is a marketing agency in Tashkent, three years old, trusted by more than 30 brands with over 50 projects completed. The AI assistant in our CRM reminds the team about leads nobody has called: what works is not what is written down but what is reminded in time.
+Level Marketing is a marketing agency in Tashkent, three years old, trusted by more than 30 brands with over 200 projects completed. The AI assistant in our CRM reminds the team about leads nobody has called: what works is not what is written down but what is reminded in time.
 
 In strategy work we compare plan with actual, and contracts deserve the same: the written term and the real completion date should sit side by side.
 

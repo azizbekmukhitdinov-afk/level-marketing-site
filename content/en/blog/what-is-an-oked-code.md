@@ -60,7 +60,7 @@ A code does not replace a licence. Where permission is required, listing the cod
 
 ## From Level Marketing's experience: customers do not search by code
 
-Level Marketing is a marketing agency in Tashkent with three years of work, more than 25 specialists and over 50 projects. Our advice is not to copy wording from registration documents into ads. An OKED code describes a company to the state, while a person types plain words into search or a direct message, such as "kitchen to order" or "English course nearby".
+Level Marketing is a marketing agency in Tashkent with three years of work, more than 25 specialists and over 200 projects. Our advice is not to copy wording from registration documents into ads. An OKED code describes a company to the state, while a person types plain words into search or a direct message, such as "kitchen to order" or "English course nearby".
 
 Our ad accounts show how far niches differ: an average lead costs $1.89 in B2B and manufacturing, $4.39 in furniture and interiors and $0.49 for clinics. These are ad enquiries, not sales. So plan the budget around the specific product and region rather than the activity code. To see how your offer sounds to a customer, [book a free audit](/en/request/).
 

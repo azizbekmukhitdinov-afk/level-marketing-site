@@ -84,7 +84,7 @@ Shu oltita qadam bulutdagi tartibsizlikning asosiy qismini oldini oladi. Eng ko�
 
 ## Level Marketing tajribasi: fayl tartibi reklamaga qanday ta’sir qiladi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika). 50 dan ortiq loyiha bilan ishlaganmiz va Meta kabinetlarida 700 000 dollardan ko‘p reklama byudjetini boshqarganmiz.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika). 200 dan ortiq loyiha bilan ishlaganmiz va Meta kabinetlarida 700 000 dollardan ko‘p reklama byudjetini boshqarganmiz.
 
 Bu tajribadan fayl omboriga tegishli qoida chiqadi. Bizning jarayonimiz 6 bosqichdan iborat: brif va A nuqtasi, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqtasi. Har bosqichda fayl paydo bo‘ladi: brif, kontent-reja, video, hisobot. Agar ular bitta joyda va tushunarli nomlar bilan tursa, bosqichdan bosqichga o‘tish tezlashadi.
 

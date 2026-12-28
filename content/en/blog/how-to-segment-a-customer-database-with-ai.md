@@ -68,7 +68,7 @@ If you prefer scoring, use [RFM analysis](/en/blog/rfm-analysis/). AI is most us
 
 ## From Level Marketing's experience: segments start at the lead source
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and over $700,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects and over $700,000 of ad budgets managed in Meta accounts.
 
 Segment quality in a CRM depends on where and how a lead arrived. Across our ad accounts the average lead-form cost in education is $1.59: $1.27 in Tashkent and $2.13 in the regions. Our advice is to add "city" and "ad name" columns from day one, otherwise the model will blend two different audiences into one group.
 

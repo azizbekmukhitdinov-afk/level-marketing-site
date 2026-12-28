@@ -48,7 +48,7 @@ Ikki rang, bitta-ikkita shrift va muqovadagi doimiy burchak belgisi yetadi. O‘
 
 ## Level Marketing tajribasi: bezakdan oldin mazmun
 
-Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va taxminan 3 000 ta o‘z reklama videomiz tahlili. Video bo‘yicha qoidalarimiz hook rate, ushlab qolish va lid narxini solishtirishdan chiqqan. Reels’ni 48 soat ichida tayyorlashga intilamiz. Har oy natijani mijoz ofisida hisobot bilan ko‘rsatamiz. Bezakni ham raqam bilan baholashni maslahat beramiz: kanal sahifasiga kirganlarning nechtasi obuna bo‘ldi. Bundan tashqari, kanaldan ariza tashlagan odamga 30 daqiqa ichida javob berishni tavsiya qilamiz: havola ochiq, lekin hech kim javob bermasa, chiroyli banner foyda bermaydi.
+Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va taxminan 3 000 ta o‘z reklama videomiz tahlili. Video bo‘yicha qoidalarimiz hook rate, ushlab qolish va lid narxini solishtirishdan chiqqan. Reels’ni 48 soat ichida tayyorlashga intilamiz. Har oy natijani mijoz ofisida hisobot bilan ko‘rsatamiz. Bezakni ham raqam bilan baholashni maslahat beramiz: kanal sahifasiga kirganlarning nechtasi obuna bo‘ldi. Bundan tashqari, kanaldan ariza tashlagan odamga 30 daqiqa ichida javob berishni tavsiya qilamiz: havola ochiq, lekin hech kim javob bermasa, chiroyli banner foyda bermaydi.
 
 Maslahatimiz: banner ustida haftalab ishlamang. Avval 5 ta foydali video chiqaring, keyin qaysi mavzu ko‘rilganini ko‘rib, banner va pleylist nomlarini moslang. Bezak tomoshabinni ushlamaydi — buni video birinchi soniyalarda qiladi. Kanalingiz mijoz olib kelishiga mos sozlanganini [bepul auditda](/ariza/) tekshiramiz.
 

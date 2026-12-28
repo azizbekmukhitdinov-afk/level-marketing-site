@@ -89,7 +89,7 @@ Website text can also count as advertising, so the rules for advertising medical
 
 ## From Level Marketing's experience: dentistry and clinic numbers
 
-We are a Tashkent agency: 3 years in business, 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta accounts. Our portfolio has 15+ medical and clinic projects.
+We are a Tashkent agency: 3 years in business, 25+ specialists, more than 200 projects and over $700,000 of ad budgets in Meta accounts. Our portfolio has 15+ medical and clinic projects.
 
 Across our ad accounts (lead-form ads, all periods to November 2026), clinics and medicine spent about $65,000 and brought about 132,000 leads, an average of $0.49 per lead; depending on the service it ranges from $0.15 to $3, with almost no difference between Tashkent and the regions. For dentistry the sample is smaller: about $2,200 and 1,300 leads, $1.71 on average; a practitioner's rule of thumb is about $2 in Tashkent and $0.5–1 country-wide. These are ad figures, not sales.
 

@@ -61,7 +61,7 @@ O‘zbekiston bank kartasi o‘tishiga rasmiy kafolat topmadik. Rad etilsa, bank
 
 ## Level Marketing tajribasi: obuna o‘zini oqlaydimi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. O‘z reklama videolarimizdan taxminan 3 000 tasini o‘rganganmiz, ya’ni ko‘p material bilan ishlash nima ekanini bilamiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. O‘z reklama videolarimizdan taxminan 3 000 tasini o‘rganganmiz, ya’ni ko‘p material bilan ishlash nima ekanini bilamiz.
 
 AI obunasi bo‘yicha maslahatimiz: avval bir oylik Plus oling va uni bitta aniq ishga sinang, masalan oylik hisobot yoki raqobatchi sahifalari tahlili. Tejalgan soatlarni xodimning soatlik narxiga ko‘paytiring va obuna summasi bilan solishtiring. Yillik tarifga faqat natija ikki-uch oy takrorlansa o‘ting. Kompaniya kartasi va pochtasi bilan obuna oching, shunda xodim ketsa ham hisob sizda qoladi. Mijoz ma’lumotini yuklashdan oldin [AI va maxfiy ma’lumotlar](/blog/ai-va-maxfiy-malumotlar/) qoidalarini o‘qing. Marketingda AI qayerda pul tejashini ko‘rib chiqish uchun [bepul audit so‘rang](/ariza/).
 

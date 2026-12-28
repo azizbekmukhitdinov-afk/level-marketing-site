@@ -44,7 +44,7 @@ Mashinani olish va qaytarishda probeg, yoqilg‘i darajasi, kuzov shikastlari (s
 
 ## Level Marketing tajribasi: ijara xizmatini reklama qilishda nima muhim
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha; 3 000 ga yaqin o‘z reklama videomizni o‘rganganmiz. Ijara kabi xizmatlarda mijoz birinchi navbatda shart va narxni bilmoqchi bo‘ladi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha; 3 000 ga yaqin o‘z reklama videomizni o‘rganganmiz. Ijara kabi xizmatlarda mijoz birinchi navbatda shart va narxni bilmoqchi bo‘ladi.
 
 Maslahatimiz: reklamada va saytingizda shartnomaning asosiy shartlarini — depozit, muddat, kim yoqilg‘i va jarimani to‘laydi — qisqa ko‘rsating. Arizaga 30 daqiqa ichida javob bering va javob shartnomadagi bilan bir xil bo‘lsin, aks holda mijoz keyin norozi bo‘ladi. Ijara xizmatingiz marketingini ko‘rib berishimizni istasangiz, [bepul auditga yozing](/ariza/).
 

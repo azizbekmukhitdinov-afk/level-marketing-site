@@ -117,7 +117,7 @@ Clockify’ning Pro tarifida «mehnat xarajati va foyda» hisoboti shuni avtomat
 
 ## Level Marketing tajribasi: vaqt hisobi va reja bilan fakt
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha bilan, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan. Agentlikda vaqt asosiy resurs: ko‘rsatilgan xizmat narxi shu vaqtdan chiqadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 200 dan ortiq loyiha bilan, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan. Agentlikda vaqt asosiy resurs: ko‘rsatilgan xizmat narxi shu vaqtdan chiqadi.
 
 Bizning 6 bosqichli jarayonimiz brif va A nuqtadan boshlanadi, strategiya bosqichida esa reja va fakt solishtiriladi. Vaqt hisobi ham xuddi shu mantiqqa mos: avval har bir bosqichga ajratilgan soatni rejalashtiring, so‘ng taymer bilan faktni yozing. Reja va fakt orasidagi farq — qayerda narxni qayta ko‘rib chiqish kerakligini ko‘rsatadi.
 

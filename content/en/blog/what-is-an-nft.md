@@ -43,7 +43,7 @@ The general steps are opening a wallet, choosing a blockchain, preparing the fil
 
 ## From Level Marketing's experience: clarity and trust sell
 
-Level Marketing is a marketing agency in Tashkent with three years of work, more than 25 specialists, over 50 projects and more than $700,000 of ad budgets managed. Our advice from that practice is to write down what the customer actually receives before putting a new technology name in a headline. If it is an "NFT ticket", buyers need to know how to enter the event, how to return the ticket and what happens if they lose it.
+Level Marketing is a marketing agency in Tashkent with three years of work, more than 25 specialists, over 200 projects and more than $700,000 of ad budgets managed. Our advice from that practice is to write down what the customer actually receives before putting a new technology name in a headline. If it is an "NFT ticket", buyers need to know how to enter the event, how to return the ticket and what happens if they lose it.
 
 Start with a small test and choose the measure in advance, for instance how many people complete the path without getting stuck on a wallet and how many ask questions. We can check your ad and landing page copy together in a [free audit](/en/request/). Agree to answer enquiries within 30 minutes too.
 

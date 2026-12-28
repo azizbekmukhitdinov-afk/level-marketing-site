@@ -56,7 +56,7 @@ A separate SIM and account for work keeps private and customer chats apart.
 
 ## From Level Marketing's experience: easy for clients, safe for you
 
-We are a marketing agency in Tashkent with more than 50 projects behind us. While tightening privacy, do not shut your sales channel: a customer must be able to reach you easily. We advise putting a work account or bot link, not a personal number, into ads and posts.
+We are a marketing agency in Tashkent with more than 200 projects behind us. While tightening privacy, do not shut your sales channel: a customer must be able to reach you easily. We advise putting a work account or bot link, not a personal number, into ads and posts.
 
 In our ad accounts, B2B and production (average lead $1.89, $1.33 in the regions and $2.18 in Tashkent) often do better with a call button than with a form. If you need calls, use a work number and name the person who answers; our habit is to reply to a lead within 30 minutes.
 

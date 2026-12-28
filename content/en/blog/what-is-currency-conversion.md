@@ -50,7 +50,7 @@ Customs payments, delivery and markup come on top of this figure. See [how to ca
 
 ## From Level Marketing's experience: dollar ad budgets, soum revenue
 
-Level Marketing is a marketing agency in Tashkent. We have managed more than 700,000 dollars of Meta ad budgets and worked on over 50 projects. Ad platforms often show spend in dollars, while an owner counts income in soums. A budget is better judged by the price of a result than by the exchange rate alone.
+Level Marketing is a marketing agency in Tashkent. We have managed more than 700,000 dollars of Meta ad budgets and worked on over 200 projects. Ad platforms often show spend in dollars, while an owner counts income in soums. A budget is better judged by the price of a result than by the exchange rate alone.
 
 Across our ad accounts, the average lead-form lead costs 1.59 dollars in education, 1.89 in B2B and production, and 4.39 in furniture and interior. These are advertising numbers, not sales, but they help you estimate what a 500-dollar budget might bring.
 

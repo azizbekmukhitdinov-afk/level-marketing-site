@@ -67,7 +67,7 @@ The text has no "cheap" or "best" without proof; it promises only what can be ch
 
 ## From Level Marketing's experience: ads for an expensive, slow-decision service
 
-We are a marketing agency in Tashkent, working for 3 years, with 25+ specialists, and across more than 50 projects we have managed over $700,000 of budgets in Meta ad accounts. We have no separate average for renovation companies specifically, so we show neighbouring niches, and these are not renovation figures as such.
+We are a marketing agency in Tashkent, working for 3 years, with 25+ specialists, and across more than 200 projects we have managed over $700,000 of budgets in Meta ad accounts. We have no separate average for renovation companies specifically, so we show neighbouring niches, and these are not renovation figures as such.
 
 | Niche (neighbouring) | Projects | Average lead cost (lead form) |
 |---|---|---|

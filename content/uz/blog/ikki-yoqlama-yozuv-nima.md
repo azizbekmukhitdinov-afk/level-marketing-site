@@ -54,7 +54,7 @@ Sotuvda ikki yozuv bo‘ladi: daromad va tannarx. Masalan, 9 000 000 so‘mlik t
 
 ## Level Marketing tajribasi: marketing xarajatini ikki tomondan ko‘ring
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi va 50 dan ortiq loyihada qatnashgan. Ikki yoqlama yozuvning mantig‘i boshqaruvda ham foydali: har bir xarajatning «qarshi tomoni», ya’ni nima olib kelgani yozilsin. Reklamaga chiqim yozildi — ro‘parasida arizalar, qo‘ng‘iroqlar va sotuvlar soni turishi kerak.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi va 200 dan ortiq loyihada qatnashgan. Ikki yoqlama yozuvning mantig‘i boshqaruvda ham foydali: har bir xarajatning «qarshi tomoni», ya’ni nima olib kelgani yozilsin. Reklamaga chiqim yozildi — ro‘parasida arizalar, qo‘ng‘iroqlar va sotuvlar soni turishi kerak.
 
 Kabinetlarimizda arizaning o‘rtacha narxi parda va uy tekstilida $1,17, elektronika do‘konlarida $0,39. Bu sotuv emas, reklama ko‘rsatkichi. Xarajat bilan natijani bog‘lash bo‘yicha [bepul audit](/ariza/) so‘rang.
 

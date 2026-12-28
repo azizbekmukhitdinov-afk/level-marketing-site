@@ -44,7 +44,7 @@ The equilibrium price is 18,000 soums: buyers want exactly as much as the seller
 
 ## From Level Marketing's experience: the mechanism inside the ad auction
 
-Level Marketing has worked in Tashkent for three years, on more than 50 projects. The market mechanism is easy to see in an ad account: advertisers compete for each impression, so the same kind of lead costs different amounts in different audiences.
+Level Marketing has worked in Tashkent for three years, on more than 200 projects. The market mechanism is easy to see in an ad account: advertisers compete for each impression, so the same kind of lead costs different amounts in different audiences.
 
 In our accounts, a Tashkent-only audience costs more than a country-wide one in most niches: for a tool shop a lead is $0.68 against $0.45, for courses $1.58 against $0.55. Medicine is the exception, with almost no difference. These are advertising figures. Our advice: if you can deliver to the regions, test the capital and the regions separately and check which leads end in a purchase. If you are unsure where to start in your market, [book a free audit](/en/request/).
 

@@ -67,7 +67,7 @@ Important: 20 posts is a small sample. If AI says "this rubric works", treat it 
 
 ## From Level Marketing's experience: Telegram audiences and content with AI
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 50+ projects and over $700,000 of ad budgets in Meta accounts. For building an audience in Telegram we have a public case: [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/).
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 200+ projects and over $700,000 of ad budgets in Meta accounts. For building an audience in Telegram we have a public case: [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/).
 
 Three rules from our own experience with AI. First: we transcribed about 3,000 of our own ad videos and compared hook, hold rate and lead cost; so in a Telegram post we work on the first line separately and test 2–3 variants. Second: our CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call, so we see a bot's role as "remind and prepare", while negotiating with a client stays with a person. Third: we reply to a lead within 30 minutes and present the monthly report in person in the client's office; in a channel, too, the speed of reaction to a lead decides.
 

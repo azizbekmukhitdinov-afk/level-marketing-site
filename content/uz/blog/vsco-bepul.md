@@ -65,7 +65,7 @@ Bekor qilish: iPhone’da Sozlamalar → ismingiz → Obunalar; Android’da Goo
 
 ## Level Marketing tajribasi: bepul filtr biznesga yetadimi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz. Kichik do‘konga maslahatimiz: avval bepul tarifda ikki hafta ishlang. Sahifangizga bitta preset va bir xil yorug‘lik yetarli bo‘lsa, obuna shart emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qilganmiz. Kichik do‘konga maslahatimiz: avval bepul tarifda ikki hafta ishlang. Sahifangizga bitta preset va bir xil yorug‘lik yetarli bo‘lsa, obuna shart emas.
 
 Mahsulot fotosida rang haqiqatga yaqin qolsin: mijoz kelgan mahsulotni rasmda ko‘rganidek topishi kerak. Instagram’ga qo‘yishdan oldin natijani asl narsa bilan yorug‘ joyda solishtiring. Rasmlar ko‘rinishi yaxshi, ammo ariza kelmasa, muammo filtrda emas, taklifda bo‘lishi mumkin: buni [bepul auditda](/ariza/) birga ko‘rib chiqamiz. Audit oldidan so‘nggi oydagi arizalar sonini yozib keling: suhbat shu raqamdan boshlanadi.
 

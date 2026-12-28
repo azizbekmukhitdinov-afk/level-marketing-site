@@ -69,7 +69,7 @@ Alisa rasman Yandex kolonkalarida o‘zbekcha gapiradi. Yoqish tartibi va ishlam
 
 ## Level Marketing tajribasi: mijoz tilini taxmin qilmang
 
-Level Marketing Toshkentdagi marketing agentligi: jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Bizning maslahatimiz: biznesingiz ma’lumotlarini Yandex’da ham, Google’da ham ikki tilda tekshiring. Mijoz xaritada «dorixona» deb ham, ruscha «apteka» deb ham qidirishi mumkin.
+Level Marketing Toshkentdagi marketing agentligi: jamoada 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Bizning maslahatimiz: biznesingiz ma’lumotlarini Yandex’da ham, Google’da ham ikki tilda tekshiring. Mijoz xaritada «dorixona» deb ham, ruscha «apteka» deb ham qidirishi mumkin.
 
 Amaliy qoida: kartochka nomi, ish vaqti, manzil va xizmatlar ro‘yxati o‘zbek va rus tilida bir xil ma’lumot bersin. Narx bir tilda yangilanib, ikkinchisida eski qolsa, mijoz ishonchini yo‘qotadi. Oyda bir marta telefon tilini o‘zbekchaga o‘tkazib, o‘z kartochkangizni mijoz ko‘zi bilan oching va qo‘ng‘iroq tugmasi ishlashini sinang.
 

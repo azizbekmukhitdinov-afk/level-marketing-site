@@ -51,7 +51,7 @@ That last sentence matters: scammers message winners from fake pages to get card
 
 ## From Level Marketing's experience: the next step, not the gift
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind us. Across our ad accounts, a lead-form lead cost 1.59 dollars on average in education and 0.49 dollars in clinics. These are advertising figures, not sales. In education a free first step, such as a trial lesson, makes leads several times cheaper.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind us. Across our ad accounts, a lead-form lead cost 1.59 dollars on average in education and 0.49 dollars in clinics. These are advertising figures, not sales. In education a free first step, such as a trial lesson, makes leads several times cheaper.
 
 So we advise offering every participant a small free next step, instead of or alongside the draw: a check-up, a trial class or a measurement visit. People who do not win still have a reason to contact you. Reply to leads within 30 minutes. We can discuss which option fits you in a [free audit](/en/request/).
 

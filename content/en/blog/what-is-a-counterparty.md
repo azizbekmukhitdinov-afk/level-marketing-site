@@ -62,7 +62,7 @@ This is practical advice, not a rule.
 
 ## From Level Marketing's experience: finding B2B counterparties
 
-Level Marketing is a marketing agency in Tashkent: three years on the market and more than 50 projects. We have worked with over ten B2B and manufacturing projects; across our ad accounts the average lead costs $1.33 in the regions and $2.18 in Tashkent. In B2B a call button often works better than a form.
+Level Marketing is a marketing agency in Tashkent: three years on the market and more than 200 projects. We have worked with over ten B2B and manufacturing projects; across our ad accounts the average lead costs $1.33 in the regions and $2.18 in Tashkent. In B2B a call button often works better than a form.
 
 We suggest asking for the tax ID, job title and rough order size when taking an enquiry, without making the form long. The manager should call within 30 minutes and record the outcome on the client card. For a wholesale example, read [TEH case: a power tools wholesaler goes online — 18,661 enquiries at $0.51 each](/en/blog/case-teh-power-tools/). We can review your funnel in a [free audit](/en/request/).
 

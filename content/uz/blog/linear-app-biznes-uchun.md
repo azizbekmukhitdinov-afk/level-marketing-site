@@ -55,7 +55,7 @@ Til: interfeys va hujjatlar inglizcha; o‘zbek yoki rus tilida interfeys bor yo
 
 ## Level Marketing tajribasi: vazifa tizimini ish bosqichlariga moslang
 
-Agentlik ishida vazifa nazorati — kundalik masala. Level Marketing — Toshkentdagi 3 yoshli agentlik: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend va 50 dan ortiq loyiha. Bunday jamoada «kim nima qilyapti» savoli har kuni tug‘iladi.
+Agentlik ishida vazifa nazorati — kundalik masala. Level Marketing — Toshkentdagi 3 yoshli agentlik: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend va 200 dan ortiq loyiha. Bunday jamoada «kim nima qilyapti» savoli har kuni tug‘iladi.
 
 Birinchi amaliy qoida: vazifa tizimidagi holatlarni ish bosqichlariga bog‘lang. Biz loyihani 6 qadamda yuritamiz: brif va A nuqtasi, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqtasi. Istalgan tizimda (Linear, Trello yoki Asana) ustun yoki holat nomlarini shu qadamlarga o‘xshatsangiz, mijoz «hozir qaysi bosqichdamiz?» deb so‘raganda javob bir qarashda ko‘rinadi.
 

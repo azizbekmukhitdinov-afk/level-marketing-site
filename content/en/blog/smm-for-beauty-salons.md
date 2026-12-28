@@ -53,7 +53,7 @@ The portfolio is a salon's main trust tool, but done wrongly it backfires.
 
 ## From Level Marketing's experience: personal brand and video
 
-Level Marketing is a marketing agency in Tashkent, three years old. More than 25 specialists (targeting, SMM, video, analytics), more than 30 brands, more than 50 projects and over $700 000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, three years old. More than 25 specialists (targeting, SMM, video, analytics), more than 30 brands, more than 200 projects and over $700 000 of ad budgets in Meta accounts.
 
 We do not quote a separate cost-per-lead figure for beauty salons: we have no reliable average for this niche. But the logic of masters' pages is close to a personal brand, where we have more than 5 projects. The page [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/) shows how an expert's page builds trust; for a master the principle is the same: a face, the work process and a clear explanation.
 

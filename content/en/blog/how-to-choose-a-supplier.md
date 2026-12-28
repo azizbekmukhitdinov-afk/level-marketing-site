@@ -54,7 +54,7 @@ Send everyone the same request so answers compare: "We are looking for a supplie
 
 ## From Level Marketing's experience: choose a marketing contractor the same way
 
-Level Marketing is a three-year-old Tashkent marketing agency with more than 25 specialists and over 50 projects. Our process starts with a brief and point A, and the strategy then runs as plan versus actual.
+Level Marketing is a three-year-old Tashkent marketing agency with more than 25 specialists and over 200 projects. Our process starts with a brief and point A, and the strategy then runs as plan versus actual.
 
 Our advice to buyers is the same: before ordering advertising, give a written requirement covering what is measured, when the report arrives and who owns the account and page. Answers in one format are easy to compare, and service fee and ad budget are separate lines of total cost.
 

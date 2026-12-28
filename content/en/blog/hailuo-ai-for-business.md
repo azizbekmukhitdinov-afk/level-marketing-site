@@ -41,7 +41,7 @@ We found no official statement that Uzbek prompts are supported. In practice, wr
 
 ## From Level Marketing's experience: an AI shot and hold rate
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 200 projects and over $700,000 of ad budgets in Meta accounts.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. A practical rule: for a viewer to stop in the first seconds, the frame needs a clear product and a clear action. So use an AI clip as a hook rather than as a pretty background: the product rotates, steam rises, a package opens, then you cut to a live person or real footage.
 

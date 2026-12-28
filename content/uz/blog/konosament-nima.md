@@ -54,7 +54,7 @@ Asosiy farq: konosament dengiz tashuvida ishlatiladi va egalik hujjati bo‘lish
 
 ## Level Marketing tajribasi: hujjat bilimi B2B sotuvda ham ishlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qilganmiz. Portfelimizda ishlab chiqarish va B2B yo‘nalishida 10 dan ortiq loyiha bor. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha hisobda bu sohada lid-formaga taxminan 37 000 dollar sarflanib, 20 000 ga yaqin murojaat olingan, ya’ni bitta lid o‘rtacha 1,89 dollar. Bu reklama raqami, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 200 dan ortiq loyiha qilganmiz. Portfelimizda ishlab chiqarish va B2B yo‘nalishida 10 dan ortiq loyiha bor. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha hisobda bu sohada lid-formaga taxminan 37 000 dollar sarflanib, 20 000 ga yaqin murojaat olingan, ya’ni bitta lid o‘rtacha 1,89 dollar. Bu reklama raqami, sotuv emas.
 
 Import va logistika kompaniyalari uchun bundan amaliy xulosa: B2B xaridor ko‘pincha forma to‘ldirgandan ko‘ra qo‘ng‘iroq qilishni afzal ko‘radi, shuning uchun reklamada qo‘ng‘iroq tugmasini ham sinab ko‘ring. Kontentda esa tayyor savollarga javob bering: qaysi hujjatlar kerak, yuk qancha kunda keladi, konosament kimning nomiga yoziladi. Aniq javob bergan yetkazib beruvchi ishonchliroq ko‘rinadi. Marketingingizda qaysi bo‘g‘in sust ekanini bilish uchun [bepul auditga ariza qoldiring](/ariza/).
 

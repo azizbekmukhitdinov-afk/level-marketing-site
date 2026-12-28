@@ -65,7 +65,7 @@ Jismoniy shaxslar formani afzal ko‘radi: begona odamga o‘z muammosi haqida q
 
 ## Level Marketing tajribasi: yurist va ekspertlar uchun arizalar
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Yuridik, buxgalteriya va biznes xizmatlari bo‘yicha 5 dan ortiq loyihada ishlaganmiz. Bu soha uchun ariza narxini keltirmaymiz: tayanch bo‘ladigan ma’lumot yetarli emas, boshqa sohalarning raqamlari esa mos kelmaydi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Yuridik, buxgalteriya va biznes xizmatlari bo‘yicha 5 dan ortiq loyihada ishlaganmiz. Bu soha uchun ariza narxini keltirmaymiz: tayanch bo‘ladigan ma’lumot yetarli emas, boshqa sohalarning raqamlari esa mos kelmaydi.
 
 Alohida, yuristlarni ham qamrab olgan ekspertlar shaxsiy brendi bilan ishlaganmiz; ochiq sahifa — [shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/). Bundan chiqargan xulosalarimiz:
 

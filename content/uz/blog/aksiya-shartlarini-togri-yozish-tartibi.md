@@ -66,7 +66,7 @@ Qonun muhim ma’lumotni yashirish yoki o‘qib bo‘lmas qilishni noto‘g‘ri
 
 ## Level Marketing tajribasi: shartlar reklama matnidan oldin yoziladi
 
-Level Marketing — Toshkentdagi marketing agentlik, 50 dan ortiq loyihada ishlagan, jamoada 25 dan ortiq mutaxassis. Olti bosqichli jarayonimizda strategiya kontentdan oldin keladi. Aksiyada ham shu tartibni maslahat qilamiz: avval shartlarni bir varaqda yozib, egasi va kassir o‘qib tasdiqlasin, keyin rasm va video tayyorlansin.
+Level Marketing — Toshkentdagi marketing agentlik, 200 dan ortiq loyihada ishlagan, jamoada 25 dan ortiq mutaxassis. Olti bosqichli jarayonimizda strategiya kontentdan oldin keladi. Aksiyada ham shu tartibni maslahat qilamiz: avval shartlarni bir varaqda yozib, egasi va kassir o‘qib tasdiqlasin, keyin rasm va video tayyorlansin.
 
 Sababi sodda: sotuvchi shartni reklamadan bilmasa, mijoz bilan bahs do‘konda boshlanadi. Va’da qilingan foydani kassada bir xil bajarish reklamadan keyin qaytish ehtimolini saqlab qoladi. Aksiyangizni reklamaga chiqarishdan oldin birga tekshirish uchun [bepul auditga yozing](/ariza/).
 

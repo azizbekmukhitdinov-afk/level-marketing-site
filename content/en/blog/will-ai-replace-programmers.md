@@ -86,7 +86,7 @@ Before: 240 × 100,000 = 24,000,000 soums. With AI: 194 × 100,000 = 19,400,000 
 
 ## From Level Marketing's experience: what we see working with AI
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets managed. We are not a development studio, so we give no figures of our own on code. We do have observations on AI.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists (targeting, SMM, video, analytics), 200+ projects and more than $700,000 of ad budgets managed. We are not a development studio, so we give no figures of our own on code. We do have observations on AI.
 
 First: our CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. It gives the team speed and control, but a person makes the decisions. In development it is the same: the agent writes, a person checks.
 

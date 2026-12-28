@@ -83,7 +83,7 @@ Get consent for every photo and video that shows a client's face, ideally writte
 
 ## From Level Marketing's experience: a content plan needs measuring
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, 30+ brands and more than 50 projects. When we build a content plan, one thing matters most to us: the plan has to be checked against numbers every month.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, 30+ brands and more than 200 projects. When we build a content plan, one thing matters most to us: the plan has to be checked against numbers every month.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules for hooks and video length come from that work. Advice for a lash tech: open every Reel with the best result, the macro shot, and show the process after it.
 

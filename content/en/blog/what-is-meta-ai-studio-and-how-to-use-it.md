@@ -50,7 +50,7 @@ Prepare twenty real questions about price, stock, warranty, returns and complain
 
 ## From Level Marketing's experience: fast reply and control
 
-Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over 50 projects. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call. Replying to a lead within 30 minutes is our rule. Across our ad accounts an average lead-form lead costs about $1.59 in education and $0.49 in medicine; these are ad figures, not sales.
+Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over 200 projects. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call. Replying to a lead within 30 minutes is our rule. Across our ad accounts an average lead-form lead costs about $1.59 in education and $0.49 in medicine; these are ad figures, not sales.
 
 Before automating, sort a week of messages by hand into price, address, complaint and partnership, and start templates with the largest group.
 

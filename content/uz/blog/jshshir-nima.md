@@ -64,7 +64,7 @@ Xodim ishdan ketganda uning umumiy papka va ilovalardagi kirishini o‘sha kuniy
 
 ## Level Marketing tajribasi: formada ortiqcha maydon arizani kamaytiradi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 50 dan ortiq loyiha va 25 dan ortiq mutaxassis. Reklama formasi haqida amaliy maslahatimiz: birinchi murojaatda JShShIR kabi shaxsiy raqamni so‘ramang. Odam hali xizmatingizni bilmaydi va bunday maydon unga xavfli ko‘rinadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 200 dan ortiq loyiha va 25 dan ortiq mutaxassis. Reklama formasi haqida amaliy maslahatimiz: birinchi murojaatda JShShIR kabi shaxsiy raqamni so‘ramang. Odam hali xizmatingizni bilmaydi va bunday maydon unga xavfli ko‘rinadi.
 
 Birinchi bosqichda ism, telefon va bitta aniqlovchi savol kifoya. Hujjat ma’lumoti faqat shartnoma tayyorlanayotganda, himoyalangan kanal orqali olinadi. Ta’lim yo‘nalishida kabinetlarimizdagi o‘rtacha ariza narxi $1,59, Toshkentda $1,27 — arzon ariza ko‘p keladi, lekin unga 30 daqiqa ichida javob berilmasa, qiymati yo‘qoladi. Formangizni ko‘rib chiqishimizni istasangiz, [bepul auditga yoziling](/ariza/). Shaxsiy ma’lumot yig‘sangiz, forma ostida nima uchun so‘rayotganingizni bitta jumlada yozing: ochiqlik ishonchni oshiradi.
 

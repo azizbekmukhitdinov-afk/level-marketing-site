@@ -89,7 +89,7 @@ Operator yoki sotuvchi uchun varaqani almashtiring: «qoldiqni sanadi» o‘rnig
 
 ## Level Marketing tajribasi: supervayzer nazorat qiladigan narsa — javobsiz qolgan mijoz
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq boshqarilgan reklama byudjeti. Mijoz arizasi jamoaga kelib tushgach nima bo‘lishi biz uchun reklamaning davomi: ariza javobsiz qolsa, unga ketgan pul ham ketadi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq boshqarilgan reklama byudjeti. Mijoz arizasi jamoaga kelib tushgach nima bo‘lishi biz uchun reklamaning davomi: ariza javobsiz qolsa, unga ketgan pul ham ketadi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (Meta lid formalari, 2026-yil noyabrgacha) buni raqam bilan ko‘rsatadi:
 

@@ -46,7 +46,7 @@ Ketish ko‘pincha rahbar, maosh yoki grafikdan kelib chiqadi. Shu sabab qo‘ni
 
 ## Level Marketing tajribasi: mukofotni natijaga bog‘lash
 
-Level Marketing Toshkentdagi marketing agentlik: 25 dan ortiq mutaxassisimiz bor, 50 dan ortiq loyiha qilganmiz. Bizda mutaxassisning mukofoti mijozning xizmatni davom ettirishiga bog‘liq: faqat bajarilgan ish emas, natija ham hisobga olinadi. HR ga bu fikrni ko‘chiring — yollangan odam soni emas, ishda qolgani va ishlayotgani mezon bo‘lsin.
+Level Marketing Toshkentdagi marketing agentlik: 25 dan ortiq mutaxassisimiz bor, 200 dan ortiq loyiha qilganmiz. Bizda mutaxassisning mukofoti mijozning xizmatni davom ettirishiga bog‘liq: faqat bajarilgan ish emas, natija ham hisobga olinadi. HR ga bu fikrni ko‘chiring — yollangan odam soni emas, ishda qolgani va ishlayotgani mezon bo‘lsin.
 
 Yana bir amaliy maslahat: nomzod vakansiyani ko‘rib yozganda, tez javob bering. Biz reklama arizalariga 30 daqiqada javob beramiz; nomzodga ham bir kun kutish ko‘pincha kech. Vakansiya reklamasi yoki ish beruvchi brendi kerak bo‘lsa, [bepul audit so‘rang](/ariza/).
 

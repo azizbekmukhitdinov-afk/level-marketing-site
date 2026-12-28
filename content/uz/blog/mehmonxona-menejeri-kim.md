@@ -66,7 +66,7 @@ Bron agregator saytlaridan, telefon, messenjer va o‘z saytingizdan kelishi mum
 
 ## Level Marketing tajribasi: mehmon savoli kutmasin
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yillik faoliyatda 50 dan ortiq loyihada ishlaganmiz, mehmonxona va ovqatlanish sohasida 10 dan ortiq biznes bilan hamkorlik qilganmiz. Bu yo‘nalishda ishonchli lid narximiz yo‘q, shuning uchun raqam keltirmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yillik faoliyatda 200 dan ortiq loyihada ishlaganmiz, mehmonxona va ovqatlanish sohasida 10 dan ortiq biznes bilan hamkorlik qilganmiz. Bu yo‘nalishda ishonchli lid narximiz yo‘q, shuning uchun raqam keltirmaymiz.
 
 Maslahatimiz: bron so‘roviga javob vaqtini belgilang. Bizda lidga 30 daqiqa ichida javob beriladi; mehmonxona uchun ham xorijdan kelgan xabar kechasi javobsiz qolmasligi kerak, kim navbatchi ekanini yozing. Kontent tomondan xona, nonushta va atrofdagi joylarning rostgo‘y videolari mehmon ko‘zini ochadi. Bronlaringiz qaysi kanaldan kelayotganini tekshirish uchun [bepul auditga ariza](/ariza/) yuboring.
 

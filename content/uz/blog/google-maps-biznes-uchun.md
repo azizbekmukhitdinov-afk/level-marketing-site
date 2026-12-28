@@ -57,7 +57,7 @@ Saqlangan ro‘yxatlar (Saved) ichki ish uchun qulay: masalan, menejer «Yetkazi
 
 ## Level Marketing tajribasi: xarita — lidning birinchi filtri
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet bilan ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar shuni ko‘rsatadi: lid-forma reklamasida bitta ariza narxi nisha va hududga qarab keskin farq qiladi. Masalan, tibbiyotda o‘rtacha $0,49, ta’limda $1,59, mebel va interyerda $4,39. Bu reklama narxi, sotuv emas.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet bilan ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar shuni ko‘rsatadi: lid-forma reklamasida bitta ariza narxi nisha va hududga qarab keskin farq qiladi. Masalan, tibbiyotda o‘rtacha $0,49, ta’limda $1,59, mebel va interyerda $4,39. Bu reklama narxi, sotuv emas.
 
 Bundan reklama beruvchi uchun amaliy qoida chiqadi: **siz arizaning har bir dollari uchun to‘laysiz, xaritadagi xato esa o‘sha arizani yo‘qotadi**. Mebel yoki interyerda bitta lid taxminan 4 dollar turadi, mijoz esa salonni topolmay qaytib ketsa, bu pul havoga ketadi. Shuning uchun reklamaga pul sarflashdan oldin pin, ish vaqti va telefon raqamini bir marta tekshirib chiqing.
 

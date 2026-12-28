@@ -93,7 +93,7 @@ Kadrlar ro‘yxatini oldindan tuzish uchun [kadrlar ro‘yxati](/blog/kadrlar-ro
 
 ## Level Marketing tajribasi: ovqat va qandolat videolari
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarganmiz. Restoran, ovqat va mehmonxona yo‘nalishidagi 10 dan ortiq biznes bilan ishlaganmiz. Qandolat uchun alohida lid narxi raqamini aytmaymiz: ishonchli statistikamiz yo‘q.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarganmiz. Restoran, ovqat va mehmonxona yo‘nalishidagi 10 dan ortiq biznes bilan ishlaganmiz. Qandolat uchun alohida lid narxi raqamini aytmaymiz: ishonchli statistikamiz yo‘q.
 
 Video bo‘yicha qoidalarimiz o‘zimizning taxminan 3 000 ta reklama videomizni tahlildan keladi: biz ularni matnga o‘girdik va hook rate, hold rate hamda lid narxini solishtirdik. Konditer uchun amaliy xulosa shu: birinchi soniyalarda ko‘rinadigan natija va aniq qadamlar videoni oxirigacha ko‘rishga majbur qiladi, uzun kirish esa yo‘qotadi. Shuning uchun jadvaldagi hooklar kadr ichidagi harakatdan boshlanadi.
 

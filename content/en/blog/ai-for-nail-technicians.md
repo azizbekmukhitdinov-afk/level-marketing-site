@@ -63,7 +63,7 @@ A good review and a low rating both need a careful reply. The procedure is in [r
 
 ## From Level Marketing's experience: ads for a technician and reply speed
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta ad accounts.
 
 Three rules follow from that experience for a technician:
 

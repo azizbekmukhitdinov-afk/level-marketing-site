@@ -40,7 +40,7 @@ From row 7 use the columns month, payment, interest, principal and balance. Firs
 
 ## From Level Marketing's experience: put the instalment next to the sales plan
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects behind it. If a business borrows to fund advertising or equipment, we advise placing the monthly instalment beside the sales plan and testing it against the weakest month. Lead cost varies by niche: across our ad accounts it averages $4.39 in furniture and $2.02 in real estate and construction.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects behind it. If a business borrows to fund advertising or equipment, we advise placing the monthly instalment beside the sales plan and testing it against the weakest month. Lead cost varies by niche: across our ad accounts it averages $4.39 in furniture and $2.02 in real estate and construction.
 
 That is the price of a lead, not of a sale. Take the lead-to-deal conversion from your own records before deciding whether the business can carry the debt. For the advertising side, request a [free audit](/en/request/).
 

@@ -131,7 +131,7 @@ Check: the reply must contain nothing about the patient's treatment.
 
 ## From Level Marketing's experience: medicine and a doctor's personal brand
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, over $700,000 of ad budgets managed across more than 50 projects. We have more than 15 clinic and medicine projects.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, over $700,000 of ad budgets managed across more than 200 projects. We have more than 15 clinic and medicine projects.
 
 Across our ad accounts (Meta lead-form ads, all periods to November 2026), medicine took about $65,000 of spend, produced roughly 132,000 leads, and averaged $0.49 per lead.
 

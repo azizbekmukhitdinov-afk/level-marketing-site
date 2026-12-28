@@ -46,7 +46,7 @@ Put the success criterion, data ownership, who keeps the setup and how to stop i
 
 ## From Level Marketing's experience: without measuring, AI is useless too
 
-Level Marketing is a marketing agency in Tashkent with three years of work, more than 25 specialists and over 50 projects. Our process has six steps: brief and point A, strategy, content, launch, optimisation, report and point B.
+Level Marketing is a marketing agency in Tashkent with three years of work, more than 25 specialists and over 200 projects. Our process has six steps: brief and point A, strategy, content, launch, optimisation, report and point B.
 
 We advise the same for AI: without point A you cannot prove point B. We transcribed about 3,000 of our own ad videos and compared hold rate and lead cost, and such a high-volume, repetitive, measurable task is a good start. The AI assistant in our CRM checks call quality and reminds about leads with no call: a narrow task with a visible result.
 

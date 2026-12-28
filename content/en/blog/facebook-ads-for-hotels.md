@@ -72,7 +72,7 @@ Guests search 2-8 weeks before they book, so start ads in advance, not the day b
 
 ## From Level Marketing's experience: advertising hotels and restaurants
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects. We have managed more than $700,000 in Meta ad budgets, and our team has 25+ specialists (paid ads, SMM, video, analytics). We have worked with 10+ restaurant, food and hotel businesses.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects. We have managed more than $700,000 in Meta ad budgets, and our team has 25+ specialists (paid ads, SMM, video, analytics). We have worked with 10+ restaurant, food and hotel businesses.
 
 From that come practical rules for hotel ads:
 

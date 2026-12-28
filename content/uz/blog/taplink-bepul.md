@@ -77,7 +77,7 @@ Obunani to‘xtatish: **Sozlamalar → Obuna va to‘lovlar**. O‘chirilgandan 
 
 ## Level Marketing tajribasi: bitta asosiy tugma
 
-Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilganmiz. Agentlik ichida yangi murojaatga yarim soat ichida javob qaytaramiz.
+Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha qilganmiz. Agentlik ichida yangi murojaatga yarim soat ichida javob qaytaramiz.
 
 Reklamadagi lid-formadan va havola sahifasidan keladigan arizalar ikki xil yo‘l, shuning uchun ularni bitta hisobotda aralashtirmay, alohida sanang.
 

@@ -102,7 +102,7 @@ Prices and limits change fast; open each service's official page.
 
 ## From Level Marketing's experience: sound decides whether a video is watched
 
-Level Marketing is a Tashkent agency with 25+ specialists (targeting, SMM, video, analytics); 30+ brands trust us and we have run more than 50 projects. We work with video daily, and sound needs its own attention.
+Level Marketing is a Tashkent agency with 25+ specialists (targeting, SMM, video, analytics); 30+ brands trust us and we have run more than 200 projects. We work with video daily, and sound needs its own attention.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead; our rules on hooks and video length come from that analysis. A practical takeaway applies to Audacity too: noise or an empty pause in the first 3 seconds loses the viewer, so start cleaning at the beginning of the track.
 

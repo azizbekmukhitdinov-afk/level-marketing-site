@@ -54,7 +54,7 @@ O‘zbekcha javobni albatta o‘qib tekshiring: arzon va kichik modellarda gramm
 
 ## Level Marketing tajribasi: bepul modelga qaysi ishni berish
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Bizning CRM’imizdagi AI-yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz lidlarni eslatadi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Bizning CRM’imizdagi AI-yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz lidlarni eslatadi.
 
 Maslahatimiz: bepul modelni qoralama ishlariga bering — e’lon variantlari, sarlavha, savol-javob ro‘yxati, matnni qisqartirish. Mijoz ismi, telefoni va shartnomasini bepul chatga tashlamang: kerak bo‘lsa, uydirma ma’lumot bilan sinang. Natijani har doim odam o‘qisin, narx va muddat xatosi reklamada qimmatga tushadi. Bitta so‘rovni ikki marta berib, javoblarni solishtirish ham foydali.
 

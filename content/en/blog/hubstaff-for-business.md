@@ -61,7 +61,7 @@ If the goal is only to learn how many hours a project took, a tool without monit
 
 ## From Level Marketing's experience: managing by result
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (ads, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (ads, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta accounts.
 
 One rule follows from that: an employee's work is measured more reliably by the result of a task than by hours in front of a screen. Our tasks are tied to deadlines: Reels are produced in 48 hours, a lead gets a reply within 30 minutes, and the monthly report is presented in person at the client's office. Specialists' bonuses depend on the client renewing. In a structure like that, what gets checked is the result, not mouse movement.
 

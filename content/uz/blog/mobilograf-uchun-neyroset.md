@@ -70,7 +70,7 @@ Muqovadagi matnni rasm generatori «yozmasin»: AI matnni ko‘pincha xato yozad
 
 ## Level Marketing tajribasi: video bo‘yicha raqamlar
 
-Level Marketing — Toshkentdagi marketing agentligi. 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilganmiz, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Jamoada 25 dan ortiq mutaxassis bor: target, SMM, video va analitika.
+Level Marketing — Toshkentdagi marketing agentligi. 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha qilganmiz, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Jamoada 25 dan ortiq mutaxassis bor: target, SMM, video va analitika.
 
 Video bo‘yicha uchta fakt: Reels’ni 48 soat ichida tayyorlaymiz; o‘z reklama videolarimizning taxminan 3 000 tasini transkripsiya qilib, hook rate (birinchi soniyalarda tomoshabinni ushlab qolish ulushi), hold rate (ko‘rishni oxirigacha davom ettirish) va lid narxini solishtirganmiz; arizaga 30 daqiqa ichida javob beramiz.
 

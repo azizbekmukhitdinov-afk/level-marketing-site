@@ -114,7 +114,7 @@ Bu mavzu uchun [Apollo io nima](/blog/apollo-io-biznes-uchun/) maqolasida ham so
 
 ## Level Marketing tajribasi: B2B’da lid qayerdan olinadi
 
-B2B bilan ishlash ko‘p marta qaytib keladigan savol: kimga qanday yetib borish kerak. Level Marketing — Toshkentdagi 3 yoshli agentlik, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan; shundan B2B va ishlab chiqarish bo‘yicha 10 dan ortiq loyiha portfelimizda bor.
+B2B bilan ishlash ko‘p marta qaytib keladigan savol: kimga qanday yetib borish kerak. Level Marketing — Toshkentdagi 3 yoshli agentlik, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan; shundan B2B va ishlab chiqarish bo‘yicha 10 dan ortiq loyiha portfelimizda bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lid-forma reklamasi, 2026-yil noyabrgacha): B2B va ishlab chiqarishda taxminan $37 000 sarflangan, 20 000 ga yaqin lid olingan, o‘rtacha lid narxi $1,89. Bu reklama raqamlari, sotuv emas.
 

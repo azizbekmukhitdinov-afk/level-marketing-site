@@ -69,7 +69,7 @@ Qavs ichidagi joylarni to‘ldiring. Ism o‘rniga inisial yozing (masalan, «A.
 
 ## Level Marketing tajribasi: faktli yozuv va mas’uliyatli baho
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor va 50 dan ortiq loyiha qilganmiz. Tavsifnoma ham hisobot kabi faktlar bilan ishontiradi, shuning uchun quyida hisobotlar bilan ishlashimizdan kelib chiqadigan qoidalar.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor va 200 dan ortiq loyiha qilganmiz. Tavsifnoma ham hisobot kabi faktlar bilan ishontiradi, shuning uchun quyida hisobotlar bilan ishlashimizdan kelib chiqadigan qoidalar.
 
 Bizda tavsifnomaga yaqin uchta amaliyot bor: har oy mijoz ofisida shaxsan taqdim etiladigan hisobot, mutaxassislarning bonusi mijoz shartnomani yangilashiga bog‘liqligi va lid kelganda 30 daqiqa ichida javob berish qoidasi. Bularning hammasida bitta mantiq bor: baho raqam va sanaga tayanadi, «yaxshi ishladi» degan so‘zga emas.
 

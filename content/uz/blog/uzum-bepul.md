@@ -70,7 +70,7 @@ Rasmiy savol-javobga ko‘ra, sovg‘ali aksiyalar faqat Uzum’ning rasmiy ijti
 
 ## Level Marketing tajribasi: «bepul» so‘zi reklamada
 
-Level Marketing Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyiha qilganmiz. Meta reklama kabinetlarimizda ta’lim sohasida bepul birinchi qadam, masalan sinov darsi, lidni bir necha barobar arzonlashtiradi. Do‘konlarga maslahatimiz shunga yaqin: «bepul yetkazamiz» deyilsa, shartini o‘sha jumlada ayting, masalan qaysi summadan va qaysi hududga. Shartsiz va’da ko‘p savol va norozilik keltiradi, menejer vaqti ham shunga ketadi.
+Level Marketing Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyiha qilganmiz. Meta reklama kabinetlarimizda ta’lim sohasida bepul birinchi qadam, masalan sinov darsi, lidni bir necha barobar arzonlashtiradi. Do‘konlarga maslahatimiz shunga yaqin: «bepul yetkazamiz» deyilsa, shartini o‘sha jumlada ayting, masalan qaysi summadan va qaysi hududga. Shartsiz va’da ko‘p savol va norozilik keltiradi, menejer vaqti ham shunga ketadi.
 
 Menejer javobi ham shu yerda muhim: arizaga 30 daqiqa ichida javob berishni maslahat beramiz.
 

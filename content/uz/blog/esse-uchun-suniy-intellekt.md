@@ -76,7 +76,7 @@ Bu promptlarning ingliz tilidagi o‘quv variantlari: [Ingliz tili uchun promptl
 
 ## Level Marketing tajribasi: ta’lim sohasi va AI
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Ta’lim sohasida 25 dan ortiq loyihamiz bor: maktablar, o‘quv markazlari, kurslar va trenerlar.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Ta’lim sohasida 25 dan ortiq loyihamiz bor: maktablar, o‘quv markazlari, kurslar va trenerlar.
 
 Meta lead-form reklamalari bo‘yicha reklama kabinetlarimizda o‘rtacha ko‘rsatkichlar (bu reklama raqamlari, sotuv emas):
 

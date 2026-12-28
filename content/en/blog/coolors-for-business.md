@@ -86,7 +86,7 @@ Takeaway: a good-looking caramel button with white lettering may be unreadable o
 
 ## From Level Marketing's experience: testing a palette inside an ad
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 in ad budgets managed in Meta accounts. A coffee shop palette and a clinic palette face the same test: is it readable on a phone, in a small ad format?
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 in ad budgets managed in Meta accounts. A coffee shop palette and a clinic palette face the same test: is it readable on a phone, in a small ad format?
 
 Judge a palette through a six-step process too: brief and point A, strategy with plan versus actual, content, launch, optimisation, report and point B. Write down first what the colours are for (say, making a coffee shop menu recognisable), then pick the palette, and a month later compare the result with that goal. Our specialists' bonus depends on the client renewing, so the test is "does it work", not "does it look nice".
 

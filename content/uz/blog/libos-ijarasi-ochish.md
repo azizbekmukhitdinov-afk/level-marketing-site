@@ -48,7 +48,7 @@ Ijara haqi, maosh va soliq bu hisobga kirmagan, ularni barcha liboslar birga qop
 
 ## Level Marketing tajribasi: libos prokatini qanday ko‘rsatish kerak
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, portfoliomizda 50 dan ortiq loyiha, ular orasida kiyim, bolalar mollari va zargarlik bo‘yicha 5 dan ortiq biznes bor. Kiyim nishasi uchun ishonchli o‘rtacha lid narximiz yo‘q, shuning uchun raqam o‘ylab topmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, portfoliomizda 200 dan ortiq loyiha, ular orasida kiyim, bolalar mollari va zargarlik bo‘yicha 5 dan ortiq biznes bor. Kiyim nishasi uchun ishonchli o‘rtacha lid narximiz yo‘q, shuning uchun raqam o‘ylab topmaymiz.
 
 Amaliy maslahatimiz shunday. O‘zimizning 3 000 ga yaqin reklama videomizni o‘rganib, boshlanishdagi ilgak, tomosha davomiyligi va lid narxini solishtirganmiz; shundan kelib chiqib, videoni logotip bilan emas, libosning harakatdagi ko‘rinishi bilan boshlashni tavsiya qilamiz. Bitta video — bitta libos yoki bitta holat: «to‘yga mehmon», «bitiruv kechasi». Narx, o‘lcham va depozitni videoda yoki izohda ochiq yozing, aks holda direktga faqat «qancha?» degan savol yog‘iladi. Yozganlarga tez javob bering: bizda me’yor 30 daqiqa, sana yaqin mijoz uzoq kutmaydi.
 

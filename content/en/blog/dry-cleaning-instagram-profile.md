@@ -92,7 +92,7 @@ A month-long plan: [Instagram content plan](/en/blog/instagram-content-plan/). I
 
 ## From Level Marketing's experience: the profile is the first page after the ad
 
-Level Marketing is a marketing agency in Tashkent: three years of work, more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects and over $700 000 of ad budgets in Meta accounts. We have no average lead cost for dry cleaning, so we do not carry numbers over from other niches.
+Level Marketing is a marketing agency in Tashkent: three years of work, more than 25 specialists (targeting, SMM, video, analytics), more than 200 projects and over $700 000 of ad budgets in Meta accounts. We have no average lead cost for dry cleaning, so we do not carry numbers over from other niches.
 
 A practical observation about profiles: a person who sees an ad most often visits the profile first, so the ad and the profile must say the same thing. If the ad promises "price from a photo", the bio should say the same and the link should lead to that action. When we transcribed about 3 000 of our own ad videos and compared them, offers that were clear from the first seconds worked better; the same logic holds in a profile: the first screen shows what, where and how to order.
 

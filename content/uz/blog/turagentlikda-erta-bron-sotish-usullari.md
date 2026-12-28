@@ -49,7 +49,7 @@ Ishonchni eng ko‘p shu band hal qiladi. Sotishdan oldin yozma qilib bering: qa
 
 ## Level Marketing tajribasi: turizm reklamasi
 
-Biz Toshkentdagi marketing agentlikmiz, portfelimizda turizm bo‘yicha 5 ta loyiha bor, jami 50 dan ortiq loyihada ishlaganmiz. Turizm uchun ochiq o‘rtacha lid narxi bermaymiz, chunki ma’lumotimiz buning uchun yetarli emas, shuning uchun sizga raqam va’da qilmaymiz.
+Biz Toshkentdagi marketing agentlikmiz, portfelimizda turizm bo‘yicha 5 ta loyiha bor, jami 200 dan ortiq loyihada ishlaganmiz. Turizm uchun ochiq o‘rtacha lid narxi bermaymiz, chunki ma’lumotimiz buning uchun yetarli emas, shuning uchun sizga raqam va’da qilmaymiz.
 
 Amaliy tavsiyamiz: erta bron reklamasida narxni emas, bitta aniq savolni bering, masalan "Iyul oyida oila bilan qaysi yo‘nalish?". Shunda ariza qoldirgan odam bilan suhbat darhol boshlanadi. Arizaga 30 daqiqa ichida javob berishga harakat qiling: mijoz shu vaqtda boshqa agentlikka ham yozadi. Jarayonimizda har oy hisobot mijoz ofisida shaxsan ko‘rsatiladi. Erta bron kampaniyangizni rejalash uchun [bepul auditga yoziling](/ariza/).
 

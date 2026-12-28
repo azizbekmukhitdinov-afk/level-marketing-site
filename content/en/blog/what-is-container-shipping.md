@@ -50,7 +50,7 @@ When the cargo arrives, compare planned and actual costs in one table. Note the 
 
 ## From Level Marketing's experience: selling imported goods
 
-Level Marketing is a Tashkent agency trusted by more than 30 brands, with over 50 projects completed. Goods in a container are on the road for weeks, so advertising should be planned before arrival, not after.
+Level Marketing is a Tashkent agency trusted by more than 30 brands, with over 200 projects completed. Goods in a container are on the road for weeks, so advertising should be planned before arrival, not after.
 
 In furniture and interiors the average lead in our accounts is 4.39 dollars and a message enquiry about 1.2. These are ad results, not sales. While the cargo is moving, prepare product photos and video (we make Reels within 48 hours), collect pre-orders and start selling the day it arrives. Tell customers honestly about delay risk.
 

@@ -93,7 +93,7 @@ Illustrative example (not a real client): a shop gets 300 messages a month and e
 
 ## From Level Marketing's experience: which technology gives a real result
 
-We are a marketing agency in Tashkent, 3 years old. We have run more than 50 projects and managed over $700,000 of ad budgets in Meta accounts. The team has 25+ specialists: targeting, SMM, video, analytics.
+We are a marketing agency in Tashkent, 3 years old. We have run more than 200 projects and managed over $700,000 of ad budgets in Meta accounts. The team has 25+ specialists: targeting, SMM, video, analytics.
 
 We have two concrete facts about AI, both from daily work. First: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. It shows how speech recognition pays off in marketing: once a video's text is written down, you can see which opening lines keep viewers. Second: our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call.
 

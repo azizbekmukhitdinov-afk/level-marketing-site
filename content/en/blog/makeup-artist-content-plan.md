@@ -79,7 +79,7 @@ You do not need to post every day. A realistic plan for a solo makeup artist: 2 
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our Reels rules grew out of that work. For a makeup artist the takeaway is: a transformation Reel should show the result (the finished face) in the first second, with the process coming after. A video that opens with "today I did a makeup" does not hold the viewer.
 
-Level Marketing has worked in Tashkent for 3 years, with 25+ specialists, more than 50 projects and 30+ brands. Our work follows 6 steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. The same sequence works for a makeup artist:
+Level Marketing has worked in Tashkent for 3 years, with 25+ specialists, more than 200 projects and 30+ brands. Our work follows 6 steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. The same sequence works for a makeup artist:
 
 - brief: decide whom you want to attract: brides, evening-makeup clients or lesson students;
 - strategy: at the start of the month build the table, and at the end compare planned and published posts: what did not go out and why;

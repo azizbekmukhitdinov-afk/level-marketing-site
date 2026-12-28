@@ -63,7 +63,7 @@ Ruscha matnda urg‘u va qisqartmalarni alohida tinglang: «so‘m», «dona», 
 
 ## Level Marketing tajribasi: avval matn, keyin ovoz
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi va 50 dan ortiq loyihada qatnashgan. Biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga o‘girib, hook rate, hold rate va ariza narxini solishtirganmiz. Hook va rolik uzunligiga oid qarorlarimiz o‘sha solishtiruvga tayanadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi va 200 dan ortiq loyihada qatnashgan. Biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga o‘girib, hook rate, hold rate va ariza narxini solishtirganmiz. Hook va rolik uzunligiga oid qarorlarimiz o‘sha solishtiruvga tayanadi.
 
 Murf sinovida shundan bitta amaliy maslahat: daqiqani butun ssenariyga emas, birinchi gapning 3–4 variantiga sarflang. Bir xil ovozda eshitganda qaysi boshlanish e’tiborni ushlashi ancha aniq bo‘ladi. Sinov audiosini reklamaga qo‘ymang, unda tijorat huquqi yo‘q. Roliklaringiz nega ariza bermayotganini ko‘rib chiqishni istasangiz, [bepul auditga yozing](/ariza/).
 

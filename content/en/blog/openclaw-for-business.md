@@ -61,7 +61,7 @@ One gateway is one trust boundary: according to the official documentation the p
 
 ## From Level Marketing's experience: practical rules for working with agents
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets in Meta accounts. Below is a practitioner's advice to an owner who is thinking about a self-hosted agent.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets in Meta accounts. Below is a practitioner's advice to an owner who is thinking about a self-hosted agent.
 
 First: **describe the process, then automate it.** Our process has 6 steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. An agent helps only a well-described process; if the process is chaotic, the agent will speed up the chaos.
 

@@ -63,7 +63,7 @@ The sums: we get 3×0.3 + 4×0.2 + 3×0.3 + 5×0.2 = 3.6. Centre A gets 1.5 + 0.
 
 ## From Level Marketing's experience: reading the ads column
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects behind us. You cannot see a competitor's cost per lead from outside, so record only what is visible: the offer, the format and the start date.
+We are a marketing agency in Tashkent, three years old, with more than 200 projects behind us. You cannot see a competitor's cost per lead from outside, so record only what is visible: the offer, the format and the start date.
 
 For your own side of the comparison, here are average lead costs across our ad accounts (Meta lead-form ads):
 

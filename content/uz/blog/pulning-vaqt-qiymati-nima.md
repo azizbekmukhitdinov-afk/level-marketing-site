@@ -43,7 +43,7 @@ Mijoz 12 000 000 so‘mlik xaridni 12 oyda oyiga 1 000 000 dan to‘lasa, sotuvc
 
 ## Level Marketing tajribasi: reklama xarajati bugun, qaytim keyin
 
-Marketingda ham pulning vaqti bor. Reklama puli bugun ketadi, mijoz esa bir necha haftadan keyin to‘lashi mumkin. Biz Toshkentdagi marketing agentlikmiz; 3 yildan beri ishlaymiz, 50 dan ortiq loyiha. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi B2B va ishlab chiqarishda $1,89, ko‘chmas mulkda $2,02 — bular arizalar narxi, sotuv emas.
+Marketingda ham pulning vaqti bor. Reklama puli bugun ketadi, mijoz esa bir necha haftadan keyin to‘lashi mumkin. Biz Toshkentdagi marketing agentlikmiz; 3 yildan beri ishlaymiz, 200 dan ortiq loyiha. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi B2B va ishlab chiqarishda $1,89, ko‘chmas mulkda $2,02 — bular arizalar narxi, sotuv emas.
 
 Tavsiyamiz: har bir kanal uchun nafaqat lid narxini, balki pul qaytguncha o‘tgan kunlarni ham yozib boring; tez qaytadigan kanal qimmatroq ko‘rinsa ham aylanma uchun foydaliroq bo‘lishi mumkin. Buni birga tahlil qilish uchun [bepul auditga yoziling](/ariza/).
 

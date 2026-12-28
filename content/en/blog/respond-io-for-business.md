@@ -77,7 +77,7 @@ If the qualification result goes to a CRM, the same rules as in [Connect a Meta 
 
 ## From Level Marketing's experience: the first minutes after a lead arrives
 
-Level Marketing is a marketing agency in Tashkent, 3 years on the market: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of budgets in Meta ad accounts. We are not a respond.io reseller and do not claim to have worked with it; below is our experience with leads from ads.
+Level Marketing is a marketing agency in Tashkent, 3 years on the market: 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of budgets in Meta ad accounts. We are not a respond.io reseller and do not claim to have worked with it; below is our experience with leads from ads.
 
 Average cost per lead across our ad accounts (lead-form ads, up to November 2026):
 

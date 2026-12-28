@@ -52,7 +52,7 @@ What the analysis needs, the reason and timing, is kept, and identifying parts a
 
 ## From Level Marketing's experience: a summary is enough
 
-Level Marketing is a marketing agency in Tashkent with over 50 projects in 3 years, and we have managed more than $700,000 of ad budgets through Meta ad accounts. Ad analysis hardly ever needs personal data: spend, number of leads, lead cost and stages answer the questions.
+Level Marketing is a marketing agency in Tashkent with over 200 projects in 3 years, and we have managed more than $700,000 of ad budgets through Meta ad accounts. Ad analysis hardly ever needs personal data: spend, number of leads, lead cost and stages answer the questions.
 
 For example, across our ad accounts the average lead-form cost in B2B and production is $1.89, with $1.33 in the regions and $2.18 in Tashkent. Reaching that conclusion needs no names or phone numbers. We advise giving AI a table grouped by region and source instead of a CRM export. To discuss how to build a lead report, [request a free audit](/en/request/).
 

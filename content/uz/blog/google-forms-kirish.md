@@ -74,7 +74,7 @@ Forma tuzish, test va javoblarni Telegram’ga uzatish alohida yozilgan: [Google
 
 ## Level Marketing tajribasi: ortiqcha kirish talabi arizani yo‘qotadi
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyihada qatnashganmiz. Mijozdan ariza yig‘ayotgan biznesga maslahatimiz: forma reklamadan kelgan odamga akkauntsiz ochilsin. Har bir ortiqcha qadamda kimdir ketib qoladi, reklama puli esa sarflangan bo‘ladi.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyihada qatnashganmiz. Mijozdan ariza yig‘ayotgan biznesga maslahatimiz: forma reklamadan kelgan odamga akkauntsiz ochilsin. Har bir ortiqcha qadamda kimdir ketib qoladi, reklama puli esa sarflangan bo‘ladi.
 
 Reklamani yoqishdan oldin havolani boshqa odamning telefonida ochib ko‘ring: o‘z qurilmangizda siz allaqachon kirgansiz va muammoni sezmaysiz.
 

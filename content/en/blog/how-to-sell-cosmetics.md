@@ -49,7 +49,7 @@ Illustrative example: cleanser 90,000 soum, cream 160,000, sunscreen 120,000, 37
 
 ## From Level Marketing's experience: advice for beauty retail
 
-We are Level Marketing, a Tashkent marketing agency with 3 years of work, more than 50 projects and more than 30 brands trusting us. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on openings and video length come from that review.
+We are Level Marketing, a Tashkent marketing agency with 3 years of work, more than 200 projects and more than 30 brands trusting us. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on openings and video length come from that review.
 
 Our advice to a cosmetics shop: open a video with the customer's problem, not the box, and show a recognisable situation in the first two seconds. Answer a question from Instagram or Telegram within 30 minutes, since buyers write to several sellers at once. Ask what skin it is for and offer two options. Note at the till, with a tag or code word, which video brought a real purchase.
 

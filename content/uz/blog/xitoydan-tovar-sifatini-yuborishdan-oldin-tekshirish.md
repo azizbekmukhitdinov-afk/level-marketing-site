@@ -65,7 +65,7 @@ Chegara oshgan, demak partiya qabul qilinmaydi. Agar ulush butun partiyaga o‘x
 
 ## Level Marketing tajribasi: braklangan tovarni reklama qutqarmaydi
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, 50 dan ortiq loyihada qatnashganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida o‘rtacha lid narxi 0,39 dollar, muddatli to‘lov bilan esa 0,16 dan 0,47 dollargacha oralig‘ida bo‘ladi. Ariza arzon tushishi mumkin, lekin sifatsiz partiya kelsa, o‘sha arizalar qaytarish va shikoyatga aylanadi.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, 200 dan ortiq loyihada qatnashganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida o‘rtacha lid narxi 0,39 dollar, muddatli to‘lov bilan esa 0,16 dan 0,47 dollargacha oralig‘ida bo‘ladi. Ariza arzon tushishi mumkin, lekin sifatsiz partiya kelsa, o‘sha arizalar qaytarish va shikoyatga aylanadi.
 
 Shuning uchun maslahatimiz: reklama ssenariysini faqat tekshirilgan namuna qo‘lingizda bo‘lgach yozing va videoda aynan shu mahsulotni ko‘rsating. Elektronika yo‘nalishi sizni qiziqtirsa, shu sohadagi do‘kon bilan ishimiz haqidagi ochiq keysimizni ham ko‘rib chiqing: [iComfort keysi](/blog/keys-icomfort/). Yangi partiyani sotishga tayyorlanayotgan bo‘lsangiz, [bepul auditga yoziling](/ariza/) — reklama va savdo jarayonini birga ko‘rib chiqamiz.
 

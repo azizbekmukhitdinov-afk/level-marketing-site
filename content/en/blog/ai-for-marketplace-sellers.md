@@ -75,7 +75,7 @@ Upload an export of in-marketplace ads or external traffic and ask for deviation
 
 ## From Level Marketing's experience: numbers you can trust, and reply speed
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 50+ projects and over $700,000 of ad budgets in Meta accounts. We do not keep an average cost per lead for ads inside marketplaces, so we do not invent one; what we have is experience with online stores and electronics shops.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 200+ projects and over $700,000 of ad budgets in Meta accounts. We do not keep an average cost per lead for ads inside marketplaces, so we do not invent one; what we have is experience with online stores and electronics shops.
 
 In electronics and tools stores, the average cost per lead across our ad accounts is $0.39 (≈ $12,000 spend, ≈ 30,000 leads, Meta lead-form ads, up to November 2026); with an instalment offer it is $0.16–0.47. These are ad numbers, not sales. The lesson for a seller: payment terms (instalments) and the price stated in the offer change this figure too.
 

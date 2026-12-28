@@ -76,7 +76,7 @@ Generatsiya qilingan rasm kerak bo‘lsa, alohida generator oling va uning tijor
 
 ## Level Marketing tajribasi: bepul trek ham sinovdan o‘tishi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi, uch yoshda, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. O‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxi bo‘yicha solishtirdik, birinchi soniyalar va video uzunligi qoidalarimiz shundan chiqqan. Stok musiqa tanlash uchun bundan bitta qoida kelib chiqadi: tovush birinchi uch soniya va ovozga xizmat qiladi, aksincha emas.
+Level Marketing — Toshkentdagi marketing agentligi, uch yoshda, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. O‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxi bo‘yicha solishtirdik, birinchi soniyalar va video uzunligi qoidalarimiz shundan chiqqan. Stok musiqa tanlash uchun bundan bitta qoida kelib chiqadi: tovush birinchi uch soniya va ovozga xizmat qiladi, aksincha emas.
 
 Bepul trek tanlashda bu nega muhim. Pullik qamrovdagi video kancaga va odamlar qancha ko‘rishiga qarab baholanadi. Birinchi gapni bosib ketadigan baland musiqa ushlab turishni pasaytiradi va lid qimmatlashadi. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma lidi ta’limda taxminan $1,59, tibbiyotda $0,49, mebel va interyerda $4,39 turadi, shuning uchun $300 sinovda bir xil «bosilgan» video bir nishada o‘nlab lid, boshqasida bir necha lid degani.
 

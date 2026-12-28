@@ -56,7 +56,7 @@ Copy it and adjust.
 
 ## From Level Marketing's experience: rules in advertising
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have managed more than 700,000 dollars of ad budgets in Meta ad accounts and taken part in over 50 projects. In advertising, compliance is not theory: a rejected ad, a blocked account or a wrong promise stops the flow of enquiries at once. So we advise checking three things before launch: whether the promise is backed by documents, whether a licensed service has its permit and who will see the data from the form.
+Level Marketing is a marketing agency in Tashkent, three years old. We have managed more than 700,000 dollars of ad budgets in Meta ad accounts and taken part in over 200 projects. In advertising, compliance is not theory: a rejected ad, a blocked account or a wrong promise stops the flow of enquiries at once. So we advise checking three things before launch: whether the promise is backed by documents, whether a licensed service has its permit and who will see the data from the form.
 
 Our team has more than 25 specialists in targeting, SMM, video and analytics, and one question helps each of them: can the client prove this promise? A practical method is a one-page note for every promotion with terms, dates, limits and the person responsible. When the sales manager answers from the same page, the advert and the phone call never contradict each other.
 

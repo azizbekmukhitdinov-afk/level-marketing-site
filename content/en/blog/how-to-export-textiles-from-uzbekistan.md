@@ -63,7 +63,7 @@ Profit is 12,000,000 soums, 6.25% of revenue. If the rate falls 3% to 11,640, re
 
 ## From Level Marketing's experience: material that builds trust
 
-Level Marketing is a Tashkent marketing agency, three years old, with over 25 specialists and more than 50 projects. We have more than ten projects in manufacturing and B2B. In our Meta accounts the average lead there cost 1.89 dollars (1.33 in the regions, 2.18 in Tashkent).
+Level Marketing is a Tashkent marketing agency, three years old, with over 25 specialists and more than 200 projects. We have more than ten projects in manufacturing and B2B. In our Meta accounts the average lead there cost 1.89 dollars (1.33 in the regions, 2.18 in Tashkent).
 
 Those are domestic leads, not a promise for exports. Our suggestion: before going abroad, prepare a factory video, a colour catalogue, a size chart and copies of certificates. We have video editors and produce Reels in 48 hours. In B2B a call button often works better than a form. Answer foreign enquiries fast, because buyers write to several factories at once. We can draft the plan in a [free audit](/en/request/). On factory marketing see [Garment factory marketing: winning brand and export orders](/en/blog/garment-factory-marketing/).
 

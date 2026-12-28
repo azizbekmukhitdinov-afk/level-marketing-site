@@ -51,7 +51,7 @@ If volume is fixed at, say, 800 units, change B1 instead. The break-even price i
 
 ## From Level Marketing's experience: from target to budget
 
-Level Marketing is a 3-year-old marketing agency in Tashkent with more than 50 projects. An ad plan can also be worked from the goal: the sales needed, the share of leads that buy and the lead cost give the budget.
+Level Marketing is a 3-year-old marketing agency in Tashkent with more than 200 projects. An ad plan can also be worked from the goal: the sales needed, the share of leads that buy and the lead cost give the budget.
 
 In our accounts the average lead in clinics and medicine costs $0.49, but it ranges from $0.15 to $3 depending on the service. So we advise against plugging an average into Goal Seek: take price and conversion from a small test of your own service and calculate the worst case too. A cheap enquiry does not guarantee a sale.
 

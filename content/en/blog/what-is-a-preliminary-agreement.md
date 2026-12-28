@@ -56,7 +56,7 @@ Illustrative example: a café owner reserves 40 m² in a mall under construction
 
 ## From Level Marketing's experience: terms first, ads second
 
-Before launching a new site it helps to settle the agreements and the money, because marketing depends on them. We are a Tashkent agency, three years old, with more than 50 projects behind us. We start with a brief and the starting point, write a strategy as plan against actual, and only then produce content and launch. In our ad accounts an enquiry in real estate and construction costs $2.02 on average: $1.29 across the country and $2.75 in the regions. That is the price of an enquiry, not of a sale, but it is a useful budgeting guide.
+Before launching a new site it helps to settle the agreements and the money, because marketing depends on them. We are a Tashkent agency, three years old, with more than 200 projects behind us. We start with a brief and the starting point, write a strategy as plan against actual, and only then produce content and launch. In our ad accounts an enquiry in real estate and construction costs $2.02 on average: $1.29 across the country and $2.75 in the regions. That is the price of an enquiry, not of a sale, but it is a useful budgeting guide.
 
 Our advice: while the main contract date is uncertain, do not run mass advertising; test demand on a small budget first. A related example is the [Global Avenue case](/en/blog/case-global-avenue/) if you work in property. For your project, [request a free audit](/en/request/).
 

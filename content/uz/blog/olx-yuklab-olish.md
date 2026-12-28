@@ -50,7 +50,7 @@ Windows yoki Mac uchun rasmiy OLX dasturini topmadik. Kompyuterda brauzerda [olx
 
 ## Level Marketing tajribasi: ilovani o‘rnatdingizmi, endi javob tezligi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada ishlaganmiz. Arizaga 30 daqiqa ichida javob berishni tartib qilganmiz: e’lonlar platformasida ham xaridor bir vaqtda bir nechta sotuvchiga yozadi va birinchi javob bergan suhbatni boshlaydi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis bilan 200 dan ortiq loyihada ishlaganmiz. Arizaga 30 daqiqa ichida javob berishni tartib qilganmiz: e’lonlar platformasida ham xaridor bir vaqtda bir nechta sotuvchiga yozadi va birinchi javob bergan suhbatni boshlaydi.
 
 Sotuvchiga maslahatimiz: ilovada bildirishnomalarni yoqing, telefonda ovozini o‘chirmang va e’londagi raqamga kim javob berishini aniq belgilang. Uyali raqam xodimning shaxsiy telefonida bo‘lsa, qo‘ng‘iroqlar va yozishmalar u ketganda yo‘qoladi, shuning uchun korxonaga alohida raqam oling. Haftada bir marta javobsiz qolgan xabarlarni ko‘rib chiqing. E’lon matni va bir qo‘ng‘iroq narxini hisoblashni [OLX.uz biznes uchun](/blog/olx-uz-biznes-uchun/) maqolasida yozganmiz. OLX’dan tashqari reklamani ham tekshirmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

@@ -53,7 +53,7 @@ To (client). Under contract No. … we confirm delivery of (goods, quantity) by 
 
 ## From Level Marketing's experience: write promises with numbers and dates
 
-Level Marketing is a Tashkent agency working for 3 years with more than 50 projects. The word “guarantee” is often misunderstood in marketing: the cost of a lead on a platform depends on season, offer and how the sales team replies. So instead of guaranteeing a result figure, we advise recording work and dates: when the monthly report is delivered, how long a Reel takes (48 hours in our case) and how fast a lead is answered (30 minutes for us).
+Level Marketing is a Tashkent agency working for 3 years with more than 200 projects. The word “guarantee” is often misunderstood in marketing: the cost of a lead on a platform depends on season, offer and how the sales team replies. So instead of guaranteeing a result figure, we advise recording work and dates: when the monthly report is delivered, how long a Reel takes (48 hours in our case) and how fast a lead is answered (30 minutes for us).
 
 The same logic works for a letter to a client: what we do, by when and what depends on you. To have us check that the promises in your offers are honest and achievable, [request a free audit](/en/request/).
 

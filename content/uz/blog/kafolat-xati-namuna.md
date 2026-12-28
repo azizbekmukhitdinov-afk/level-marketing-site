@@ -53,7 +53,7 @@ Diqqat: bu xat qo‘yilgan shartlar bajarilganda ishga qabul qilish niyatini bil
 
 ## Level Marketing tajribasi: va’dani raqam va sana bilan yozing
 
-Level Marketing — Toshkentdagi 3 yillik agentlik, 50 dan ortiq loyihada ishlagan. Marketingda «kafolat» so‘zi eng ko‘p noto‘g‘ri tushuniladi: reklama platformasidagi ariza narxi mavsum, taklif va sotuv jamoasining javobiga bog‘liq. Shuning uchun natija raqamini kafolatlash o‘rniga, bajariladigan ishni va uning sanasini yozishni tavsiya qilamiz: masalan, oylik hisobot qachon beriladi, Reels qancha muddatda tayyorlanadi (bizda 48 soat) va lidga javob qancha vaqtda beriladi (bizda 30 daqiqa).
+Level Marketing — Toshkentdagi 3 yillik agentlik, 200 dan ortiq loyihada ishlagan. Marketingda «kafolat» so‘zi eng ko‘p noto‘g‘ri tushuniladi: reklama platformasidagi ariza narxi mavsum, taklif va sotuv jamoasining javobiga bog‘liq. Shuning uchun natija raqamini kafolatlash o‘rniga, bajariladigan ishni va uning sanasini yozishni tavsiya qilamiz: masalan, oylik hisobot qachon beriladi, Reels qancha muddatda tayyorlanadi (bizda 48 soat) va lidga javob qancha vaqtda beriladi (bizda 30 daqiqa).
 
 Mijozga xat yozganda ham shu tartib ishlaydi: biz nima qilamiz, qachon va nima sizga bog‘liq. Takliflaringizdagi va’dalar ochiq va bajariladigan bo‘lishini tekshirib berishimiz uchun [bepul auditga ariza qoldiring](/ariza/).
 

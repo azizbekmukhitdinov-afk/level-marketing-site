@@ -51,7 +51,7 @@ Agar maqsad faqat sayt yoki CRM bo‘lsa, ko‘pincha [tayyor SaaS xizmat](/blog
 
 ## Level Marketing tajribasi: sayt ochilmasa reklama kuyadi
 
-Level Marketing — Toshkentdagi agentlik. Biz 50 dan ortiq loyihada ishlaganmiz. Reklama arizani sayt yoki formaga olib keladi, shuning uchun sahifa sekin ochilsa yoki server ishlamasa, sarflangan pul foyda bermaydi. Ish jarayonimizda ishga tushirishdan keyin optimallashtirish bosqichi bor, unda reklama natijasi bilan birga ariza qabul qilish yo‘li ham tekshiriladi.
+Level Marketing — Toshkentdagi agentlik. Biz 200 dan ortiq loyihada ishlaganmiz. Reklama arizani sayt yoki formaga olib keladi, shuning uchun sahifa sekin ochilsa yoki server ishlamasa, sarflangan pul foyda bermaydi. Ish jarayonimizda ishga tushirishdan keyin optimallashtirish bosqichi bor, unda reklama natijasi bilan birga ariza qabul qilish yo‘li ham tekshiriladi.
 
 Bizning hisobimiz bo‘yicha agentlik Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqargan, shuning uchun sahifa ishlashini reklama xarajatining bir qismi deb qaraymiz. Sayt ishlamay qolsa, reklamani to‘xtatadigan odamni oldindan belgilashni va unga kabinetga kirish huquqini berib qo‘yishni maslahat beramiz.
 

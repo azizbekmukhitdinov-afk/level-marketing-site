@@ -117,7 +117,7 @@ Read the result before returning it to the board: AI may call a hook "strong" by
 
 ## From Level Marketing's experience: turning a workshop into a decision
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, 30+ brands that trust us and more than 50 projects. Gathering ideas together is only the start: our process has 6 steps — brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. The "plan versus actual" comparison at month end fits a retro board naturally.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, 30+ brands that trust us and more than 200 projects. Gathering ideas together is only the start: our process has 6 steps — brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. The "plan versus actual" comparison at month end fits a retro board naturally.
 
 Practical advice: do not argue about hooks, test them in ads. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on hooks and video length come from that. So launch the three hooks from the board at once and pick the winner by the number. On the metrics: [Meta video ad metrics](/en/blog/meta-video-ad-metrics/).
 

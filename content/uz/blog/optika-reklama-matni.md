@@ -121,7 +121,7 @@ Jadvaldagi qatorlar sizning real shartlaringiz bilan mos bo‘lishi shart: ish v
 
 ## Level Marketing tajribasi: matn va kreativ qanday tekshiriladi
 
-Biz — Toshkentdagi Level Marketing: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Optika uchun alohida lid narxi raqamini keltirmaymiz — bu soha bo‘yicha ishonchli o‘rtacha ko‘rsatkichimizni boshqa soha raqami bilan almashtirmaymiz.
+Biz — Toshkentdagi Level Marketing: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Optika uchun alohida lid narxi raqamini keltirmaymiz — bu soha bo‘yicha ishonchli o‘rtacha ko‘rsatkichimizni boshqa soha raqami bilan almashtirmaymiz.
 
 Matn yozishda bizga yordam beradigan narsalar:
 

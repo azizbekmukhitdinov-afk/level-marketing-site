@@ -38,7 +38,7 @@ A logo identifies the company and does not change. A mascot acts and reacts to s
 
 ## From Level Marketing's experience: does the character win the first second?
 
-We are a marketing agency in Tashkent with more than 50 projects, and video is a large part of our work. Conversations about mascots often start with drawing style; we suggest starting with the video script. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, and our rules on openings and length come from that work. A character should pass the same test: not because it is cute, but because viewers keep watching.
+We are a marketing agency in Tashkent with more than 200 projects, and video is a large part of our work. Conversations about mascots often start with drawing style; we suggest starting with the video script. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, and our rules on openings and length come from that work. A character should pass the same test: not because it is cute, but because viewers keep watching.
 
 A practical approach is to shoot one script twice, once voiced by the character and once by a staff member. Split the budget equally and compare cost per lead. In our education accounts the average lead costs 1.59 dollars, but your result depends on your offer and audience, so measure your own. If you want help setting up such a test, [request a free audit](/en/request/).
 

@@ -52,7 +52,7 @@ Bu uchtasi bir-biridan uzilmasligi kerak. Sotuv rejasi daromadni belgilaydi, mar
 
 ## Level Marketing tajribasi: reja va fakt
 
-Level Marketing — Toshkentdagi marketing agentligi. Biz 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor va 50 dan ortiq loyihada qatnashganmiz. Ishimiz olti bosqichli: brif yoki nuqta A, strategiya (reja va fakt bilan), kontent, ishga tushirish, optimizatsiya va nuqta B hisoboti. Har oylik hisobotni mijozning ofisida yuzma-yuz topshiramiz.
+Level Marketing — Toshkentdagi marketing agentligi. Biz 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor va 200 dan ortiq loyihada qatnashganmiz. Ishimiz olti bosqichli: brif yoki nuqta A, strategiya (reja va fakt bilan), kontent, ishga tushirish, optimizatsiya va nuqta B hisoboti. Har oylik hisobotni mijozning ofisida yuzma-yuz topshiramiz.
 
 Maslahatimiz: marketing rejasini lid narxidan teskari hisoblang. Reklama kabinetlarimiz bo‘yicha Meta lid formalarida o‘rtacha lid narxi ta’limda $1,59, B2B va ishlab chiqarishda $1,89. Bu reklama raqamlari, sotuv emas; o‘zingizning kanalingizda sinov o‘tkazib, haqiqiy narxni rejaga kiriting. Reja yozilgandan keyin uni har hafta faktga solishtiring — shu odat rejaning o‘zidan muhimroq. Rejaga javob tezligini ham kiriting: biz lidga 30 daqiqa ichida javob beramiz, siz ham arizaga kim va qancha vaqtda qaytishini yozib qo‘ying. Reja va voronkangizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

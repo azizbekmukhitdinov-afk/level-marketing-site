@@ -82,7 +82,7 @@ Zia's call transcription and summary feature is listed on the official page. Tes
 
 ## From Level Marketing's experience: start with a free CRM and know when to change it
 
-We are a marketing agency in Tashkent, 3 years in the market; we have worked on more than 50 projects and managed more than $700,000 of ad budgets in Meta accounts. In our CRM an AI assistant checks call quality and reminds the team about leads with no call.
+We are a marketing agency in Tashkent, 3 years in the market; we have worked on more than 200 projects and managed more than $700,000 of ad budgets in Meta accounts. In our CRM an AI assistant checks call quality and reminds the team about leads with no call.
 
 Average cost per lead across our ad accounts (lead forms, not sales):
 

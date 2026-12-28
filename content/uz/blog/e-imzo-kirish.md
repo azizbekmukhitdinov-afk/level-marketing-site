@@ -41,7 +41,7 @@ ERI bir necha davlat tizimida ishlatiladi. Masalan, Raqamli texnologiyalar vazir
 
 ## Level Marketing tajribasi: kalit bitta odamning kompyuterida qolmasin
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Har qanday jamoada bir qoida ishlaydi: muhim kirish bitta odamning xotirasiga bog‘langan bo‘lsa, ish o‘sha odam yo‘qligida to‘xtaydi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Har qanday jamoada bir qoida ishlaydi: muhim kirish bitta odamning xotirasiga bog‘langan bo‘lsa, ish o‘sha odam yo‘qligida to‘xtaydi.
 
 ERI uchun amaliy tartib: kimda qaysi kalit borligini, muddati qachon tugashini va qaysi kompyuterda turishini bitta jadvalga yozing. Parolni jadvalga yozmang. Kalitni ishlatadigan xodim ketganda, uni topshirish ro‘yxatiga qo‘shing. Muddatdan bir oy oldin yangilashni kalendarga belgilang. Arizalarga javobda ham shunday intizom kerak: bizda lidga 30 daqiqa ichida javob beriladi, demak kirish muammosi ishni to‘xtatib qo‘ymasligi lozim. Marketing va sotuv jarayonlaringizni ham tartibga solmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

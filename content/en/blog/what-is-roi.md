@@ -50,7 +50,7 @@ Inside advertising people usually use [ROMI](/en/blog/how-to-calculate-romi/) an
 
 ## From Level Marketing's experience: starting ROI in advertising
 
-Level Marketing is a marketing agency in Tashkent; in 3 years we have run more than 50 projects. ROI for ads often stops at cost per lead because sales data never reaches the CRM. So we advise closing the chain first: spend → lead → meeting → sale → margin.
+Level Marketing is a marketing agency in Tashkent; in 3 years we have run more than 200 projects. ROI for ads often stops at cost per lead because sales data never reaches the CRM. So we advise closing the chain first: spend → lead → meeting → sale → margin.
 
 Across our accounts the average lead costs $4.39 in furniture and interior and $0.39 in electronics stores. These are ad figures, not sales: a cheap lead does not give a high ROI by itself. In any niche our standard is to reply to a lead within 30 minutes; a delay shrinks the profit in your table too.
 

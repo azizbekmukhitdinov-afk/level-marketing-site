@@ -81,7 +81,7 @@ Reels yoki obzor video uchun diktor ovozi. Tekshirish: 20 soniyalik bitta matnni
 
 ## Level Marketing tajribasi: nutqni matnga aylantirish nimaga yaraydi
 
-Biz — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 30 dan ortiq brend va 50 dan ortiq loyiha bilan. Shu davrda o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxi bilan solishtirdik. Xulosa: nutq matnga aylanganda uni sanash, solishtirish va qoida chiqarish mumkin bo‘ladi. Sotuv qo‘ng‘iroqlari uchun ham shu mantiq to‘g‘ri.
+Biz — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 30 dan ortiq brend va 200 dan ortiq loyiha bilan. Shu davrda o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxi bilan solishtirdik. Xulosa: nutq matnga aylanganda uni sanash, solishtirish va qoida chiqarish mumkin bo‘ladi. Sotuv qo‘ng‘iroqlari uchun ham shu mantiq to‘g‘ri.
 
 Bizning qoidamiz: lidga 30 daqiqa ichida javob beramiz. Qo‘ng‘iroq yozuvini matnga aylantirishning birinchi foydasi ham shu: «qaysi lidga qancha vaqtda javob berildi» va «suhbatda nima deyildi» ko‘rinadi.
 

@@ -64,7 +64,7 @@ Natijani tekshirganda uch narsaga qarang: logotip va yozuv saqlandimi, rang va s
 
 ## Level Marketing tajribasi: AI kadr qachon reklamaga yaraydi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan ishlagan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan ishlagan.
 
 O‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz; shu tahlil hook va uzunlik qoidalarimizning asosi. Bu sizning AI video qarorlaringiz uchun uch xulosa beradi:
 

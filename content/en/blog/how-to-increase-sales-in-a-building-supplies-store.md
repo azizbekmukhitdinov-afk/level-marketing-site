@@ -51,7 +51,7 @@ Illustrative example: a 24 m² floor with 10% reserve needs 26.4 m² of laminate
 
 ## From Level Marketing's experience: location changes lead cost
 
-Level Marketing is a marketing agency in Tashkent; in 3 years we have worked on more than 50 projects. Across our ad accounts, a lead-form lead for electronics and tools stores averaged $0.39 (all periods to November 2026; this is the cost of an enquiry, not a sale). For one tools store, a Tashkent-only audience cost $0.68 per lead and a country-wide audience $0.45.
+Level Marketing is a marketing agency in Tashkent; in 3 years we have worked on more than 200 projects. Across our ad accounts, a lead-form lead for electronics and tools stores averaged $0.39 (all periods to November 2026; this is the cost of an enquiry, not a sale). For one tools store, a Tashkent-only audience cost $0.68 per lead and a country-wide audience $0.45.
 
 The practical rule: for heavy, low-priced materials such as cement or bricks, limit advertising to your delivery area; for compact tools and plumbing parts, test other regions too. A cheap enquiry is not money in the till, so record who answered it and when. A wholesale example is described in [TEH case: a power tools wholesaler goes online — 18,661 enquiries at $0.51 each](/en/blog/case-teh-power-tools/). You can [request a free audit](/en/request/) for your shop.
 

@@ -77,7 +77,7 @@ About 2.5 hours in total. The annual Personal plan is $10 × 12 = $120; at an il
 
 ## From Level Marketing's experience: landing pages, leads and reply speed
 
-Level Marketing is a Tashkent agency: three years, 25+ specialists, 30+ brands and more than 50 projects. Here is what we see where landing pages are built.
+Level Marketing is a Tashkent agency: three years, 25+ specialists, 30+ brands and more than 200 projects. Here is what we see where landing pages are built.
 
 Average cost per lead across our ad accounts (lead-form ads):
 

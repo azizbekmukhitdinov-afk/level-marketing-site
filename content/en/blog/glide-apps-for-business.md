@@ -52,7 +52,7 @@ The interface is in English; we found no official statement about Uzbek. Button 
 
 ## From Level Marketing's experience: write down point A before you build
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. In advertising we see one thing again and again: it is the process that breaks, not the tool.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. In advertising we see one thing again and again: it is the process that breaks, not the tool.
 
 We run an advertising project in 6 steps: brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B. The same order fits an internal app. Before you build, write point A as a number: "checking stock takes 40 minutes a day" or "visit results arrive 3 days late". Without point B the app will be pretty and useless.
 

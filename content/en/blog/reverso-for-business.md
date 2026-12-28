@@ -81,7 +81,7 @@ The translator's price is illustrative: at 40,000 soums per page, 12 pages cost 
 
 ## From Level Marketing's experience: a letter abroad and the local client's language
 
-Level Marketing is a marketing agency in Tashkent. We have worked for 3 years, have more than 50 projects and 25+ specialists, and have managed more than $700,000 in ad budgets in Meta accounts. A service like Reverso helps with a letter to a foreign partner, but with buyers a different rule applies: speak the client's language.
+Level Marketing is a marketing agency in Tashkent. We have worked for 3 years, have more than 200 projects and 25+ specialists, and have managed more than $700,000 in ad budgets in Meta accounts. A service like Reverso helps with a letter to a foreign partner, but with buyers a different rule applies: speak the client's language.
 
 Averages across our ad accounts (lead-form ads, not sales):
 

@@ -84,7 +84,7 @@ Oldindan buyurtmaning afzalligi uchta: sotuv oldindan ma’lum, gul miqdori aniq
 
 ## Level Marketing tajribasi: bayram cho‘qqilari va tez javob
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Gul do‘konlarining alohida raqamlarini keltirmaymiz — bu bo‘yicha o‘rtacha ko‘rsatkichimiz yo‘q; quyida boshqa nishalarda tasdiqlangan qoidalar.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 200 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Gul do‘konlarining alohida raqamlarini keltirmaymiz — bu bo‘yicha o‘rtacha ko‘rsatkichimiz yo‘q; quyida boshqa nishalarda tasdiqlangan qoidalar.
 
 Birinchi qoida — javob tezligi. Biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz, o‘z CRM’imizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi. Gulda bu qoida yanada qattiq: bayram kuni 30 daqiqa — bu mijoz allaqachon boshqa do‘konga yozgan degani. Shuning uchun cho‘qqida javob beradigan odam va soatlar jadvalini reklamadan oldin belgilang.
 

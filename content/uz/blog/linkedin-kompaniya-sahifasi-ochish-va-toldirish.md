@@ -71,7 +71,7 @@ Sahifa admini analitika bo‘limida tashrif va postlar ko‘rsatkichlarini ko‘
 
 ## Level Marketing tajribasi: B2B’da aloqa usuli muhim
 
-Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz, Meta kabinetlarida 700 ming dollardan ortiq byudjet boshqarilgan. B2B va ishlab chiqarish yo‘nalishida reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi $1,89: hududlarda $1,33, Toshkentda $2,18. B2B’da qo‘ng‘iroq tugmasi ko‘pincha formadan yaxshi ishlaydi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qilganmiz, Meta kabinetlarida 700 ming dollardan ortiq byudjet boshqarilgan. B2B va ishlab chiqarish yo‘nalishida reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi $1,89: hududlarda $1,33, Toshkentda $2,18. B2B’da qo‘ng‘iroq tugmasi ko‘pincha formadan yaxshi ishlaydi.
 
 Bu raqamlar Meta reklamasidan, LinkedIn’dan emas. Lekin maslahatimiz foydali: LinkedIn sahifasida ham mijoz bilan bog‘lanishning eng qisqa yo‘lini ko‘rsating — telefon, sayt yoki yozish imkoniyati. Ulgurji savdoning onlaynga chiqishiga misol: [TEH keysi: elektr asboblari ulgurjichisi onlayn savdoga chiqdi — $0,51 dan 18 661 ta murojaat](/blog/keys-teh-elektr-asboblar/).
 

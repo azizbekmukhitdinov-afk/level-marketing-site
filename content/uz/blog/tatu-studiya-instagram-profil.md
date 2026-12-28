@@ -70,7 +70,7 @@ Dizayn va muqovalar haqida: [Aktual Stories dizayni: muqovalar, tartib va ichida
 
 ## Level Marketing tajribasi: profil nega reklamadan oldin yig‘iladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Tatu salonlari bo‘yicha lid narxi raqamini keltirmaymiz: bu soha uchun ishonchli o‘rtachamiz yo‘q.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Tatu salonlari bo‘yicha lid narxi raqamini keltirmaymiz: bu soha uchun ishonchli o‘rtachamiz yo‘q.
 
 Profil bilan bog‘liq tajribamiz oddiy, lekin muhim:
 

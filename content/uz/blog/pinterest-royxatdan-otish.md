@@ -77,7 +77,7 @@ Batafsil tartib [rasmiy sahifada](https://help.pinterest.com/en/business/article
 
 ## Level Marketing tajribasi: akkaunt kimning nomida ochiladi
 
-Marketing agentligimiz Level Marketing Toshkentda ishlaydi va hisobimizda 50 dan ortiq loyiha bor. Har qanday platformada akkaunt ochishdan oldin beradigan maslahatimiz bitta: u xodimning shaxsiy pochtasiga emas, kompaniya boshqaradigan emailga ochilsin. Aks holda odam ishdan ketganda pinlar, statistika va reklama tarixi u bilan ketadi.
+Marketing agentligimiz Level Marketing Toshkentda ishlaydi va hisobimizda 200 dan ortiq loyiha bor. Har qanday platformada akkaunt ochishdan oldin beradigan maslahatimiz bitta: u xodimning shaxsiy pochtasiga emas, kompaniya boshqaradigan emailga ochilsin. Aks holda odam ishdan ketganda pinlar, statistika va reklama tarixi u bilan ketadi.
 
 Ikkinchisi: parolni parol menejerida saqlang, tiklash uchun ikkinchi kirish usulini ham ulang. Uchinchisi: ochilgan kuni bitta taxta yarating va uni mahsulot nomi bilan atang, shunda akkaunt bo‘sh turmaydi. Mijoz Pinterest’da sizni topsa, keyingi qadam (sayt yoki ariza havolasi) ko‘rinib turishi kerak. Reklama va arizalar yo‘lini birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

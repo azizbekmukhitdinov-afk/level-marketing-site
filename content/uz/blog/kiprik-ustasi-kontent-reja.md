@@ -83,7 +83,7 @@ Mijoz yuzi ko‘ringan har bir foto va videoga ruxsat oling, eng yaxshisi yozma 
 
 ## Level Marketing tajribasi: kontent rejadan keyin ham o‘lchov kerak
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha. Kontent reja bilan ishlaganda biz uchun asosiy narsa shu: reja har oy raqam bilan tekshirilishi kerak.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend va 200 dan ortiq loyiha. Kontent reja bilan ishlaganda biz uchun asosiy narsa shu: reja har oy raqam bilan tekshirilishi kerak.
 
 Biz taxminan 3 000 ta o‘z reklama videomizni matnga o‘tkazib, hook ko‘rsatkichi, ushlab turish va lid narxini solishtirganmiz; hook va video uzunligi bo‘yicha qoidalarimiz shu ishdan chiqqan. Kiprik ustasiga maslahat: har bir Reels’ni eng yaxshi natija — makro kadr — bilan boshlang, jarayonni undan keyin ko‘rsating.
 

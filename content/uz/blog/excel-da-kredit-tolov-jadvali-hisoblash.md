@@ -40,7 +40,7 @@ Har bir foizni alohida tekshirish uchun IPMT ham bor: =IPMT($B$4;1;$B$3;-$B$1) b
 
 ## Level Marketing tajribasi: to‘lovni reklama rejasi bilan birga ko‘ring
 
-Level Marketing — 3 yildan beri ishlayotgan Toshkent marketing agentligi; 50 dan ortiq loyihada qatnashganmiz. Kredit olib reklama yoki uskuna sotib olayotgan biznesga maslahatimiz: oylik to‘lovni rejalashtirilgan sotuv bilan yonma-yon qo‘ying va eng sust oyni ham hisobga kiriting. Reklama orqali kelgan arizaning narxi sohaga qarab farq qiladi: kabinetlarimizda mebelda o‘rtacha $4,39, ko‘chmas mulk va qurilishda $2,02.
+Level Marketing — 3 yildan beri ishlayotgan Toshkent marketing agentligi; 200 dan ortiq loyihada qatnashganmiz. Kredit olib reklama yoki uskuna sotib olayotgan biznesga maslahatimiz: oylik to‘lovni rejalashtirilgan sotuv bilan yonma-yon qo‘ying va eng sust oyni ham hisobga kiriting. Reklama orqali kelgan arizaning narxi sohaga qarab farq qiladi: kabinetlarimizda mebelda o‘rtacha $4,39, ko‘chmas mulk va qurilishda $2,02.
 
 Bu ariza narxi, sotuv emas. Undan sotuvgacha bo‘lgan konversiyani o‘z hisobingizdan oling, keyin qarzni ko‘tara olishingizni hisoblang. Reklama qismini tahlil qilish uchun [bepul audit](/ariza/) mavjud.
 

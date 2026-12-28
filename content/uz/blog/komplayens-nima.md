@@ -56,7 +56,7 @@ Quyidagi shablonni ko‘chirib, o‘zingizga moslang.
 
 ## Level Marketing tajribasi: reklamada qoidaga rioya
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi. Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz, 50 dan ortiq loyihada ishlaganmiz. Reklamada komplayens nazariya emas: rad etilgan e’lon, bloklangan kabinet yoki noto‘g‘ri va’da to‘g‘ridan-to‘g‘ri arizalar oqimini to‘xtatadi. Shuning uchun maslahatimiz — reklama ishga tushishidan oldin uch narsani tekshiring: matndagi va’da hujjat bilan tasdiqlanadimi, litsenziya talab qilinadigan xizmatda ruxsatnoma bormi va arizadagi ma’lumotni kim ko‘radi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi. Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz, 200 dan ortiq loyihada ishlaganmiz. Reklamada komplayens nazariya emas: rad etilgan e’lon, bloklangan kabinet yoki noto‘g‘ri va’da to‘g‘ridan-to‘g‘ri arizalar oqimini to‘xtatadi. Shuning uchun maslahatimiz — reklama ishga tushishidan oldin uch narsani tekshiring: matndagi va’da hujjat bilan tasdiqlanadimi, litsenziya talab qilinadigan xizmatda ruxsatnoma bormi va arizadagi ma’lumotni kim ko‘radi.
 
 Jamoamizda target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor va har biriga bir xil savol tegishli: bu va’dani mijoz isbotlay oladimi? Amaliy usul — har bir aksiya uchun bitta qisqa varaq: shartlar, muddat, cheklovlar va javobgar odam. Sotuv menejeri ham shu varaqdan javob bersa, reklama bilan qo‘ng‘iroqdagi gap bir-biriga zid bo‘lmaydi.
 

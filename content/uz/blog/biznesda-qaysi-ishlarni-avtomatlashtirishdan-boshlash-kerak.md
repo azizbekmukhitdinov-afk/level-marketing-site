@@ -77,7 +77,7 @@ Avval vazifani yozing, keyin vosita qidiring. Jadval va oddiy skript bitta jaray
 
 ## Level Marketing tajribasi: avval lid yo‘li
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 30 dan ortiq brend va 50 dan ortiq loyiha. Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 30 dan ortiq brend va 200 dan ortiq loyiha. Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz.
 
 Reklama ishlayotgan biznesga birinchi nomzod sifatida ariza yo‘lini maslahat beramiz: forma, CRM, signal, qo‘ng‘iroq. Sababi oddiy: har lid puli to‘langan. Kabinetlarimiz bo‘yicha o‘rtacha B2B va ishlab chiqarishda lid $1,89, ko‘chmas mulkda $2,02, ta’limda $1,59. O‘z me’yorimiz lidga 30 daqiqada javob berish, CRMimizdagi AI yordamchi esa qo‘ng‘iroqsiz lidlarni eslatadi.
 

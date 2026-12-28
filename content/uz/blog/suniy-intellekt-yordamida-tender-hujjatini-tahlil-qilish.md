@@ -52,7 +52,7 @@ Jadvaldagi qiymatlar shartli. «Yarim» belgisi qaror talab qiladi: hujjat yetar
 
 ## Level Marketing tajribasi: hujjatni jarayonga aylantirish
 
-Level Marketing — Toshkentdagi 3 yillik agentlik, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Ishimiz olti bosqichda ketadi: brif va boshlang‘ich holat, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish va hisobot. Tender arizasini ham shunday bosqichlarga bo‘lishni maslahat beramiz: avval talablarni yig‘ish, keyin mas’ullar, so‘ng ichki tekshiruv kuni. Yuborishdan oldingi tekshiruvni arizani yozmagan odamga bering, chunki muallif o‘z kamchiligini ko‘pincha sezmaydi. B2B yo‘nalishida reklama orqali mijoz izlayotgan bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
+Level Marketing — Toshkentdagi 3 yillik agentlik, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Ishimiz olti bosqichda ketadi: brif va boshlang‘ich holat, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish va hisobot. Tender arizasini ham shunday bosqichlarga bo‘lishni maslahat beramiz: avval talablarni yig‘ish, keyin mas’ullar, so‘ng ichki tekshiruv kuni. Yuborishdan oldingi tekshiruvni arizani yozmagan odamga bering, chunki muallif o‘z kamchiligini ko‘pincha sezmaydi. B2B yo‘nalishida reklama orqali mijoz izlayotgan bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 
 Yana bir amaliy qoida: har bosqichning mas’uli va sanasi bo‘lsin, ichki tekshiruv kunini topshirish muddatidan kamida ikki kun oldin belgilang. Shunda topilgan kamchilikni tuzatishga vaqt qoladi va ariza shoshilinch yuborilmaydi.
 

@@ -53,7 +53,7 @@ The $100 row is a planning budget, not the price of any one service: you check e
 
 ## From Level Marketing's experience: which numbers matter to a small business
 
-We are a marketing agency in Tashkent: three years in the market, 25+ specialists, 30+ brands and more than 50 projects. We have managed more than $700 000 of ad budgets in Meta accounts. Most small businesses run into exactly one question: what to do with the leads that advertising brings.
+We are a marketing agency in Tashkent: three years in the market, 25+ specialists, 30+ brands and more than 200 projects. We have managed more than $700 000 of ad budgets in Meta accounts. Most small businesses run into exactly one question: what to do with the leads that advertising brings.
 
 Average cost per lead across our ad accounts (lead-form ads; these are advertising numbers, not sales):
 

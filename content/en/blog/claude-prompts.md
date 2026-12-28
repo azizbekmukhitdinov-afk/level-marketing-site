@@ -116,7 +116,7 @@ More on Claude Code: [Claude Code: what it is and what a non-coder can build](/e
 
 ## From Level Marketing's experience: a prompt is a brief
 
-We are a marketing agency in Tashkent, three years in business, with more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects and 30+ brands. Our work runs in six steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. The same order fits a prompt: a prompt is a brief. Without point A (the situation and the document), the goal (point B) and a measure of success, neither a person nor a model can do precise work.
+We are a marketing agency in Tashkent, three years in business, with more than 25 specialists (targeting, SMM, video, analytics), more than 200 projects and 30+ brands. Our work runs in six steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. The same order fits a prompt: a prompt is a brief. Without point A (the situation and the document), the goal (point B) and a measure of success, neither a person nor a model can do precise work.
 
 Our portfolio holds more than 10 B2B and production projects, where long documents are common. Across our ad accounts the average cost per lead there is about $1.89 (Tashkent about $2.18, regions about $1.33). For B2B a call button often beats a form. These are ad numbers, not sales.
 

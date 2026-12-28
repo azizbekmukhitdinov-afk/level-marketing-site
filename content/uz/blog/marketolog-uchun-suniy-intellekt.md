@@ -102,7 +102,7 @@ Tejam — haftasiga 2 soat, oyiga taxminan 8 soat. Eng muhimi: tekshiruv vaqti *
 
 ## Level Marketing tajribasi: AI’ni jarayonga qanday joylaymiz
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan.
 
 AI haqida bizdagi ikki amaliy fakt. Birinchisi: o‘z reklama videolarimizdan taxminan 3 000 tasini transkripsiya qilib, hook ko‘rsatkichi, ushlab turish va lid narxini solishtirdik. Hook va video uzunligi bo‘yicha qoidalarimiz shu tahlildan chiqqan. Bundan maslahat: hook variantlarini AI’dan olish mumkin, lekin tanlovni raqam va inson ko‘zi hal qilsin. Ikkinchisi: o‘z CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlar haqida jamoani eslatadi. Ya’ni biz AI’ni «ijod» uchun emas, birinchi navbatda nazorat va tezlik uchun ishlatamiz.
 

@@ -48,7 +48,7 @@ Chakana savdo bilan YaTT sifatida shug‘ullanish mumkin, [faoliyat ro‘yxatida
 
 ## Level Marketing tajribasi: mavsum oldidan reklama
 
-Level Marketing — Toshkentdagi marketing agentlik; 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyihada ishtirok etganmiz. Mavsumiy savdoda biz maslahat beradigan tartib oddiy: reklamani bayramga bir hafta qolganda emas, kamida uch hafta oldin kichik byudjet bilan sinab ko‘rish. Shunda qaysi surat va taklif arzonroq ariza keltirishi bayramdan oldin ma’lum bo‘ladi.
+Level Marketing — Toshkentdagi marketing agentlik; 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyihada ishtirok etganmiz. Mavsumiy savdoda biz maslahat beradigan tartib oddiy: reklamani bayramga bir hafta qolganda emas, kamida uch hafta oldin kichik byudjet bilan sinab ko‘rish. Shunda qaysi surat va taklif arzonroq ariza keltirishi bayramdan oldin ma’lum bo‘ladi.
 
 Reklama kabinetlarimizda Toshkentga qaratilgan auditoriya ko‘p yo‘nalishlarda respublika bo‘yicha auditoriyadan qimmatroq. Sovg‘a to‘plami viloyatga yuborila oladigan tovar bo‘lsa, shu variantni ham sinang, faqat yetkazish narxini oldindan yozing. Xabarlarga 30 daqiqada javob bering: sovg‘a qidirayotgan odam tez qaror qiladi. Mavsum rejasini tuzish uchun [bepul auditga yoziling](/ariza/).
 

@@ -96,7 +96,7 @@ Bu summadan hali pulni yechish komissiyasi, soliq va reklama chiqmagan. Xulosa o
 
 ## Level Marketing tajribasi: xalqaro maydonchaga chiqishdan oldin mijoz qayerda sizni topadi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; bizda 25 dan ortiq mutaxassis va 50 dan ortiq loyiha bor, Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Quyida eBay’ga chiqmoqchi bo‘lgan hunarmand va eksportchi uchun marketing nuqtayi nazaridan uchta qoida.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; bizda 25 dan ortiq mutaxassis va 200 dan ortiq loyiha bor, Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Quyida eBay’ga chiqmoqchi bo‘lgan hunarmand va eksportchi uchun marketing nuqtayi nazaridan uchta qoida.
 
 Birinchi qoida: tashqi maydonchaga chiqmasdan oldin ichki talabni o‘lchang. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi sohaga qarab keskin farq qiladi: tibbiyotda taxminan $0,49, ta’limda $1,59, mebel va interyerda $4,39. Demak, «qaysi kanalda mijoz arzon» degan javob mahsulotga bog‘liq, maydonchaning nomiga emas. Hunarmand mahsulot uchun ham avval Instagram’da talab sinab ko‘riladi, keyin maydonchaga chiqiladi.
 

@@ -62,7 +62,7 @@ Premium connectors and Dataverse may need extra licensing. Document the app so i
 
 ## From Level Marketing's experience: process before app
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call, which is how our 30-minute reply rule is supported.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call, which is how our 30-minute reply rule is supported.
 
 A useful app for a small business can be very simple: enquiry, owner, status and due date. Add a source field for leads from ads so you can see which advert works.
 

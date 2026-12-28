@@ -53,7 +53,7 @@ Income is illustrative too: at 30,000 soums an hour and 13 hours a week, four we
 
 ## From Level Marketing's experience: samples beat words
 
-We are a marketing agency in Tashkent with more than 50 projects and over 25 specialists in ads, social media, video and analytics. We produce Reels within 48 hours, and we studied about 3,000 of our own ad videos, comparing how well the opening seconds hold attention and what a lead costs.
+We are a marketing agency in Tashkent with more than 200 projects and over 25 specialists in ads, social media, video and analytics. We produce Reels within 48 hours, and we studied about 3,000 of our own ad videos, comparing how well the opening seconds hold attention and what a lead costs.
 
 Our advice to a student: if you edit or write, practise the first three seconds separately and show two versions of each sample. That shows a client you learn fast. If you want to sell your services, or see how we work for businesses, [request a free audit](/en/request/).
 

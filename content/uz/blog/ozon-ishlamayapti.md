@@ -74,7 +74,7 @@ Kod faqat SMS bilan kelmaydi: u push-xabar, ilovadagi xavfsizlik chati, qo‘ng�
 
 ## Level Marketing tajribasi: sotuvchi uchun zaxira reja
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Marketpleys nosozligi sotuvchi uchun ayniqsa noqulay, chunki reklama puli ishlayotgan bo‘lsa ham buyurtma o‘tmaydi.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Marketpleys nosozligi sotuvchi uchun ayniqsa noqulay, chunki reklama puli ishlayotgan bo‘lsa ham buyurtma o‘tmaydi.
 
 Reklamani qayta yoqishdan oldin bitta sinov buyurtmasi qiling: kartochka ochiladimi va to‘lov o‘tadimi, ko‘ring.
 

@@ -50,7 +50,7 @@ We cannot answer precisely: Uzbekistan is not mentioned on the official pages, w
 
 ## From Level Marketing's experience: patient source matters more than a pretty schedule
 
-Level Marketing is a marketing agency in Tashkent: 3 years, more than 50 projects, over $700 000 of ad budgets managed in Meta accounts, 25+ specialists. Our portfolio has more than 15 clinic and medicine projects. Across our ad accounts (lead-form ads, all periods to November 2026) about $65 000 was spent on medicine, about 132 000 leads were received, and the average cost per lead was $0.49.
+Level Marketing is a marketing agency in Tashkent: 3 years, more than 200 projects, over $700 000 of ad budgets managed in Meta accounts, 25+ specialists. Our portfolio has more than 15 clinic and medicine projects. Across our ad accounts (lead-form ads, all periods to November 2026) about $65 000 was spent on medicine, about 132 000 leads were received, and the average cost per lead was $0.49.
 
 | Medicine metric | Value (our ad accounts) |
 |---|---|

@@ -57,7 +57,7 @@ While changing each one, check the recovery phone and email too: a former employ
 
 ## From Level Marketing's experience: one password, five people
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects behind it. In marketing, one account may need access for the ad specialist, the SMM manager and the client, so it is tempting to post the password in a chat.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects behind it. In marketing, one account may need access for the ad specialist, the SMM manager and the client, so it is tempting to post the password in a chat.
 
 Our advice: share roles, not passwords. In ad accounts and on pages, let everyone sign in with their own account; when someone leaves you remove one permission instead of changing everybody's password. For services without roles, use a shared folder in a password manager. To review how your business pages and accounts are organised from a marketing angle, [request a free audit](/en/request/).
 

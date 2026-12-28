@@ -45,7 +45,7 @@ Keep the case away from sunny windows, ovens and radiators. Leave the air gaps b
 
 ## From Level Marketing's experience: cold storage and the point of sale
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects. Over 10 businesses in restaurants, food and hotels are among our clients. We have no reliable average lead cost for this niche, so we give no figure.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects. Over 10 businesses in restaurants, food and hotels are among our clients. We have no reliable average lead cost for this niche, so we give no figure.
 
 Our advice is to keep the best seller at eye level and to show your own case in ads, not someone else's attractive photo. If you advertise to nearby residents, make it a habit to answer a message within 30 minutes. To go through a plan together, [book a free audit](/en/request/). The guide on [What is merchandising: shelves, store zones and the checkout](/en/blog/what-is-merchandising/) helps with layout. Photograph it in daylight and update the picture whenever the layout changes, so that shoppers see what they will actually find in the shop.
 

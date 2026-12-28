@@ -60,7 +60,7 @@ Nom peshlavhadagi yozuv bilan bir xil bo‘lsin, ortiqcha kalit so‘z qo‘shma
 
 ## Level Marketing tajribasi: manzilli biznes uchun xarita va reklama
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri 50 dan ortiq loyihada ishlaganmiz. Klinika va tibbiyotda lid-forma reklamasining o‘rtacha lid narxi hisob kabinetlarimiz bo‘yicha taxminan $0,49 bo‘lgan, stomatologiyada ma’lumot kamroq va $1,71 atrofida. Bu reklama kabinetlari raqamlari, mijozlar sotuvi emas. Lokatsiya muhim bo‘lgan bizneslarda reklamani va xarita kartochkasini birga o‘ylash kerak: reklamadan kelgan odam manzilni xaritada tekshiradi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri 200 dan ortiq loyihada ishlaganmiz. Klinika va tibbiyotda lid-forma reklamasining o‘rtacha lid narxi hisob kabinetlarimiz bo‘yicha taxminan $0,49 bo‘lgan, stomatologiyada ma’lumot kamroq va $1,71 atrofida. Bu reklama kabinetlari raqamlari, mijozlar sotuvi emas. Lokatsiya muhim bo‘lgan bizneslarda reklamani va xarita kartochkasini birga o‘ylash kerak: reklamadan kelgan odam manzilni xaritada tekshiradi.
 
 Amaliy maslahat: telefon, ish vaqti va fasad rasmi reklama matnidagi ma’lumot bilan mos kelsin. Lidga 30 daqiqa ichida javob berishni ham standart qiling. Hozirgi reklama va manzilli ma’lumotlaringizdagi nomuvofiqliklarni ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

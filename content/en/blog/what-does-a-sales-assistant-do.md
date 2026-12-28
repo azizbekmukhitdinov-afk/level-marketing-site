@@ -50,7 +50,7 @@ Illustrative example: 40 visitors and 10 buyers make a 25 per cent conversion. W
 
 ## From Level Marketing's experience: who greets the person from the advert
 
-Level Marketing is a three-year-old Tashkent agency with more than 25 specialists and over 50 projects. Across our accounts, Tashkent-only audiences cost more than country-wide ones in most niches, so losing a shopper who has arrived is especially costly.
+Level Marketing is a three-year-old Tashkent agency with more than 25 specialists and over 200 projects. Across our accounts, Tashkent-only audiences cost more than country-wide ones in most niches, so losing a shopper who has arrived is especially costly.
 
 Our CRM has an AI assistant that helps check the quality of sales calls. The same idea works in a shop, and this is our advice: once a week the manager observes one conversation and names one strength and one thing to fix. We recommend answering a customer who writes on Telegram within 30 minutes. For electronics, see the [iComfort case](/en/blog/case-icomfort/). A [free audit](/en/request/) can review the sales path together.
 

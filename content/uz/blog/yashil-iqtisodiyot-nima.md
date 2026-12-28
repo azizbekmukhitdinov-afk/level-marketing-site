@@ -52,7 +52,7 @@ Jadval ko‘rsatadiki, eng tez natija ko‘pincha qimmat uskunadan emas, isrofni
 
 ## Level Marketing tajribasi: ishlab chiqaruvchi buni mijozga qanday aytadi
 
-Level Marketing — 3 yillik Toshkent marketing agentligi, loyihalarimiz 50 tadan oshgan. Energiya tejaydigan uskuna yoki material sotadigan kompaniya odatda boshqa biznesga sotadi, shuning uchun B2B raqamlarimiz shu yerda asqotadi.
+Level Marketing — 3 yillik Toshkent marketing agentligi, loyihalarimiz 200 tadan oshgan. Energiya tejaydigan uskuna yoki material sotadigan kompaniya odatda boshqa biznesga sotadi, shuning uchun B2B raqamlarimiz shu yerda asqotadi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha, B2B va ishlab chiqarishda lid narxi $1.89 atrofida: viloyatlarda $1.33, Toshkentda $2.18. Amaliy qoida: auditoriyani faqat poytaxt bilan cheklamang, va B2B uchun forma o‘rniga qo‘ng‘iroq tugmasini ham sinab ko‘ring — bizda u ko‘pincha yaxshiroq ishlaydi. Bu reklama ko‘rsatkichlari, sotuv emas.
 

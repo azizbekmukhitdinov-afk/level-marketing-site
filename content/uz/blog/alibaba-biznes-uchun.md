@@ -86,7 +86,7 @@ Teskari tomon: o‘zbek ishlab chiqaruvchi yoki eksportchi tovar joylaydi. Aliba
 
 ## Level Marketing tajribasi: ulgurji xaridor bir vaqtda sotuvchi ham
 
-Level Marketing — Toshkentdagi marketing agentligi, bozorda uch yil, target, SMM, video va analitika bo‘yicha 25+ mutaxassis. 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi, bozorda uch yil, target, SMM, video va analitika bo‘yicha 25+ mutaxassis. 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan.
 
 Har bir importyor bir xil voronkaning narigi tomonida qoladi: partiya sotib oldingiz, endi uni sotish kerak. Reklama kabinetlarimiz bo‘yicha elektronika va asbob-uskuna do‘konlari lid-forma arizasi uchun o‘rtacha 0,39 dollar to‘laydi; bo‘lib to‘lash taklif qilinsa 0,16 dan 0,47 dollargacha. Asbob do‘koni uchun faqat Toshkent auditoriyasi taxminan 0,68 dollar, butun mamlakat bo‘yicha 0,45 dollar. Bu reklama raqamlari, sotuv emas, lekin ulardan importyorlar uchun qoida kelib chiqadi: arzonroq ariza odatda aniq taklifli ariza, ya’ni bo‘lib to‘lash yoki namuna narxi.
 

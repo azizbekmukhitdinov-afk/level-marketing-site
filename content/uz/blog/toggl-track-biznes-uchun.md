@@ -81,7 +81,7 @@ Hisobotdan ko‘rishingiz mumkin: 12 soat "tahrir"ga ketgan bo‘lsa, shartnomag
 
 ## Level Marketing tajribasi: reja va fakt bir jadvalda
 
-Biz — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitik) va 50 dan ortiq loyiha; Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjetni boshqarganmiz. Bu reklama byudjeti, sotuv emas.
+Biz — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitik) va 200 dan ortiq loyiha; Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjetni boshqarganmiz. Bu reklama byudjeti, sotuv emas.
 
 Vaqt hisobi bilan bevosita bog‘liq bir qoidamiz bor: strategiya bosqichida "reja va fakt" ni yonma-yon qo‘yamiz. Ishimiz 6 bosqichdan iborat — brif va A nuqtasi, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqtasi — va har bosqichda "rejada nima edi, amalda nima bo‘ldi" degan savol bor. Sizning vaqt hisobingiz ham xuddi shunday ishlaydi: reja soatlari va fakt soatlari bir jadvalda turadi.
 

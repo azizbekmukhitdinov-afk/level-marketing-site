@@ -69,7 +69,7 @@ Hisob namunasi (shartli): yillik reklama byudjeti 24 000 000 so‘m bo‘lsa va 
 
 ## Level Marketing tajribasi: mavsum va hudud raqamlarini reklama qarori bilan bog‘lash
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyihada Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Trends kabi vositaning ko‘rsatkichini reklama raqamlari bilan birga o‘qish kerak.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 200 dan ortiq loyihada Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Trends kabi vositaning ko‘rsatkichini reklama raqamlari bilan birga o‘qish kerak.
 
 Nishalar bo‘yicha reklama kabinetlarimizdagi o‘rtacha lid narxi (Meta lid-forma, 2026-yil noyabrgacha):
 

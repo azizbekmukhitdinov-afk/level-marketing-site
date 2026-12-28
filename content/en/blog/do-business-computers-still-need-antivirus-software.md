@@ -53,7 +53,7 @@ Microsoft's [Defender for Business page](https://www.microsoft.com/en-us/securit
 
 ## From Level Marketing's experience: accounts are the prize
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects behind it. A marketer's computer opens the ad account, social pages and customer enquiries, and we have managed more than $700,000 of budgets in Meta accounts.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects behind it. A marketer's computer opens the ad account, social pages and customer enquiries, and we have managed more than $700,000 of budgets in Meta accounts.
 
 So our advice is not to stop at buying antivirus. Keep cracked software off work computers, switch on a second factor for the ad account and remove a departing employee's access the same day. Antivirus replaces none of that.
 

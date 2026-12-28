@@ -71,7 +71,7 @@ Kompaniya turini hali tanlamagan bo‘lsangiz: [YaTT ochish: kimga mos, ro‘yxa
 
 ## Level Marketing tajribasi: davlat ishlarini reklama bilan bog‘lash
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan. Reklama ko‘pincha aynan shu portal orqali olinadigan hujjatlar sababli to‘xtab qoladi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend ishonadi, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan. Reklama ko‘pincha aynan shu portal orqali olinadigan hujjatlar sababli to‘xtab qoladi.
 
 Amaliy qoida birinchi: reklamani yoqishdan oldin biznesning «hujjat qismi» tayyor bo‘lishi kerak. Litsenziya talab qiladigan xizmat (ta’lim, tibbiyot) uchun reklama chiqarib, hujjat bo‘lmasa, mijoz kelgan zahoti to‘xtab qolasiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha, Meta lead-forma reklamasida 2026-yil noyabrgacha: ta’limda lid narxi $1,59, klinikalarda $0,49, ko‘chmas mulk va qurilishda $2,02. Bular reklama raqamlari, sotuv emas: arzon lid hujjatsiz biznesda pulga aylanmaydi.
 

@@ -73,7 +73,7 @@ Tanlash qoidasi: zanjir sodda va tezda ishga tushsin desangiz, Make; ikkinchi yo
 
 ## Level Marketing tajribasi: lid yo‘naltirish va uning narxi
 
-Level Marketing — Toshkentdagi agentlik, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha. Lid yo‘naltirishni biz reklama raqamlari tomondan ko‘ramiz: yo‘naltirish qancha ahamiyatli, lid qanchaga tushishiga bog‘liq.
+Level Marketing — Toshkentdagi agentlik, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 200 dan ortiq loyiha. Lid yo‘naltirishni biz reklama raqamlari tomondan ko‘ramiz: yo‘naltirish qancha ahamiyatli, lid qanchaga tushishiga bog‘liq.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (Meta lead-forma, 2026-yil noyabrgacha):
 

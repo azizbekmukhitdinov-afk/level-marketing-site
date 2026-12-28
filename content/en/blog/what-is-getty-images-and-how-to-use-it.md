@@ -44,7 +44,7 @@ Exact prices and bundles vary by country and volume, so check them on the site, 
 
 ## From Level Marketing's experience: photos people believe
 
-Level Marketing has worked in Tashkent for three years, our founder has six years in marketing and we have been part of more than 50 projects. In niches like jewellery the photo matters greatly: if the buyer cannot see the detail, they do not trust it. A public example: [Chorsu Gold Center case](/en/blog/case-chorsu-gold-center/).
+Level Marketing has worked in Tashkent for three years, our founder has six years in marketing and we have been part of more than 200 projects. In niches like jewellery the photo matters greatly: if the buyer cannot see the detail, they do not trust it. A public example: [Chorsu Gold Center case](/en/blog/case-chorsu-gold-center/).
 
 Our advice: do not replace your product with a stock shot. Photograph your own item and keep stock for mood and background. We present our monthly report at the client's office, and it is worth reviewing which materials brought enquiries. Do the same yourself by recording each banner's photo and result. Compare the results after a month and keep what worked.
 

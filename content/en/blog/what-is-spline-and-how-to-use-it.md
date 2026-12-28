@@ -67,7 +67,7 @@ Spline suits light interaction on a website; a photorealistic spot calls for som
 
 ## From Level Marketing's experience: looks and results
 
-Level Marketing is a marketing agency in Tashkent with three years of work and more than 50 projects. Over $700,000 of budgets has passed through our Meta accounts.
+Level Marketing is a marketing agency in Tashkent with three years of work and more than 200 projects. Over $700,000 of budgets has passed through our Meta accounts.
 
 We have no statistics showing that 3D on a home page raises sales. So we advise improving the clear headline, price or terms, phone and enquiry button first, then trying 3D. A visitor from an ad will not wait for a scene to load. Compare two versions under the same advertising and look at cost per enquiry. We present a monthly report in person at the client's office and check plan against actual — measure every page change the same way. We can review your site together with your ads in a [free audit](/en/request/).
 

@@ -62,7 +62,7 @@ A ready instruction for an AI assistant (after pasting the transcript):
 
 ## From Level Marketing's experience: AI and video analysis
 
-Level Marketing is a marketing agency in Tashkent, 3 years old. We have 25+ specialists (target, SMM, video, analytics), 30+ brands trust us, and we have delivered more than 50 projects and managed over $700,000 of budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, 3 years old. We have 25+ specialists (target, SMM, video, analytics), 30+ brands trust us, and we have delivered more than 200 projects and managed over $700,000 of budgets in Meta accounts.
 
 Turning speech into text helped us too: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. So we know the power of "reading a video as text": in text the hook and the repetitions show at once. But check how accurately a tool writes Uzbek speech every time yourself.
 

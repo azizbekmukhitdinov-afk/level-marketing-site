@@ -99,7 +99,7 @@ The break-even logic carries over to the ad budget. Illustrative example: the ma
 
 ## From Level Marketing's experience: calculate first, advertise second
 
-We are a marketing agency in Tashkent: 3 years old, more than 25 specialists (target, SMM, video, analytics), over 50 projects and more than $700,000 of ad budgets in Meta accounts. We work in six steps: brief and point A, strategy, content, launch, optimisation, report and point B.
+We are a marketing agency in Tashkent: 3 years old, more than 25 specialists (target, SMM, video, analytics), over 200 projects and more than $700,000 of ad budgets in Meta accounts. We work in six steps: brief and point A, strategy, content, launch, optimisation, report and point B.
 
 In the strategy step we compare plan against actual, so a calculation must exist before the ads: what lead cost can you afford. The reason is simple: across our ad accounts the average cost per lead differs by more than ten times between niches.
 

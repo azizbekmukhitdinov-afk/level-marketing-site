@@ -52,7 +52,7 @@ At this rate the cap is reached on day 125 (20,000,000 ÷ 160,000). After that t
 
 ## From Level Marketing's experience: put deadlines in writing
 
-Level Marketing is a marketing agency in Tashkent. We have been working for 3 years and have run more than 50 projects. In marketing services delays can come from either side: the contractor may be late with material, and the client may be late with approval or payment. That is why we advise writing down not only the late fee rate but also the date of every stage and how many days each side has to approve something.
+Level Marketing is a marketing agency in Tashkent. We have been working for 3 years and have run more than 200 projects. In marketing services delays can come from either side: the contractor may be late with material, and the client may be late with approval or payment. That is why we advise writing down not only the late fee rate but also the date of every stage and how many days each side has to approve something.
 
 Our process has six steps: brief, strategy with plan versus actual, content, launch, optimisation and report. Reels are produced in 48 hours, and the monthly report is presented in person at the client's office. When both sides know these checkpoints, a question about delay is easier to settle because the dates show what happened.
 

@@ -71,7 +71,7 @@ Turn the approved palette into a one-page sheet. For each colour note the name, 
 
 ## From Level Marketing's experience: numbers settle colour arguments
 
-Level Marketing works in Tashkent, with more than 50 projects and over USD 600,000 of client ad budgets managed. Our process has a separate optimisation stage after launch, and once a month we present the report at the client's office.
+Level Marketing works in Tashkent, with more than 200 projects and over USD 600,000 of client ad budgets managed. Our process has a separate optimisation stage after launch, and once a month we present the report at the client's office.
 
 So we advise against long debates of the "I do not like that colour" kind. Show two versions to the same audience, compare the cost per lead and decide on that. Before changing colours, make sure the offer and the audience are right. If you want your ad material reviewed, [book a free audit](/en/request/).
 

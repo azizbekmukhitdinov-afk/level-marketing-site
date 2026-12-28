@@ -51,7 +51,7 @@ The loss is 8 × 400,000 = 3,200,000 so‘m, so the measuring and approval stage
 
 ## From Level Marketing's experience: start with point A
 
-Level Marketing has worked in Tashkent for three years, is trusted by more than 30 brands and has delivered over 50 projects. Our founder Aziz Mukhitdinov has six years in marketing. Our process has six steps: brief and point A, strategy with plan and actual, content, launch, optimisation, report and point B.
+Level Marketing has worked in Tashkent for three years, is trusted by more than 30 brands and has delivered over 200 projects. Our founder Aziz Mukhitdinov has six years in marketing. Our process has six steps: brief and point A, strategy with plan and actual, content, launch, optimisation, report and point B.
 
 We advise expecting the same from a marketing consultant: without a starting position written in numbers, a recommendation cannot be judged. In furniture and interiors the average lead cost in our ad accounts is 4.39 dollars, higher than in most niches, so losing no lead matters especially. We can look at your marketing in a [free audit](/en/request/). We check where leads come from, who calls them and when, and at which step they stall.
 

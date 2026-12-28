@@ -50,7 +50,7 @@ The most profitable part of remarketing is knowing in advance when a customer wi
 
 ## From Level Marketing's experience: follow-up after an enquiry
 
-Our Tashkent agency has worked for three years and run more than 50 projects. We reply to an ad enquiry within 30 minutes, and later touches are the cheapest part of remarketing, since the person has already given a number.
+Our Tashkent agency has worked for three years and run more than 200 projects. We reply to an ad enquiry within 30 minutes, and later touches are the cheapest part of remarketing, since the person has already given a number.
 
 In our Meta accounts the average lead-form cost is $1.59 in education, $4.39 in furniture and interiors and $2.02 in real estate and construction. At that price every unanswered enquiry is a real loss. The AI assistant in our CRM reminds the team about leads with no call. We advise writing down your own follow-up order too: whom, when and with what. A [free audit](/en/request/) can check your chain.
 

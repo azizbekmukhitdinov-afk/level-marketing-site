@@ -66,7 +66,7 @@ Starter narxi ikkinchi yildan $599 oyiga yoki $6 000 yiliga bo‘ladi. Kichik o�
 
 ## Level Marketing tajribasi: sharh va sotuvni birga o‘lchang
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyiha. O‘z CRM’imiz savdo qo‘ng‘iroqlari sifatini AI yordamida tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi: dasturni biz aynan shu vazifa uchun baholaymiz — u odamni harakatga keltiradimi?
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 200 dan ortiq loyiha. O‘z CRM’imiz savdo qo‘ng‘iroqlari sifatini AI yordamida tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi: dasturni biz aynan shu vazifa uchun baholaymiz — u odamni harakatga keltiradimi?
 
 Xizmat sotuvchilar, masalan buxgalteriya yoki yuridik biznes, bilan ishlash tajribamiz bor (5 dan ortiq loyiha). Maslahat: sharhlar bitta kanal, yagona kanal emas. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda lid o‘rtacha 1,89 dollar, viloyatlarda 1,33, Toshkentda 2,18; B2B’da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshi ishlaydi. Kanallarni [bepul auditda](/ariza/) solishtiramiz.
 

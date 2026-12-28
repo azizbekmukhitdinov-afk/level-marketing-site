@@ -59,7 +59,7 @@ Sababni «sizga mos emas» yoki «boshqa odam oldik» bilan cheklamang: o‘lcha
 
 ## Level Marketing tajribasi: mezonni vakansiyadan boshlash
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor va 50 dan ortiq loyiha qilganmiz. Ishga olishda maslahatimiz shunday: baholash mezonini suhbatdan oldin yozing va har bir nomzodni shu jadval bo‘yicha baholang. Vakansiya matnini ham o‘sha mezonlardan tuzing, shunda kim kelayotgani va nega tanlangani aniq bo‘ladi.
+Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor va 200 dan ortiq loyiha qilganmiz. Ishga olishda maslahatimiz shunday: baholash mezonini suhbatdan oldin yozing va har bir nomzodni shu jadval bo‘yicha baholang. Vakansiya matnini ham o‘sha mezonlardan tuzing, shunda kim kelayotgani va nega tanlangani aniq bo‘ladi.
 
 Vakansiya va e’loningiz matnini reklama bilan birga ko‘rib chiqishimiz mumkin: [bepul auditga ariza qoldiring](/ariza/). Mehnat nizosi bo‘yicha esa yuristga murojaat qiling. Qo‘shimcha material: [intervyu savollari](/blog/ishga-qabul-intervyu-savollari/) va [anketa namunasi](/blog/anketa-namuna/).
 

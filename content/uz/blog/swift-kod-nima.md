@@ -57,7 +57,7 @@ Shartli misol: 5 000 dollarlik invoysda yo‘lda 40 dollar ushlansa, hisobga 4 9
 
 ## Level Marketing tajribasi: chet ellik mijoz rekvizit kutmaydi
 
-Level Marketing — Toshkentdagi marketing agentligi. 3 yillik faoliyatimizda 50 dan ortiq loyihada ishlaganmiz, jamoada 25 dan ortiq mutaxassis bor. Chet el bozoriga chiqayotgan biznesga maslahatimiz: rekvizit varag‘ini ingliz tilida oldindan tayyorlab qo‘ying. Qiziqqan xaridor «qanday to‘layman?» deb so‘raganda javob bir necha daqiqada ketishi kerak.
+Level Marketing — Toshkentdagi marketing agentligi. 3 yillik faoliyatimizda 200 dan ortiq loyihada ishlaganmiz, jamoada 25 dan ortiq mutaxassis bor. Chet el bozoriga chiqayotgan biznesga maslahatimiz: rekvizit varag‘ini ingliz tilida oldindan tayyorlab qo‘ying. Qiziqqan xaridor «qanday to‘layman?» deb so‘raganda javob bir necha daqiqada ketishi kerak.
 
 Bu ariza bilan ishlash qoidasiga ham bog‘liq: javobni 30 daqiqa ichida berishga intiling. Ishlab chiqarish va B2B bo‘yicha kabinetlarimizda o‘rtacha ariza narxi $1,89, hududlarda $1,33, Toshkentda $2,18. Bu ichki reklama raqamlari, eksport bozorida narx boshqacha bo‘ladi, shuning uchun kichik sinov budjetidan boshlang. Reklama rejangizni ko‘rib chiqish uchun [bepul audit so‘rang](/ariza/). Varaqda telefon va messenjer aloqasini ham ko‘rsating: xaridor savolini darhol bera olsin.
 

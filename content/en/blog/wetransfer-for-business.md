@@ -92,7 +92,7 @@ Use this before pressing send.
 
 ## From Level Marketing's experience: handovers and the monthly report
 
-Level Marketing is a marketing agency in Tashkent with 25+ specialists across targeting, SMM, video and analytics, and more than 50 projects behind us. Our monthly report is presented in person in the client's office, which is the standard to copy: the client should leave knowing what was done and what they received.
+Level Marketing is a marketing agency in Tashkent with 25+ specialists across targeting, SMM, video and analytics, and more than 200 projects behind us. Our monthly report is presented in person in the client's office, which is the standard to copy: the client should leave knowing what was done and what they received.
 
 Three facts from our work translate into rules for file handovers.
 

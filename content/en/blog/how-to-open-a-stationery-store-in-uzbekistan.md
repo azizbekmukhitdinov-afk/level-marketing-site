@@ -54,7 +54,7 @@ Break-even: with 9,000,000 of monthly fixed costs and a 30% margin (illustrative
 
 ## From Level Marketing's experience: before the school season
 
-Level Marketing is a three-year-old Tashkent agency with 25+ specialists and more than 50 projects. We have no separate lead-cost data for stationery. In education, where we have over 25 projects, the average lead in our ad accounts costs $1.59 ($1.27 in Tashkent, $2.13 in the regions). That is not shop revenue, but it shows parents do respond to advertising.
+Level Marketing is a three-year-old Tashkent agency with 25+ specialists and more than 200 projects. We have no separate lead-cost data for stationery. In education, where we have over 25 projects, the average lead in our ad accounts costs $1.59 ($1.27 in Tashkent, $2.13 in the regions). That is not shop revenue, but it shows parents do respond to advertising.
 
 We report from point A to point B: record current sales first, then compare plan and fact. For a stationery shop we suggest announcing a priced school kit in July, taking orders in Telegram and advertising within 1–2 km. We can review your season plan in a [free audit](/en/request/).
 

@@ -61,7 +61,7 @@ iPhone’da App Store’ning «Yangilanishlar» bo‘limidan yangilang, Android�
 
 ## Level Marketing tajribasi: yuklab olishdan oldin hisob
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyiha. Reklama kabinetlarimizda elektronika va asbob do‘konlari bo‘yicha lid-formadagi lid o‘rtacha $0,39, mebel va interer bo‘yicha $4,39 (bular reklama raqamlari, sotuv emas).
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyiha. Reklama kabinetlarimizda elektronika va asbob do‘konlari bo‘yicha lid-formadagi lid o‘rtacha $0,39, mebel va interer bo‘yicha $4,39 (bular reklama raqamlari, sotuv emas).
 
 Bu farq shuni ko‘rsatadiki, bir xil «arzon tovar» turli nishada turlicha reklama narxiga tushadi. Demak, Xitoydan tovar olib sotmoqchi bo‘lsangiz, ilovadagi narxga kargo, bojxona va reklama xarajatini ham qo‘shing. Avval bitta namuna buyurtma qiling, keyin kichik byudjet bilan talabni sinang. Pinduoduo arzon ko‘ringan tovarning sizda ham foydali chiqishini isbotlamaydi. Sinovni qanday o‘tkazishni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

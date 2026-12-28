@@ -56,7 +56,7 @@ Akkauntsiz ilovaning foydasi yo‘q: kompaniyaning ishlayotgan akkaunti kerak. B
 
 ## Level Marketing tajribasi: ilova javob tezligi uchun kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ko‘p loyiha. Reklama ariza beradi, ammo arizaga uzoq javob berilsa, pul oson yo‘qoladi. Biz 30 daqiqa ichida javob berish qoidasiga amal qilamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ko‘p loyiha. Reklama ariza beradi, ammo arizaga uzoq javob berilsa, pul oson yo‘qoladi. Biz 30 daqiqa ichida javob berish qoidasiga amal qilamiz.
 
 Shuning uchun menejer telefonidagi ilova ortiqcha belgi emas, ish quroli. O‘rnatgach uch narsani tekshiring: yangi ariza haqida bildirishnoma keladi; bitimda muddati ko‘rsatilgan keyingi vazifa bor; kartochkada reklama manbasi ko‘rinadi. Kanallarni solishtirish uchun kabinetlarimizdan mo‘ljal (Meta lid-formalari, 2026-yil noyabrigacha): ta’limda o‘rtacha lid ≈ $1,59, mebel va interyerda ≈ $4,39. Bu lid narxi, sotuv emas. Formalarni CRM’ga ulash [lid formani CRM’ga ulash](/blog/lid-formani-crmga-ulash/) maqolasida. Ariza ko‘p, sotuv kam bo‘lsa, [bepul auditga ariza qoldiring](/ariza/).
 

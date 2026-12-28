@@ -50,7 +50,7 @@ Shartli misol: qolgan qarz 60 mln so‘m, 18 oy, stavka 28%. Yangi taklif 22%, x
 
 ## Level Marketing tajribasi: tejalgan pulni qayerga qo‘yish kerak
 
-Biz Toshkentda 3 yildan beri marketing bilan shug‘ullanamiz va 50 dan ortiq loyihada ishlaganmiz. Refinansirlash oylik pul oqimini bo‘shatsa, tadbirkor uni ko‘pincha reklamaga sarflaydi. Bunda avval nisha raqamiga qarang: reklama kabinetlarimizda B2B va ishlab chiqarishda lid o‘rtacha $1,89, ammo viloyatlarda $1,33, Toshkentda $2,18. Klinikalarda o‘rtacha $0,49, mebel va interyerda $4,39.
+Biz Toshkentda 3 yildan beri marketing bilan shug‘ullanamiz va 200 dan ortiq loyihada ishlaganmiz. Refinansirlash oylik pul oqimini bo‘shatsa, tadbirkor uni ko‘pincha reklamaga sarflaydi. Bunda avval nisha raqamiga qarang: reklama kabinetlarimizda B2B va ishlab chiqarishda lid o‘rtacha $1,89, ammo viloyatlarda $1,33, Toshkentda $2,18. Klinikalarda o‘rtacha $0,49, mebel va interyerda $4,39.
 
 Maslahatimiz: bo‘shagan summaning hammasini birdan reklamaga bermang. Avval kichik qismi bilan 2 hafta sinang, lid narxi va sotuvga aylanishni yozib boring, so‘ng oshiring. Reklama daromadi kafolatlanmagan, qarz to‘lovi esa aniq sanada keladi. Sizning nishangizda qaysi hudud arzonroq chiqishini [bepul auditda](/ariza/) ko‘rsatamiz.
 

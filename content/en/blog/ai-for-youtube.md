@@ -102,7 +102,7 @@ A practical rule: if you use a synthetic image or voice that resembles a real pe
 
 ## From Level Marketing's experience: what we know about YouTube and short video
 
-Level Marketing is a marketing agency in Tashkent, working for 3 years. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, we have delivered more than 50 projects and managed over $700,000 in ad budgets (across our Meta ad accounts).
+Level Marketing is a marketing agency in Tashkent, working for 3 years. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, we have delivered more than 200 projects and managed over $700,000 in ad budgets (across our Meta ad accounts).
 
 Our main video experience: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The rule that came out also works for AI: the first sentence decides. So in your script prompt ask separately for a "15-second opening" and a "first sentence", and edit the AI output most carefully there.
 

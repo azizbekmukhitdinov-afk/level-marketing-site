@@ -68,7 +68,7 @@ With 400 units in the batch, transport per unit is 20,640,000 ÷ 400 = 51,600 so
 
 ## From Level Marketing's experience: test demand while the train is moving
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists, over 50 projects and more than 700,000 dollars of managed ad budget in Meta accounts. In B2B and manufacturing our accounts show an average lead-form enquiry of $1.89: $1.33 in the regions and $2.18 in Tashkent.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists, over 200 projects and more than 700,000 dollars of managed ad budget in Meta accounts. In B2B and manufacturing our accounts show an average lead-form enquiry of $1.89: $1.33 in the regions and $2.18 in Tashkent.
 
 The journey takes a while, so we advise not wasting it. Prepare an offer for wholesalers with photos and specification and decide who answers enquiries. We aim to reply to a lead within 30 minutes. The [TEH case](/en/blog/case-teh-power-tools/) shows a power tools wholesaler going online. We can plan sales in a [free audit](/en/request/).
 

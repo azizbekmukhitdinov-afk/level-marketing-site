@@ -48,7 +48,7 @@ Rounded, one dress costs 158,500 soums. If output falls to 400 units, the overhe
 
 ## From Level Marketing's experience: add the cost of an enquiry
 
-Once production cost is known, selling costs come next. We are a marketing agency in Tashkent with more than 50 projects, including over 5 businesses in clothing, children's goods and jewellery. We do not publish a reliable average lead cost for that niche, so we will not invent one. For B2B and manufacturing the average across our ad accounts is $1.89 per lead: $1.33 in the regions and $2.18 in Tashkent, and a call button often works better than a form.
+Once production cost is known, selling costs come next. We are a marketing agency in Tashkent with more than 200 projects, including over 5 businesses in clothing, children's goods and jewellery. We do not publish a reliable average lead cost for that niche, so we will not invent one. For B2B and manufacturing the average across our ad accounts is $1.89 per lead: $1.33 in the regions and $2.18 in Tashkent, and a call button often works better than a form.
 
 If you are looking for wholesale buyers, measure your own lead cost with a small test budget and spread it over each order. Before starting, [request a free audit](/en/request/).
 

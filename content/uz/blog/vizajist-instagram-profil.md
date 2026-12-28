@@ -76,7 +76,7 @@ Birinchi to‘qqiz post — bu «ko‘rgazma». Unda 3 ta kelin, 2 ta kechki, 2 
 
 ## Level Marketing tajribasi: profil — birinchi reklama maydoni
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30+ brend, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Bu raqamlar bitta narsani o‘rgatdi: reklamadan yoki Reels’dan kelgan odam birinchi bo‘lib profilga kiradi, shuning uchun profil — eng arzon reklama maydoni.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30+ brend, 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Bu raqamlar bitta narsani o‘rgatdi: reklamadan yoki Reels’dan kelgan odam birinchi bo‘lib profilga kiradi, shuning uchun profil — eng arzon reklama maydoni.
 
 Biz o‘z reklama videolarimizdan taxminan 3 000 tasini transkripsiyaga oldik va ularni hook rate, hold rate hamda lid narxi bo‘yicha solishtirdik. Undan shaxsiy brend va makiyaj kabi ishonchga asoslangan xizmatlar uchun bitta amaliy qoida chiqadi: odam birinchi soniyalarda «bu kim va men uchun nima qiladi» degan savolga javob olishi kerak. Reels uchun bu hook, profil uchun bu bio. Ikkalasi bir xil gapirmasa, e’tibor yo‘qoladi.
 

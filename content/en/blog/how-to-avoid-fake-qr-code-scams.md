@@ -44,7 +44,7 @@ Once the camera recognises a code, the link appears on screen. Before tapping, l
 
 ## From Level Marketing's experience: document where each code leads
 
-Level Marketing is a Tashkent marketing agency: three years of work, more than 25 specialists and involvement in over 50 projects. In marketing a QR code lives for a long time on packaging, flyers, menus and banners, so our advice is to record for each code which address it opens, where it is printed and who owns it.
+Level Marketing is a Tashkent marketing agency: three years of work, more than 25 specialists and involvement in over 200 projects. In marketing a QR code lives for a long time on packaging, flyers, menus and banners, so our advice is to record for each code which address it opens, where it is printed and who owns it.
 
 Point the code to an address on your own domain: buyers see a familiar name and a foreign address stands out. If you use a third-party link shortener, protect that account too. After a promotion ends the code should lead to a current page, not a "not found" one. To discuss how to measure enquiries from offline materials, [request a free audit](/en/request/).
 

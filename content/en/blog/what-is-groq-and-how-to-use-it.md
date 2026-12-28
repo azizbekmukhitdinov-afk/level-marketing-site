@@ -70,7 +70,7 @@ Check the model ID on the models page first.
 
 ## From Level Marketing's experience: who needs speed
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects over three years. Speed matters to us too: we reply to a lead within 30 minutes and produce Reels in 48 hours. We do not offer Groq services.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects over three years. Speed matters to us too: we reply to a lead within 30 minutes and produce Reels in 48 hours. We do not offer Groq services.
 
 Our advice: fast AI only helps alongside a fast human reply. If a bot answers in a second but a manager calls a day later, the lead is gone. Across our ad accounts the average Meta lead-form cost is $1.59 in education and $0.49 in clinics. These are ad figures, not sales. Each enquiry costs money, so fix the reply routine first. Take a week of enquiries and note how many minutes each waited for a reply; the gap will show at once. To review your funnel, [request a free audit](/en/request/).
 

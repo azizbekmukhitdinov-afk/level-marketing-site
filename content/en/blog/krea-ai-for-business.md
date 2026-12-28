@@ -88,7 +88,7 @@ Result: for 108,000 soums a month you can refresh the whole catalogue, but every
 
 ## From Level Marketing's experience: how photo quality affects lead cost
 
-Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta accounts. We have worked in niches where visuals decide: jewellery, clothing, kids' goods, restaurants. Each of the first three has 5+ projects with us, restaurants more than 10.
+Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, more than 200 projects and over $700,000 of ad budgets in Meta accounts. We have worked in niches where visuals decide: jewellery, clothing, kids' goods, restaurants. Each of the first three has 5+ projects with us, restaurants more than 10.
 
 What we concluded:
 

@@ -55,7 +55,7 @@ Free plans often have a setting that lets your inputs be used to train the model
 
 ## From Level Marketing's experience: where we put AI in SMM
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (media buying, SMM, video, analytics) and more than 50 projects. These are the rules we have drawn for SMM and AI.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (media buying, SMM, video, analytics) and more than 200 projects. These are the rules we have drawn for SMM and AI.
 
 First: AI supplies ideas, a human chooses. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The takeaway: the opening sentence decides the result, so we ask AI for many hook variants but pick among them using the rules we have learned.
 

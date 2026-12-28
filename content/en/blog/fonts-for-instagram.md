@@ -62,7 +62,7 @@ When choosing a brand typeface, check the licence and both alphabets: [brand typ
 
 ## From Level Marketing's experience: unreadable text hurts ads
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects, and we have studied about 3,000 of our own ad videos, transcribing them and comparing retention and lead cost. Our video rules rest on those observations.
+We are a marketing agency in Tashkent, three years old, with more than 200 projects, and we have studied about 3,000 of our own ad videos, transcribing them and comparing retention and lead cost. Our video rules rest on those observations.
 
 We advise checking ad lettering on a phone, not a monitor, including outdoors in sunlight. If it cannot be read in three seconds, cut words instead of shrinking the type. Write prices in soum and large. Skip decorative symbols in ads altogether. To have us look at your profile and creatives, request a [free audit](/en/request/).
 

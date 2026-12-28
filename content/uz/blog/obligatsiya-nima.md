@@ -60,7 +60,7 @@ Shartli misol: 10 000 000 so‘m uch oyga kerak bo‘lib qolishi mumkin bo‘lsa
 
 ## Level Marketing tajribasi: moliyaviy mahsulotni tushuntirib sotish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor va 50 dan ortiq loyiha qilganmiz. Obligatsiya kabi murakkab mahsulotlarda odam bitta bosishda qaror qilmaydi, shuning uchun bizning tavsiyamiz: reklama va’dasi emas, tushuntirish birinchi o‘ringa chiqsin.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor va 200 dan ortiq loyiha qilganmiz. Obligatsiya kabi murakkab mahsulotlarda odam bitta bosishda qaror qilmaydi, shuning uchun bizning tavsiyamiz: reklama va’dasi emas, tushuntirish birinchi o‘ringa chiqsin.
 
 Ishimiz olti bosqichda boradi: brif va boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish va hisobot. Har oyda hisobotni mijozning ofisida shaxsan taqdim etamiz. Kelgan arizaga 30 daqiqa ichida javob berish qoidasi ham shu yerda muhim: moliyaviy savol bergan odam kutib qolsa, boshqa manbaga o‘tib ketadi. Videokontentda esa o‘zimizning 3 000 ga yaqin reklama rolikimizni tahlil qilib chiqqanmiz va birinchi soniyalar hamda davomiylik bo‘yicha qoidalarni shunga tayanamiz.
 

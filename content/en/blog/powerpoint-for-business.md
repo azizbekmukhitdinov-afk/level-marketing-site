@@ -107,7 +107,7 @@ If you use stock templates, check their licence too: some allow personal use onl
 
 ## From Level Marketing's experience: what the number on a slide has to prove
 
-We present the monthly report to the client in person, in their office, so what decides the outcome is not the program the slide was built in but what is written on it. Level Marketing is a marketing agency in Tashkent: 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts.
+We present the monthly report to the client in person, in their office, so what decides the outcome is not the program the slide was built in but what is written on it. Level Marketing is a marketing agency in Tashkent: 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts.
 
 Three rules come out of that practice:
 

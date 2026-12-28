@@ -56,7 +56,7 @@ Ish uchun alohida SIM va akkaunt ajratish shaxsiy va mijoz yozishmalarini aralas
 
 ## Level Marketing tajribasi: mijozga qulay, o‘zingizga xavfsiz
 
-Biz Toshkentdagi marketing agentlikmiz: 50 dan ortiq loyiha ustida ishlaganmiz. Maxfiylikni o‘ylaganda sotuv kanalini yopib qo‘ymang: mijoz sizga qulay yo‘l bilan yoza olishi kerak. Maslahatimiz — reklama va postda shaxsiy raqam emas, ish akkaunti yoki bot havolasini bering.
+Biz Toshkentdagi marketing agentlikmiz: 200 dan ortiq loyiha ustida ishlaganmiz. Maxfiylikni o‘ylaganda sotuv kanalini yopib qo‘ymang: mijoz sizga qulay yo‘l bilan yoza olishi kerak. Maslahatimiz — reklama va postda shaxsiy raqam emas, ish akkaunti yoki bot havolasini bering.
 
 Reklama kabinetlarimizdagi B2B va ishlab chiqarish sohasida (o‘rtacha lid $1.89, viloyatlarda $1.33, Toshkentda $2.18) forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Demak, sotuvda raqam kerak bo‘lsa, uni ish raqami qiling va qo‘ng‘iroqqa javob beradigan odam belgilang; bizda lidga 30 daqiqa ichida javob berish odati bor.
 

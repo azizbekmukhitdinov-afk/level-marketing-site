@@ -54,7 +54,7 @@ The editing rule is simple: read the finished text aloud to a child. Wherever th
 
 ## From Level Marketing's experience: kids' centres and education ads
 
-Level Marketing is a marketing agency in Tashkent: three years old, more than 50 projects and more than $700,000 of ad budgets managed in Meta ad accounts. If you run a children's centre and want tales as content, the numbers that matter are the education ones.
+Level Marketing is a marketing agency in Tashkent: three years old, more than 200 projects and more than $700,000 of ad budgets managed in Meta ad accounts. If you run a children's centre and want tales as content, the numbers that matter are the education ones.
 
 Across our ad accounts, on average (lead-form ads, all periods to November 2026): more than 25 education projects, roughly $146,000 of spend and about 92,000 leads, an average lead cost of $1.59.
 

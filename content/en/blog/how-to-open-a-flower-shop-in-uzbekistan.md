@@ -59,7 +59,7 @@ Break-even: with 14,000,000 of monthly fixed costs and a 36% margin you need rou
 
 ## From Level Marketing's experience: where a florist's orders come from
 
-Level Marketing has worked in Tashkent for three years, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed. We have no separate lead-cost figures for flower shops, so we will not invent one.
+Level Marketing has worked in Tashkent for three years, with 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed. We have no separate lead-cost figures for flower shops, so we will not invent one.
 
 Our process has six steps: brief and point A, strategy, content, launch, optimisation and report. A florist can use a lighter version: note how many orders arrive now and from where, then prepare videos at least three weeks before a holiday. Film the bouquet being assembled, since a process holds attention better than a finished photo. Reply quickly in Direct and Telegram, because flowers are often bought in a hurry. We can look at your shop in a [free audit](/en/request/).
 

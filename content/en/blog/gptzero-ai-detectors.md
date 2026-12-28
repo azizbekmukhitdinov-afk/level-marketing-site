@@ -43,7 +43,7 @@ We could only partly see the official pricing page ([gptzero.me/pricing](https:/
 
 ## From Level Marketing's experience: judging text quality without a detector
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. Texts and scripts are written here every day, so we judge not "who wrote it" but "does it work".
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and more than $700,000 of ad budgets managed in Meta accounts. Texts and scripts are written here every day, so we judge not "who wrote it" but "does it work".
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The analysis taught us one thing: what holds a viewer is not that a text was "written by a human" but a clear idea, a concrete offer and spoken language. A script from an AI and a script from a weak author can fail equally.
 

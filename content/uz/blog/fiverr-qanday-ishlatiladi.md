@@ -117,7 +117,7 @@ Muloqot va to‘lovni platformadan tashqariga chiqarmang: buyurtma berilmaguncha
 
 ## Level Marketing tajribasi: javob tezligi va takroriy mijoz
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Frilanser bozorida ham, agentlikda ham ish bir xil ikki narsaga tiraladi: mijoz qancha tez javob oladi va qaytib keladimi.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Frilanser bozorida ham, agentlikda ham ish bir xil ikki narsaga tiraladi: mijoz qancha tez javob oladi va qaytib keladimi.
 
 Biz arizaga 30 daqiqa ichida javob berishni, Reels’ni 48 soatda tayyorlashni ish me’yori qilganmiz. Fiverr ham javob tezligini o‘lchaydi: 24 soat ichida javob berish ulushi daraja mezonlaridan biri. Bundan maslahat chiqadi: paket muddatini eng tez kuningizga emas, odatdagi kuningizga qo‘ying va uzilmaydigan jadval tuzing.
 

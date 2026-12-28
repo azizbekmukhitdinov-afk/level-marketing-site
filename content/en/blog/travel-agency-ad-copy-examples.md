@@ -111,7 +111,7 @@ Always state whether the price is per person or per room: vagueness kills trust 
 
 ## From Level Marketing's experience: copy for travel
 
-We are a marketing agency in Tashkent: three years on the market, more than 25 specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We have worked with 5 projects in tourism and take one idea from them: in travel, copy sells trust, not just an enquiry.
+We are a marketing agency in Tashkent: three years on the market, more than 25 specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. We have worked with 5 projects in tourism and take one idea from them: in travel, copy sells trust, not just an enquiry.
 
 That is why we do not quote a lead cost for this niche: there is no statistic reliable enough, and promising "a lead for $1" would be untrue. Something else matters more: replying quickly to the person who left an enquiry. Our standard is 30 minutes; in travel it is especially important, because a customer writes to 3–4 agencies at once.
 

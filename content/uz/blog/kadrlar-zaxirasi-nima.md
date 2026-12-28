@@ -52,7 +52,7 @@ Quyidagi ismlar va holatlar shartli misol:
 
 ## Level Marketing tajribasi: zaxira — bu bilim yozilgani ham
 
-Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Target, SMM, video va analitika turli ko‘nikma talab qiladi, shuning uchun har yo‘nalishda bilim bitta odam boshida qolsa, xavf katta.
+Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Target, SMM, video va analitika turli ko‘nikma talab qiladi, shuning uchun har yo‘nalishda bilim bitta odam boshida qolsa, xavf katta.
 
 Bizdagi amaliy tayanch — yozma tartib: olti bosqichli jarayon, strategiyada reja-fakt, har oy mijozga taqdim etiladigan hisobot. Shunday hujjatlar yangi mas’ulga loyihani tezroq tushunishga yordam beradi. Kichik biznesga maslahatimiz: nomzodlar ro‘yxati bilan bir vaqtda kalit jarayonlarni ham yozib boring — qaysi reklama ishlagani, mijozga kim va qanday javob bergani. Sotuv va reklama ishingiz bir kishiga bog‘lanib qolganini [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

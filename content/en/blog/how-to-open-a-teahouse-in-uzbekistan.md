@@ -51,7 +51,7 @@ A teahouse reputation comes from simple things: greeting at the door, bringing t
 
 ## From Level Marketing's experience: promoting a neighbourhood venue
 
-Level Marketing is a marketing agency in Tashkent with three years of work, over 30 brands and 50 projects. We have worked with more than 10 restaurant, food and hotel businesses and have no reliable average lead cost for the niche, so we promise no figure.
+Level Marketing is a marketing agency in Tashkent with three years of work, over 30 brands and 200 projects. We have worked with more than 10 restaurant, food and hotel businesses and have no reliable average lead cost for the niche, so we promise no figure.
 
 For a teahouse we advise first saying in one sentence why a guest should come to you: tandoor samsa, family booths or quick roadside soup. Then show exactly that in photos and video. We aim to make Reels within 48 hours, so a Friday or holiday offer arrives on time. Reply to banquet and booking requests within 30 minutes, because a late reply sends the guest elsewhere. Keep the map pin, opening hours and phone number current.
 

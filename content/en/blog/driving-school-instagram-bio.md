@@ -74,7 +74,7 @@ In the Documents and Exam highlights do not write deadlines, fees or requirement
 
 ## From Level Marketing's experience: how a driving school bio works with ads
 
-In the driving school niche we have a public case: [Express School driving school case](/en/blog/case-express-school-driving-school/), which describes how the ads and content worked. More broadly, Level Marketing is a Tashkent agency with more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts.
+In the driving school niche we have a public case: [Express School driving school case](/en/blog/case-express-school-driving-school/), which describes how the ads and content worked. More broadly, Level Marketing is a Tashkent agency with more than 200 projects and more than $700,000 of ad budgets managed in Meta accounts.
 
 One rule from practice: a person who comes from an ad opens the profile first. If the bio has no price, category or enquiry link, the ad budget is lost at exactly this step. So before launching ads, check four things: the name field, the bio, the link, and the price and schedule in highlights.
 

@@ -63,7 +63,7 @@ For an importer the opportunity is this: Felo supports Chinese, Japanese and Kor
 
 ## From Level Marketing's experience: finding B2B buyers and suppliers
 
-Level Marketing is a Tashkent marketing agency that is 3 years old, with more than 50 projects behind it and more than $700,000 of Meta ad budgets managed. The team has 25+ specialists across targeting, SMM, video and analytics. Each month we present a report in person at the client's office, so we are used to backing every figure with a source.
+Level Marketing is a Tashkent marketing agency that is 3 years old, with more than 200 projects behind it and more than $700,000 of Meta ad budgets managed. The team has 25+ specialists across targeting, SMM, video and analytics. Each month we present a report in person at the client's office, so we are used to backing every figure with a source.
 
 In B2B and production we have more than 10 projects. Across our ad accounts on average (Meta lead-form ads, all periods to November 2026; these are ad numbers, not sales) a lead in this niche costs $1.89; $1.33 in the regions and $2.18 in Tashkent. In B2B a call button often works better than a form.
 

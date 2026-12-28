@@ -63,7 +63,7 @@ Kredit turlari va qarz yukini hisoblash: [Kichik biznes uchun kredit: turlari, h
 
 ## Level Marketing tajribasi: bank va moliya mijozlari qanday qidiradi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Bank yoki sug‘urta kompaniyasi uchun xizmat ko‘rsatganimizni da’vo qilmaymiz; quyida faqat o‘z amaliyotimizdan, bank marketologi uchun foydali bo‘lgan narsalar.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Bank yoki sug‘urta kompaniyasi uchun xizmat ko‘rsatganimizni da’vo qilmaymiz; quyida faqat o‘z amaliyotimizdan, bank marketologi uchun foydali bo‘lgan narsalar.
 
 Birinchi: taxminan 3 000 ta o‘z reklama videomizni matnga aylantirib, hook rate, hold rate va lid narxini solishtirdik. Xulosa — chiroyli g‘oya emas, birinchi soniyalardagi aniq va’da ishlaydi. Moliya reklamasida bu qo‘shimcha cheklov bilan uchrashadi: kredit reklamasida ogohlantirish shart, shuning uchun sarlavhani va’da bilan emas, aniq shart bilan yozing ([Kredit reklamasida ogohlantirish](/blog/kredit-reklamasida-ogohlantirish/)). Meta’da kredit alohida toifaga kiradi ([Meta’da maxsus reklama toifalari](/blog/meta-maxsus-toifalar/)).
 

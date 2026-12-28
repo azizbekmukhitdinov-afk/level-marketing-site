@@ -47,7 +47,7 @@ A studio serves 200 clients a month at an average 250,000 soums with a 40% gross
 
 ## From Level Marketing's experience: retention is our measure too
 
-Level Marketing is a 3-year-old Tashkent agency with over 25 specialists and more than 50 projects. A specialist's bonus depends on the client renewing, and the monthly report is presented in person at the client's office.
+Level Marketing is a 3-year-old Tashkent agency with over 25 specialists and more than 200 projects. A specialist's bonus depends on the client renewing, and the monthly report is presented in person at the client's office.
 
 The lesson for a small business is to judge whoever serves customers by returns, not only first sales. The AI assistant in our CRM reminds the team about leads without a call. Check that you at least keep a sheet and a weekly reminder. Discuss your repeat-sales plan in a [free audit](/en/request/).
 

@@ -75,7 +75,7 @@ A caveat: this is only about joining files. The legal force of a document depend
 
 ## From Level Marketing's experience: not losing the enquiry after the proposal PDF
 
-Level Marketing is a marketing agency in Tashkent: 3 years, 50+ projects and more than $700,000 of Meta ad budgets managed. In B2B and production we have 10+ projects.
+Level Marketing is a marketing agency in Tashkent: 3 years, 200+ projects and more than $700,000 of Meta ad budgets managed. In B2B and production we have 10+ projects.
 
 Across our ad accounts, the average lead from a lead form in B2B and production costs $1.89 (about $37,000 of spend and about 20,000 leads). In the regions it is $1.33, in Tashkent $2.18. These are ad numbers, not sales.
 

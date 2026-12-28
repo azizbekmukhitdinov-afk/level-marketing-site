@@ -42,7 +42,7 @@ Biznes akkaunt ochish talablari haqida [TikTok biznes uchun qo‘llanma](/blog/t
 
 ## Level Marketing tajribasi: raqamni qarorga aylantirish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. O‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Studio’dagi raqamlarni ham shu mantiq bilan o‘qish kerak: ko‘rishlar soni emas, odam qayerda chiqib ketayotgani.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. O‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Studio’dagi raqamlarni ham shu mantiq bilan o‘qish kerak: ko‘rishlar soni emas, odam qayerda chiqib ketayotgani.
 
 Meta reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda 1,59 dollar, tibbiyotda 0,49 dollar (bu TikTok emas, Meta lid-formalari). Shuni eslatma sifatida aytamiz: har nisha uchun kutilma boshqa, TikTok natijasini o‘z hisobingiz bo‘yicha o‘lchang. Kanallar o‘rtasida byudjetni qanday taqsimlashni bilmasangiz, [bepul audit so‘rang](/ariza/).
 

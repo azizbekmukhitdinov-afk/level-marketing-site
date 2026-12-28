@@ -47,7 +47,7 @@ Suhbat allaqachon to‘lib, javob bermay qo‘ygan bo‘lsa, oxirgi yaxshi natij
 
 ## Level Marketing tajribasi: limit ish jarayonini to‘xtatmasin
 
-Level Marketing Toshkentdagi marketing agentligi bo‘lib, uch yil ichida 50 dan ortiq loyiha ustida ishlagan. Reels’ni 48 soatda tayyorlaymiz, arizaga esa 30 daqiqada javob beramiz. Shu qadar qisqa muddatda bitta xizmatning limiti butun zanjirni to‘xtatishi mumkin. Maslahatimiz: har bir takrorlanadigan vazifaning AI’siz bajarish yo‘lini ham yozib qo‘ying.
+Level Marketing Toshkentdagi marketing agentligi bo‘lib, uch yil ichida 200 dan ortiq loyiha ustida ishlagan. Reels’ni 48 soatda tayyorlaymiz, arizaga esa 30 daqiqada javob beramiz. Shu qadar qisqa muddatda bitta xizmatning limiti butun zanjirni to‘xtatishi mumkin. Maslahatimiz: har bir takrorlanadigan vazifaning AI’siz bajarish yo‘lini ham yozib qo‘ying.
 
 Masalan, mijoz arizasiga javob berishni hech qachon chatbot limitiga bog‘lamang. Tayyor javoblar ro‘yxati telefonda tursin, AI esa ularni oldindan yaxshilash uchun ishlatilsin. Sababi raqamda ko‘rinadi: reklama kabinetlarimiz bo‘yicha o‘quv markazlari uchun lid-forma orqali bitta lidning o‘rtacha narxi $1,59. Pul to‘lab olingan murojaat «limit ochilsin» deb kutib turmasligi kerak.
 

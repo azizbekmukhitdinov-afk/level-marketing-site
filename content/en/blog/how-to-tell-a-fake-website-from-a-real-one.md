@@ -39,7 +39,7 @@ They show the connection between browser and site is encrypted. They do not show
 
 ## From Level Marketing's experience: make the real site easy to recognise
 
-Level Marketing is a marketing agency in Tashkent, three years on the market, with more than 25 specialists and over 50 projects.
+Level Marketing is a marketing agency in Tashkent, three years on the market, with more than 25 specialists and over 200 projects.
 
 Our work is bringing people to a page through advertising, so customer trust is a practical concern for us. We advise business owners to show the same domain on every official channel, send ads to that domain, keep phone numbers and company details visible and publish a plain rule such as “we never ask for transfers to a personal card”. A copy then stands out sooner. Quick replies help trust too: we answer a lead within 30 minutes, while a person left without an answer may drift to another, sometimes doubtful, seller.
 

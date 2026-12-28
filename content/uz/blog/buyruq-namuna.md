@@ -62,7 +62,7 @@ Reyestr oddiy jadval bo‘lishi mumkin: raqam, sana, mazmun, mas’ul, fayl havo
 
 ## Level Marketing tajribasi: mas’ul aniq bo‘lsa, ish yuradi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Buyruq yozish bizning xizmatimiz emas, ammo uning mantig‘i har bir loyihada ko‘rinadi. Ishni 6 bosqichli tartibda olib boramiz: brif va boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot. Har bosqichda kim nima qilishi oldindan yoziladi. Biznesga ham shuni maslahat beramiz: reklama byudjeti, arizalarga javob va hisobot bo‘yicha mas’ullarni bir sahifada qayd eting, muhim qarorni esa og‘zaki qoldirmang. Aksiya vaqtida kim javobgarligini topish uchun chatni titkilash shart bo‘lmaydi. Marketingdagi bo‘sh joylarni aniqlash uchun [bepul audit](/ariza/) buyurtma qiling.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Buyruq yozish bizning xizmatimiz emas, ammo uning mantig‘i har bir loyihada ko‘rinadi. Ishni 6 bosqichli tartibda olib boramiz: brif va boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot. Har bosqichda kim nima qilishi oldindan yoziladi. Biznesga ham shuni maslahat beramiz: reklama byudjeti, arizalarga javob va hisobot bo‘yicha mas’ullarni bir sahifada qayd eting, muhim qarorni esa og‘zaki qoldirmang. Aksiya vaqtida kim javobgarligini topish uchun chatni titkilash shart bo‘lmaydi. Marketingdagi bo‘sh joylarni aniqlash uchun [bepul audit](/ariza/) buyurtma qiling.
 
 Reklama aksiyasi boshlanishidan oldin qisqa ichki topshiriq ham foydali: aksiya muddati, chegirma sharti va arizaga javob beradigan xodim bitta sahifada yozilsin.
 

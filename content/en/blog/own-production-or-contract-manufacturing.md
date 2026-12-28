@@ -46,7 +46,7 @@ If you are near the threshold, do not rush: sales may rise one month and fall th
 
 ## From Level Marketing's experience: demand before a workshop
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects. Across our ad accounts, B2B and production (over 10 projects) average $1.89 per lead: $1.33 in the regions and $2.18 in Tashkent. That is enquiry cost, not sales.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects. Across our ad accounts, B2B and production (over 10 projects) average $1.89 per lead: $1.33 in the regions and $2.18 in Tashkent. That is enquiry cost, not sales.
 
 Our advice is to test demand with a contract batch before investing in your own workshop, and to record every enquiry from ads. If dealers show interest, note that for B2B a call button often works better than a form. To plan the test together, [book a free audit](/en/request/).
 

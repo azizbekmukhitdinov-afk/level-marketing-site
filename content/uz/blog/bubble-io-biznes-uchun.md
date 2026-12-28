@@ -57,7 +57,7 @@ Ko‘p kichik biznesga mobil ilovaning o‘zi shart emas: Telegram bot yoki veb-
 
 ## Level Marketing tajribasi: avval A nuqta, keyin ilova
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha. Quyida ilova yig‘ishdan oldin qo‘llashga arziydigan uchta marketing qoidasi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 200 dan ortiq loyiha. Quyida ilova yig‘ishdan oldin qo‘llashga arziydigan uchta marketing qoidasi.
 
 Birinchi qoida: ish jarayonimiz brif va A nuqtadan boshlanadi, B nuqta bilan tugaydi. Ilova uchun ham shu: «yozilish portali» emas, «sinov darsiga yozilganlar soni 20 dan 60 ga chiqsin» deb yozib qo‘ying. Bu raqam Bubble’da qaysi sahifa va maydon kerakligini hal qiladi.
 

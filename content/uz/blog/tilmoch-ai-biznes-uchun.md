@@ -92,7 +92,7 @@ Qadoqdagi yo‘riqnoma yoki xodimlar uchun instruksiyani DOCX ko‘rinishida tar
 
 ## Level Marketing tajribasi: tarjima va reklama matni
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Reklama kabinetlarimiz bo‘yicha o‘rtacha: elektronika va asbob-uskuna do‘konlarida lid-forma orqali lid narxi $0,39, ta’limda $1,59, mebel va interyerda $4,39. Bu reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Reklama kabinetlarimiz bo‘yicha o‘rtacha: elektronika va asbob-uskuna do‘konlarida lid-forma orqali lid narxi $0,39, ta’limda $1,59, mebel va interyerda $4,39. Bu reklama raqamlari, sotuv emas.
 
 Bundan tarjima uchun qoida: reklama matni qanchalik qimmat nishonga ketsa, tarjimaga shunchalik ko‘p tekshiruv kerak. Lid narxi $0,39 bo‘lgan niche’da bitta xato post kamroq zarar keltiradi, $4,39 lik mebel reklamasida esa har bir noto‘g‘ri ibora byudjetni yeydi. Raqam, muddat va narxni har doim qo‘lda solishtiring.
 

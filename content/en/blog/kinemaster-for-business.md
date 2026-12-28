@@ -113,7 +113,7 @@ More on the others: [CapCut AI: captions and AI video for business, Dec 2026](/e
 
 ## From Level Marketing's experience: the first second decides, not the app
 
-Level Marketing is a 3-year-old marketing agency in Tashkent with 25+ specialists (targeting, SMM, video, analytics), 30+ brands that trust us, 50+ projects and more than $700,000 of ad budgets managed in Meta accounts. Our video rules grew out of studying our own ad videos: we transcribed about 3,000 of them and compared hook rate, hold rate and lead cost.
+Level Marketing is a 3-year-old marketing agency in Tashkent with 25+ specialists (targeting, SMM, video, analytics), 30+ brands that trust us, 200+ projects and more than $700,000 of ad budgets managed in Meta accounts. Our video rules grew out of studying our own ad videos: we transcribed about 3,000 of them and compared hook rate, hold rate and lead cost.
 
 The practical takeaway: the offer in the first frame matters more than the choice of app. In KineMaster or any other editor, the opening seconds should carry a clear offer or question, pauses should be cut and captions switched on. The app is only convenience: if the hook and script are weak, even a 4K export will not save the video.
 

@@ -38,7 +38,7 @@ There are three states: **Testing** (data is labelled, not removed), **Active** 
 
 ## From Level Marketing's experience: clean numbers in reports
 
-Level Marketing is a marketing agency in Tashkent that has taken part in more than 50 projects. We present the monthly report in person at the client's office and compare plan with actual.
+Level Marketing is a marketing agency in Tashkent that has taken part in more than 200 projects. We present the monthly report in person at the client's office and compare plan with actual.
 
 What matters most there is being able to explain where a number came from. Our advice: record the date the filter went live and note when you and contractors sent test leads, so there is an answer when someone asks why conversion changed. Mark test leads as "test" in your CRM or sheet and keep them out of sales. A [free audit](/en/request/) can review your measurement.
 

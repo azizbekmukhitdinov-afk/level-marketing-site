@@ -61,7 +61,7 @@ Selling one unwanted item is a private deal. Regularly buying to resell, or prod
 
 ## From Level Marketing's experience: when a listing grows into a page
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects, including building Telegram audiences for online courses. A seller who started at home often notices one thing: someone from a listing buys once, while a follower of a page comes back.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects, including building Telegram audiences for online courses. A seller who started at home often notices one thing: someone from a listing buys once, while a follower of a page comes back.
 
 Our advice for moving from C2C to a small brand: first collect good photos, ready answers to repeated questions and a customer list. Add advertising after that. We aim to answer a lead within 30 minutes, and suggest you at least set an automatic greeting and state your working hours. An audience-building example is in the [online courses case](/en/blog/case-online-courses-telegram-audience/). We can look at your page in a [free audit](/en/request/).
 

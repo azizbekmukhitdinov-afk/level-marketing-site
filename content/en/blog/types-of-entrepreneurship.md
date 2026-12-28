@@ -51,7 +51,7 @@ See [sole trader or LLC](/en/blog/sole-proprietor-or-llc-uzbekistan/) and [self-
 
 ## From Level Marketing's experience: customers differ by type
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects. Our figures differ widely by niche, so there is no single advertising recipe. Across our ad accounts, the average Meta lead-form cost is $0.49 for clinics and medicine, $1.59 for education, $1.89 for B2B and production and $4.39 for furniture and interiors. These are ad figures, not sales.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects. Our figures differ widely by niche, so there is no single advertising recipe. Across our ad accounts, the average Meta lead-form cost is $0.49 for clinics and medicine, $1.59 for education, $1.89 for B2B and production and $4.39 for furniture and interiors. These are ad figures, not sales.
 
 Our advice: in production and B2B, test a call button instead of a form, which often works better there. In education a free first step, such as a trial lesson or master class, makes leads several times cheaper. In retail, instalment offers can lower lead cost. We can match a channel to your type in a [free audit](/en/request/).
 

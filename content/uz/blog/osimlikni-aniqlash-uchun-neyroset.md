@@ -71,7 +71,7 @@ To‘rtinchi promptda AI javobi — faqat boshlang‘ich nuqta. Zaharlilik haqid
 
 ## Level Marketing tajribasi: surat va ariza orasidagi yo‘l
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq reklama byudjeti. Gul do‘konlari yoki ko‘chatxonalar bo‘yicha alohida raqamimiz yo‘q.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq reklama byudjeti. Gul do‘konlari yoki ko‘chatxonalar bo‘yicha alohida raqamimiz yo‘q.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lid-forma reklamasi, 2026-yil noyabrgacha davr): ko‘chmas mulk va qurilish — bir ariza $2,02, butun mamlakat bo‘yicha $1,29, viloyatlarda $2,75. Landshaft mijozlari ham shu yerdan keladi, shuning uchun buni umumiy mo‘ljal sifatida keltiramiz, xolos: sizning raqamingizni o‘z testingiz ko‘rsatadi. Bu reklama raqamlari, sotuv emas.
 

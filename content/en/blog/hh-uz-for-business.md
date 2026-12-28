@@ -79,7 +79,7 @@ Conclusion: 1,200 views produced 1 employee. If replies are 10 instead of 60, th
 
 ## From Level Marketing's experience: whom to hire and how to test them
 
-We are a marketing agency in Tashkent, 3 years old, with more than 25 specialists (paid ads, SMM, video, analytics), trusted by 30+ brands, with more than 50 projects behind us. To understand these roles as an employer, keep one rule: in the vacancy write a measure of results, not a job title.
+We are a marketing agency in Tashkent, 3 years old, with more than 25 specialists (paid ads, SMM, video, analytics), trusted by 30+ brands, with more than 200 projects behind us. To understand these roles as an employer, keep one rule: in the vacancy write a measure of results, not a job title.
 
 Average cost per lead across our ad accounts depends on the niche: $1.59 in education, $1.89 in B2B and production, $4.39 in furniture and interior. These are ad numbers, not sales, but for a salesperson the conclusion is direct: in a niche with expensive leads (furniture, interior) one missed call is costly. That is why we treat a reply to an enquiry within 30 minutes as the standard, and we advise writing this requirement into the salesperson's duties.
 

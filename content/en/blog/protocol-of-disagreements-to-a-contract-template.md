@@ -72,7 +72,7 @@ Number and date each protocol you send: "version 2, 27.12". Mark accepted clause
 
 ## From Level Marketing's experience: written terms make reports clear
 
-Level Marketing is a Tashkent marketing agency, three years old, with more than 25 specialists, over 50 projects and more than 30 brands. Our work runs from the brief and point A through a plan-versus-actual strategy, launch and optimisation to a point B report, and we hand the monthly report over in person at the client's office.
+Level Marketing is a Tashkent marketing agency, three years old, with more than 25 specialists, over 200 projects and more than 30 brands. Our work runs from the brief and point A through a plan-versus-actual strategy, launch and optimisation to a point B report, and we hand the monthly report over in person at the client's office.
 
 In a marketing contract, check the wording of these points separately: scope, whose card pays the ad budget, how the result is measured. A protocol brings these out. Before signing, write every figure into the table. To review your ads and reporting, [request a free audit](/en/request/).
 

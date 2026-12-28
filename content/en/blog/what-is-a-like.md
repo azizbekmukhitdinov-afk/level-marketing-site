@@ -42,7 +42,7 @@ If you choose an "engagement" objective in an ad account, the system looks for p
 
 ## From Level Marketing's experience: the aim is a lead
 
-We are a marketing agency in Tashkent, 3 years old, with more than 25 specialists and over 50 projects. In our ad accounts the unit we watch is lead cost: clinics and medicine average $0.49, education $1.59, furniture and interiors $4.39. These are lead-form ad figures, not sales, and likes play no part in that calculation.
+We are a marketing agency in Tashkent, 3 years old, with more than 25 specialists and over 200 projects. In our ad accounts the unit we watch is lead cost: clinics and medicine average $0.49, education $1.59, furniture and interiors $4.39. These are lead-form ad figures, not sales, and likes play no part in that calculation.
 
 Our advice: in your report, follow the chain of reach, saves and shares, messages, enquiries and sales rather than likes alone. If likes are high and enquiries are zero, change the offer or the call to action. If likes are few and enquiries arrive, do not panic. We can review your report in a [free audit](/en/request/).
 

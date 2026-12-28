@@ -57,7 +57,7 @@ Illustrative example: if a 240-row report has 7 missing amounts, the macro colou
 
 ## From Level Marketing's experience: put things in order before automating
 
-Level Marketing has worked in Tashkent for three years, with more than 25 specialists and over 50 projects. Our process has six steps: point A, strategy with plan and actual, content, launch, optimisation and a point B report. The same logic fits macros: record how things stand now, then change them.
+Level Marketing has worked in Tashkent for three years, with more than 25 specialists and over 200 projects. Our process has six steps: point A, strategy with plan and actual, content, launch, optimisation and a point B report. The same logic fits macros: record how things stand now, then change them.
 
 A practical tip: before asking for code, do the job by hand once and write every step as a list. That list will be your best prompt. For a plan-versus-actual report, let the macro only move and format data while formulas on the source sheet do the arithmetic, so figures stay easy to check. If your advertising and sales reporting needs order, [request a free audit](/en/request/). That also makes a code error easier to tell apart from a data error.
 

@@ -48,7 +48,7 @@ Model «shunday deb o‘yladim» deb yozishi tushuntirishga o‘xshaydi, ammo bu
 
 ## Level Marketing tajribasi: raqamning sababini ochish
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Reklama hisobotida ham asosiy savol bir xil: raqam nega shunday? Kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda 1,59 $, mebelda 4,39 $ (Meta lid formalari). Bunday farqni bitta umumiy bahoga yig‘ib bo‘lmaydi: nisha, hudud va taklifni alohida ko‘rish kerak.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Reklama hisobotida ham asosiy savol bir xil: raqam nega shunday? Kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda 1,59 $, mebelda 4,39 $ (Meta lid formalari). Bunday farqni bitta umumiy bahoga yig‘ib bo‘lmaydi: nisha, hudud va taklifni alohida ko‘rish kerak.
 
 Maslahatimiz: AI baholagan har bir muhim natijaga «qaysi ma’lumotga tayanding?» degan ustun qo‘shing. Agentligimizda hisobot mijoz ofisida yuzma-yuz topshiriladi — sababini so‘rash imkoni shu yerda paydo bo‘ladi. O‘z raqamlaringizdagi sabablarni birga ko‘rmoqchi bo‘lsangiz, [bepul auditga yozing](/ariza/).
 

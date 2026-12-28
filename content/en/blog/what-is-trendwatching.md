@@ -58,7 +58,7 @@ Total 16/20. Agree a rule in advance: 15 or more means a small test, 10–14 kee
 
 ## From Level Marketing's experience: test instead of guessing
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We work in 6 steps: brief and point A, strategy, content, launch, optimisation, report and point B.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. We work in 6 steps: brief and point A, strategy, content, launch, optimisation, report and point B.
 
 We advise the same logic for trends: record the starting point (how many enquiries a week you get now), test the idea with a small post or ad, then compare plan with actual. That way your own audience decides, not the feeling that everyone is talking about it. Set the time and budget for the test beforehand. We can discuss how to check your idea in a [free audit](/en/request/).
 

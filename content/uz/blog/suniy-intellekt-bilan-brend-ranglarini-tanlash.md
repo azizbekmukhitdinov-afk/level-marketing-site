@@ -50,7 +50,7 @@ Ekrandagi HEX bosmada aynan chiqmaydi: bosmaxona CMYK yoki tayyor bo‘yoq katal
 
 ## Level Marketing tajribasi: rangni reklamada ham sinang
 
-Level Marketing — Toshkentdagi agentlik, Meta kabinetlarimizda 700 000 dollardan ortiq reklama byudjeti boshqarilgan va 50 dan ortiq loyiha bajarilgan. Jarayonimizda ishga tushirishdan keyin optimallashtirish keladi: taxmin emas, ko‘rsatkich hal qiladi.
+Level Marketing — Toshkentdagi agentlik, Meta kabinetlarimizda 700 000 dollardan ortiq reklama byudjeti boshqarilgan va 200 dan ortiq loyiha bajarilgan. Jarayonimizda ishga tushirishdan keyin optimallashtirish keladi: taxmin emas, ko‘rsatkich hal qiladi.
 
 Maslahatimiz: palitrani uch kunda emas, haqiqiy makonda tasdiqlang. Tanlangan ranglar bilan 4 ta post va 2 ta reklama maketi tayyorlab, telefon ekranida yonma-yon ko‘ring. Rang yaxshi ko‘rinishi lid arzonlashishini kafolatlamaydi — taklif va matn muhimroq, shuning uchun ikki rang variantini sinaganda qolgan hamma narsani o‘zgarishsiz qoldiring. Brendingiz va reklamangizni birga ko‘rish uchun [bepul audit so‘rang](/ariza/).
 

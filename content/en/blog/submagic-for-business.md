@@ -75,7 +75,7 @@ A ready prompt to check captions with an AI assistant:
 
 ## From Level Marketing's experience: what captions solve and what they do not
 
-Level Marketing is a marketing agency in Tashkent, three years old; we have more than 30 brands, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We produce Reels in 48 hours, so editing speed is an everyday question for us.
+Level Marketing is a marketing agency in Tashkent, three years old; we have more than 30 brands, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. We produce Reels in 48 hours, so editing speed is an everyday question for us.
 
 Our rules rest on measurement: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead. What follows is that captions support watch time, but what turns a video into an enquiry is the promise in the first seconds and the call to action at the end. So before choosing a captions tool we test the ad idea.
 

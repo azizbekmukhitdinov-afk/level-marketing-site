@@ -119,7 +119,7 @@ AI undan qoralama yasashi mumkin, lekin mazmunni real mijoz so‘zlaridan olish 
 
 ## Level Marketing tajribasi: doskadan reklama natijasigacha
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha. Oltita qadamli jarayonimiz brif va “A nuqta”dan boshlanadi, keyin strategiya, kontent, ishga tushirish, optimallashtirish va hisobot (“B nuqta”) keladi; voronka xaritasi shu A nuqtani chizishning qulay usuli.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 25 dan ortiq mutaxassis, 30 dan ortiq brend va 200 dan ortiq loyiha. Oltita qadamli jarayonimiz brif va “A nuqta”dan boshlanadi, keyin strategiya, kontent, ishga tushirish, optimallashtirish va hisobot (“B nuqta”) keladi; voronka xaritasi shu A nuqtani chizishning qulay usuli.
 
 Sxema chizish o‘zi lid keltirmaydi, buni reklama kabinetlaridagi raqamlar ko‘rsatadi. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (Meta lead-forma, 2026-yil noyabrgacha) shunday:
 

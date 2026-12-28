@@ -68,7 +68,7 @@ A small jar can be sold for tasting, but profit comes from repeat and larger ord
 
 ## From Level Marketing's experience: careful numbers in food
 
-We are a marketing agency in Tashkent that has worked with more than 10 businesses in restaurants, food and hotels, with over 50 projects overall. We have no reliable average lead cost for this area, so we quote none and advise starting with your own test.
+We are a marketing agency in Tashkent that has worked with more than 10 businesses in restaurants, food and hotels, with over 200 projects overall. We have no reliable average lead cost for this area, so we quote none and advise starting with your own test.
 
 One observation from another niche helps with wholesale: in our B2B and production ads a call button often works better than a lead form. Test both when offering honey to tea houses and shops. For family buyers, test a video with the beekeeper's face and voice first. Judge it by cost per order and the share of repeat purchases rather than views, because in food the first sale may buy only an introduction, not profit. For a free audit, [send a request](/en/request/).
 

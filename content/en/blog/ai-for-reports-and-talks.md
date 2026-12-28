@@ -97,7 +97,7 @@ This is only a starting point: read the script aloud and time it. For short vide
 
 ## From Level Marketing's experience: speaking in numbers
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists, 30+ brands that trust us and more than 50 projects. We have managed over $700,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists, 30+ brands that trust us and more than 200 projects. We have managed over $700,000 of ad budgets in Meta accounts.
 
 For talks and reports, these rules follow from that experience.
 

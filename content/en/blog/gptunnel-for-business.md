@@ -59,7 +59,7 @@ For a company you will need an invoice and a contract. Agree the question of pay
 
 ## From Level Marketing's experience: cost and control when bringing AI to a team
 
-Level Marketing is a marketing agency in Tashkent: 50+ projects in 3 years, 25+ specialists (target ads, SMM, video, analytics), over $700,000 of ad budgets managed in Meta. Those are ad numbers, not sales.
+Level Marketing is a marketing agency in Tashkent: 200+ projects in 3 years, 25+ specialists (target ads, SMM, video, analytics), over $700,000 of ad budgets managed in Meta. Those are ad numbers, not sales.
 
 Pay-per-token is a familiar logic for us: in advertising you also pay for a result and measure it. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, so we do not trust "it looks good" without a measurement. Our advice is to apply the same rule to AI: write down how many requests, how many tokens, what result.
 

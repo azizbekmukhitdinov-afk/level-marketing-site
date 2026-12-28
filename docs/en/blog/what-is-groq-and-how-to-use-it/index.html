@@ -26,8 +26,8 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
 <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=a5ae015a">
-<script src="/js/en.js?v=6e57399f" defer></script>
+<link rel="stylesheet" href="/style.css?v=7f0ccd74">
+<script src="/js/en.js?v=3c26890a" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "What is Groq and how to use it: fast AI API and limits", "description": "What is Groq? A cloud API that runs AI models very fast: how it differs from Grok, free limits, prices, a code example and use cases.", "image": {"@type": "ImageObject", "url": "https://levelm.uz/p/62297721.jpg", "width": 1280, "height": 720}, "datePublished": "2026-12-26T09:00:00+05:00", "dateModified": "2026-12-26T09:00:00+05:00", "inLanguage": "en", "articleSection": "AI", "wordCount": 846, "mainEntityOfPage": "https://levelm.uz/en/blog/what-is-groq-and-how-to-use-it/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/en/editorial/"}, "publisher": {"@type": "Organization", "@id": "https://levelm.uz/#org", "name": "Level Marketing", "url": "https://levelm.uz/", "logo": {"@type": "ImageObject", "url": "https://levelm.uz/logo.png"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Level Marketing", "item": "https://levelm.uz/en/"}, {"@type": "ListItem", "position": 2, "name": "Articles", "item": "https://levelm.uz/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "AI tools", "item": "https://levelm.uz/en/topic/ai/"}, {"@type": "ListItem", "position": 4, "name": "What is Groq and how to use it: fast AI API and limits", "item": "https://levelm.uz/en/blog/what-is-groq-and-how-to-use-it/"}]}</script>
 </head>
 <body>
@@ -76,7 +76,7 @@
 <p>client = Groq(api_key=os.environ.get("GROQ_API_KEY")) reply = client.chat.completions.create( model="openai/gpt-oss-20b", messages=[{"role": "user", "content": "Write a welcome message to a new customer."}], ) print(reply.choices[0].message.content) ```</p>
 <p>Check the model ID on the models page first.</p>
 <h2 id="from-level-marketings-experience-who-needs-speed">From Level Marketing's experience: who needs speed</h2>
-<p>Level Marketing is a marketing agency in Tashkent with more than 50 projects over three years. Speed matters to us too: we reply to a lead within 30 minutes and produce Reels in 48 hours. We do not offer Groq services.</p>
+<p>Level Marketing is a marketing agency in Tashkent with more than 200 projects over three years. Speed matters to us too: we reply to a lead within 30 minutes and produce Reels in 48 hours. We do not offer Groq services.</p>
 <p>Our advice: fast AI only helps alongside a fast human reply. If a bot answers in a second but a manager calls a day later, the lead is gone. Across our ad accounts the average Meta lead-form cost is $1.59 in education and $0.49 in clinics. These are ad figures, not sales. Each enquiry costs money, so fix the reply routine first. Take a week of enquiries and note how many minutes each waited for a reply; the gap will show at once. To review your funnel, <a href="/en/request/">request a free audit</a>.</p>
 <figure class="illus photo"><img src="/p/61684334.jpg" srcset="/p/61684334-s.webp 400w, /p/61684334-m.webp 800w, /p/61684334.jpg 1280w" sizes="(max-width:700px) 62vw, 700px" alt="Woman working on a laptop in bright room" width="1280" height="720" loading="lazy" decoding="async"></figure>
 <h2 id="example-sorting-enquiries">Example: sorting enquiries</h2>

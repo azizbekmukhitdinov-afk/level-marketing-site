@@ -55,7 +55,7 @@ Shartli misol: Toshkentda 80 kishilik biznes-seminar. Boshida «Qaysi sohadasiz?
 
 ## Level Marketing tajribasi: tadbirni lidga aylantirish
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yil, 30 dan ortiq brend ishonchi va 50 dan ortiq loyiha. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha hisobda ta’lim yo‘nalishida lid 1,59 dollarga tushgan va master-klass kabi bepul birinchi qadam lidni bir necha barobar arzonlashtiradi. Bu reklama raqamlari, sotuv emas.
+Level Marketing Toshkentdagi marketing agentligi: 3 yil, 30 dan ortiq brend ishonchi va 200 dan ortiq loyiha. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha hisobda ta’lim yo‘nalishida lid 1,59 dollarga tushgan va master-klass kabi bepul birinchi qadam lidni bir necha barobar arzonlashtiradi. Bu reklama raqamlari, sotuv emas.
 
 Seminar yoki vebinar o‘tkazayotgan bo‘lsangiz, Slido javoblarini marketing uchun ham o‘qing: eng ko‘p ovoz olgan savollar keyingi reklama va kontent mavzusidir. Ishtirokchidan aloqa ma’lumotini faqat roziligi bilan, alohida forma orqali oling va 30 daqiqada javob berishga harakat qiling — biz lidlarga shunday javob beramiz. Tadbiringizga auditoriya yig‘ish uchun [bepul auditga yoziling](/ariza/). Qaysi savol ko‘p takrorlansa, javobini sotuv bo‘limiga ham bering: ertaga mijoz ham aynan shuni so‘raydi. Shunda tadbir bir kunlik voqea emas, uzoq muddatli manba bo‘lib qoladi.
 

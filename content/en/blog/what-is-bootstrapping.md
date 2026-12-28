@@ -58,7 +58,7 @@ Each lunch leaves 15,000 soums, or 4,950,000 a month. After fixed costs, 1,950,0
 
 ## From Level Marketing's experience: spending a small budget
 
-We are a marketing agency in Tashkent, 3 years old, with more than 50 projects and more than 30 brands that trust us. A self-funded owner usually fears one thing most: advertising money that does not come back.
+We are a marketing agency in Tashkent, 3 years old, with more than 200 projects and more than 30 brands that trust us. A self-funded owner usually fears one thing most: advertising money that does not come back.
 
 Across our Meta ad accounts, the average cost per lead depends heavily on the niche: $1.59 in education, $1.89 in B2B and manufacturing, $4.39 in furniture and interiors. These are advertising figures, not sales. The practical lesson is to avoid copying someone else's budget: run a small test and measure your own cost per enquiry. In education we have also seen that a free first step, such as a trial lesson or master class, makes leads several times cheaper.
 

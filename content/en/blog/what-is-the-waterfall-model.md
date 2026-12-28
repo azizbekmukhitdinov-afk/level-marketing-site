@@ -55,7 +55,7 @@ The biggest risk is writing copy after design: the layout does not fit the text 
 
 ## From Level Marketing's experience: the fixed and flexible parts
 
-Level Marketing has worked in Tashkent for 3 years with more than 25 specialists and over 50 projects. Client work follows six steps: point A, strategy, content, launch, optimisation, report and point B. The start is sequential, since content is not written without strategy. Optimisation, however, repeats and changes with the numbers, so a marketing project is not pure waterfall.
+Level Marketing has worked in Tashkent for 3 years with more than 25 specialists and over 200 projects. Client work follows six steps: point A, strategy, content, launch, optimisation, report and point B. The start is sequential, since content is not written without strategy. Optimisation, however, repeats and changes with the numbers, so a marketing project is not pure waterfall.
 
 A practical tip: approve the brief and site structure once, but change ad creatives after testing. We compared about 3,000 of our own videos and drew our rules for hooks and length from the results; such learning is impossible if everything is frozen in advance.
 

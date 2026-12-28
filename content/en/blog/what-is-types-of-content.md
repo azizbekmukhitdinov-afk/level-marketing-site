@@ -50,7 +50,7 @@ One topic can produce six posts, so a shortage of ideas is usually solved by cha
 
 ## From Level Marketing's experience: compare types by outcome, not by count
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects behind us. We have transcribed about 3,000 of our own ad videos and compared their hook rate, hold rate and lead cost. The practical lesson is that "we need video" is not a plan yet: two videos in the same format can behave very differently because of the opening and the message.
+We are a marketing agency in Tashkent, three years old, with more than 200 projects behind us. We have transcribed about 3,000 of our own ad videos and compared their hook rate, hold rate and lead cost. The practical lesson is that "we need video" is not a plan yet: two videos in the same format can behave very differently because of the opening and the message.
 
 Our advice is to rank content types once a month by the questions and enquiries they brought, not by views. Many saves mean the educational layer works; direct messages asking about price mean trust and the offer did their job. In education, the average lead-form enquiry across our ad accounts costs $1.59, and a free first step such as a trial lesson makes leads several times cheaper, so put that step into your selling posts. If you are unsure which types your page is missing, we can look at it during a [free audit](/en/request/).
 

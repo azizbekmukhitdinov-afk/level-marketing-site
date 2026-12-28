@@ -65,7 +65,7 @@ Hamkorlik taklif qilayotgan bo‘lsangiz, oddiy xat emas, [tijorat taklifi namun
 
 ## Level Marketing tajribasi: xat bitta harakatga olib borsin
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yoshda, 30 dan ortiq brend ishonchi va 50 dan ortiq loyiha. Har bir mijozimiz oylik hisobotni ofisida shaxsan oladi, mutaxassisning bonusi esa mijoz shartnomani uzaytirishiga bog‘liq. Shuning uchun yozishmada nima kelishilgani noaniq qolmasligi biz uchun muhim.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yoshda, 30 dan ortiq brend ishonchi va 200 dan ortiq loyiha. Har bir mijozimiz oylik hisobotni ofisida shaxsan oladi, mutaxassisning bonusi esa mijoz shartnomani uzaytirishiga bog‘liq. Shuning uchun yozishmada nima kelishilgani noaniq qolmasligi biz uchun muhim.
 
 Reklama matnlarida qo‘llaydigan tamoyilimizni ish xatiga ham tavsiya qilamiz: o‘quvchi xatni yopgach, nima qilishini bilsin. «Ko‘rib chiqishingizni so‘raymiz» o‘rniga «juma kunigacha ikki variantdan birini tasdiqlashingizni so‘raymiz» deb yozing. Kiruvchi so‘rovlarga javob tezligini ham belgilang: bizda arizaga javob berish mezoni 30 daqiqa. Rasmiy xatga bir kunda to‘liq javob bera olmasangiz ham, qabul qilinganini va javob sanasini shu kuni yozib yuboring. Xatni yuborgach, javob muddatini taqvimga belgilab qo‘yish ham foydali: kelishuv shunda unutilmaydi.
 

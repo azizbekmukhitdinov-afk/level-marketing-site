@@ -53,7 +53,7 @@ Alohida Midjourney ilovasidan obuna olish talab qilinmaydi: do‘kondagi begona 
 
 ## Level Marketing tajribasi: obunadan oldin hisob
 
-Level Marketing Toshkentda 3 yildan beri reklama qiladi, ortimizda 50 dan ortiq loyiha. Uch mingga yaqin o‘z reklama videomizni tahlil qilgan jamoa sifatida maslahatimiz shu: obuna narxini emas, tayyor va ishga ketgan bitta vizualning narxini sanang.
+Level Marketing Toshkentda 3 yildan beri reklama qiladi, ortimizda 200 dan ortiq loyiha. Uch mingga yaqin o‘z reklama videomizni tahlil qilgan jamoa sifatida maslahatimiz shu: obuna narxini emas, tayyor va ishga ketgan bitta vizualning narxini sanang.
 
 Shartli misol: Standard 361 950 so‘m, oyiga 20 ta vizual reklamaga ketsa, bittasi taxminan 18 100 so‘m. Faqat 3 tasi ishlatilsa, bittasi 120 ming so‘mga chiqadi va oylik Basic yetarli bo‘ladi. Reklamangiz va vizuallarni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

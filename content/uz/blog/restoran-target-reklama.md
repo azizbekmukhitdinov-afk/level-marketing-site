@@ -69,7 +69,7 @@ Bitta suratga olish kunidan 8–10 ta reklama tayyorlash usuli: [bitta suratga o
 
 ## Level Marketing tajribasi: restoran reklamasida biz nimani tekshiramiz
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30+ brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq boshqarilgan byudjet. Restoran, oziq-ovqat va mehmonxona sohasida 10 dan ortiq biznes bilan ishlaganmiz. Bu sohada ishonchli o‘rtacha lid narxini bermaymiz: reklama kabinetida tashrif va chek ko‘rinmaydi, shuning uchun sizga tayyor «raqam» sotsak, noto‘g‘ri bo‘lardi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30+ brend, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq boshqarilgan byudjet. Restoran, oziq-ovqat va mehmonxona sohasida 10 dan ortiq biznes bilan ishlaganmiz. Bu sohada ishonchli o‘rtacha lid narxini bermaymiz: reklama kabinetida tashrif va chek ko‘rinmaydi, shuning uchun sizga tayyor «raqam» sotsak, noto‘g‘ri bo‘lardi.
 
 Amaliyotda quyidagilarni qat’iy bajaramiz:
 

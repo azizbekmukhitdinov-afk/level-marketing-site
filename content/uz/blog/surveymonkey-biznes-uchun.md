@@ -100,7 +100,7 @@ SurveyMonkey saytida tanlama hajmi kalkulyatori haqida maqola chop etadi, lekin 
 
 ## Level Marketing tajribasi: so‘rovnoma javobidan arzonroq lidgacha
 
-Level Marketing — Toshkentdagi uch yoshli marketing agentligi, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma lidi ta’limda taxminan $1,59, klinikalar va tibbiyotda taxminan $0,49 turadi. Bu reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi uch yoshli marketing agentligi, 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma lidi ta’limda taxminan $1,59, klinikalar va tibbiyotda taxminan $0,49 turadi. Bu reklama raqamlari, sotuv emas.
 
 So‘rovnoma uchun bundan nima kelib chiqadi: bir xil lid narxi sohaga qarab farq qiladi, ta’limda esa sinov darsi yoki master-klass kabi bepul birinchi qadam lidlarni bir necha barobar arzonlashtiradi. Qisqa so‘rovnoma bu birinchi qadamni reklama uchun to‘lashdan oldin o‘z auditoriyangizda sinab ko‘rish usuli. Qaysi bepul formatga haqiqatan kelishini so‘rang va reklamani eng ommabop javob atrofida quring.
 

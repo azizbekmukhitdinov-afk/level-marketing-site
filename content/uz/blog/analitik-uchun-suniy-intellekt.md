@@ -82,7 +82,7 @@ Bundan keyin sabab savoli: nega Telegram qimmat? AI «auditoriya mos emas» deb 
 
 ## Level Marketing tajribasi: o‘rtacha raqamda nima yashirin
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq reklama byudjeti. Tahlil bizning kundalik ishimiz, shuning uchun bir narsani bilamiz: bitta «o‘rtacha» ortida ko‘pincha bir-biriga o‘xshamaydigan sohalar yotadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq reklama byudjeti. Tahlil bizning kundalik ishimiz, shuning uchun bir narsani bilamiz: bitta «o‘rtacha» ortida ko‘pincha bir-biriga o‘xshamaydigan sohalar yotadi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (Meta lid-forma reklamasi, 2026-yil noyabrgacha), jami xarajatni jami lidga bo‘lib hisoblangan:
 

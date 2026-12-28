@@ -41,7 +41,7 @@ There are three approaches. Integration services connect systems through APIs. R
 
 ## From Level Marketing's experience: start with response speed
 
-Level Marketing is a three-year-old Tashkent marketing agency with more than 50 projects behind it and over $700,000 of ad budgets managed in Meta accounts. We work to a 30-minute reply rule for leads, and the AI assistant in our CRM flags enquiries that have had no call.
+Level Marketing is a three-year-old Tashkent marketing agency with more than 200 projects behind it and over $700,000 of ad budgets managed in Meta accounts. We work to a 30-minute reply rule for leads, and the AI assistant in our CRM flags enquiries that have had no call.
 
 For any business that buys ads, our advice is to automate the first half hour after an enquiry before reports or clever bots. Someone who filled in a lead form soon moves on to other things, and a lead waiting in a spreadsheet wastes the ad money spent on it. A minimal chain: the lead enters the CRM, the owner is notified, and if the status is unchanged after 30 minutes a manager is alerted.
 

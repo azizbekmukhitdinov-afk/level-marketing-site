@@ -54,7 +54,7 @@ Muhim qarorni bir sahifaga yozing: muammo nima, qanday variantlar bor, har birin
 
 ## Level Marketing tajribasi: rahbar uchun marketing raqamlari
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilingan. Asoschimiz Aziz Mukhitdinov marketingda 6 yil ishlagan. Har oylik hisobot mijoz ofisida shaxsan taqdim etiladi.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha qilingan. Asoschimiz Aziz Mukhitdinov marketingda 6 yil ishlagan. Har oylik hisobot mijoz ofisida shaxsan taqdim etiladi.
 
 Rahbarlarga maslahatimiz: marketing hisobotidan uchta savol so‘rang — qancha ariza keldi, ulardan qanchasiga qo‘ng‘iroq qilindi va qanchasi sotuvga aylandi. “Qamrov” va “layk” bu savollarga javob bermaydi. Lidga 30 daqiqa ichida javob berishni jamoaning qoidasi qilib qo‘ying: biz o‘zimiz shu mo‘ljalga intilamiz. Lid narxini sohangizdagi o‘rtacha bilan solishtiring, masalan B2B va ishlab chiqarishda kabinetlarimizda o‘rtacha 1,89 dollar. Hozirgi holatni birga ko‘rish uchun [bepul audit](/ariza/) so‘rang. Unda lidlar yo‘li va javobgarlarni birga chizib chiqamiz, keyin ustuvorlikni tanlaymiz.
 

@@ -89,7 +89,7 @@ Quyidagi misol o‘ylab topilgan, 17-prompt natijasiga o‘xshaydi:
 
 ## Level Marketing tajribasi: Reels va 48 soat
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Jamoamizda 25 dan ortiq mutaxassis bor: targetolog, SMM, video va analitika.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 200 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Jamoamizda 25 dan ortiq mutaxassis bor: targetolog, SMM, video va analitika.
 
 Reels’ni biz 48 soat ichida tayyorlaymiz, shuning uchun ssenariy bosqichi tez bo‘lishi kerak. Prompt aynan shu bosqichni tezlashtiradi: g‘oya va kadrlar jadvali bir kunda chiqadi, syomka va montaj odam ishida qoladi.
 

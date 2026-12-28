@@ -60,7 +60,7 @@ Tokenni kodga, skrinshotga yoki messenjerga qo‘ymang.
 
 ## Level Marketing tajribasi: yuklashdan oldin vazifa
 
-Level Marketing Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha. Model tanlayotgan tadbirkorga maslahatimiz: avval 5–10 ta haqiqiy, maxfiy bo‘lmagan namunani (mijoz savollari, e’lon matnlari) tayyorlab, modelni sahifadagi demo yoki Space’da sinang. Yaramasa, gigabaytlab yuklashning hojati yo‘q.
+Level Marketing Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha. Model tanlayotgan tadbirkorga maslahatimiz: avval 5–10 ta haqiqiy, maxfiy bo‘lmagan namunani (mijoz savollari, e’lon matnlari) tayyorlab, modelni sahifadagi demo yoki Space’da sinang. Yaramasa, gigabaytlab yuklashning hojati yo‘q.
 
 Litsenziyani ham vazifa bilan birga tekshiring: reklama yoki mijozga xizmatda ishlatmoqchi bo‘lsangiz, tijoriy foydalanishga ruxsat borligini o‘qing. Mijoz ismi va telefonini sinovga kiritmang. Qaysi jarayonni avtomatlashtirish arizalarga yordam berishini birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

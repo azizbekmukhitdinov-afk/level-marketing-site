@@ -57,7 +57,7 @@ Ekran tartibi ilova versiyasiga qarab farq qilishi mumkin.
 
 ## Level Marketing tajribasi: profil ochildi, keyin nima
 
-Level Marketing jamoasi Toshkentda 3 yildan beri reklama va kontent bilan shug‘ullanadi, portfelimizda 50 dan ortiq loyiha bor. Ishlab chiqarish va B2B yo‘nalishida 10 dan ortiq loyiha bor, reklama kabinetlarimiz bo‘yicha bu yo‘nalishda Meta lead-formasidagi o‘rtacha ariza narxi taxminan $1,89. Bu LinkedIn emas, Meta natijasi.
+Level Marketing jamoasi Toshkentda 3 yildan beri reklama va kontent bilan shug‘ullanadi, portfelimizda 200 dan ortiq loyiha bor. Ishlab chiqarish va B2B yo‘nalishida 10 dan ortiq loyiha bor, reklama kabinetlarimiz bo‘yicha bu yo‘nalishda Meta lead-formasidagi o‘rtacha ariza narxi taxminan $1,89. Bu LinkedIn emas, Meta natijasi.
 
 Maslahatimiz: ro‘yxatdan o‘tgan kuniyoq maqsadni yozing — hamkor topishmi, xodimmi yoki eksport xaridorimi. Shunga qarab sarlavha va «About»ni to‘ldiring. Shoshilinch ariza kerak bo‘lsa, faqat profilga tayanmang: reklama va qo‘ng‘iroq intizomini parallel yuriting. Rahbar yoki ekspert yuzi orqali ishonch qurish bo‘yicha [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) sahifasini ko‘ring. Marketingingizdagi zaif joyni bilmoqchimisiz — [bepul audit uchun ariza qoldiring](/ariza/).
 

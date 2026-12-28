@@ -54,7 +54,7 @@ Qo‘shiqdan ovozni olib tashlash unga egalik qilish huquqini bermaydi. Birovnin
 
 ## Level Marketing tajribasi: ovoz reklamaning yarmi
 
-Level Marketing — Toshkentdagi marketing agentligi. 3 yillik ishimizda 50 dan ortiq loyiha bo‘ldi va o‘zimizning 3 000 ga yaqin reklama videomizni o‘rganib, ilgak, ushlab qolish va lid narxini solishtirdik. Video qoidalarimiz shu tahlildan chiqqan, Reels esa 48 soatda tayyorlanadi.
+Level Marketing — Toshkentdagi marketing agentligi. 3 yillik ishimizda 200 dan ortiq loyiha bo‘ldi va o‘zimizning 3 000 ga yaqin reklama videomizni o‘rganib, ilgak, ushlab qolish va lid narxini solishtirdik. Video qoidalarimiz shu tahlildan chiqqan, Reels esa 48 soatda tayyorlanadi.
 
 Amaliy maslahat: nutqni tozalashga umid qilib shovqinli joyda suratga olmang. Mikrofonni og‘izga yaqin tuting, xonada yumshoq buyumlar bo‘lsin, suratdan oldin 10 soniyalik sinov yozuvini tinglang. Qayta ishlash vositasi zaxira chora bo‘lib qolsin. Ayniqsa o‘quv markazi kabi nishalarda video ko‘p kerak bo‘ladi: reklama kabinetlarimizda ta’limda lid o‘rtacha 1,59 dollar, bu yerda gapning tushunarli eshitilishi muhim. Reklama videolaringizni birga ko‘rib chiqishni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

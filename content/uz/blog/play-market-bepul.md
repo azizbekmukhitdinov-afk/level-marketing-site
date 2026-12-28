@@ -64,7 +64,7 @@ Hisob (shartli misol): obuna oyiga $3 bo‘lsa, yiliga $36. Markaziy bankning 20
 
 ## Level Marketing tajribasi: bepul ilovaning ish narxi
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi va 50 dan ortiq loyihada qatnashgan. Ish telefonida ilovani tanlashda pulni emas, jamoani va ma’lumotni hisoblang: mijoz raqamlari va suhbatlar kimning akkauntida qoladi, xodim ketsa kim ochadi. Bizda arizaga 30 daqiqa ichida javob berish qoidasi bor, shuning uchun har bir ilova bildirishnomani o‘z vaqtida berishini o‘rnatgach sinab ko‘ring.
+Level Marketing Toshkentda 3 yildan beri ishlaydi va 200 dan ortiq loyihada qatnashgan. Ish telefonida ilovani tanlashda pulni emas, jamoani va ma’lumotni hisoblang: mijoz raqamlari va suhbatlar kimning akkauntida qoladi, xodim ketsa kim ochadi. Bizda arizaga 30 daqiqa ichida javob berish qoidasi bor, shuning uchun har bir ilova bildirishnomani o‘z vaqtida berishini o‘rnatgach sinab ko‘ring.
 
 Maslahatimiz: ilovani o‘rnatgan kuni ish akkauntidan foydalaning, obunani kim va qaysi kartadan to‘lashini yozib qo‘ying, va har oy obunalar ro‘yxatini bir marta ko‘rib chiqing. Reklama va ariza yo‘lingizni tekshirishni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

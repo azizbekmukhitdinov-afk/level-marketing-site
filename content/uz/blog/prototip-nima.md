@@ -66,7 +66,7 @@ Yettinchi satrga e’tibor bering: aynan shu ekran ko‘p prototiplarda unutilad
 
 ## Level Marketing tajribasi: prototip reklama bilan boshlanadi
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor va 50 dan ko‘p loyihada qatnashganmiz. Ishimiz olti bosqichda ketadi: brif va boshlang‘ich nuqta, reja-fakt ko‘rinishidagi strategiya, kontent, ishga tushirish, optimallashtirish va hisobot.
+Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor va 200 dan ko‘p loyihada qatnashganmiz. Ishimiz olti bosqichda ketadi: brif va boshlang‘ich nuqta, reja-fakt ko‘rinishidagi strategiya, kontent, ishga tushirish, optimallashtirish va hisobot.
 
 Prototipga qarashimiz shu tartibdan kelib chiqadi: sahifani chizishdan oldin brifda bitta savolga javob bo‘lsin — odam qayerdan keladi va nima qilishi kerak. Meta reklama kabinetlarimizda lid-formali reklamalar bo‘yicha o‘rtacha lid narxi ta’limda $1,59, mebel va interyerda $4,39. Bular reklama raqamlari, sotuv emas, lekin bir xulosa beradi: har bir ariza pulga keladi, shuning uchun forma va undan keyingi ekranni prototip bosqichida tekshirish arziydi. Arizaga tez javob ham sahifaning bir qismi: biz o‘z lidlarimizga 30 daqiqada javob beramiz.
 

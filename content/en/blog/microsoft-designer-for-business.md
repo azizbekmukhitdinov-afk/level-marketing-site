@@ -67,7 +67,7 @@ The phrase "empty space on the right" matters: it leaves room for the headline.
 
 ## From Level Marketing's experience: AI images and fast design
 
-Level Marketing is a marketing agency in Tashkent, 3 years old. Our team has 25+ specialists (targeting, SMM, video, analytics), we have run 50+ projects and managed more than $700,000 in Meta ad budgets.
+Level Marketing is a marketing agency in Tashkent, 3 years old. Our team has 25+ specialists (targeting, SMM, video, analytics), we have run 200+ projects and managed more than $700,000 in Meta ad budgets.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our practical conclusion: creatives are judged by numbers, so cheap tools are good for 4–5 variants of the same visual. Designer and Image Creator are useful exactly for drafts and backgrounds.
 

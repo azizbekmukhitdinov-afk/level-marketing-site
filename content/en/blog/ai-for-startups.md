@@ -92,7 +92,7 @@ Write a first message to a person in [field], three sentences: 1) the problem I 
 
 ## From Level Marketing's experience: between an idea and the first customer
 
-Level Marketing is a marketing agency in Tashkent: we have worked for 3 years, on more than 50 projects, with over $700,000 of ad budgets in Meta accounts. With startups the talk nearly always ends in one place: there is an idea, but demand is not visible in numbers.
+Level Marketing is a marketing agency in Tashkent: we have worked for 3 years, on more than 200 projects, with over $700,000 of ad budgets in Meta accounts. With startups the talk nearly always ends in one place: there is an idea, but demand is not visible in numbers.
 
 What we took from practice:
 

@@ -74,7 +74,7 @@ Tanlov qoidasi: xodim chek-listni qayerda ish boshlaydi, o‘sha yerga qo‘ying
 
 ## Level Marketing tajribasi: lid bilan ishlash tartibi chek-list talab qiladi
 
-Bizning jarayonimiz 6 qadamdan iborat: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25+ mutaxassis va 50+ loyiha bilan. Sizga maslahat: o‘z jarayoningizni ham shunday qadamlar ko‘rinishida yozing va har keyingi qadamdan oldin tekshiruv qo‘ying.
+Bizning jarayonimiz 6 qadamdan iborat: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25+ mutaxassis va 200+ loyiha bilan. Sizga maslahat: o‘z jarayoningizni ham shunday qadamlar ko‘rinishida yozing va har keyingi qadamdan oldin tekshiruv qo‘ying.
 
 Amaliyotdan 3 ta fakt va ularning qoidasi:
 

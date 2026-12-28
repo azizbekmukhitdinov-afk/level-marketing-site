@@ -96,7 +96,7 @@ Payout fees, taxes and advertising are not included. The takeaway is simple: on 
 
 ## From Level Marketing's experience: where customers find you before an international marketplace
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists, more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. Here are three marketing rules for a craft maker or exporter who is looking at eBay.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists, more than 200 projects and more than $700,000 of ad budgets managed in Meta accounts. Here are three marketing rules for a craft maker or exporter who is looking at eBay.
 
 First, measure demand at home. Across our ad accounts the average lead cost depends sharply on the field: about $0.49 in medicine, $1.59 in education, $4.39 in furniture and interiors. So the answer to "where is the customer cheaper" is set by the product, not by the platform's name. For a craft product, demand is first tested on Instagram, and only then does it move to a marketplace.
 

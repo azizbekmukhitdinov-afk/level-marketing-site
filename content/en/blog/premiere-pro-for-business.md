@@ -73,7 +73,7 @@ In this example the value of the saved time ($384) is higher than the subscripti
 
 ## From Level Marketing's experience: video volume and the hook rule
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (target, SMM, video, analytics) and more than 50 projects. We produce Reels in 48 hours. If you want that kind of speed, think about templates and a clear order of work before you choose software.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (target, SMM, video, analytics) and more than 200 projects. We produce Reels in 48 hours. If you want that kind of speed, think about templates and a clear order of work before you choose software.
 
 Practical conclusions:
 

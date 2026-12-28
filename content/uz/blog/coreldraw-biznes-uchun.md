@@ -94,7 +94,7 @@ Agar logotipning asl vektor fayli dizayner yoki kimdadir bor bo‘lsa, trassirov
 
 ## Level Marketing tajribasi: maket tayyor, lekin mijoz nima so‘raydi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ko‘p reklama byudjeti. Jamoamizda target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bizga ishonadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 200 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ko‘p reklama byudjeti. Jamoamizda target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bizga ishonadi.
 
 Bu mavzuda biz CorelDRAW haqida emas, jarayon haqida gapiramiz. Bizning 6 bosqichli tartib: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Brend materiallari ham shu tartibga mos: avval brif, so‘ng maket.
 

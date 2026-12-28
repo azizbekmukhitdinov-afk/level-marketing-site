@@ -88,7 +88,7 @@ function onFormSubmit(e) {
 
 ## From Level Marketing's experience: a form manages the loss of a lead, not the lead
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects, more than $700,000 of Meta ad budgets managed. We see a form as one part of an enquiry's path: every lead from an ad costs money.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 200 projects, more than $700,000 of Meta ad budgets managed. We see a form as one part of an enquiry's path: every lead from an ad costs money.
 
 Across our ad accounts (Meta lead-form ads, all periods to November 2026) the average lead cost depends on the niche:
 

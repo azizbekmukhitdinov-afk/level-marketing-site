@@ -67,7 +67,7 @@ Shablonni saqlang va keyingi postlarda faqat matn va rasmni almashtiring. Shunda
 
 ## Level Marketing tajribasi: dizayn kreativini reklama sinoviga aylantirish
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyihaga ega. Meta reklama kabinetlarimizda $700 000 dan ortiq byudjet boshqarganmiz. Kiyim, bolalar tovarlari va zargarlik yo‘nalishida 5 dan ortiq biznes bilan ishlaganmiz — bu merch va afisha dizayniga yaqin soha.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 200 dan ortiq loyihaga ega. Meta reklama kabinetlarimizda $700 000 dan ortiq byudjet boshqarganmiz. Kiyim, bolalar tovarlari va zargarlik yo‘nalishida 5 dan ortiq biznes bilan ishlaganmiz — bu merch va afisha dizayniga yaqin soha.
 
 Dizayn vositasi sizga o‘nlab variant beradi, lekin qaysi biri sotishini mijoz hal qiladi. Biz bu savolni o‘z reklama videolarimiz bilan o‘rgandik: taxminan 3 000 videoni yozib chiqib, hook rate, hold rate va lid narxini solishtirdik. Shundan olingan qoida kreativlarga ham to‘g‘ri keladi: birinchi soniyalarda nima ko‘rsatilishi ko‘rilgan-ko‘rilmaganini belgilaydi.
 

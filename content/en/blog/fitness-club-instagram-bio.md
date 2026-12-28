@@ -62,7 +62,7 @@ None of the bios says "minus 10 kg in 3 months" or "your best shape". That is a 
 
 ## From Level Marketing's experience: what a profile changes in fitness promotion
 
-Level Marketing has worked in Tashkent for 3 years, with more than 50 projects and more than 25 specialists (paid ads, SMM, video, analytics). Here are two points from our practice for a fitness club's profile.
+Level Marketing has worked in Tashkent for 3 years, with more than 200 projects and more than 25 specialists (paid ads, SMM, video, analytics). Here are two points from our practice for a fitness club's profile.
 
 First, an ad or a Reel brings a person to the page, and the decision is made in the profile. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on hooks and video length come from that. A separate tip for the profile: the bio and highlights are the first thing someone sees after a video, so make them clear in 5 seconds: who you are, where you are, what it costs and how to book.
 

@@ -70,7 +70,7 @@ Rhythm: Monday advice, Wednesday new arrivals or a date reminder, Friday documen
 
 ## From Level Marketing's experience: Telegram and jewellery stores
 
-Level Marketing is a marketing agency in Tashkent: three years on the market, 25+ specialists (targeting, SMM, video, analytics) and more than 50 projects. We have 5+ projects in clothing, kids' goods and jewellery.
+Level Marketing is a marketing agency in Tashkent: three years on the market, 25+ specialists (targeting, SMM, video, analytics) and more than 200 projects. We have 5+ projects in clothing, kids' goods and jewellery.
 
 We do not publish an average lead cost for jewellery: in this niche the result depends heavily on trust in the store, price policy and how the seller replies. The rules we took from working with Telegram:
 

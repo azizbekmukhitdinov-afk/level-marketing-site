@@ -60,7 +60,7 @@ Murojaatlar sonini o‘lchamasangiz, keyingi tirajni baholab bo‘lmaydi. Har pa
 
 ## Level Marketing tajribasi: bitta taklif, bitta harakat
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz. Reklama materiallarida eng foydali qoidamiz — ko‘ruvchi nima qilishi kerakligini bitta qilib qo‘yish. Lidga esa 30 daqiqa ichida javob beramiz: flayer odamni qo‘ng‘iroq qildirsa, javobsizlik bosma va tarqatishga sarflangan pulni bekor qiladi.
+Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz va 200 dan ortiq loyihada qatnashganmiz. Reklama materiallarida eng foydali qoidamiz — ko‘ruvchi nima qilishi kerakligini bitta qilib qo‘yish. Lidga esa 30 daqiqa ichida javob beramiz: flayer odamni qo‘ng‘iroq qildirsa, javobsizlik bosma va tarqatishga sarflangan pulni bekor qiladi.
 
 Maslahat: tirajni bosishdan oldin maketni o‘rtacha yo‘lovchiga 3 soniya ko‘rsating va nimani tushunganini so‘rang. Onlayn va offlayn takliflarni birga rejalash uchun [bepul auditga ariza qoldiring](/ariza/). Maketni bir necha variantda sinab, qaysi sarlavha ko‘proq qo‘ng‘iroq keltirganini yozib boring. Qaysi ko‘chada ko‘proq javob bo‘lganini yozib qo‘ysangiz, keyingi safar tarqatish joyi taxminga emas, raqamga asoslanadi. Javoblarni sana bilan yozib boring.
 

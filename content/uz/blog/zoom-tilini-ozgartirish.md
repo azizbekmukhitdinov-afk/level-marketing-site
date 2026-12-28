@@ -104,7 +104,7 @@ Matnni bir marta tayyorlab qo‘ying va har uchrashuv oldidan yuboring.
 
 ## Level Marketing tajribasi: mijoz bilan til kelishuvi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 50 dan ortiq loyihada ishlaganmiz. Interfeys tili mayda narsa bo‘lib ko‘rinadi, lekin onlayn uchrashuvda mijoz «qaysi tugmani bosay?» deb qolsa, suhbatning boshi behuda ketadi.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 200 dan ortiq loyihada ishlaganmiz. Interfeys tili mayda narsa bo‘lib ko‘rinadi, lekin onlayn uchrashuvda mijoz «qaysi tugmani bosay?» deb qolsa, suhbatning boshi behuda ketadi.
 
 Amaliy maslahat: uchrashuv taklifida til va tugma nomini birga yozing, masalan «Join tugmasini bosing (kirish)». Savdo jamoasida bir xil til tanlang, ko‘rsatmalar va skrinshotlar mos keladi. Arizaga 30 daqiqa ichida javob berish mo‘ljalimiz bor, shuning uchun havolani vaqt kelishilgan zahoti yuborishni tavsiya qilamiz. Mijoz birinchi marta ulanayotgan bo‘lsa, besh daqiqa oldin qo‘ng‘iroq qilib yordam bering. Reklamadan uchrashuvgacha yo‘lni tekshirish uchun [bepul auditga yoziling](/ariza/).
 

@@ -47,7 +47,7 @@ Har kuni kechqurun javobsiz qolgan xabarlarni ko‘rib chiqing. Uch turga bo‘l
 
 ## Level Marketing tajribasi: Directda javob va arizalar
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil ichida 50 dan ortiq loyihada ishlagan. O‘z CRM tizimimizda qo‘ng‘iroqlar sifatini tekshiradigan AI yordamchi bor, u qo‘ng‘iroqsiz qolgan arizalarni eslatadi. Directda ham shu fikr ishlaydi: hech bir murojaat egasiz qolmasin.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil ichida 200 dan ortiq loyihada ishlagan. O‘z CRM tizimimizda qo‘ng‘iroqlar sifatini tekshiradigan AI yordamchi bor, u qo‘ng‘iroqsiz qolgan arizalarni eslatadi. Directda ham shu fikr ishlaydi: hech bir murojaat egasiz qolmasin.
 
 Mebel va interyer yo‘nalishida reklama kabinetlarimizda Directga xabar taxminan $1,2 ga tushgan, lid-forma orqali o‘rtacha ariza narxi esa $4,39. Ikkalasi turli narsani o‘lchaydi, shuning uchun sotuvgacha bo‘lgan yo‘lni solishtirib tanlash kerak. Qaysi biri sizga mos ekani haqida [Instant forma yoki Direct'ga xabar: qaysi biri ko‘proq sotuv olib keladi](/blog/instant-forma-yoki-xabarlar/) maqolasi bor.
 

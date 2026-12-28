@@ -59,7 +59,7 @@ Things sent in one tap travel further: a short table, a price breakdown, an addr
 
 ## From Level Marketing's experience: ask the source, reply fast
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects and 25+ specialists. We reply to a lead within 30 minutes, and our own CRM has an AI assistant that reminds the team about leads with no call.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects and 25+ specialists. We reply to a lead within 30 minutes, and our own CRM has an AI assistant that reminds the team about leads with no call.
 
 Our advice on dark social is simple: record the source with the lead in one place and have the salesperson ask in the first conversation. Then set ad report numbers beside those answers. They will not match exactly, which is normal. Do not erase the gap as an error; give it its own "recommendation" line. We can review your measurement in a [free audit](/en/request/).
 

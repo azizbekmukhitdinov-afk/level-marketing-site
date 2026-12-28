@@ -103,7 +103,7 @@ Choyni qo‘l bilan quyish kerak bo‘lsa, Action qatorini o‘zgartiring va «o
 
 ## Level Marketing tajribasi: klipdan reklamagacha nima tekshiriladi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Reels videolarini 48 soatda tayyorlaymiz. O‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, hook rate (nechta odam birinchi soniyalarda qolgani), hold rate (nechtasi ko‘rishda davom etgani) va lid narxini solishtirganmiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Reels videolarini 48 soatda tayyorlaymiz. O‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, hook rate (nechta odam birinchi soniyalarda qolgani), hold rate (nechtasi ko‘rishda davom etgani) va lid narxini solishtirganmiz.
 
 Shu tajribadan AI klip uchun maslahatimiz:
 

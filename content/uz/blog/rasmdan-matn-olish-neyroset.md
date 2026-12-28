@@ -57,7 +57,7 @@ O‘zbek tilida qo‘shimcha murakkablik bor: o‘ va g‘ harflari, tutuq belgi
 
 ## Level Marketing tajribasi: hujjatdan CRM’gacha
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 700 000 dollardan ortiq boshqarilgan reklama byudjeti.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va 700 000 dollardan ortiq boshqarilgan reklama byudjeti.
 
 Amaliy xulosa birinchi: vizitka yoki anketa suratini matnga aylantirishdan maqsad — kontaktni tizimga kiritib, tezda javob berish. Biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz. Agar vizitkadan olingan telefon raqamida bitta raqam xato bo‘lsa, bu 30 daqiqalik qoidaning hammasi bekor: lid yo‘qoladi. Shu sabab telefon va e-pochtani har doim ikki marta tekshiring.
 

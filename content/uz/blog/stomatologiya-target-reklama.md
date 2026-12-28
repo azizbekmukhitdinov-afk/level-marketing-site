@@ -87,7 +87,7 @@ Kichik byudjetda 3–4 kun natija kutmasdan to‘xtatmang: Meta o‘rganish bosq
 
 ## Level Marketing tajribasi: stomatologiya lid narxi va javob tezligi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ko‘p byudjet. Klinika va tibbiyot bo‘yicha 15 dan ortiq loyihamiz bor, stomatologiya shu portfelning bir qismi.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ko‘p byudjet. Klinika va tibbiyot bo‘yicha 15 dan ortiq loyihamiz bor, stomatologiya shu portfelning bir qismi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalari:
 

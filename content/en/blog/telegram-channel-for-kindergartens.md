@@ -76,7 +76,7 @@ The average lead cost is $1.27 in Tashkent and $2.13 in the regions. In educatio
 | Tashkent | — | $1.27 |
 | Regions | — | $2.13 |
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands, more than 50 projects and over $700 000 of ad budgets in Meta accounts. We reply to a lead within 30 minutes and present the monthly report in person at the client's office. If you want to plan ads and a channel for your kindergarten together, [leave a request for a free audit](/en/request/).
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands, more than 200 projects and over $700 000 of ad budgets in Meta accounts. We reply to a lead within 30 minutes and present the monthly report in person at the client's office. If you want to plan ads and a channel for your kindergarten together, [leave a request for a free audit](/en/request/).
 
 ## Where subscribers come from
 

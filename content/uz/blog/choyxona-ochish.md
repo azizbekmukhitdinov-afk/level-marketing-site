@@ -51,7 +51,7 @@ Mehmon kirishi bilan salomlashish, choyni darhol keltirish va buyurtma vaqtini a
 
 ## Level Marketing tajribasi: mahalladagi joyni tanitish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 30 dan ortiq brend, 50 dan ortiq loyiha. Restoran, ovqat va mehmonxona sohasida 10 dan ortiq biznes bilan ishlaganmiz; bu yo‘nalishda ishonchli o‘rtacha lid narximiz yo‘q, shuning uchun raqam va’da qilmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 30 dan ortiq brend, 200 dan ortiq loyiha. Restoran, ovqat va mehmonxona sohasida 10 dan ortiq biznes bilan ishlaganmiz; bu yo‘nalishda ishonchli o‘rtacha lid narximiz yo‘q, shuning uchun raqam va’da qilmaymiz.
 
 Choyxona uchun maslahatimiz: avval mehmon nima uchun aynan sizga kelishini bitta jumlada ayting — tandirdagi somsami, oilaviy kabinami yoki yo‘l bo‘yidagi tez sho‘rvami. Keyin shu narsani video va suratda ko‘rsating. Biz Reelsni 48 soat ichida tayyorlashga o‘rganganmiz, shuning uchun hayit, juma yoki bayram taklifi o‘z vaqtida chiqadi. Banket yoki bron so‘rovlariga 30 daqiqa ichida javob bering: kechikkan javob boshqa joyni tanlashga sabab bo‘ladi. Xaritadagi manzil, ish vaqti va telefonni ham to‘g‘ri saqlang.
 

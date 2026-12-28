@@ -38,7 +38,7 @@ If the writer asks for full text, attach it separately; a filled example is in o
 
 ## From Level Marketing's experience: record the starting point first
 
-Level Marketing is a 3-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects behind it. We run work in six steps: brief and point A, strategy, content, launch, optimisation, report.
+Level Marketing is a 3-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects behind it. We run work in six steps: brief and point A, strategy, content, launch, optimisation, report.
 
 We advise the same order for publicity. Before pitching, write down how many enquiries mention your company name each day and how many people visit your profile and site. Without that baseline, the result of an article is only a feeling.
 

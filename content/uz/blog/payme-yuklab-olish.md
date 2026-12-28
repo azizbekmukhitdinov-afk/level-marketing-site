@@ -83,7 +83,7 @@ Payme qo‘llab-quvvatlash raqamlari (payme.uz’da ko‘rsatilgan): **1350** va
 
 ## Level Marketing tajribasi: reklama to‘lov bosqichida yo‘qolmasin
 
-Level Marketing — Toshkentdagi marketing agentligi, jamoamizda 25 dan ortiq mutaxassis bor va 50 dan ortiq loyihada ishlaganmiz. Elektronika va asbob do‘konlari bo‘yicha reklama kabinetlarimizda lead-formadagi o‘rtacha ariza narxi $0,39. Ariza shunchalik arzon bo‘lganda ko‘p pul to‘lov va yetkazish bosqichida yo‘qolishi mumkin.
+Level Marketing — Toshkentdagi marketing agentligi, jamoamizda 25 dan ortiq mutaxassis bor va 200 dan ortiq loyihada ishlaganmiz. Elektronika va asbob do‘konlari bo‘yicha reklama kabinetlarimizda lead-formadagi o‘rtacha ariza narxi $0,39. Ariza shunchalik arzon bo‘lganda ko‘p pul to‘lov va yetkazish bosqichida yo‘qolishi mumkin.
 
 Do‘kon egasiga maslahat: Payme orqali to‘lov oladigan bo‘lsangiz, buni reklama matnida ayting, operator havolani bir xil tartibda yuborsin va har kuni bitta odam kabinetdagi tushumni buyurtmalar bilan solishtirsin. Mijoz yuborgan rasm emas, kabinetdagi yozuv dalil bo‘ladi. Reklamadan to‘lovgacha qaysi joyda mijoz tushib qolayotganini birga ko‘rish uchun [bepul audit uchun ariza qoldiring](/ariza/).
 

@@ -80,7 +80,7 @@ Har birida bitta savol: mijoz hozir bu ishni qog‘oz, Telegram guruh yoki qo‘
 
 ## Level Marketing tajribasi: taxminni reklama bilan sinash
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Startap uchun bu yerdagi eng foydali narsa — bitta arizaning taxminiy narxi: u bilan sinov byudjetini oldindan chamalash mumkin.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Startap uchun bu yerdagi eng foydali narsa — bitta arizaning taxminiy narxi: u bilan sinov byudjetini oldindan chamalash mumkin.
 
 Reklama kabinetlarimiz bo‘yicha lid-forma arizasining o‘rtacha narxi:
 

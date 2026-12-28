@@ -57,7 +57,7 @@ The official guide gives no guarantee for text in images; it only says higher co
 
 ## From Level Marketing's experience: when an image generator changes ad results
 
-We are Level Marketing, an agency in Tashkent: three years in business, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We work with ad creatives every day, so we talk about generators in numbers.
+We are Level Marketing, an agency in Tashkent: three years in business, 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. We work with ad creatives every day, so we talk about generators in numbers.
 
 Our rule for judging a creative: offer first, picture second. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. What stops and holds a person is the line in the first seconds, not how smooth the image is. Static images are the same: a beautiful frame is nice, but the customer needs an answer to “what do I get and why now”.
 

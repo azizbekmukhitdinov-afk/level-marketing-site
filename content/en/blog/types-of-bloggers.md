@@ -61,7 +61,7 @@ A is cheaper per view, B pays off better per enquiry. Formula: price ÷ number o
 
 ## From Level Marketing's experience: judge a blogger by numbers
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects behind it and over 700,000 US dollars of ad budgets in Meta accounts. Across our ad accounts, the average lead-form cost in education was about 1.27 US dollars in Tashkent and 2.13 in the regions. This is an advertising metric, not sales.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects behind it and over 700,000 US dollars of ad budgets in Meta accounts. Across our ad accounts, the average lead-form cost in education was about 1.27 US dollars in Tashkent and 2.13 in the regions. This is an advertising metric, not sales.
 
 Such a benchmark also helps with creators: if you know your niche’s cost per lead from targeted ads, compare the blogger’s cost per enquiry with it. When the gap is large, ask your salesperson whether enquiry quality justifies it. For the personal brand route, see our page [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/).
 

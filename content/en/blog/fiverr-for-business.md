@@ -89,7 +89,7 @@ Fiverr's AI tools change quickly, so do not assume a feature exists unless you s
 
 ## From Level Marketing's experience: steering an outside contractor on video and voice
 
-Level Marketing is a marketing agency in Tashkent. We have been working for 3 years, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands and 50+ projects, and we have managed more than 700,000 USD of ad budgets in Meta ad accounts. For an owner who buys work from an outside contractor, three rules follow from that experience.
+Level Marketing is a marketing agency in Tashkent. We have been working for 3 years, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands and 200+ projects, and we have managed more than 700,000 USD of ad budgets in Meta ad accounts. For an owner who buys work from an outside contractor, three rules follow from that experience.
 
 First, measure a video task in seconds. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead; the conclusion is simple: if there is no clear idea in the first seconds, the rest of the edit changes little. So tell the editor what the viewer sees in the first 3 seconds.
 

@@ -57,7 +57,7 @@ Qoida: «saqlaydi», «davolaydi», «kafolat» so‘zlarini faqat kuchli, takro
 
 ## Level Marketing tajribasi: tibbiyot kontenti va reklamasi
 
-Level Marketing — Toshkent agentligi: 3 yil bozorda, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Tibbiyot va klinikalar bo‘yicha portfelimizda 15 dan ortiq loyiha bor.
+Level Marketing — Toshkent agentligi: 3 yil bozorda, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Tibbiyot va klinikalar bo‘yicha portfelimizda 15 dan ortiq loyiha bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari; bu reklama raqamlari, savdo emas) klinikalar va tibbiyot nishasida taxminan $65 000 sarflangan, taxminan 132 000 lid olingan, o‘rtacha lid narxi $0,49. Xizmatga qarab $0,15 dan $3 gacha farq qiladi; Toshkent va viloyatlar o‘rtasida deyarli farq yo‘q. Stomatologiyada ma’lumot kamroq: taxminan $1,71.
 

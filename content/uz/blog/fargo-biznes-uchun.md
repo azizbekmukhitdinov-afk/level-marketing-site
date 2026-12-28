@@ -112,7 +112,7 @@ Farq 100 buyurtmada 1 915 000 so‘m. Demak, rad etishni 10 punktga kamaytirish 
 
 ## Level Marketing tajribasi: yetkazish hududi reklama auditoriyasini kengaytiradi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Yetkazish xizmatini tanlaganingizda reklama haqida ham o‘ylang: kuryer qaysi hududlarga eshikkacha yetkazsa, auditoriyani shuncha kengaytirish mumkin.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Yetkazish xizmatini tanlaganingizda reklama haqida ham o‘ylang: kuryer qaysi hududlarga eshikkacha yetkazsa, auditoriyani shuncha kengaytirish mumkin.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (bu reklama raqamlari, sotuv emas): faqat Toshkent auditoriyasi ko‘p nishada butun mamlakatdan qimmatroq lid beradi.
 

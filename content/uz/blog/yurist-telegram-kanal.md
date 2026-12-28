@@ -74,7 +74,7 @@ Bu jadval namunaviy; mavzu ichidagi huquqiy tavsiyani o‘z kasbiy bilimingiz va
 
 ## Level Marketing tajribasi: yuridik kanal va ishonch
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoamizda 25 dan ortiq mutaxassis bor, 50 dan ortiq loyihadan 5 dan ortig‘i yuridik, buxgalteriya va biznes xizmatlari sohasiga tegishli.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoamizda 25 dan ortiq mutaxassis bor, 200 dan ortiq loyihadan 5 dan ortig‘i yuridik, buxgalteriya va biznes xizmatlari sohasiga tegishli.
 
 Yurist kanali uchun uchta amaliy maslahat.
 

@@ -48,7 +48,7 @@ Ovoz brendning «yuzi» vazifasini bajaradi. Har safar boshqa diktor va boshqa m
 
 ## Level Marketing tajribasi: avval birinchi soniyalar
 
-Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyihada qatnashganmiz. O‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, boshlanishini ushlab qolish ko‘rsatkichi, tomosha davomiyligi va ariza narxini solishtirganmiz. Video bilan audio bir xil emas, lekin ikkalasida ham qoida bir: odam birinchi jumlada «bu menga tegishli» demasa, qolganini eshitmaydi.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 200 dan ortiq loyihada qatnashganmiz. O‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, boshlanishini ushlab qolish ko‘rsatkichi, tomosha davomiyligi va ariza narxini solishtirganmiz. Video bilan audio bir xil emas, lekin ikkalasida ham qoida bir: odam birinchi jumlada «bu menga tegishli» demasa, qolganini eshitmaydi.
 
 Shuning uchun audio rolik yozishdan oldin maslahatimiz: uchta har xil boshlanish tayyorlang, masalan savol, tanish vaziyat va aniq foyda bilan. Ularni ijtimoiy tarmoqda qisqa video sifatida sinab ko‘ring va ishlagan jumlani radio matniga ko‘chiring. Radio natijasini to‘g‘ridan-to‘g‘ri sanash qiyin, raqamli sinov esa arzon va tez javob beradi. Qaysi kanal sizning biznesingizga mos ekanini [bepul audit](/ariza/)da birga ko‘rib chiqamiz.
 

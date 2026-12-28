@@ -63,7 +63,7 @@ Bu shartlarni bir sahifalik yozma shaklga solsangiz, bahs kamayadi.
 
 ## Level Marketing tajribasi: kiyim tikish bo‘yicha e’lon va so‘rov
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyiha qilgan. Portfelimizda kiyim va bolalar mollari yo‘nalishida 5 dan ortiq biznes bor; shu yo‘nalishda ishonchli o‘rtacha ariza narximiz yo‘q, shuning uchun raqam aytmaymiz. Buning o‘rniga amaliy maslahat: reklama va profilda narxni “dan” shaklida (masalan, “ko‘ylak tikish 400 000 so‘mdan”) yozing va shu sahifada nimalar kirishini sanang. Shunda savollar soni kamayib, jiddiy mijozlar ko‘payadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 200 dan ortiq loyiha qilgan. Portfelimizda kiyim va bolalar mollari yo‘nalishida 5 dan ortiq biznes bor; shu yo‘nalishda ishonchli o‘rtacha ariza narximiz yo‘q, shuning uchun raqam aytmaymiz. Buning o‘rniga amaliy maslahat: reklama va profilda narxni “dan” shaklida (masalan, “ko‘ylak tikish 400 000 so‘mdan”) yozing va shu sahifada nimalar kirishini sanang. Shunda savollar soni kamayib, jiddiy mijozlar ko‘payadi.
 
 Kontentda eng kuchli narsa — tayyor buyurtmaning oldi-keyini va primerkadagi moslash jarayoni. Ariza kelganda kim javob berishi oldindan belgilansin: biz 30 daqiqani me’yor qilib olganmiz. [Bepul audit](/ariza/)da atelyengiz sahifasi va ariza yo‘lini ko‘rib chiqamiz.
 

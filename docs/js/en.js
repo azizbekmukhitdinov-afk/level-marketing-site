@@ -22,7 +22,7 @@
   if (bar && window.IntersectionObserver) {
     var place = function () { tick = false; bar.classList.toggle('on', scrollY > innerHeight * .8 && !near.size); };
     var io = new IntersectionObserver(function (list) { list.forEach(function (e) { near[e.isIntersecting ? 'add' : 'delete'](e.target); }); place(); });
-    D.querySelectorAll('.lead-hero, .final, .foot, .post-cta, .c-out, #contact, .nbox, main .btn').forEach(function (e) { io.observe(e); });
+    D.querySelectorAll('.lead-hero, .final, .foot, .post-cta, .c-out, #contact, .nbox, .vrow, main .btn').forEach(function (e) { io.observe(e); });
     addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(place); } }, {passive: true});
   }
 })();
@@ -101,7 +101,7 @@
 })();
 (function () {
   'use strict';
-  var D = document, U = {"index": "/search/en.json", "blog": "/en/blog/", "none": "Nothing found. Try another word or pick a topic.", "close": "Close", "topics": ["Social ads", "Instagram", "Video", "Leads", "SMM", "Telegram", "Google and SEO", "Industries", "Choosing an agency", "Brand", "Sales", "CRM and KPI", "AI", "Start a business", "Finance", "Tax and law", "Trade", "Team", "Careers", "Apps", "Security", "Case"], "panel": "<div class=\"s-panel\" id=\"s-panel\" hidden role=\"dialog\" aria-modal=\"true\" aria-label=\"Search\"><div class=\"s-box\"><button class=\"s-x\" type=\"button\" aria-label=\"Close\">×</button><form class=\"search\" id=\"s-form\" role=\"search\" action=\"/en/blog/\" method=\"get\"><label><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M16.2 16.2 21 21\"/></svg><input type=\"search\" name=\"q\" placeholder=\"For example: ad budget\" aria-label=\"Search\" autocomplete=\"off\" enterkeyhint=\"search\"></label><div class=\"s-out\" hidden></div></form><div class=\"chips wraps\"><a class=\"chip\" href=\"/en/topic/social-ads/\">Social ads</a><a class=\"chip\" href=\"/en/topic/instagram/\">Instagram</a><a class=\"chip\" href=\"/en/topic/video-and-reels/\">Video</a><a class=\"chip\" href=\"/en/topic/leads/\">Leads</a><a class=\"chip\" href=\"/en/topic/smm-and-content/\">SMM</a><a class=\"chip\" href=\"/en/topic/telegram/\">Telegram</a><a class=\"chip\" href=\"/en/topic/google-and-seo/\">Google and SEO</a><a class=\"chip\" href=\"/en/topic/marketing-by-industry/\">Industries</a><a class=\"chip\" href=\"/en/topic/marketing-agency/\">Choosing an agency</a><a class=\"chip\" href=\"/en/topic/brand-and-design/\">Brand</a><a class=\"chip\" href=\"/en/topic/sales/\">Sales</a><a class=\"chip\" href=\"/en/topic/crm-and-analytics/\">CRM and KPI</a></div></div></div>"};
+  var D = document, U = {"index": "/search/en.json", "blog": "/en/blog/", "none": "Nothing found. Try another word or pick a topic.", "topics": ["Social ads", "Instagram", "Video", "Leads", "SMM", "Telegram", "Google and SEO", "Industries", "Choosing an agency", "Brand", "Sales", "CRM and KPI", "AI", "Start a business", "Finance", "Tax and law", "Trade", "Team", "Careers", "Apps", "Security", "Case"], "panel": "<div class=\"s-panel\" id=\"s-panel\" hidden role=\"dialog\" aria-modal=\"true\" aria-label=\"Search\"><div class=\"s-box\"><button class=\"s-x\" type=\"button\" aria-label=\"Close\">×</button><form class=\"search\" id=\"s-form\" role=\"search\" action=\"/en/blog/\" method=\"get\"><label><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M16.2 16.2 21 21\"/></svg><input type=\"search\" name=\"q\" placeholder=\"For example: ad budget\" aria-label=\"Search\" autocomplete=\"off\" enterkeyhint=\"search\"></label><div class=\"s-out\" hidden></div></form><div class=\"chips wraps\"><a class=\"chip\" href=\"/en/topic/social-ads/\">Social ads</a><a class=\"chip\" href=\"/en/topic/instagram/\">Instagram</a><a class=\"chip\" href=\"/en/topic/video-and-reels/\">Video</a><a class=\"chip\" href=\"/en/topic/leads/\">Leads</a><a class=\"chip\" href=\"/en/topic/smm-and-content/\">SMM</a><a class=\"chip\" href=\"/en/topic/telegram/\">Telegram</a><a class=\"chip\" href=\"/en/topic/google-and-seo/\">Google and SEO</a><a class=\"chip\" href=\"/en/topic/marketing-by-industry/\">Industries</a><a class=\"chip\" href=\"/en/topic/marketing-agency/\">Choosing an agency</a><a class=\"chip\" href=\"/en/topic/brand-and-design/\">Brand</a><a class=\"chip\" href=\"/en/topic/sales/\">Sales</a><a class=\"chip\" href=\"/en/topic/crm-and-analytics/\">CRM and KPI</a></div></div></div>"};
   /* menu */
   var burger = D.querySelector('.burger');
   function shut() { D.body.classList.remove('menu-open'); if (burger) burger.setAttribute('aria-expanded', false); }
@@ -195,17 +195,29 @@
       last = b; panel.hidden = false; D.body.classList.add('s-open'); hold(true); ps.input.focus();
     });
   });
-  /* client videos open in a window */
+  /* client videos play inside their own card, one at a time */
   D.querySelectorAll('[data-video]').forEach(function (a) {
     a.addEventListener('click', function (e) {
-      if (!window.HTMLDialogElement) return;
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
       e.preventDefault();
-      var d = D.createElement('dialog'); d.className = 'vd'; d.setAttribute('aria-label', a.getAttribute('aria-label'));
-      d.innerHTML = '<button type="button" aria-label="' + U.close + '">×</button><video controls autoplay playsinline poster="' + a.querySelector('img').getAttribute('src') + '"><source src="' + a.getAttribute('href') + '" type="video/mp4">'
-        + JSON.parse(a.dataset.video).map(function (s) { return '<track kind="subtitles" srclang="' + s[0] + '" label="' + s[1] + '" src="' + s[2] + '"' + (s[3] ? ' default' : '') + '>'; }).join('') + '</video>';
-      D.body.appendChild(d); d.showModal();
-      d.addEventListener('close', function () { d.remove(); a.focus(); });
-      d.addEventListener('click', function (x) { if (x.target === d || x.target.tagName === 'BUTTON') d.close(); });
+      var box = D.createElement('div'), subs = JSON.parse(a.dataset.video), v; box.className = 'vbox';
+      box.innerHTML = '<video controls playsinline preload="auto" src="' + a.getAttribute('href') + '" poster="' + a.querySelector('img').getAttribute('src') + '" aria-label="' + a.getAttribute('aria-label').replace(/"/g, '&quot;') + '">'
+        + subs.map(function (s) { return '<track kind="subtitles" srclang="' + s[0] + '" label="' + s[1] + '" src="' + s[2] + '"' + (s[3] ? ' default' : '') + '>'; }).join('') + '</video>';
+      a.hidden = true; a.parentNode.insertBefore(box, a); v = box.firstChild;
+      v.addEventListener('play', function () { D.querySelectorAll('.vbox video').forEach(function (o) { if (o !== v) o.pause(); }); });
+      /* Safari switches every track off while it loads the file: turn the right one on once more when the video starts */
+      function captions() { subs.forEach(function (s, i) { if (v.textTracks[i]) v.textTracks[i].mode = s[3] ? 'showing' : 'disabled'; }); }
+      captions(); v.addEventListener('playing', captions, {once: true});
+      /* at the end the cover is back; in full screen only after leaving it */
+      function done() {
+        if (!v.ended || !box.parentNode || D.fullscreenElement || v.webkitDisplayingFullscreen) return;
+        var f = box.contains(D.activeElement); box.remove(); a.hidden = false; if (f) a.focus({preventScroll: true});
+      }
+      ['ended', 'fullscreenchange', 'webkitendfullscreen'].forEach(function (n) { v.addEventListener(n, done); });
+      v.addEventListener('webkitbeginfullscreen', function () { v.className = 'big'; });
+      v.addEventListener('webkitendfullscreen', function () { v.className = ''; });
+      var p = v.play(); if (p && p.catch) p.catch(function () {});
+      v.focus({preventScroll: true}); box.scrollIntoView({block: 'nearest', inline: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
     });
   });
   /* the chip of the open topic is in view */

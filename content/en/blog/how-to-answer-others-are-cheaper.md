@@ -63,7 +63,7 @@ On the price tag you are 600,000 soums more expensive; on total cost you are 280
 
 ## From Level Marketing's experience: price comparison starts in the ad
 
-Level Marketing is a marketing agency in Tashkent: in 3 years we have worked on more than 50 projects and managed over $700,000 of Meta ad budgets. Across our ad accounts, furniture and home goods brought about 4,600 lead-form leads at an average of $4.39, while ready furniture and mattresses ranged from $0.2 to $3. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent: in 3 years we have worked on more than 200 projects and managed over $700,000 of Meta ad budgets. Across our ad accounts, furniture and home goods brought about 4,600 lead-form leads at an average of $4.39, while ready furniture and mattresses ranged from $0.2 to $3. These are advertising figures, not sales.
 
 The practical lesson: every enquiry has already been paid for, so ending the talk at "it is cheaper there" is costly. We advise stating in the ad what the price includes, giving sellers the comparison table and tagging objections in the CRM. Once a week, check which rival offers are mentioned most. If you want to see where ads and sales disconnect, we can go through it in a [free audit](/en/request/).
 

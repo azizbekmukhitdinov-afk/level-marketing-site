@@ -58,7 +58,7 @@ Javob tezligi va to‘liqligining o‘zi ham baholash mezoni: savolga javob berm
 
 ## Level Marketing tajribasi: marketing pudratchisini ham shunday tanlang
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi; 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Jarayonimiz brifdan va A nuqtadan boshlanadi, keyin strategiya reja va fakt bilan yuritiladi.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi; 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Jarayonimiz brifdan va A nuqtadan boshlanadi, keyin strategiya reja va fakt bilan yuritiladi.
 
 Xarid qiluvchiga shu maslahatni beramiz: reklama xizmati olayotganingizda ham narxni emas, avval yozma talabni bering — nima o‘lchanadi, hisobot qachon keladi, kabinet va sahifa kimniki bo‘ladi. Javobni bitta shaklda olsangiz, takliflarni yonma-yon qo‘yish mumkin. Reklama byudjetini ham to‘liq xarajatga qo‘shing: xizmat haqi va reklama puli alohida qator.
 

@@ -78,7 +78,7 @@ Tarbiyachi ham xuddi shu vositalardan foydalanadi, lekin vazifasi boshqa: u tash
 
 ## Level Marketing tajribasi: ota-ona logopedni qanday topadi va qancha turadi
 
-Level Marketing — Toshkentdagi marketing agentligi. Ta’lim sohasida 25 dan ortiq loyiha bilan ishlaganmiz, umuman esa 50 dan ortiq loyiha va 30 dan ortiq brend bilan. Xususiy logoped yoki bolalar markazi uchun eng muhim savol: yangi bola qayerdan keladi va u qancha turadi.
+Level Marketing — Toshkentdagi marketing agentligi. Ta’lim sohasida 25 dan ortiq loyiha bilan ishlaganmiz, umuman esa 200 dan ortiq loyiha va 30 dan ortiq brend bilan. Xususiy logoped yoki bolalar markazi uchun eng muhim savol: yangi bola qayerdan keladi va u qancha turadi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari, 2026-yil noyabrgacha; bu reklama raqamlari, sotuv emas): ta’lim sohasida taxminan $146 000 sarf va taxminan 92 000 lid, o‘rtacha lid narxi $1,59.
 

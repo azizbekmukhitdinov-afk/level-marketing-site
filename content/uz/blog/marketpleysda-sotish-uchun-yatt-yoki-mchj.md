@@ -42,7 +42,7 @@ Bu yerga marketpleys komissiyasi, logistika yig‘imi, qaytarishlar va tovar tan
 
 ## Level Marketing tajribasi: shakl sotuvni o‘zi hal qilmaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, portfelimizda 50 dan ortiq loyiha bor. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar tovar sotuvchisi uchun foydali mo‘ljal: elektronika va asbob do‘konlarida bitta lid-forma arizasi $0,39, mebel va interyerda $4,39 atrofida. Bular reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, portfelimizda 200 dan ortiq loyiha bor. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar tovar sotuvchisi uchun foydali mo‘ljal: elektronika va asbob do‘konlarida bitta lid-forma arizasi $0,39, mebel va interyerda $4,39 atrofida. Bular reklama raqamlari, sotuv emas.
 
 Xulosa oddiy: tovar toifasi mijoz jalb qilish narxini keskin o‘zgartiradi, YaTT yoki MChJ tanlovi esa buni o‘zgartirmaydi. Shuning uchun ro‘yxatdan o‘tishdan oldin bitta tovar bo‘yicha marjani hisoblab ko‘ring va marketpleysdan tashqari o‘z kanalingiz (Instagram, Telegram) kerakligini ham o‘ylang. Qaysi kanaldan boshlash va qancha byudjet ajratishni bepul auditda birga ko‘rib chiqamiz: [ariza qoldiring](/ariza/).
 

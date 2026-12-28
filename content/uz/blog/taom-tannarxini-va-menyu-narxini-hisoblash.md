@@ -59,7 +59,7 @@ Tannarx faqat bozorda emas, oshxonada ham oshadi. Porsiya o‘lchovini kosa va q
 
 ## Level Marketing tajribasi: taom sotuvi va reklama
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi va 50 dan ortiq loyiha bajargan. Ovqatlanish va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Bu yo‘nalishda bizda ishonchli o‘rtacha ariza narxi yo‘q, shuning uchun raqam bermaymiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi va 200 dan ortiq loyiha bajargan. Ovqatlanish va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Bu yo‘nalishda bizda ishonchli o‘rtacha ariza narxi yo‘q, shuning uchun raqam bermaymiz.
 
 Maslahatimiz: reklamaga narxi va tannarxi qulay, tayyorlanishi tez taomni chiqaring. Menyuni o‘zgartirishdan oldin har taomning tannarx kartasi bo‘lsin. Videoni 48 soat ichida chiqarish me’yorimiz — mavsumiy taklif kechikmasin. Reklama va menyu aloqasini [bepul audit](/ariza/)da ko‘rib chiqamiz.
 

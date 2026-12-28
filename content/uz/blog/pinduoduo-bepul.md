@@ -71,7 +71,7 @@ Tovarning sifati shubhali bo‘lsa, avval bitta dona oling: qaytarish va almasht
 
 ## Level Marketing tajribasi: sotish uchun olsangiz
 
-Level Marketing — Toshkentdagi 3 yillik agentlik, 50 dan ortiq loyiha. Arzon tovarni qayta sotmoqchi bo‘lsangiz, «yetkazish bepul» degan va’dani emas, to‘liq tannarxni hisoblang.
+Level Marketing — Toshkentdagi 3 yillik agentlik, 200 dan ortiq loyiha. Arzon tovarni qayta sotmoqchi bo‘lsangiz, «yetkazish bepul» degan va’dani emas, to‘liq tannarxni hisoblang.
 
 Reklama kabinetlarimizda elektronika va asbob do‘konlarining lid-formadagi lidi o‘rtacha $0,39 bo‘lgan, mebel va interyerda $4,39 (bular reklama raqamlari, sotuv emas). Kichik partiyani sinab, haqiqiy tovar surati bilan talabni tekshiring: bir xil tovar turli auditoriyada turlicha so‘rov yig‘adi. Katta partiya olishdan oldin sinov sonlarini yozib boring va tannarxga reklama xarajatini ham qo‘shing. Arizaga esa 30 daqiqa ichida javob bering: biz shu tartibda ishlaymiz. Mahsulotingizni bozorga chiqarishni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

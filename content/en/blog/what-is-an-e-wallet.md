@@ -42,7 +42,7 @@ The rate depends on the contract. Illustrative example: at 1%, a daily turnover 
 
 ## From Level Marketing's experience: easy payment brings a lead closer to a sale
 
-Level Marketing is a marketing agency in Tashkent: three years old, more than 50 projects and over 25 specialists. Advertising brings enquiries, but if paying is awkward an enquiry can be lost. So we advise preparing a link or QR code for a deposit in advance, so that a manager can send it during the conversation.
+Level Marketing is a marketing agency in Tashkent: three years old, more than 200 projects and over 25 specialists. Advertising brings enquiries, but if paying is awkward an enquiry can be lost. So we advise preparing a link or QR code for a deposit in advance, so that a manager can send it during the conversation.
 
 In education the average lead-form cost in our ad accounts is $1.59, and a free first step such as a trial lesson makes leads several times cheaper. The move from the free step to payment should be simple too. Try to answer enquiries within 30 minutes. To find obstacles on the way to a sale, [book a free audit](/en/request/). Keep the payment link and a short note for managers in one place.
 

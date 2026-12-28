@@ -87,7 +87,7 @@ Subtitr uchun tekshiruv ro‘yxati:
 
 ## Level Marketing tajribasi: dastur emas, hook va muddat hal qiladi
 
-Level Marketing Toshkentdagi 3 yillik marketing agentligi: jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Montajga oid ikki qoidani shu ishdan aytamiz.
+Level Marketing Toshkentdagi 3 yillik marketing agentligi: jamoada 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Montajga oid ikki qoidani shu ishdan aytamiz.
 
 Birinchidan, o‘zimizning 3 000 ga yaqin reklama videomizni o‘rganganmiz: matnini yozib chiqib, hook rate, hold rate va lid narxini solishtirganmiz. Hook va video uzunligi bo‘yicha qoidalarimiz shundan keladi. Sizga amaliy xulosa: montaj dasturini o‘zgartirishdan oldin birinchi 3 soniyaning ikki-uch variantini tayyorlang va reklama kabinetida solishtiring. Qolgan kadrlar o‘sha-o‘sha bo‘lsin, shunda farq qayerdan kelayotgani ko‘rinadi. Bu kichik sinov yangi dastur o‘rganishdan tezroq javob beradi: variantlar farqi bir necha qirqimda tayyorlanadi.
 

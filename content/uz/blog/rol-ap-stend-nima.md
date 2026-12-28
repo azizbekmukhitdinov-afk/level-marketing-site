@@ -48,7 +48,7 @@ Harflarni yirik tanlang: asosiy sarlavha 3 metrdan o‘qilsin. Ranglar va shrift
 
 ## Level Marketing tajribasi: bir stend — bir taklif
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz. Reklama videolarimizning taxminan 3 000 tasini o‘rganib chiqqanmiz, birinchi soniyalar (hook) bo‘yicha qoidalarimiz shundan kelib chiqqan. Stendga ham shunday yondashing: o‘tib ketayotgan odamning diqqati qisqa, ko‘p matn o‘rniga bitta aniq fikr qoldiring.
+Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qilganmiz. Reklama videolarimizning taxminan 3 000 tasini o‘rganib chiqqanmiz, birinchi soniyalar (hook) bo‘yicha qoidalarimiz shundan kelib chiqqan. Stendga ham shunday yondashing: o‘tib ketayotgan odamning diqqati qisqa, ko‘p matn o‘rniga bitta aniq fikr qoldiring.
 
 Jarayonimizda brief va A nuqta yozilgach, keyin kontent tayyorlanadi: stend ham aksiya maqsadidan kelib chiqib yozilsin, chiroyli ko‘rinishi uchun emas. Ko‘rgazmadan kelgan aloqalarga 30 daqiqa ichida javob berish qoidasini qo‘ying: bizda lidlar uchun shunday.
 

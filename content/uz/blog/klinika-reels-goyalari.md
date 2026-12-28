@@ -82,7 +82,7 @@ Joriy talablarni lex.uz va Meta reklama siyosati sahifasidan tekshiring; batafsi
 
 ## Level Marketing tajribasi: klinikalar bilan ishlash
 
-Klinikalar bilan 15 dan ortiq loyihada ishlaganmiz, hammasi bo‘lib 50 dan ortiq loyiha va $700 000 dan ortiq reklama byudjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (Meta lid-forma reklamalari, 2026-yil noyabrgacha; bu reklama raqamlari, sotuv emas):
+Klinikalar bilan 15 dan ortiq loyihada ishlaganmiz, hammasi bo‘lib 200 dan ortiq loyiha va $700 000 dan ortiq reklama byudjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (Meta lid-forma reklamalari, 2026-yil noyabrgacha; bu reklama raqamlari, sotuv emas):
 
 | Ko‘rsatkich | Klinikalar va tibbiyot |
 |---|---|

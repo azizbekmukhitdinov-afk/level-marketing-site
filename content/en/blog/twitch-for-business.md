@@ -59,7 +59,7 @@ The takeaway for a business: a streamer’s status matters less to you than thei
 
 ## From Level Marketing's experience: from a small audience to a measurable lead
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, 30+ brands, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. To judge what a streamer integration should cost, it helps to have a benchmark from ads; here are our averages for electronics and tool stores.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, 30+ brands, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. To judge what a streamer integration should cost, it helps to have a benchmark from ads; here are our averages for electronics and tool stores.
 
 | Metric | Value |
 |---|---|

@@ -62,7 +62,7 @@ PayPal’ni o‘rnatish shart emas: Chrome, Edge yoki Safari’da sayt to‘liq 
 
 ## Level Marketing tajribasi: ilova to‘lov kanalini hal qilmaydi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyihada qatnashganmiz. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda bitta lid-forma arizasi o‘rtacha $1,89 turadi; bu reklama raqami, savdo emas.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyihada qatnashganmiz. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda bitta lid-forma arizasi o‘rtacha $1,89 turadi; bu reklama raqami, savdo emas.
 
 Kompaniya to‘lovlarini xodimning shaxsiy telefonidagi ilovada yuritish ham xavfli: u ketsa, kirish huquqi va tarix ham ketadi.
 

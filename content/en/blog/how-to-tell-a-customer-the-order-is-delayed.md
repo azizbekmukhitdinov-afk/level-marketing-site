@@ -60,7 +60,7 @@ Do not hold a customer with "tomorrow" when the item is not there.
 
 ## From Level Marketing's experience: a delay eats your ad money
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects. Across our ad accounts an electronics or tool store lead costs $0.39 on average and a furniture and interior lead $4.39. With cheap leads orders are many and delays show; with expensive ones each unhappy customer costs a lot.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects. Across our ad accounts an electronics or tool store lead costs $0.39 on average and a furniture and interior lead $4.39. With cheap leads orders are many and delays show; with expensive ones each unhappy customer costs a lot.
 
 Our advice is to match the delivery promise in your ad with what the warehouse can do. An impossible "delivered today" breeds complaints. We answer leads within 30 minutes, and a question about a late order deserves the same speed. In a [free audit](/en/request/) we can check that ads and logistics agree. When delays pile up it can be wise to reduce ads for a while: selling what the warehouse cannot deliver only buys new complaints. For an example of our work with an electronics store see the [iComfort case](/en/blog/case-icomfort/).
 

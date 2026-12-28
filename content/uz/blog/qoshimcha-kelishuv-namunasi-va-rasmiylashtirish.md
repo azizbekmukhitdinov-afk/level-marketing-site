@@ -45,7 +45,7 @@ Xodim bilan doimiy o‘zgarish (lavozim, ish haqi, ish joyi) yozma qo‘shimcha 
 
 ## Level Marketing tajribasi: xizmat shartnomasida kelishuvning o‘rni
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 3 yil davomida 50 dan ortiq loyiha. Ishimiz brifdan hisobotgacha 6 bosqichda yuradi va reklama byudjeti, kontent hajmi kabi narsalar vaqt o‘tishi bilan o‘zgaradi. Har oy reja bilan faktni mijoz ofisida shaxsan ko‘rib chiqamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 3 yil davomida 200 dan ortiq loyiha. Ishimiz brifdan hisobotgacha 6 bosqichda yuradi va reklama byudjeti, kontent hajmi kabi narsalar vaqt o‘tishi bilan o‘zgaradi. Har oy reja bilan faktni mijoz ofisida shaxsan ko‘rib chiqamiz.
 
 Maslahatimiz: reja o‘zgarganda uni faqat chatda qoldirmang — yangi hajm, byudjet va muddatni bitta sahifalik qo‘shimcha kelishuvga yozing. Bu ikki tomonni ham keyingi oyda «biz boshqacha gaplashgandik» degan bahsdan saqlaydi. Marketing rejangizni birga ko‘rib chiqmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

@@ -54,7 +54,7 @@ Bu yerda 12% tartib arzonroq chiqadi, chunki xarid ulushi katta. Xarid ulushi ki
 
 ## Level Marketing tajribasi: narxni QQS bilan solishtirish
 
-Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentligi, 50 dan ortiq loyihada qatnashganmiz. Reklama rejasini tuzganda daromadni QQS bilan, xarajatni esa boshqacha hisoblamang: aks holda foyda katta ko‘rinadi. Reklama kabinetlarimiz bo‘yicha mebel va interyerda ariza o‘rtacha $4,39, B2B va ishlab chiqarishda $1,89. Bu ariza narxi, sotuv emas.
+Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentligi, 200 dan ortiq loyihada qatnashganmiz. Reklama rejasini tuzganda daromadni QQS bilan, xarajatni esa boshqacha hisoblamang: aks holda foyda katta ko‘rinadi. Reklama kabinetlarimiz bo‘yicha mebel va interyerda ariza o‘rtacha $4,39, B2B va ishlab chiqarishda $1,89. Bu ariza narxi, sotuv emas.
 
 Maslahat: bir arizaning narxini foyda bilan solishtirayotganda tushum, tannarx va reklamani bir xil bazada, ya’ni QQSsiz hisoblang. Raqamlaringizni [bepul auditda](/ariza/) birga ko‘rib chiqamiz.
 

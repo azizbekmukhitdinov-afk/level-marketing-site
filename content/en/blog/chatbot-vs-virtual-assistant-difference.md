@@ -37,7 +37,7 @@ A button bot follows a set path, an AI bot understands free questions, a hybrid 
 
 ## From Level Marketing's experience: speed and a human
 
-Level Marketing is a marketing agency in Tashkent: 3 years, more than 25 specialists, more than 50 projects. One of our rules is to reply to a lead within 30 minutes. A bot can give the first reply in the evening or at weekends, but closing the sale and handling complaints belong to a person.
+Level Marketing is a marketing agency in Tashkent: 3 years, more than 25 specialists, more than 200 projects. One of our rules is to reply to a lead within 30 minutes. A bot can give the first reply in the evening or at weekends, but closing the sale and handling complaints belong to a person.
 
 Build the bot to help the manager, not replace them: it takes the question, collects name and number and hands over when needed. Decide in advance where ad leads land: a form, the bot or a call button. In B2B, for example, a call button often works better than a form. To see what suits your flow, [request a free audit](/en/request/).
 

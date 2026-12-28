@@ -87,7 +87,7 @@ At least three of the first 9 posts should be videos. How to shoot them: [10 hoo
 
 ## From Level Marketing's experience: why a profile comes before ads
 
-Level Marketing is a marketing agency in Tashkent: 25+ specialists (target, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets managed in Meta accounts. We give no separate cost per lead for cosmetics stores, because we have no reliable data for this niche.
+Level Marketing is a marketing agency in Tashkent: 25+ specialists (target, SMM, video, analytics), 200+ projects and more than $700,000 of ad budgets managed in Meta accounts. We give no separate cost per lead for cosmetics stores, because we have no reliable data for this niche.
 
 A rule from practice: ads bring a person to the profile, and the profile either loses them or keeps them. Before launching ads we recommend running the profile through the 12-point list. On the ads side, we transcribed about 3,000 of our own ad videos and compared hook rate and hold rate; the first-3-seconds rule comes from that, and it applies to profile videos as well.
 

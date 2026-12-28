@@ -53,7 +53,7 @@ Muhim: o‘zbek tilini tushunishi tasdiqlanmagan. Agar nutq analitikasi kerak bo
 
 ## Level Marketing tajribasi: reklamadan keyingi birinchi 30 daqiqa
 
-Lid kelgandan keyin birinchi 30 daqiqada nima bo‘lishi telefoniya tanlovidan muhimroq. Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz va o‘z CRMimizdagi AI yordamchi qo‘ng‘iroqlar sifatini tekshiradi hamda qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
+Lid kelgandan keyin birinchi 30 daqiqada nima bo‘lishi telefoniya tanlovidan muhimroq. Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz va o‘z CRMimizdagi AI yordamchi qo‘ng‘iroqlar sifatini tekshiradi hamda qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi; bu reklama raqamlari, sotuv emas):
 

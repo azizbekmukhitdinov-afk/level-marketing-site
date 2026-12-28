@@ -59,7 +59,7 @@ At a selling price of 55,000 so‘m, each unit leaves 17,000 so‘m, about 31% o
 
 ## From Level Marketing's experience: the brand behind the label
 
-We are a marketing agency in Tashkent, 3 years old, with more than 50 projects behind us. When your product looks like someone else's, presentation and response speed make the difference. We transcribed about 3,000 of our own ad videos and compared how well they held attention and what a lead cost. Our advice from that work: do not rely on one video, but test the same product with several different openings.
+We are a marketing agency in Tashkent, 3 years old, with more than 200 projects behind us. When your product looks like someone else's, presentation and response speed make the difference. We transcribed about 3,000 of our own ad videos and compared how well they held attention and what a lead cost. Our advice from that work: do not rely on one video, but test the same product with several different openings.
 
 Across our ad accounts, lead-form leads for electronics and tool shops averaged $0.39. That is an advertising figure, not a sales figure, and your product may behave differently. Reply to leads within 30 minutes, or even a cheap lead is wasted. We can review a launch plan for your label in a [free audit](/en/request/).
 

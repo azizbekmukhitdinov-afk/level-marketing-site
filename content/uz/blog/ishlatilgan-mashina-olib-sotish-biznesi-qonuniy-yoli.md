@@ -79,7 +79,7 @@ Xaridor ishonchi ochiqlikdan keladi. Sotuv e’lonida haqiqiy yil, probeg, egala
 
 ## Level Marketing tajribasi: e’lon va ariza
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyiha. Avtomobilga oid ishimizdan biri — premium detailing studiyasi uchun organik kontent: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/). Avtomobil savdosi bo‘yicha alohida lid narxini e’lon qilmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 200 dan ortiq loyiha. Avtomobilga oid ishimizdan biri — premium detailing studiyasi uchun organik kontent: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/). Avtomobil savdosi bo‘yicha alohida lid narxini e’lon qilmaymiz.
 
 Amaliy maslahat: e’londa yil, probeg, holat, narx va nuqsonni ochiq yozing, 5–8 ta aniq foto va qisqa video qo‘ying. Arizaga 30 daqiqa ichida javob bering. Sotuv yo‘lingizni [bepul audit](/ariza/)da ko‘rib chiqamiz.
 

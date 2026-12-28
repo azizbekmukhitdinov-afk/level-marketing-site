@@ -132,7 +132,7 @@ The saving is modest because most of the time goes to checking. That is as it sh
 
 ## From Level Marketing's experience: learning centres and the price of a lead
 
-We are a marketing agency in Tashkent: 3 years in business, more than 50 projects and over $700,000 of ad budgets managed. For maths and geometry tutors and centres, the numbers of the education niche matter most.
+We are a marketing agency in Tashkent: 3 years in business, more than 200 projects and over $700,000 of ad budgets managed. For maths and geometry tutors and centres, the numbers of the education niche matter most.
 
 More than 25 specialists work with us (targeting, SMM, video, analytics), and we present the monthly report in person at the client's office. A rule for a learning centre: count leads separately for every course. A geometry prep course and, say, a language course do not give the same lead cost: language schools usually see $2–4, so do not decide from one overall figure.
 

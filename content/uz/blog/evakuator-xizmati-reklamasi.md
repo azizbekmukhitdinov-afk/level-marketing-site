@@ -44,7 +44,7 @@ Evakuator mashinasi ham harakatlanuvchi reklama: katta raqam, xizmat nomi va hud
 
 ## Level Marketing tajribasi: shoshilinch xizmat reklamasi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyihada ishlaganmiz. Evakuator uchun alohida o‘rtacha lid narximiz yo‘q: raqobat, hudud va soat natijani kuchli o‘zgartiradi, shuning uchun avval kichik sinov qiling va har qo‘ng‘iroqni yozib boring. Bizdan amaliy maslahat: qo‘ng‘iroqni 30 daqiqada emas, darhol ko‘tarish kerak, aks holda mijoz boshqa raqamga o‘tadi. O‘z CRM’imizda qo‘ng‘iroqsiz qolgan lidlar haqida jamoaga eslatma boradi — kichik xizmatda ham shunday tartib foydali: javobsiz qo‘ng‘iroqlar jurnalini kuniga ikki marta ko‘ring. Reklama videolarini 48 soatda tayyorlaymiz. Shundan keyin qaysi soatlarda qo‘ng‘iroq ko‘pligini ko‘rib, reklama jadvalini moslang. Voronkangizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyihada ishlaganmiz. Evakuator uchun alohida o‘rtacha lid narximiz yo‘q: raqobat, hudud va soat natijani kuchli o‘zgartiradi, shuning uchun avval kichik sinov qiling va har qo‘ng‘iroqni yozib boring. Bizdan amaliy maslahat: qo‘ng‘iroqni 30 daqiqada emas, darhol ko‘tarish kerak, aks holda mijoz boshqa raqamga o‘tadi. O‘z CRM’imizda qo‘ng‘iroqsiz qolgan lidlar haqida jamoaga eslatma boradi — kichik xizmatda ham shunday tartib foydali: javobsiz qo‘ng‘iroqlar jurnalini kuniga ikki marta ko‘ring. Reklama videolarini 48 soatda tayyorlaymiz. Shundan keyin qaysi soatlarda qo‘ng‘iroq ko‘pligini ko‘rib, reklama jadvalini moslang. Voronkangizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 
 ## Dispetcher va haydovchi tartibi
 

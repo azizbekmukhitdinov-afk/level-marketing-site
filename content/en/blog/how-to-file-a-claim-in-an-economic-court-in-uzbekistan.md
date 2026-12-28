@@ -65,7 +65,7 @@ Small businesses filing within their business activity pay half the rate for a n
 
 ## From Level Marketing's experience: documents speak in a dispute
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists, over 50 projects and more than 30 brands that trust us. We have worked with more than 5 businesses in legal, accounting and business services. Our process runs from the brief and point A through a plan-versus-actual strategy to a report, and we present the monthly report in person at the client's office.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists, over 200 projects and more than 30 brands that trust us. We have worked with more than 5 businesses in legal, accounting and business services. Our process runs from the brief and point A through a plan-versus-actual strategy to a report, and we present the monthly report in person at the client's office.
 
 A tip for any manager who buys marketing: put the scope, how the ad budget is paid and the reporting date in writing. In a dispute these lines are evidence, while a spoken promise cannot be checked. For an outside look at your advertising and reporting, [request a free audit](/en/request/).
 

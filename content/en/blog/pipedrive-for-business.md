@@ -63,7 +63,7 @@ For selection rules see [what a CRM is and which one suits a small business](/en
 
 ## From Level Marketing's experience: the path to a CRM in B2B
 
-We are a marketing agency in Tashkent, 3 years old, with more than 50 projects and more than $700,000 of ad budgets managed (Meta ad accounts). Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call.
+We are a marketing agency in Tashkent, 3 years old, with more than 200 projects and more than $700,000 of ad budgets managed (Meta ad accounts). Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call.
 
 Average cost per lead across our ad accounts (lead-form ads, not sales):
 

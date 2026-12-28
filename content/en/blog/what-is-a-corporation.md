@@ -60,7 +60,7 @@ If a deal is worth 60,000,000 so‘m at a 25% margin, the rough gross profit is 
 
 ## From Level Marketing's experience: corporate and B2B buyers
 
-Our Tashkent agency is 3 years old and has taken part in more than 50 projects. Across our ad accounts, lead-form leads in B2B and production averaged $1.89: $1.33 in the regions and $2.18 in Tashkent. These are advertising figures, not sales. A practical observation: in B2B a call button often works better than a form.
+Our Tashkent agency is 3 years old and has taken part in more than 200 projects. Across our ad accounts, lead-form leads in B2B and production averaged $1.89: $1.33 in the regions and $2.18 in Tashkent. These are advertising figures, not sales. A practical observation: in B2B a call button often works better than a form.
 
 A corporate buyer does not decide quickly, so answer a lead within 30 minutes and keep following up. For a wholesale example see the [TEH case](/en/blog/case-teh-power-tools/). We can review your advertising aimed at companies in a [free audit](/en/request/).
 

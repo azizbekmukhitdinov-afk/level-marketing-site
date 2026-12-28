@@ -32,7 +32,7 @@ PAGE = {
 VIDEOS = [
     {"id": "akmal", "sec": 50, "reel": "DQ1zsqCjH5Z", "case": None, "burned": False,
      "who": {"uz": "Akmal", "ru": "Акмал", "en": "Akmal"},
-     "role": {"uz": "Tadbirkor", "ru": "Предприниматель", "en": "Entrepreneur"},
+     "role": {"uz": "110 Volt, maishiy texnika do‘koni", "ru": "110 Volt, магазин бытовой техники", "en": "110 Volt, home appliance store"},
      "quote": {"uz": "Har bitta kelayotgan lidni har kuni nazorat qiladi… O‘zi asosan kaprizniy, talabchan odamman, ko‘p odam talabimga dosh bera olmaydi.",
                "ru": "Каждый день следит за каждой заявкой… Я человек капризный, требовательный, мои требования мало кто выдерживает.",
                "en": "Every day he checks every lead… I am a picky, demanding person, and few people can keep up with me."},

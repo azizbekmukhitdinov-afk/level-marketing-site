@@ -87,7 +87,7 @@ A player adds an external script to the page, so speed may drop slightly. On an 
 
 ## From Level Marketing's experience: how to approve audio without stalling a project
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets managed in Meta ad accounts. These are ad budget figures, not sales.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 200+ projects and more than $700,000 of ad budgets managed in Meta ad accounts. These are ad budget figures, not sales.
 
 One rule for audio: the voice is half of the spot. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; the hook, meaning the opening seconds, is measured separately in advertising. So when you choose an announcer, listen to the first seconds on their own: is it clear at once who is speaking and about what?
 

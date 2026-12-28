@@ -76,7 +76,7 @@ Sarfni yozib borish muhim: kredit hisobi sahifada aniq yozilmagani uchun o‘z j
 
 ## Level Marketing tajribasi: qisqa video va AI personajlar
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Videoni biz “chiroyli” emas, “ushlab turadigan” deb o‘lchaymiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Videoni biz “chiroyli” emas, “ushlab turadigan” deb o‘lchaymiz.
 
 Reklama videolarimizning taxminan 3 000 tasini transkripsiya qilib, hook rate (birinchi soniyalarda to‘xtatish), hold rate (oxirigacha ko‘rish) va lid narxini solishtirganmiz; hook va davomiylik qoidalarimiz shu tahlildan chiqqan. Shuning uchun gapiruvchi personaj haqidagi qoidamiz shunday: u birinchi soniyalarda e’tiborni tortishi mumkin, lekin taklifni aniq va qisqa aytmasa, ushlab turmaydi.
 

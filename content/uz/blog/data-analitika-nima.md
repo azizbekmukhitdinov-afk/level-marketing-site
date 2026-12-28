@@ -58,7 +58,7 @@ Arizaga qarab A yutadi, sotuvga qarab B ikki barobar arzon. Diagnostik savol: A 
 
 ## Level Marketing tajribasi: reklama raqamini qanday o‘qiymiz
 
-Biz Level Marketingda 50 dan ortiq loyihada ishlaganmiz. Analitikani lid narxida to‘xtatmaslikni maslahat beramiz, chunki u hali sotuv emas. O‘zimizning Meta kabinetlarimiz bo‘yicha o‘rtacha lid narxi klinikalarda 0,49 dollar, ta’lim markazlarida 1,59 dollar, mebel va interyerda 4,39 dollar. Bu farq «arzon soha yaxshi, qimmati yomon» degani emas: har bir sohada chek va sotuvga aylanish boshqacha.
+Biz Level Marketingda 200 dan ortiq loyihada ishlaganmiz. Analitikani lid narxida to‘xtatmaslikni maslahat beramiz, chunki u hali sotuv emas. O‘zimizning Meta kabinetlarimiz bo‘yicha o‘rtacha lid narxi klinikalarda 0,49 dollar, ta’lim markazlarida 1,59 dollar, mebel va interyerda 4,39 dollar. Bu farq «arzon soha yaxshi, qimmati yomon» degani emas: har bir sohada chek va sotuvga aylanish boshqacha.
 
 Jarayonimizda boshlang‘ich nuqta yozib olinadi, keyin reja bilan fakt solishtiriladi va oylik hisobot mijoz ofisida shaxsan taqdim etiladi. Sizga ham maslahat: har oy bir xil jadvalni to‘ldiring, aks holda o‘sish yoki tushishni ko‘rmaysiz. Raqamlaringizni birga ko‘rish uchun [bepul audit so‘rang](/ariza/).
 

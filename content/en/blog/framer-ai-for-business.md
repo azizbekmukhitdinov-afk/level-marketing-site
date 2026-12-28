@@ -92,7 +92,7 @@ The basics: [What is SEO?](/en/blog/what-is-seo/).
 
 ## From Level Marketing's experience: why the website affects ad results
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 200 projects and more than $700,000 of ad budgets managed in Meta accounts.
 
 Our numbers mostly come from lead-form ads, meaning no website, with the form inside Meta. So we answer "do I need a site" with a simple rule: a site is not there to cut the cost of a lead, but where trust and explanation are needed. Below is the average cost per lead across our ad accounts (an ad number, not sales):
 

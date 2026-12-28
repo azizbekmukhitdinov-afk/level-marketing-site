@@ -51,7 +51,7 @@ A prompt for tier descriptions:
 
 ## From Level Marketing's experience: a paid audience grows out of an open one
 
-Level Marketing has worked in Tashkent for 3 years: 25+ specialists, 30+ brands trust us, more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. These are ad figures, not sales.
+Level Marketing has worked in Tashkent for 3 years: 25+ specialists, 30+ brands trust us, more than 200 projects and more than $700,000 of ad budgets managed in Meta accounts. These are ad figures, not sales.
 
 A paid subscription is built on top of an open audience: to buy it, a person first has to trust your free content. We produce Reels in 48 hours and answer a lead within 30 minutes. Carry that speed rule into your private club: do not leave a new subscriber or an enquiry waiting until tomorrow.
 

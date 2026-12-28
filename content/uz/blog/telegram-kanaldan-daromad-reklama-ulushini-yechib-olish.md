@@ -57,7 +57,7 @@ Kripto-aktivlar bilan operatsiyalar va daromad solig‘i bo‘yicha O‘zbekisto
 
 ## Level Marketing tajribasi: kanal o‘zi ham aktiv
 
-Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz, 50 dan ortiq loyihada ishlaganmiz. Maslahatimiz: reklama ulushini asosiy daromad deb rejalashtirmang, kanalni avvalo o‘z mahsulot va xizmatingizni sotish uchun quring — unda bitta buyurtma ko‘pincha oylik reklama ulushidan qimmatroq bo‘ladi.
+Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz, 200 dan ortiq loyihada ishlaganmiz. Maslahatimiz: reklama ulushini asosiy daromad deb rejalashtirmang, kanalni avvalo o‘z mahsulot va xizmatingizni sotish uchun quring — unda bitta buyurtma ko‘pincha oylik reklama ulushidan qimmatroq bo‘ladi.
 
 Onlayn kurslar bo‘yicha Telegram auditoriyasi bilan ishlagan [keysimiz](/blog/keys-onlayn-kurs-telegram-auditoriya/) bor. Ta’lim sohasida reklama kabinetlarimizdagi o‘rtacha lid $1.59: auditoriya yig‘ishga pul sarflayotgan bo‘lsangiz, u obunachining keyin qancha olib kelishini hisoblang, faqat reklama ulushiga qarab emas.
 

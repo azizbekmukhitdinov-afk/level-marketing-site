@@ -86,7 +86,7 @@ The product card said 9 yuan, about 1.26 USD, and the unit cost came out at 4.28
 
 ## From Level Marketing's experience: after the cargo arrives, the work starts
 
-We are Level Marketing, an agency in Tashkent. Our team of 25+ specialists in targeting, SMM, video and analytics has worked on more than 50 projects, and our founder has six years in marketing.
+We are Level Marketing, an agency in Tashkent. Our team of 25+ specialists in targeting, SMM, video and analytics has worked on more than 200 projects, and our founder has six years in marketing.
 
 For importers from China the pattern repeats: the goods arrive, the cost per unit is known and the question is how fast the batch sells. We have worked with clothing, children's goods and jewellery businesses (more than five projects), and with electronics and tool stores, where lead-form leads cost on average $0.39 across our ad accounts; with instalments $0.16 to $0.47. These are ad numbers, not sales.
 

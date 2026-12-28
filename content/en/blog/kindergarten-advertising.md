@@ -83,7 +83,7 @@ The best first step for a kindergarten is to bring the parent to the place. If p
 
 ## From Level Marketing's experience: kindergarten and education ads
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 50 projects and over $700 000 of ad budgets managed in Meta accounts. A kindergarten is closest to education, so here we give education figures: schools, learning centres and courses, 25+ projects.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 200 projects and over $700 000 of ad budgets managed in Meta accounts. A kindergarten is closest to education, so here we give education figures: schools, learning centres and courses, 25+ projects.
 
 Average lead-form results across our ad accounts:
 

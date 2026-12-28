@@ -93,7 +93,7 @@ Check the result yourself: ingredients and weight must be real. Do not paste cus
 
 ## From Level Marketing's experience: not giving all the margin away in discounts
 
-A discount is the easiest tool and the most expensive. Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, 30+ brands, more than 50 projects and over $700 000 of Meta ad budgets managed. We have worked with 10+ restaurant, food and hotel businesses.
+A discount is the easiest tool and the most expensive. Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, 30+ brands, more than 200 projects and over $700 000 of Meta ad budgets managed. We have worked with 10+ restaurant, food and hotel businesses.
 
 What follows for an owner:
 

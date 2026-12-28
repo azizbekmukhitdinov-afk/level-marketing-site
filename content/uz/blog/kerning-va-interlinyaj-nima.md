@@ -58,7 +58,7 @@ Tartib muhim: kegl yoki shrift o‘zgarsa, kerningni qaytadan ko‘rish kerak bo
 
 ## Level Marketing tajribasi: kichik detal va reklama matni
 
-Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentligi; 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyihani amalga oshirganmiz. Kreativ tayyorlashda kerning va interlinyaj mijoz alohida sezmaydigan, ammo umumiy taassurotni hal qiladigan ish.
+Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentligi; 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyihani amalga oshirganmiz. Kreativ tayyorlashda kerning va interlinyaj mijoz alohida sezmaydigan, ammo umumiy taassurotni hal qiladigan ish.
 
 Amaliy maslahatimiz: reklamada qatorlarni haddan tashqari zich terib yubormang, ayniqsa o‘zbek lotinida. O‘ va g‘ belgilari, shuningdek pastga tushadigan harflar qatorlar orasida yopishib qolishi mumkin. Ruscha versiyada so‘zlar uzunroq bo‘ladi, shuning uchun bitta maketni ikki tilga ko‘chirganda oraliqni qayta tekshiring. Reklamani ishga tushirgach, qaysi variant yaxshi ishlaganini shaxsiy did bilan emas, raqam bilan baholang: lid narxi va ko‘rsatkichlarni solishtiring.
 

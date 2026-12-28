@@ -64,7 +64,7 @@ Branches and representative offices have no charter of their own either. Under A
 
 ## From Level Marketing's experience: one name in documents and ads
 
-Level Marketing is a Tashkent marketing agency that has worked for 3 years; more than 30 brands trust us and we have delivered over 50 projects. Every engagement starts with a brief and a starting point, then strategy, content, launch, optimisation and a report. Our clients include more than 5 projects in legal, accounting and business services.
+Level Marketing is a Tashkent marketing agency that has worked for 3 years; more than 30 brands trust us and we have delivered over 200 projects. Every engagement starts with a brief and a starting point, then strategy, content, launch, optimisation and a report. Our clients include more than 5 projects in legal, accounting and business services.
 
 Our practical advice to anyone writing a charter: before fixing the name, say it out loud and check whether the domain and social handles are free. The legal name and the brand can differ, yet a customer should understand that the receipt, the contract and the ad belong to the same firm. Describe your line of business with next year's services in mind, so you amend documents less often. If you want an outside look before you start advertising, [request a free audit](/en/request/).
 

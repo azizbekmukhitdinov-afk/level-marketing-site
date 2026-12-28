@@ -43,7 +43,7 @@ The third result is a hypothesis, not research: compare it with what your sales 
 
 ## From Level Marketing's experience: where the customer searches
 
-Level Marketing is a marketing agency in Tashkent, trusted by more than 30 brands with over 50 projects behind it. For us search is not only where you find information but where customers find you.
+Level Marketing is a marketing agency in Tashkent, trusted by more than 30 brands with over 200 projects behind it. For us search is not only where you find information but where customers find you.
 
 In our ad accounts a Tashkent audience costs more than a country-wide one in most niches: a tool store lead is $0.68 against $0.45, and for courses $1.58 against $0.55. Medicine is the exception. The lesson is to set audience and cost by your own measurements, not guesses. A search answer can describe a market, but only a test campaign shows your lead price.
 

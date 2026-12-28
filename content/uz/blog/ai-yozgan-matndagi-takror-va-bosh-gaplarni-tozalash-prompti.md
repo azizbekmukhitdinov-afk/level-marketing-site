@@ -80,7 +80,7 @@ Yana bir usul: tahrirlangan matnni modelga yangi suhbatda bering va «bu matnda 
 
 ## Level Marketing tajribasi: aniq gap tekshiriladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. O‘zimizning 3 000 ga yaqin reklama videomiz matnini yozib olib, birinchi soniyalardagi ushlab qolish, ko‘rishda davom etish va lid narxini solishtirganmiz; hook va video uzunligi bo‘yicha qoidalarimiz shundan chiqqan. Boshidagi gap bo‘sh bo‘lsa, tomoshabin davomini kutmaydi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. O‘zimizning 3 000 ga yaqin reklama videomiz matnini yozib olib, birinchi soniyalardagi ushlab qolish, ko‘rishda davom etish va lid narxini solishtirganmiz; hook va video uzunligi bo‘yicha qoidalarimiz shundan chiqqan. Boshidagi gap bo‘sh bo‘lsa, tomoshabin davomini kutmaydi.
 
 Har oy mijozga hisobotni shaxsan taqdim etganimiz uchun bitta narsani tavsiya qila olamiz: hisobot matni ham shu qoidadan o‘tsin — avval raqam va qaror, keyin izoh.
 

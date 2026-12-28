@@ -45,7 +45,7 @@ The rate is 280 ÷ 800 × 100 = 35%. Returning customers are about a third of th
 
 ## From Level Marketing's experience: check returns before buying more ads
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects behind us. Our process starts with a brief and a "point A". For loyalty, point A is today's repeat purchase rate and the reasons people return. After that we compare plan with actual results.
+We are a marketing agency in Tashkent, three years old, with more than 200 projects behind us. Our process starts with a brief and a "point A". For loyalty, point A is today's repeat purchase rate and the reasons people return. After that we compare plan with actual results.
 
 We present the monthly report in person at the client's office, and our specialists' bonus depends on the client renewing. Retention affects money in our own work too. So our advice is to tie staff rewards to returning customers, not only to new sales. A second practical rule: try to reply to an enquiry within 30 minutes, which is our own standard, because someone left waiting starts looking elsewhere.
 

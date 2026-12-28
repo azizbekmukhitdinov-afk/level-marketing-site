@@ -51,7 +51,7 @@ Leave phone numbers and offers out of the picture, since they cannot be read at 
 
 ## From Level Marketing's experience: small pictures do real work
 
-We are a marketing agency in Tashkent with more than 25 specialists, over 30 brands that trust us and more than 50 projects. SMM, targeting and video sit in one team, so we advise treating the channel photo as part of the whole message rather than a separate decoration.
+We are a marketing agency in Tashkent with more than 25 specialists, over 30 brands that trust us and more than 200 projects. SMM, targeting and video sit in one team, so we advise treating the channel photo as part of the whole message rather than a separate decoration.
 
 In practice the picture, the channel name and the first pinned post should say the same thing. Someone arriving from an ad needs a few seconds to see that they are in the right place, so it helps when the colours and symbol in the ad match the channel. Before replacing the photo, show the new version small to two or three colleagues and ask which company it is. If you want us to review how your channel and ads look together, [request a free audit](/en/request/).
 

@@ -44,7 +44,7 @@ Qaytarish xarajatini ham hisoblab ko‘ring: agar rang sababli oyiga 5 ta buyurt
 
 ## Level Marketing tajribasi: rang sotuvdan chalg‘itmasin
 
-Level Marketing Toshkentdagi 3 yillik marketing agentligi, 30 dan ortiq brend bizga ishonadi. Portfelimizda ta’lim, klinika, mebel, savdo va boshqa sohalardan 50 dan ortiq loyiha bo‘lgan va ularning har birida “to‘g‘ri rang” boshqacha ma’noni beradi: mebelda yog‘och tusi, klinikada toza oq, kiyimda matoning asl rangi.
+Level Marketing Toshkentdagi 3 yillik marketing agentligi, 30 dan ortiq brend bizga ishonadi. Portfelimizda ta’lim, klinika, mebel, savdo va boshqa sohalardan 200 dan ortiq loyiha bo‘lgan va ularning har birida “to‘g‘ri rang” boshqacha ma’noni beradi: mebelda yog‘och tusi, klinikada toza oq, kiyimda matoning asl rangi.
 
 Ishimiz olti bosqichda boradi: brif, strategiya, kontent, ishga tushirish, optimizatsiya va hisobot. Rang uslubi brif va strategiya bosqichida kelishib olinsa, montajda qayta ishlash kamayadi. Maslahatimiz oddiy: mijozga yoqqan 2–3 ta namunaviy kadrni oldindan tanlab qo‘ying va montajchiga “shunday bo‘lsin” deb bering — “chiroyli qiling” degan topshiriqdan ancha aniq. Kontentingizni reklama bilan birga baholatmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 

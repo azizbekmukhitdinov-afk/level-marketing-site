@@ -74,7 +74,7 @@ B2B bo‘yicha o‘z kabinetlarimizda 10 dan ortiq loyiha bor. Reklama kabinetla
 
 Birinchi xulosa: B2B’da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Sovuq xatda ham bitta aniq harakat qoldiring: «15 daqiqalik qo‘ng‘iroq» yoki bitta havola. Ikkinchi xulosa: xat bazasini sotib olishdan oldin o‘z ichki bazangizni tekshiring: kimlar allaqachon so‘ragan, kimga narx yuborilgan.
 
-Uchinchi: biz 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha bilan ishlaymiz, mijoz bilan jarayon 6 qadamda boradi: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Sovuq xat kampaniyasida ham shu mantiq: A nuqta (bugungi javob foizi) yozib qo‘yilsa, B nuqtani o‘lchaysiz. Kelgan arizaga 30 daqiqa ichida javob berishni qoida qilganmiz; xatga javob kelganda ham shunday qiling.
+Uchinchi: biz 25 dan ortiq mutaxassis, 30 dan ortiq brend va 200 dan ortiq loyiha bilan ishlaymiz, mijoz bilan jarayon 6 qadamda boradi: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Sovuq xat kampaniyasida ham shu mantiq: A nuqta (bugungi javob foizi) yozib qo‘yilsa, B nuqtani o‘lchaysiz. Kelgan arizaga 30 daqiqa ichida javob berishni qoida qilganmiz; xatga javob kelganda ham shunday qiling.
 
 Ulgurji B2B misoli: [TEH keysi: elektr asboblari ulgurjichisi onlayn savdoga chiqdi — $0,51 dan 18 661 ta murojaat](/blog/keys-teh-elektr-asboblar/). Sizning B2B sotuvingizni ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

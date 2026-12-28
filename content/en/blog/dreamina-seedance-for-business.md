@@ -65,7 +65,7 @@ For scale only: in Higgsfield's official table a 5-second Seedance 2.0 clip at 7
 
 ## From Level Marketing's experience: AI clips and ad results
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, 30+ brands, over 50 projects and more than $700,000 of ad budgets managed in Meta accounts. We produce Reels in 48 hours and reply to a lead within 30 minutes.
+Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, 30+ brands, over 200 projects and more than $700,000 of ad budgets managed in Meta accounts. We produce Reels in 48 hours and reply to a lead within 30 minutes.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The lesson applies to AI clips too: a beautiful picture does not save a weak opening. A person writes the hook and the offer for the first seconds; Seedance only animates a finished product photo. Test the clip on a small budget first and watch where viewers leave: if people drop in the first seconds, rebuild the opening rather than switching models; if they watch to the end, the clip can be scaled. We also present the monthly report in person at the client's office, so creative experiments are discussed with numbers, not impressions.
 

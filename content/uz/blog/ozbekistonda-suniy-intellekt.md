@@ -68,7 +68,7 @@ Jarima: AI yordamida shaxsga doir ma’lumotlarni qonunga xilof qayta ishlash va
 
 ## Level Marketing tajribasi: AI’ni davlat dasturlari emas, biznes natijasi yo‘naltiradi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti boshqarilgan.
 
 Davlat strategiyalari yo‘nalishni ko‘rsatadi, lekin kichik biznes uchun hal qiluvchi savol boshqa: AI mening so‘rovlarim, sotuvim va xarajatimda nimani o‘zgartiradi? Biz buni o‘z ishimizda tekshirdik. Birinchidan, o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxi bo‘yicha solishtirdik: mashina matn berdi, qoidani mutaxassislar chiqardi. Ikkinchidan, CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi.
 

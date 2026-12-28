@@ -66,7 +66,7 @@ Amaliy tavsiya:
 
 ## Level Marketing tajribasi: sotuv suhbatlaridan nima olish mumkin
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Reklama kabinetlarimiz bo‘yicha lead o‘rtacha narxi ta’limda $1,59, klinikalarda $0,49 — lekin lead faqat boshlanish: pul uni qanday qayta aloqa qilishimizga bog‘liq.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Reklama kabinetlarimiz bo‘yicha lead o‘rtacha narxi ta’limda $1,59, klinikalarda $0,49 — lekin lead faqat boshlanish: pul uni qanday qayta aloqa qilishimizga bog‘liq.
 
 Shu sababli bizda qoida: leadga 30 daqiqa ichida javob beramiz. O‘z CRM’imizda AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan leadlarni eslatadi. Qo‘ng‘iroq tahlili haqida alohida yozganmiz: [AI bilan qo‘ng‘iroq tahlili](/blog/ai-qongiroq-tahlili/).
 

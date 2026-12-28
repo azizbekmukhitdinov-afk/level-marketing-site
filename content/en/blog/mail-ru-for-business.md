@@ -83,7 +83,7 @@ More on the other options: [Gmail for business: own-domain email and a 5-person 
 
 ## From Level Marketing's experience: keeping leads from vanishing into a mailbox
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, 50+ projects and more than $700,000 of ad budgets managed. Ads bring leads, and the notification about each one has to reach the right people, so here is practical advice.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, 200+ projects and more than $700,000 of ad budgets managed. Ads bring leads, and the notification about each one has to reach the right people, so here is practical advice.
 
 First: send lead-form notifications and CRM messages not to one person's private box but to a shared address such as info@ with at least two recipients. A lead should get an answer within 30 minutes, so the message has to reach several people at once. Second: register the ad account, Instagram and the domain on an address at your own domain, not on an employee's personal Mail.ru: when the person leaves, the access leaves with them.
 

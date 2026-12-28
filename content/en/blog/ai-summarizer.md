@@ -67,7 +67,7 @@ The head's time falls from 40 to 8 minutes: for 6 calls, about 50 minutes instea
 
 ## From Level Marketing's experience: summaries from calls and videos
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects and over $700,000 of ad budgets managed. We hold to replying to a lead within 30 minutes and to presenting a monthly report to the client in person at their office, so understanding texts and conversations quickly and accurately is a daily need.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 200 projects and over $700,000 of ad budgets managed. We hold to replying to a lead within 30 minutes and to presenting a monthly report to the client in person at their office, so understanding texts and conversations quickly and accurately is a daily need.
 
 Two facts bear directly on this topic. First, our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. Second, we transcribed about 3,000 of our own ad videos and compared them by hook rate, hold rate and cost per lead; our rules for hooks and video length come from that.
 

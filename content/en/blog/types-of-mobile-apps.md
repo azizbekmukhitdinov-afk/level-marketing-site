@@ -49,7 +49,7 @@ As [web.dev explains](https://web.dev/articles/what-are-pwas), a PWA is a web ap
 
 ## From Level Marketing's experience: test demand before building
 
-Level Marketing is a three-year-old Tashkent marketing agency; more than 30 brands trust us and we have run over 50 projects. Across our ad accounts, a lead-form enquiry has averaged $1.59 in education and $0.49 in clinics and medicine. Those are advertising figures, not sales.
+Level Marketing is a three-year-old Tashkent marketing agency; more than 30 brands trust us and we have run over 200 projects. Across our ad accounts, a lead-form enquiry has averaged $1.59 in education and $0.49 in clinics and medicine. Those are advertising figures, not sales.
 
 The lesson for an owner: you do not need an app to check whether people want the service. Collect enquiries first through a lead form or a simple page, note what people ask and write down which action they repeat. An app pays off when it makes that repeated action easier, such as a student checking a timetable weekly or a customer reordering monthly. A one-off buyer may never install it.
 

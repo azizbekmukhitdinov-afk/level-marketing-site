@@ -88,7 +88,7 @@ Endi eng katta yo‘qotishni qizil stikerga yozing. Bu misolda 150 arizadan 100 
 
 ## Level Marketing tajribasi: doskada chiroyli emas, o‘lchanadigan voronka
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Har loyihani olti bosqichda olib boramiz: brif va boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va natija nuqtasi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 200 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Har loyihani olti bosqichda olib boramiz: brif va boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va natija nuqtasi.
 
 Shu olti bosqichni doskada olti ustun qilib chizish mumkin. Tavsiyamiz: har ustunda bitta raqam bo‘lsin. «Kontent» ustunida nechta video, «Ishga tushirish» ustunida byudjet, «Hisobot» ustunida reja bilan farq. Raqamsiz doska bir haftada eskiradi.
 

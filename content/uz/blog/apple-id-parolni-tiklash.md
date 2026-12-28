@@ -80,7 +80,7 @@ Parol oynasida qaysi nom yozilganini o‘qing. Ekran kodini unutgan bo‘lsangiz
 
 ## Level Marketing tajribasi: tiklash kuni biznesni to‘xtatmasin
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba va 50 dan ortiq loyiha. Videolar, ssenariylar va reklama materiallari telefonlarda yig‘iladi, shuning uchun akkaunt yopilib qolsa, ish ham to‘xtaydi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba va 200 dan ortiq loyiha. Videolar, ssenariylar va reklama materiallari telefonlarda yig‘iladi, shuning uchun akkaunt yopilib qolsa, ish ham to‘xtaydi.
 
 Maslahatimiz: kompaniya akkauntida ikkita ishonchli raqam tursin, ulardan biri rahbarniki. Parol menejerida saqlansin, jamoa chatiga tashlanmasin. Muhim suratlar va videolar bitta telefonda qolmay, umumiy bulut papkaga ham tushsin, bu haqda [iCloud nima](/blog/icloud-biznes-uchun/) maqolasida yozilgan. Xodim almashganda shu uch bandni o‘sha kuni tekshiring. Bizning jarayonimizda ish strategiyadan hisobotgacha olti qadamdan iborat, va har bir qadamda materiallar kerak bo‘ladi: ular bitta odamning telefonida qulflanib qolmasligi muhim. Marketingdagi boshqa zaif joylarni ko‘rib chiqish uchun [bepul auditga ariza](/ariza/) qoldiring.
 

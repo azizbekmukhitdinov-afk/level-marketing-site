@@ -57,7 +57,7 @@ Modul va kalit ikki xil narsa. Modulni hamma bepul oladi, kalit esa shaxsan sizg
 
 ## Level Marketing tajribasi: o‘rnatishni bir sahifaga yozing
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Jamoada ko‘rganimiz: dastur bir marta o‘rnatiladi, kompyuter almashganda esa hech kim nima qilinganini eslamaydi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Jamoada ko‘rganimiz: dastur bir marta o‘rnatiladi, kompyuter almashganda esa hech kim nima qilinganini eslamaydi.
 
 Maslahat: ofis uchun bir sahifalik yozuv tuting. Unda qaysi kompyuterda qaysi versiya turishi, fayl qayerdan olingani, kalit kimniki va muddati qachon tugashi bo‘lsin, parol esa bo‘lmasin. Yangilashni hisobot kunidan kamida bir hafta oldin qiling. Sotuv va arizalar bilan ishlash tartibini ham shunday yozib chiqishni istasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

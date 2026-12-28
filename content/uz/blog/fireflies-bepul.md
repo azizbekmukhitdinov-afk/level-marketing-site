@@ -50,7 +50,7 @@ Tejash uchun oddiy tartib tuting. Har juma xulosa va vazifalarni o‘zingizning 
 
 ## Level Marketing tajribasi: yozuv emas, keyingi qadam
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha bilan ishlaganmiz. O‘z CRM tizimimizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan lidlarni eslatadigan AI yordamchi bor. Bizda lidga javob berish muddati — 30 daqiqa.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyiha bilan ishlaganmiz. O‘z CRM tizimimizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan lidlarni eslatadigan AI yordamchi bor. Bizda lidga javob berish muddati — 30 daqiqa.
 
 Shundan amaliy maslahat: bepul rejani sinayotganda “matn chiqdimi” deb emas, “suhbatdan keyin kim, nimani, qachon qiladi” deb tekshiring. Uchta vazifa va mas’ul yozilmagan xulosa foyda bermaydi. Kichik jamoaga avval faqat mijoz uchrashuvlarini yozdirishni maslahat beramiz, ichki suhbatlar xotirani tez yeydi. Sotuv jarayoningizni birga ko‘rib chiqishni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

@@ -58,7 +58,7 @@ Bought accounts neither watch nor buy, yet they distort statistics: engagement f
 
 ## From Level Marketing's experience: an organic audience
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects and more than 30 brands that trust us. One public case shows a premium detailing studio building an audience with organic content: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/).
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 200 projects and more than 30 brands that trust us. One public case shows a premium detailing studio building an audience with organic content: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/).
 
 Read it as a direction, not a promise: product, city and content differ. We advise aiming at what happens after the follow: how many people write, ask a price or visit. Note those figures monthly next to growth. If followers rise while enquiries do not, revisit the audience or the offer. For leads, run a separate campaign from audience building. To review your page, [request a free audit](/en/request/).
 

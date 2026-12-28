@@ -61,7 +61,7 @@ Three lines turn a personal accusation into a rule that can be checked.
 
 ## From Level Marketing's experience: numbers end the argument
 
-Level Marketing is a marketing agency in Tashkent; in three years we have worked on more than 50 projects. The most familiar dispute in advertising is "the leads are bad" against "nobody calls the leads". Reporting helps. Our process begins with a plan in the strategy and ends with a report that compares plan with actual results, and the monthly report is presented in person at the client's office. The AI assistant in our own CRM checks the quality of sales calls and flags leads that had no call.
+Level Marketing is a marketing agency in Tashkent; in three years we have worked on more than 200 projects. The most familiar dispute in advertising is "the leads are bad" against "nobody calls the leads". Reporting helps. Our process begins with a plan in the strategy and ends with a report that compares plan with actual results, and the monthly report is presented in person at the client's office. The AI assistant in our own CRM checks the quality of sales calls and flags leads that had no call.
 
 Our advice is to give marketing and sales one shared table: number of leads, response time and outcome of the conversation. Without it, everyone argues from their own impressions. If you need help setting up that measurement, [book a free audit](/en/request/). Write down who answers which lead and how fast, and the next discussion is about the rule, not about people.
 

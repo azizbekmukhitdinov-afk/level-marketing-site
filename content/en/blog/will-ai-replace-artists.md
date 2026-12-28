@@ -78,7 +78,7 @@ Almost everyone hits the same obstacles.
 
 ## From Level Marketing's experience: where AI helps in creatives
 
-Level Marketing is a marketing agency in Tashkent: three years on the market, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed.
+Level Marketing is a marketing agency in Tashkent: three years on the market, 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead. One practical rule came out of it: a creative's value is not in a beautiful picture but in the idea of the first seconds. So our advice is to hand the multiplying of variants to AI without worry, and to leave the choice of which variant goes live to a person.
 

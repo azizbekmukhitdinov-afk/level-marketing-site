@@ -54,7 +54,7 @@ Yagona identifikatsiya tizimida ro‘yxatdan o‘tish uchun avval JShShIR kerak.
 
 ## Level Marketing tajribasi: akkaunt kimning raqamida
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha. Davlat xizmatlari bo‘yicha vositachi emasmiz, lekin kichik biznesda takrorlanadigan xavf haqida maslahatimiz bor.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend ishonadi, 200 dan ortiq loyiha. Davlat xizmatlari bo‘yicha vositachi emasmiz, lekin kichik biznesda takrorlanadigan xavf haqida maslahatimiz bor.
 
 Direktorning akkauntini buxgalter yoki sobiq xodimning raqamiga ochmang. Parol tiklash SMS orqali ketadi: raqam kimda bo‘lsa, kabinet ham o‘shaniki. Ro‘yxatdan o‘tgan kuni bitta varaqqa uchta narsani yozing: qaysi raqam, login qayerda saqlanadi, ERI kimda. Parolning o‘zini umumiy chatga yozmang.
 

@@ -72,7 +72,7 @@ On real customer videos: [UGC content: when customer videos sell better than ads
 
 ## From Level Marketing's experience: how to test hooks in video ads
 
-We are Level Marketing, an agency in Tashkent: 3 years, 25+ specialists (target, SMM, video, analytics), more than 50 projects and more than $700,000 of ad budgets in Meta accounts. We produce Reels in 48 hours and reply to a lead within 30 minutes.
+We are Level Marketing, an agency in Tashkent: 3 years, 25+ specialists (target, SMM, video, analytics), more than 200 projects and more than $700,000 of ad budgets in Meta accounts. We produce Reels in 48 hours and reply to a lead within 30 minutes.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate (how many people stop in the first seconds), hold rate (how many keep watching) and lead cost. The practical rule from that: judge a creative by those three numbers side by side, not by whether it “looks good”. This is where an AI actor helps: it does not replace a shoot, it answers “what should we say” quickly. Write 10 hooks, test each with a short AI video, pick the one that holds attention best and film that one with a real person.
 

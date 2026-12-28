@@ -52,7 +52,7 @@ Do not copy a big brand; repeat one of its habits at your own size. Take a consi
 
 ## From Level Marketing's experience: where recognition can grow
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind it. Across our ad accounts (Meta lead-form ads) we have worked with over 10 restaurant, food and hotel businesses and over 5 in clothing, children's goods and jewellery. In most niches a Tashkent-only audience costs more than a country-wide one: for a tools store, for example, the average lead cost was 0.68 against 0.45 US dollars.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind it. Across our ad accounts (Meta lead-form ads) we have worked with over 10 restaurant, food and hotel businesses and over 5 in clothing, children's goods and jewellery. In most niches a Tashkent-only audience costs more than a country-wide one: for a tools store, for example, the average lead cost was 0.68 against 0.45 US dollars.
 
 The practical point for a local brand is that recognition does not have to start and end in the capital. If you can deliver, test the regions as a separate group and compare both lead price and lead quality. One public example is the [Chorsu Gold Center case](/en/blog/case-chorsu-gold-center/). To plan a similar test for your own brand, [request a free audit](/en/request/).
 

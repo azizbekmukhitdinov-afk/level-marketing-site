@@ -73,7 +73,7 @@ Katta matnni xaritaga aylantirganda neyroset uch xil xato qiladi:
 
 ## Level Marketing tajribasi: ish bosqichlarini xaritaga solish
 
-Intellekt karta eng ko‘p foyda beradigan joy — ish bosqichlari ketma-ketligi. Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend va 50 dan ortiq loyiha bilan. Bizning ish yo‘limiz 6 qadamdan iborat va uni xarita shaklida yozish oson:
+Intellekt karta eng ko‘p foyda beradigan joy — ish bosqichlari ketma-ketligi. Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend va 200 dan ortiq loyiha bilan. Bizning ish yo‘limiz 6 qadamdan iborat va uni xarita shaklida yozish oson:
 
 | Tarmoq | Ichida nima |
 |---|---|

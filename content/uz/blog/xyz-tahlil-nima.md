@@ -70,7 +70,7 @@ Zaxira hajmini hisoblash uchun [Xavfsizlik zaxirasi nima: formulasi va hisoblash
 
 ## Level Marketing tajribasi: talabni reklama ham o‘zgartiradi
 
-Biz Toshkentdagi marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis va 50 dan ortiq loyiha bor. XYZ tahlilida ko‘p unutiladigan narsa: reklama va aksiya sotuvni sakratadi, shunda aslida X bo‘lgan tovar Y yoki Z ko‘rinadi.
+Biz Toshkentdagi marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis va 200 dan ortiq loyiha bor. XYZ tahlilida ko‘p unutiladigan narsa: reklama va aksiya sotuvni sakratadi, shunda aslida X bo‘lgan tovar Y yoki Z ko‘rinadi.
 
 Shuning uchun maslahatimiz: aksiya oylarini jadvalda belgilang va hisobni ular bilan ham, ularsiz ham ko‘ring. Meta reklama kabinetlarimiz bo‘yicha mebel va interyerda o‘rtacha lid narxi $4,39, elektronika do‘konlarida $0,39 — bu ariza narxi, sotuv emas; reklama byudjetini rejalaganda talabning tabiiy tebranishini ham hisobga oling. Byudjet va assortiment bog‘liqligini [bepul auditda](/ariza/) muhokama qilamiz.
 

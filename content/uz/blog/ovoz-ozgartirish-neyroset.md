@@ -83,7 +83,7 @@ Farq ≈ 10–12 soat; bu vaqtni sotuvchi yoki kontent rejasiga sarflash mumkin.
 
 ## Level Marketing tajribasi: ovoz va video reklama bo‘yicha qoidalar
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $700 000 dan ortiq reklama byudjeti.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 200 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $700 000 dan ortiq reklama byudjeti.
 
 Ovoz bilan bog‘liq qoidalarimizning asosi — o‘z reklama videolarimiz tahlili. Biz taxminan 3 000 ta reklama videosini matnga aylantirdik va hook rate, hold rate hamda lid narxini solishtirdik. Bundan reklamaga amaliy xulosa chiqadi: ovoz videoning birinchi soniyalarida hal qiluvchi rol o‘ynaydi, shuning uchun hook matni va uni o‘qiyotgan ovoz sifatiga ko‘proq vaqt ajrating, qolgan qismiga kam. Ovoz tiniq bo‘lmasa, kuzatuvchi lidga yetmasdan ketadi.
 

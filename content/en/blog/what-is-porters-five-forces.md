@@ -56,7 +56,7 @@ Narrow the market first: not "catering" but "office breakfasts". Then write evid
 
 ## From Level Marketing's experience: the forces show in ad costs
 
-Level Marketing is a three-year-old marketing agency in Tashkent trusted by more than 30 brands, with more than 50 projects. Averages from our ad accounts are a reminder that industries differ: a lead costs about $0.49 in clinics and medicine, $1.89 in B2B and production and $4.39 in furniture. These are Meta lead-form figures, not sales, and they do not measure competition completely.
+Level Marketing is a three-year-old marketing agency in Tashkent trusted by more than 30 brands, with more than 200 projects. Averages from our ad accounts are a reminder that industries differ: a lead costs about $0.49 in clinics and medicine, $1.89 in B2B and production and $4.39 in furniture. These are Meta lead-form figures, not sales, and they do not measure competition completely.
 
 We advise testing your paper scores with ads. Show two different offers on a small budget and watch which argument people respond to. When buyer power is high, a discount-only ad turns into chasing the competitor, so work on your [unique selling proposition](/en/blog/unique-selling-proposition/).
 

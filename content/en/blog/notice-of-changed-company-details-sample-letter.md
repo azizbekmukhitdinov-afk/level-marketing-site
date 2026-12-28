@@ -67,7 +67,7 @@ Before paying to new details, check three things: did the letter come from the o
 
 ## From Level Marketing's experience: ads must move too
 
-Level Marketing is a Tashkent marketing agency, three years old, with more than 25 specialists, over 50 projects and more than 30 brands. After launch our process moves to optimisation and a monthly report, which we hand over in person at the client's office, so an accurate address is a practical matter for us too.
+Level Marketing is a Tashkent marketing agency, three years old, with more than 25 specialists, over 200 projects and more than 30 brands. After launch our process moves to optimisation and a monthly report, which we hand over in person at the client's office, so an accurate address is a practical matter for us too.
 
 Our advice: before moving, make a list of Google and Yandex maps, the Instagram profile, website, lead-form text, printed materials and auto-replies. If the old address stays in your ads, a paid-for customer arrives at the wrong door. To review your channels together, [request a free audit](/en/request/).
 

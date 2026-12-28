@@ -50,7 +50,7 @@ Franchising is regulated by the Civil Code as a complex business licence, [artic
 
 ## From Level Marketing's experience: finding partners is advertising too
 
-Level Marketing is a marketing agency in Tashkent with 3 years of work, more than 25 specialists and over 50 projects. Sending the offer is not the end: applications arrive and many candidates are not ready.
+Level Marketing is a marketing agency in Tashkent with 3 years of work, more than 25 specialists and over 200 projects. Sending the offer is not the end: applications arrive and many candidates are not ready.
 
 Across our ad accounts a lead-form lead in B2B and manufacturing averages $1.89: $1.33 in the regions and $2.18 in Tashkent. In B2B a call button often works better than a form. Test both when looking for franchisees and state the investment amount in the ad itself to cut casual applications.
 

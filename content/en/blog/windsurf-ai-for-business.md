@@ -64,7 +64,7 @@ Illustrative example: for a small fix you pay a freelancer 200,000 soums and wai
 
 ## From Level Marketing's experience: AI is fast, the checking stays with you
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 50 projects and over $700,000 of Meta ad budgets managed. AI has a defined place in our work: the assistant in our own CRM checks the quality of sales calls and reminds the team about leads with no call.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 200 projects and over $700,000 of Meta ad budgets managed. AI has a defined place in our work: the assistant in our own CRM checks the quality of sales calls and reminds the team about leads with no call.
 
 Three rules from our practice:
 

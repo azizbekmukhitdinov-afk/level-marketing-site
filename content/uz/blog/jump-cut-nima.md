@@ -67,7 +67,7 @@ Bunday hollarda ikkinchi kamera yoki B-roll bilan kesimni yashiring.
 
 ## Level Marketing tajribasi: ritmni raqam bilan tekshiring
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Biz o‘zimizning 3 000 ga yaqin reklama videomizni matnga aylantirib, hook rate, ushlab qolish va ariza narxini solishtirdik — video davomiyligi va boshlanishi haqidagi qoidalarimiz shundan chiqqan.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Biz o‘zimizning 3 000 ga yaqin reklama videomizni matnga aylantirib, hook rate, ushlab qolish va ariza narxini solishtirdik — video davomiyligi va boshlanishi haqidagi qoidalarimiz shundan chiqqan.
 
 Amaliy maslahat: avval matnni kesing, keyin videoni. Yozma matnda ortiqcha jumlani ko‘rish oson, montajda esa o‘z ovozingizni eshitib, hammasi muhimdek tuyuladi. Ta’lim sohasida reklama kabinetlarimiz bo‘yicha lead-forma arizasining o‘rtacha narxi $1.59 bo‘lgan; bu raqam kesim soni haqida emas, lekin shunday nishada bitta rolikni ikki variantda sinash kichik xarajat bilan javob beradi. Bir variantda tez kesimlar, ikkinchisida tabiiy pauzalar qoldiring va ushlab qolishni solishtiring. Ikkala variantni bir xil auditoriyaga ko‘rsating, aks holda taqqoslash adolatli bo‘lmaydi.
 

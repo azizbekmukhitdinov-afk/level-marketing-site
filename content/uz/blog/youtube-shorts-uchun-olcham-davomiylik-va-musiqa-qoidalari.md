@@ -53,7 +53,7 @@ Subtitrni unutmang: ko‘pchilik ovozsiz boshlaydi. Talablar [reklama videosi uc
 
 ## Level Marketing tajribasi: kirish va uzunlikni o‘lchov bilan tanlaymiz
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha va 25 dan ortiq mutaxassis. Biz o‘zimizning 3000 ga yaqin reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Kirish qismi va davomiylik bo‘yicha qoidalarimiz shu ishdan chiqqan, Reels ishlab chiqarishda esa 48 soatlik muddatga tayanamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 200 dan ortiq loyiha va 25 dan ortiq mutaxassis. Biz o‘zimizning 3000 ga yaqin reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Kirish qismi va davomiylik bo‘yicha qoidalarimiz shu ishdan chiqqan, Reels ishlab chiqarishda esa 48 soatlik muddatga tayanamiz.
 
 Shorts’ga ko‘chiriladigan amaliy maslahat: uzunlikni modaga qarab emas, o‘z ko‘rsatkichlaringizga qarab tanlang. Bir xil mavzuda ikki xil kirishli ikkita Short chiqaring va tahlilda qaysi birini ko‘proq odam tomosha qilishda davom etganini solishtiring. Reels uchun olingan videoni qayta yuklayotganda musiqani almashtirishni unutmang — boshqa platforma kutubxonasidagi trekning huquqi YouTube’da ishlamasligi mumkin.
 

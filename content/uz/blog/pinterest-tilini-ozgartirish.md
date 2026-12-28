@@ -77,7 +77,7 @@ Ro‘yxatdan o‘tmagan holda ruscha ko‘rmoqchi bo‘lsangiz, [ru.pinterest.co
 
 ## Level Marketing tajribasi: menyu tili emas, mijoz tili
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha qilganmiz. Toshkent bozorida xaridor ham o‘zbekcha, ham ruscha qidiradi. Shuning uchun maslahatimiz: interfeysni xodimga qulay tilda qoldiring, pinlar tilini esa mijozga qarab tanlang.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyiha qilganmiz. Toshkent bozorida xaridor ham o‘zbekcha, ham ruscha qidiradi. Shuning uchun maslahatimiz: interfeysni xodimga qulay tilda qoldiring, pinlar tilini esa mijozga qarab tanlang.
 
 Mebel, parda yoki kiyim sotsangiz, bir xil suratga ikki xil sarlavha yozib, alohida pin qiling va qaysi biridan saytga ko‘proq o‘tilayotganini solishtiring. Bir sarlavhada ikki tilni aralashtirmang. Reklama va sayt tilini birga tekshirishni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

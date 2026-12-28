@@ -71,7 +71,7 @@ Tejash haftasiga 7 soat. Ushbu soat qaytib «tejash» bo‘lmasligi kerak: uni j
 
 ## Level Marketing tajribasi: ta’lim nishasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25+ mutaxassisimiz bor, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Ta’lim sohasida (maktab, o‘quv markaz, kurs, trener) 25 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25+ mutaxassisimiz bor, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Ta’lim sohasida (maktab, o‘quv markaz, kurs, trener) 25 dan ortiq loyihamiz bor.
 
 Meta lid-forma reklamalari bo‘yicha reklama kabinetlarimizdagi o‘rtacha raqamlar (bu reklama raqamlari, sotuv emas):
 

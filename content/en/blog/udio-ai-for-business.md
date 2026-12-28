@@ -67,7 +67,7 @@ A sample can serve in a pitch to a client and in internal presentations, as long
 
 ## From Level Marketing's experience: ad music and legal risk
 
-Level Marketing is a marketing agency in Tashkent, three years old; 30+ brands, 50+ projects and more than $700,000 of ad budgets in Meta accounts. For video ads, pick the music together with the script, not at the last minute.
+Level Marketing is a marketing agency in Tashkent, three years old; 30+ brands, 200+ projects and more than $700,000 of ad budgets in Meta accounts. For video ads, pick the music together with the script, not at the last minute.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate and hold rate. Our conclusion: an ad is held by the words and the picture in the first seconds; music sets the mood but does not decide whether the video works. So there is no sense in taking risks with music: after a claim the ad is taken down, the budget is lost, and the gain from “your own” song is small.
 

@@ -103,7 +103,7 @@ People often come to a restaurant through a "near me" search. So the map listing
 
 ## From Level Marketing's experience: websites and content for restaurants and cafes
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta accounts. We have worked with more than 10 restaurant, food and hotel businesses. We do not quote a reliable average lead cost for this niche: there is not enough data, so we speak only about experience.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 200 projects and over $700,000 of ad budgets in Meta accounts. We have worked with more than 10 restaurant, food and hotel businesses. We do not quote a reliable average lead cost for this niche: there is not enough data, so we speak only about experience.
 
 Three rules from that experience. First: an ad interests people and a website seats them at a table, so the ad shows the dish and the hall while the site shows the menu, booking and address. Second: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; for a website the takeaway is a simple rule: the first screen should show what the guest is looking for (menu, booking, address). Third: we make Reels in 48 hours, which matters when the menu has been updated or an offer has started. When a video goes out fast, you can launch an offer the same day instead of a week later.
 

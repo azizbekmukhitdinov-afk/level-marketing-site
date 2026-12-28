@@ -89,7 +89,7 @@ Shior tanlashning umumiy tamoyillari [Slogan yaratish: biznes uchun eslab qolina
 
 ## Level Marketing tajribasi: nom brifdan boshlanadi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; jamoamizda 25 dan ortiq mutaxassis bor, loyihalarimiz soni 50 dan oshgan, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Restoran, ovqatlanish va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz, to‘yxona esa shu mijozlarga yaqin turadi. Bu nisha bo‘yicha raqam keltirmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; jamoamizda 25 dan ortiq mutaxassis bor, loyihalarimiz soni 200 dan oshgan, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Restoran, ovqatlanish va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz, to‘yxona esa shu mijozlarga yaqin turadi. Bu nisha bo‘yicha raqam keltirmaymiz.
 
 Ishimiz brifdan va “A nuqta”ni aniqlashdan boshlanadi: bugun biznes qayerda, kimga sotadi, nimasi bilan ajralib turadi. Nom va shior ham shu savollarga javob bo‘lishi kerak, chunki nom reklamada, profilda va tabrik kartasida ishlaydi va uni keyinchalik almashtirish qimmatga tushadi. Amaliy tavsiyamiz uchta:
 

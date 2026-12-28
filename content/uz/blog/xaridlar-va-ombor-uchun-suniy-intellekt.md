@@ -65,7 +65,7 @@ Natija nima beradi: A guruh uchun buyurtma nuqtasi va xavfsizlik zaxirasi qat’
 
 ## Level Marketing tajribasi: talab o‘sganda ombor tayyormi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Biz omborni boshqarmaymiz; lekin reklama talab yaratadi, talab esa zaxiraga borib taqaladi, shuning uchun xarid va ombor reklama bilan to‘g‘ridan to‘g‘ri bog‘liq.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Biz omborni boshqarmaymiz; lekin reklama talab yaratadi, talab esa zaxiraga borib taqaladi, shuning uchun xarid va ombor reklama bilan to‘g‘ridan to‘g‘ri bog‘liq.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (Meta lid-forma reklamasi, 2026-yil noyabrgacha): elektronika va asbob-uskuna do‘konlarida taxminan 0,39 dollar, B2B va ishlab chiqarishda 1,89 dollar. Bular reklama raqami, sotuv emas. Muhim xulosa: arzon lid ko‘p murojaat degani; murojaat ko‘p bo‘lsa, tovar bor-yo‘qligini ombor tezda aytishi kerak.
 

@@ -64,7 +64,7 @@ Freight, insurance, registration and certification are not included. A car worth
 
 ## From Level Marketing's experience: calculate before you advertise
 
-Level Marketing is a Tashkent marketing agency, three years old, with more than 25 specialists and over 50 projects. We publish no separate figure for car import businesses, so we will not quote a lead cost.
+Level Marketing is a Tashkent marketing agency, three years old, with more than 25 specialists and over 200 projects. We publish no separate figure for car import businesses, so we will not quote a lead cost.
 
 Two rules we suggest for any expensive product. State in the ad which payments the price includes, because a surprise total stops an enquiry from becoming a sale. And answer enquiries quickly; our standard is 30 minutes. Our team covers targeting, SMM, video and analytics, and we produce Reels within 48 hours. We can review an advertising plan for a car ordering service in a [free audit](/en/request/).
 

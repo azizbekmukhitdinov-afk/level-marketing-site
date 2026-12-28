@@ -53,7 +53,7 @@ Shartli misol: do‘kon 20 ta mahsulot banneri uchun 9:16 versiya xohlaydi. Har 
 
 ## Level Marketing tajribasi: kreativda nima o‘zgaradi, nima yo‘q
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqargan; jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor. Kreativ ishlab chiqarishda maslahatimiz shunday: format, fon, bo‘sh joy va matn joyi o‘zgaradi, mahsulotning o‘zi, narx va logotip esa asl holicha qoladi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqargan; jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor. Kreativ ishlab chiqarishda maslahatimiz shunday: format, fon, bo‘sh joy va matn joyi o‘zgaradi, mahsulotning o‘zi, narx va logotip esa asl holicha qoladi.
 
 Nega? Reklamada odam ko‘rgan narsani oladi. Rasm bilan haqiqiy mahsulot orasidagi farq so‘rovlarni emas, e’tirozlarni va ishonchsizlikni oshiradi. Ikkinchi sabab — tezlik: Reels’larimiz 48 soatda tayyor bo‘ladi, shuning uchun bitta suratga olishdan bir nechta formatni tez kesib chiqarish kerak. Generative Expand shu yerda yordam berishi mumkin: kvadrat kadrni qayta suratga olmasdan vertikalga moslash mumkin.
 

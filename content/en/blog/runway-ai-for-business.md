@@ -55,7 +55,7 @@ Practical steps: do not ask AI to draw real people's faces or real brand logos, 
 
 ## From Level Marketing's experience: an AI clip is not an ad
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets in Meta accounts. On video we have concrete experience: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules on hooks and length come from there.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), 200+ projects and more than $700,000 of ad budgets in Meta accounts. On video we have concrete experience: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules on hooks and length come from there.
 
 Runway and tools like it supply a shot, while a human builds the hook and structure. That is why we suggest using a Runway clip as an insert (b-roll), not as the backbone of a video. Across our ad accounts, the average cost of a lead-form lead is:
 

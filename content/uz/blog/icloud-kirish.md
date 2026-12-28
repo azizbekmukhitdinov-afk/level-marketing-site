@@ -51,7 +51,7 @@ Apple qo‘llab-quvvatlanadigan brauzerlar ro‘yxatida Android’ni alohida ko�
 
 ## Level Marketing tajribasi: biznes kontaktlari bitta telefonda qolmasin
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qilganmiz. Reklama arizalari bilan ishlaganda ko‘radigan oddiy xavf shu: mijoz raqamlari, suhbatlar va suratga olingan videolar bitta xodimning shaxsiy iPhone’ida yig‘ilib boradi. Xodim ketsa yoki telefon yo‘qolsa, biznes ma’lumoti ham ketadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 200 dan ortiq loyiha qilganmiz. Reklama arizalari bilan ishlaganda ko‘radigan oddiy xavf shu: mijoz raqamlari, suhbatlar va suratga olingan videolar bitta xodimning shaxsiy iPhone’ida yig‘ilib boradi. Xodim ketsa yoki telefon yo‘qolsa, biznes ma’lumoti ham ketadi.
 
 Maslahatimiz: ish qurilmasi uchun kompaniya nazoratidagi alohida Apple Account oching, tiklash raqami rahbarda tursin, mijozlar bazasi esa iCloud kontaktlarida emas, CRM’da yuritilsin. iCloud — zaxira nusxa, savdo tizimi emas. Tanlashda [CRM nima: CRM tizimi qanday ishlaydi](/blog/crm-tanlash/) maqolasi yordam beradi. Reklama va arizalar yo‘lini birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

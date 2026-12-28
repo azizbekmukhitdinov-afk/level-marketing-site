@@ -62,7 +62,7 @@ Qaror chiqquncha shikoyatni to‘liq yoki qisman qaytarib olish mumkin, ammo shu
 
 ## Level Marketing tajribasi: dalil jamlash intizomi
 
-Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz; huquqiy va buxgalteriya xizmatlari sohasida 5 dan ortiq brend bilan ishlaganmiz. Shikoyat yozishni yurist va buxgalter bajarishi kerak, biz bunday maslahat bermaymiz. Ammo umumiy odat foydali: har bir kelishuvni yozma saqlang, shartnoma va hisob-fakturani bitta papkaga qo‘ying. Agentligimizda har oylik hisobot mijoz ofisida shaxsan taqdim etiladi, shu bois nima qilinganini ko‘rsatuvchi hujjat doim tayyor turadi. Bu odat reklamada ham asqatadi: va’da qilingan ish yozilgan bo‘lsa, bahs tez hal bo‘ladi. Huquqiy yoki buxgalteriya firmasiga mijoz jalb qilish bo‘yicha [bepul auditga](/ariza/) yozing.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 200 dan ortiq loyihada qatnashganmiz; huquqiy va buxgalteriya xizmatlari sohasida 5 dan ortiq brend bilan ishlaganmiz. Shikoyat yozishni yurist va buxgalter bajarishi kerak, biz bunday maslahat bermaymiz. Ammo umumiy odat foydali: har bir kelishuvni yozma saqlang, shartnoma va hisob-fakturani bitta papkaga qo‘ying. Agentligimizda har oylik hisobot mijoz ofisida shaxsan taqdim etiladi, shu bois nima qilinganini ko‘rsatuvchi hujjat doim tayyor turadi. Bu odat reklamada ham asqatadi: va’da qilingan ish yozilgan bo‘lsa, bahs tez hal bo‘ladi. Huquqiy yoki buxgalteriya firmasiga mijoz jalb qilish bo‘yicha [bepul auditga](/ariza/) yozing.
 
 Jamoada vazifalarni bo‘lib qo‘ying: biri muddatni kuzatadi, biri hujjat yig‘adi, biri matnni tayyorlaydi. Bir odam hammasini qilsa, u ta’tilda bo‘lganda muddat o‘tib ketadi.
 

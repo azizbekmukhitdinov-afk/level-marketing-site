@@ -42,7 +42,7 @@ According to the Central Bank, in November 2026 annual headline inflation was 7%
 
 ## From Level Marketing's experience: advertising when prices rise
 
-Level Marketing is a Tashkent marketing agency with more than 50 projects, trusted by over 30 brands. When an advertised price changes, the page and the manager's answer must change at the same time, or the buyer feels misled. Our strategy work compares plan with actual, and the monthly report is presented in person at the client's office. Our advice: when you raise a price, explain not only the figure but the result and what is included. Lead cost depends on the niche: across our accounts, B2B and manufacturing average about $1.89. To review your ad and sales plan, [request a free audit](/en/request/).
+Level Marketing is a Tashkent marketing agency with more than 200 projects, trusted by over 30 brands. When an advertised price changes, the page and the manager's answer must change at the same time, or the buyer feels misled. Our strategy work compares plan with actual, and the monthly report is presented in person at the client's office. Our advice: when you raise a price, explain not only the figure but the result and what is included. Lead cost depends on the niche: across our accounts, B2B and manufacturing average about $1.89. To review your ad and sales plan, [request a free audit](/en/request/).
 
 A second tip: state how long an advertised price is valid and give the sales manager the updated list the same day. When a customer hears the same thing in the ad, on the page and on the phone, trust holds.
 

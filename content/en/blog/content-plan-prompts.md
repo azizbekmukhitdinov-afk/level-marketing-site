@@ -84,7 +84,7 @@ Which metrics to count: [content KPIs](/en/blog/content-kpis/).
 
 ## From Level Marketing's experience: measure, don't just plan
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 200 projects and over $700,000 of ad budgets managed in Meta ad accounts.
 
 We advise building a content plan from the result backwards, not from nice-sounding topics. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead. That analysis is where our rules about hooks and video length come from; apply them when you choose ideas from prompts 11–15.
 

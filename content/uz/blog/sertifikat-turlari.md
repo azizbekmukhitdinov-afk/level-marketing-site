@@ -38,7 +38,7 @@ Kelib chiqish sertifikati tovarning qayerda ishlab chiqarilganini ko‘rsatadi v
 
 ## Level Marketing tajribasi: hujjatni reklamada to‘g‘ri ko‘rsatish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi va 50 dan ortiq loyiha qilgan. Meta lid-formali reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarish yo‘nalishida o‘rtacha lid narxi 1,89 dollar, hududlarda 1,33, Toshkentda 2,18 dollar. Bu reklama raqamlari, sotuv emas. B2B’da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi va 200 dan ortiq loyiha qilgan. Meta lid-formali reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarish yo‘nalishida o‘rtacha lid narxi 1,89 dollar, hududlarda 1,33, Toshkentda 2,18 dollar. Bu reklama raqamlari, sotuv emas. B2B’da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi.
 
 Sertifikatli mahsulot sotsangiz, maslahatimiz: reklamada faqat qo‘lingizda bor va muddati o‘tmagan hujjatni tilga oling. Hujjat rasmini postga qo‘yishdan oldin unda shaxsiy ma’lumot va begona imzolar bor-yo‘qligini tekshiring. «100% sertifikatlangan» kabi umumiy gap o‘rniga aniq turini yozing. Ulgurji sotuvchi uchun [TEH keysi](/blog/keys-teh-elektr-asboblar/) ham foydali. Reklamangizni ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

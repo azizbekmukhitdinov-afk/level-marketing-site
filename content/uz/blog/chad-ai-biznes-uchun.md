@@ -59,7 +59,7 @@ O‘zbek tilida yozish masalasi ham shunday. Saytda «tarjima har qanday tilda»
 
 ## Level Marketing tajribasi: AI vositalarini tanlash va xarajat
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Bu raqamlar reklama bo‘yicha, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Bu raqamlar reklama bo‘yicha, sotuv emas.
 
 AI bilan ishlashda sizga bitta qoidani maslahat beramiz: vosita avval sinovdan o‘tsin, keyin jarayonga kirsin. Biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Bu ishda bitta model emas, matnni tahlil qiladigan va jadvalga yig‘adigan butun jarayon kerak bo‘ldi. Xulosa agregatorga ham tegishli: modelni emas, vazifani tanlang.
 

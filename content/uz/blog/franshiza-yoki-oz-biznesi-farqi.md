@@ -59,7 +59,7 @@ Franshizada oylik qoldiq ko‘proq, ammo kirish puli tufayli qoplanish kechroq. 
 
 ## Level Marketing tajribasi: brend va talabni tekshirish
 
-Level Marketing — Toshkentdagi agentlik, 50 dan ortiq loyiha ustida ishlagan. Har qanday yo‘lni tanlashdan oldin biz talabni kichik sinov bilan o‘lchashni maslahat beramiz: bir nechta kunlik reklama va taklif sahifasi qancha odam qiziqishini ko‘rsatadi. Bu sotuv kafolati emas, lekin ko‘r-ko‘rona pul kiritishdan yaxshiroq.
+Level Marketing — Toshkentdagi agentlik, 200 dan ortiq loyiha ustida ishlagan. Har qanday yo‘lni tanlashdan oldin biz talabni kichik sinov bilan o‘lchashni maslahat beramiz: bir nechta kunlik reklama va taklif sahifasi qancha odam qiziqishini ko‘rsatadi. Bu sotuv kafolati emas, lekin ko‘r-ko‘rona pul kiritishdan yaxshiroq.
 
 Kabinetlarimizda Toshkent auditoriyasi ko‘p sohada butun mamlakatdan qimmatroq chiqadi; masalan, asbob do‘konida ariza 0,68 va 0,45 dollar. Shuning uchun franshiza nuqtasini tanlashda hududiy talabni alohida hisoblang. Restoran va oziq-ovqat bo‘yicha ishonchli o‘rtacha ariza narxi bizda yo‘q, garchi 10 dan ortiq shunday biznes bilan ishlagan bo‘lsak ham. Sinov rejasini tuzish uchun [bepul auditga ariza qoldiring](/ariza/).
 

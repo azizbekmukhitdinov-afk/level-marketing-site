@@ -64,7 +64,7 @@ The total is 180 million so‘m, with a 10 percent reserve (18 million) shown se
 
 ## From Level Marketing's experience: six stages
 
-Level Marketing is a marketing agency in Tashkent; in three years we have taken part in more than 50 projects. Each follows the same path: brief and point A, strategy (plan against actual), content, launch, optimisation, report and point B. Reels are produced in 48 hours and the monthly report is presented in person at the client's office.
+Level Marketing is a marketing agency in Tashkent; in three years we have taken part in more than 200 projects. Each follows the same path: brief and point A, strategy (plan against actual), content, launch, optimisation, report and point B. Reels are produced in 48 hours and the monthly report is presented in person at the client's office.
 
 Our advice is to run an ad campaign as a project too. If you do not record the starting point, meaning today's number of leads and their cost, you have nothing to compare the result with. If you need help defining point A for your campaign, [book a free audit](/en/request/). When a campaign has a named owner, a deadline and a measure from the start, the month-end talk is about numbers rather than guesses. Putting plan next to actual every week leaves time to correct a drift.
 

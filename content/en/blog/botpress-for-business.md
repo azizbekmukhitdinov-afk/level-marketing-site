@@ -93,7 +93,7 @@ With 30–50 conversations a month, the free plan or a plain Telegram button on 
 
 ## From Level Marketing's experience: speed of the first reply
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, 30+ brands and more than 50 projects, with over $700,000 of Meta ad budgets managed. The numbers below are ad numbers, not sales: averages across our ad accounts, lead-form ads.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, 30+ brands and more than 200 projects, with over $700,000 of Meta ad budgets managed. The numbers below are ad numbers, not sales: averages across our ad accounts, lead-form ads.
 
 In education (learning centres, courses) a lead-form lead costs $1.59 on average: $1.27 in Tashkent and $2.13 in the regions. Language schools are usually $2–4. A free first step (a trial lesson, a master class) makes leads several times cheaper. The lesson for a bot: leads are expensive, so losing one costs real money. A bot gives the first answer instantly, but the deciding word still belongs to a person.
 

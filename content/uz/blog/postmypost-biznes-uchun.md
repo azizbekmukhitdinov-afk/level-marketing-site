@@ -58,7 +58,7 @@ va CTA ber. CTA har doim ariza formasiga havola bo‘lsin, «izohga yozing» ema
 
 ## Level Marketing tajribasi: reja — tasdiqlash — hisobot zanjiri
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) va 50 dan ortiq loyiha. Bizda oylik hisobot mijozga ofisida shaxsan taqdim etiladi, shuning uchun kontent rejasi hisobotdan oldin tayyor, tasdiqlangan va ko‘rinadigan bo‘lishi kerak.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) va 200 dan ortiq loyiha. Bizda oylik hisobot mijozga ofisida shaxsan taqdim etiladi, shuning uchun kontent rejasi hisobotdan oldin tayyor, tasdiqlangan va ko‘rinadigan bo‘lishi kerak.
 
 Amaliy qoidalar, qaysi vositadan foydalanishingizdan qat’i nazar: birinchidan, Reels’ni 48 soat ichida tayyor qilish mumkin, shuning uchun tasdiqlash oynasi 24–48 soatdan oshmasin, aks holda reja kalendarda bo‘sh qoladi. Ikkinchidan, har bir post uchun javobgar odamni va tasdiqlash muddatini belgilang; «tasdiqlamagan bo‘lsa — avtomatik chiqadi» yoki «chiqmaydi» qoidasini oldindan kelishing. Uchinchidan, biz o‘z reklama videolarimizdan 3 000 ga yaqinini tahlil qilib, birinchi soniyalar (hook) va ushlab turish (hold rate) ko‘rsatkichlarini lid narxi bilan solishtirganmiz, shuning uchun kalendarga video qo‘yishda birinchi gap va uzunlikni alohida ustun qilib yuritishni maslahat beramiz.
 

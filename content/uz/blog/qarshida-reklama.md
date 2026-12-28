@@ -53,7 +53,7 @@ Bu hajm sizning sohangizga mos bo‘lmasligi mumkin. Umumiy byudjetni hisoblash 
 
 ## Level Marketing tajribasi: B2B, ko‘chmas mulk va tibbiyot viloyatda
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha. Shaharlar kesimida alohida raqam ajratmaymiz, shuning uchun quyida shahar emas, umuman “viloyatlar” bo‘yicha o‘rtacha ko‘rsatkichlar.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 200 dan ortiq loyiha. Shaharlar kesimida alohida raqam ajratmaymiz, shuning uchun quyida shahar emas, umuman “viloyatlar” bo‘yicha o‘rtacha ko‘rsatkichlar.
 
 Meta reklama kabinetlarimiz bo‘yicha (lid-forma, 2026-yil noyabrgacha) B2B va ishlab chiqarishda ariza narxi viloyatlarda o‘rtacha $1,33, Toshkentda $2,18: viloyatlarda bu sohada arzonroq. Ko‘chmas mulkda esa aksincha: butun mamlakat bo‘yicha $1,29, viloyatlarda $2,75. Tibbiyotda Toshkent va viloyat o‘rtasida deyarli farq yo‘q — ariza narxi xizmatga qarab $0,15 dan $3 gacha o‘zgaradi.
 

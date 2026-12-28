@@ -52,7 +52,7 @@ Uchta tekshiruv savoli yordam beradi: nomni videoni ko‘rmagan odam tushunadimi
 
 ## Level Marketing tajribasi: tuzilma montajdan oldin
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; loyihalarimiz 50 dan oshgan, 30 dan ortiq brend bizga ishonadi. Ish jarayonimiz olti bosqichdan iborat: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; loyihalarimiz 200 dan oshgan, 30 dan ortiq brend bizga ishonadi. Ish jarayonimiz olti bosqichdan iborat: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta.
 
 Shu mantiqdan kelib chiqib maslahat beramiz: bo‘limlarni tayyor videoga emas, ssenariyga qo‘ying. Ssenariyda har bir savolni alohida blok qilsangiz, montajchi ular orasiga sarlavha kartasini qo‘yadi, tavsifdagi vaqtlar esa bir necha daqiqada yig‘iladi. Mijozlar qo‘ng‘iroqda eng ko‘p beradigan savollarni sotuvchilardan yozib oling — tayyor bo‘lim nomlari shu yerdan chiqadi.
 

@@ -87,7 +87,7 @@ The eighth line matters most: without a numeric goal the report will be meaningl
 
 ## From Level Marketing's experience: the gap between the regions and Tashkent
 
-Level Marketing is a marketing agency in Tashkent, working for 3 years, with 50+ projects and more than $700,000 of ad budgets behind it. We do not break our figures down by city, so the numbers below do not describe this city: they are averages across our ad accounts, Tashkent against the «regions» as a whole (Meta lead forms, data up to November 2026).
+Level Marketing is a marketing agency in Tashkent, working for 3 years, with 200+ projects and more than $700,000 of ad budgets behind it. We do not break our figures down by city, so the numbers below do not describe this city: they are averages across our ad accounts, Tashkent against the «regions» as a whole (Meta lead forms, data up to November 2026).
 
 | Field | Tashkent | Regions |
 |---|---|---|

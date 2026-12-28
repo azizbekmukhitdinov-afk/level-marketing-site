@@ -51,7 +51,7 @@ Narxlar [Unity tariflar sahifasidan](https://unity.com/products/pricing-updates)
 
 ## Level Marketing tajribasi: o‘yin reklamaga qachon xizmat qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, 50 dan ortiq loyihada qatnashganmiz. Interaktiv o‘yin yoki 3D vitrina o‘zi mijoz olib kelmaydi: avval unga odam kelishi va keyin ariza qoldirishi kerak.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, 200 dan ortiq loyihada qatnashganmiz. Interaktiv o‘yin yoki 3D vitrina o‘zi mijoz olib kelmaydi: avval unga odam kelishi va keyin ariza qoldirishi kerak.
 
 Ta’lim sohasida reklama kabinetlarimiz bo‘yicha bitta ariza o‘rtacha 1,59 dollar, Toshkentda 1,27 dollar chiqqan; bepul birinchi qadam, masalan sinov darsi, arizani bir necha barobar arzonlashtiradi. Unity o‘rgatadigan o‘quv markaz shu qoidadan foydalanishi mumkin: kursni darhol sotish o‘rniga bitta bepul darsda «birinchi o‘yiningizni yig‘ing» taklifini bering. Kelgan arizaga 30 daqiqa ichida javob yozishni tartib qiling, aks holda qiziqish soviydi. Ariza kelgan manbani ham jadvalda belgilab boring.
 

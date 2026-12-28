@@ -37,7 +37,7 @@ Demak, «oldindan to‘lov qaytarilmaydi» degan bir qatorli e’lon qonunni bek
 
 ## Level Marketing tajribasi: buyurtma tasdiqlanmaguncha kuzatuv
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi; 50 dan ortiq loyihada ishlaganmiz va oylik hisobotni mijoz ofisida yuzma-yuz topshiramiz. Reklama arizasi hali buyurtma emas: odam fikrini o‘zgartirishi, narxni solishtirishi yoki shunchaki javob kutib qolishi mumkin. Mebel va interyer yo‘nalishida reklama kabinetlarimiz bo‘yicha bitta Meta lid-forma murojaati o‘rtacha $4,39 turgan, shuning uchun yakka buyurtma asosidagi biznesda bekor qilingan har bir ish oldingi reklama xarajatini ham yo‘qotadi.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi; 200 dan ortiq loyihada ishlaganmiz va oylik hisobotni mijoz ofisida yuzma-yuz topshiramiz. Reklama arizasi hali buyurtma emas: odam fikrini o‘zgartirishi, narxni solishtirishi yoki shunchaki javob kutib qolishi mumkin. Mebel va interyer yo‘nalishida reklama kabinetlarimiz bo‘yicha bitta Meta lid-forma murojaati o‘rtacha $4,39 turgan, shuning uchun yakka buyurtma asosidagi biznesda bekor qilingan har bir ish oldingi reklama xarajatini ham yo‘qotadi.
 
 Maslahat: murojaatga 30 daqiqa ichida javob bering, oldindan to‘lovdan oldin mahsulot, muddat va bekor qilish shartini yozma yuboring va mijozdan tasdiq oling. Reklamadan shartnomagacha bo‘lgan yo‘lda qayerda uzilish borligini ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

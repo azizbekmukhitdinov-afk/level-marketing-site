@@ -60,7 +60,7 @@ Take post topics from client questions: [Content from objections: turning custom
 
 ## From Level Marketing's experience: reply speed and counting bookings
 
-For a salon, Telegram is first of all about reply speed: a person sees a slot in the channel and writes, and if the answer comes 2 hours later they go to another salon. At Level Marketing we live by that rule: we reply to a lead within 30 minutes. 30+ brands trust us, the agency has worked in Tashkent for 3 years and has delivered more than 50 projects.
+For a salon, Telegram is first of all about reply speed: a person sees a slot in the channel and writes, and if the answer comes 2 hours later they go to another salon. At Level Marketing we live by that rule: we reply to a lead within 30 minutes. 30+ brands trust us, the agency has worked in Tashkent for 3 years and has delivered more than 200 projects.
 
 We work in six steps: brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B. Applied to a salon channel that means: point A is how many bookings come in per month now and from where; point B is how many of them the channel brings; between them compare plan and actual every week.
 

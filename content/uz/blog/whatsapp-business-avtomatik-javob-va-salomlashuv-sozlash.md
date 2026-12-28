@@ -61,7 +61,7 @@ Matnni qisqa qiling, bitta savol bering va javob vaqtini rost ayting. «Tez orad
 
 ## Level Marketing tajribasi: avtojavob — javobning o‘zi emas
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha, 25 dan ortiq mutaxassis. Ish qoidalarimizdan biri — lidga 30 daqiqa ichida javob berish. O‘z CRM tizimimizda qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatib turadigan AI yordamchi ham bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 200 dan ortiq loyiha, 25 dan ortiq mutaxassis. Ish qoidalarimizdan biri — lidga 30 daqiqa ichida javob berish. O‘z CRM tizimimizda qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatib turadigan AI yordamchi ham bor.
 
 Maslahatimiz: avtomatik matn mijozni kutib turadi, lekin sotmaydi. Unga «kim, qachongacha javob beradi» degan aniq va’da yozing va shu va’daning egasini belgilang. Kechqurun kelgan yozishmalarni ertalab birinchi ish qilib ko‘ring. Salomlashuvda bitta savol bering — javob kelgach, sotuvchi suhbatni noldan boshlamaydi.
 

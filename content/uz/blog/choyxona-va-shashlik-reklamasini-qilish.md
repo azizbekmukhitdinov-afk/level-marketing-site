@@ -76,7 +76,7 @@ Reklama o‘zini qoplashi uchun 1 800 000 ÷ 90 000 = 20 ta qo‘shimcha set ker
 
 ## Level Marketing tajribasi: restoran reklamasini o‘lchash
 
-Level Marketing Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassisimiz bor, 50 dan ortiq loyiha qilganmiz. Restoran, ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Bu yo‘nalishda ishonchli o‘rtacha lid narximiz yo‘q, shuning uchun raqam bermaymiz.
+Level Marketing Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassisimiz bor, 200 dan ortiq loyiha qilganmiz. Restoran, ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Bu yo‘nalishda ishonchli o‘rtacha lid narximiz yo‘q, shuning uchun raqam bermaymiz.
 
 Umumiy amaliy maslahat: choyxonada «lid» ko‘pincha qo‘ng‘iroq emas, eshikdan kirgan mehmon, shuning uchun o‘lchash vositasini oldindan o‘ylang. Reklamada alohida set nomi yoki kod so‘z bering, ofitsiant uni belgilab qo‘ysin. Videolarni mavsum taomiga qarab yangilang: bizda Reels 48 soatda tayyorlanadi, choyxona ham yozgi hovlini havo isiganda emas, shu haftada ko‘rsatsa, mijoz qaror qilayotgan paytga tushadi.
 

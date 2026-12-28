@@ -79,7 +79,7 @@ In dentistry Reels work for discovery, carousels for prices and explanations, an
 
 ## From Level Marketing's experience: dentistry content and ads
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (paid ads, SMM, video, analytics) and more than 50 projects. We have managed more than $700,000 of Meta ad budgets.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (paid ads, SMM, video, analytics) and more than 200 projects. We have managed more than $700,000 of Meta ad budgets.
 
 In clinics and medicine we have more than 15 projects. Averages across our ad accounts (lead-form ads, all periods up to November 2026):
 

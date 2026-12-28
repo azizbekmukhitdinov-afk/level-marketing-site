@@ -59,7 +59,7 @@ Yetishmaydigan qismga qo‘shimcha mulk, [kafillik](/blog/kafillik-nima/) yoki [
 
 ## Level Marketing tajribasi: garovsiz o‘sish rejasi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, jamoamizda 25 dan ortiq mutaxassis bor va biz 50 dan ortiq loyihada ishlaganmiz. Kreditga garov qo‘yib reklama qilishni rejalashtirayotgan tadbirkorga maslahatimiz bir: avval kichik byudjet bilan bitta lid narxini o‘lchang, keyin qarz haqida gaplashing.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, jamoamizda 25 dan ortiq mutaxassis bor va biz 200 dan ortiq loyihada ishlaganmiz. Kreditga garov qo‘yib reklama qilishni rejalashtirayotgan tadbirkorga maslahatimiz bir: avval kichik byudjet bilan bitta lid narxini o‘lchang, keyin qarz haqida gaplashing.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha raqamlar (lid-forma reklamasi) shuni ko‘rsatadiki, ko‘chmas mulk va qurilishda mamlakat bo‘ylab lid taxminan $1.29, viloyatlarda esa $2.75 turgan; o‘quv markazlarida o‘rtacha $1.59. Bular murojaat narxi, sotuv emas — shuning uchun har bir nishda daromadni alohida hisoblash shart. Garovdagi mulkni xavfga qo‘yishdan oldin kamida ikki haftalik test ma’lumoti va sotuv bo‘limining javob tezligini ko‘ring: biz o‘zimiz lidga 30 daqiqa ichida javob berishni talab qilamiz.
 

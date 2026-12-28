@@ -69,7 +69,7 @@ AI writes a letter in 30 seconds, but it looks like a template. So treat it as a
 
 ## From Level Marketing's experience: a candidate is also a "lead": speed and a concrete result
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, the team has 25+ specialists (target, SMM, video, analytics), over 50 projects are done and more than $700,000 of ad budgets have been managed.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, the team has 25+ specialists (target, SMM, video, analytics), over 200 projects are done and more than $700,000 of ad budgets have been managed.
 
 For clients our rule is to reply to a lead within 30 minutes, and every month we show the result in numbers in person at the client's office. The same logic applies to a job seeker. An employer receives many applications and skims them fast, so your letter works like a lead: it must be quick, concrete and result-oriented. Instead of "responsible, a fast learner" write a number in the résumé and letter: how many clients, what percentage, what time frame.
 

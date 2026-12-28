@@ -65,7 +65,7 @@ A catalogue photo can come alive for a few seconds. We covered this separately: 
 
 ## From Level Marketing's experience: where AI shots stop and real video starts
 
-Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, 30+ brands, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. On video we have done our own homework: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on hooks and video length come from that work.
+Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, 30+ brands, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. On video we have done our own homework: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on hooks and video length come from that work.
 
 From it comes our practical rule for tools like Luma: an AI shot supplements the script and does not replace it. The product, the workshop and the people belong in a real shot; AI is for transitions, backgrounds and a visual hook.
 

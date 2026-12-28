@@ -101,7 +101,7 @@ For search with citations, the methods in [Perplexity for business research: sea
 
 ## From Level Marketing's experience: AI and numbers from education
 
-A referat is a study topic, and education is the niche where we have the most ad data. Level Marketing is a marketing agency in Tashkent, three years old; of our 50+ projects, more than 25 are for schools, learning centres, courses and trainers.
+A referat is a study topic, and education is the niche where we have the most ad data. Level Marketing is a marketing agency in Tashkent, three years old; of our 200+ projects, more than 25 are for schools, learning centres, courses and trainers.
 
 What our ad accounts show (Meta lead-form ads; these are ad numbers, not sales): about 92,000 leads in education for about $146,000 of spend, an average of $1.59 per lead. A lead costs more in the regions than in Tashkent: $2.13 against $1.27. And the main observation: a free first step, a trial lesson or a master class, makes a lead several times cheaper.
 

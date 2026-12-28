@@ -53,7 +53,7 @@ Bu eng kam chegara, jamoa yoki mehnat shartnomasi ko‘paytirishi mumkin. Shartl
 
 ## Level Marketing tajribasi: avval xarajatni tekshiring
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis bilan 3 yildan beri ishlaymiz. 50 dan ortiq loyiha va 30 dan ortiq brend bilan ishlaganmiz. Huquqiy qismi yuqorida manbada, quyidagisi esa biznes bo‘yicha maslahat.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis bilan 3 yildan beri ishlaymiz. 200 dan ortiq loyiha va 30 dan ortiq brend bilan ishlaganmiz. Huquqiy qismi yuqorida manbada, quyidagisi esa biznes bo‘yicha maslahat.
 
 Qisqartirish ko‘pincha daromad tushganda o‘ylanadi. Qarordan oldin sotuv voronkasini raqamda ko‘ring: arizalar kamayganmi yoki ular yo‘qolayaptimi. Bizda o‘z CRM tizimimizdagi AI yordamchi qo‘ng‘iroqsiz qolgan lidlarni eslatadi va sotuv qo‘ng‘iroqlari sifatini tekshiradi; muammo shu yerda bo‘lsa, odamni qisqartirish uni hal qilmaydi. Reklamada esa qaysi kanal ariza olib kelayotganini ko‘rmasdan budjet va jamoani kesmang. Tekshiruv uchun oxirgi uch oyning arizalari, javob berish vaqti va har bir kanalga ketgan pulni bitta jadvalga yig‘ing: qaror taxminga emas, shu raqamlarga tayansin. [Xarajatlarni qisqartirish](/blog/xarajatlarni-qisqartirish/) bo‘yicha boshqa yo‘llarni ham solishtiring.
 

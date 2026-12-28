@@ -47,7 +47,7 @@ Also, a person who has received a job invitation cannot be refused while it is v
 
 ## From Level Marketing's experience: reply speed is branding
 
-Level Marketing is a marketing agency in Tashkent with over 50 projects in 3 years and more than 25 specialists. We reply to leads within 30 minutes because a late answer changes how people see a company. Candidates are the same: someone left without a reply tells friends about it.
+Level Marketing is a marketing agency in Tashkent with over 200 projects in 3 years and more than 25 specialists. We reply to leads within 30 minutes because a late answer changes how people see a company. Candidates are the same: someone left without a reply tells friends about it.
 
 We advise writing the vacancy like marketing material, confirming every application and then sending a short decision. Our CRM has an AI assistant that reminds us about leads with no call; for candidates, a "reply sent" column does the same job. To review your employer brand and advertising, [request a free audit](/en/request/).
 

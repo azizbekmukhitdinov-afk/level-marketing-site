@@ -54,7 +54,7 @@ Tahrir qoidasi oddiy: tayyor matnni bolaga ovoz chiqarib o‘qib ko‘ring. Tili
 
 ## Level Marketing tajribasi: bolalar markazi va ta’lim reklamasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Ertak yoki bolalar kontenti bilan ishlaydigan markaz egasi uchun eng foydali raqamlar — ta’lim sohasi bo‘yicha.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Ertak yoki bolalar kontenti bilan ishlaydigan markaz egasi uchun eng foydali raqamlar — ta’lim sohasi bo‘yicha.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari, 2026-yil noyabrgacha): ta’lim sohasida 25 dan ortiq loyihada taxminan $146 000 sarflangan va taxminan 92 000 ta lid olingan, o‘rtacha lid narxi $1,59.
 

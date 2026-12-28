@@ -63,7 +63,7 @@ Hisob: yo‘qotish 3 mln so‘mga kamaysa, sof tejov oyiga 3 − 0,9 = 2,1 mln, 
 
 ## Level Marketing tajribasi: avval A nuqta
 
-Biz Toshkentdagi marketing agentlikmiz, asoschimiz Aziz Muxitdinov marketingda 6 yildan beri ishlaydi, 50 dan ortiq loyiha qilganmiz. Jarayonimiz brif va A nuqtadan boshlanadi: avval mijozda hozir nima borligini yozamiz, keyin strategiyada reja va faktni belgilaymiz, oxirida B nuqtani hisobot qilamiz.
+Biz Toshkentdagi marketing agentlikmiz, asoschimiz Aziz Muxitdinov marketingda 6 yildan beri ishlaydi, 200 dan ortiq loyiha qilganmiz. Jarayonimiz brif va A nuqtadan boshlanadi: avval mijozda hozir nima borligini yozamiz, keyin strategiyada reja va faktni belgilaymiz, oxirida B nuqtani hisobot qilamiz.
 
 Yechim sotuvida ham shu intizom ishlaydi. Maslahat: taklifga kirishdan oldin mijoz bilan bitta raqamni kelishing — bugun muammo qancha turadi. Raqam bo‘lmasa, «qimmat» degan e’tirozga javob berish qiyin. Taklifni yuborgach jim qolmang: [taklifdan keyingi aloqa](/blog/b2b-taklifdan-keyingi-aloqa/) rejasini oldindan belgilang.
 

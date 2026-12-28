@@ -58,7 +58,7 @@ Shartli misol (haqiqiy emas): oyiga 150 ta DM, 60 foizi 30 daqiqa ichida javob o
 
 ## Level Marketing tajribasi: hisobot, bonus va jarayon
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti tajribasi bizning orqamizda.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend, 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti tajribasi bizning orqamizda.
 
 SMM’ni zal uchun tuzayotganda bizning ishlash tartibimiz quyidagicha:
 

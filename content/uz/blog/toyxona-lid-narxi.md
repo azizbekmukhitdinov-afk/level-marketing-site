@@ -92,7 +92,7 @@ Ko‘rinib turibdiki, narx nishaga qarab bir necha barobar farq qiladi. Sohalar 
 
 ## Level Marketing tajribasi: lid narxini kim hal qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoamizda 25 dan ortiq mutaxassis, 50 dan ortiq loyiha bor, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Restoran, ovqatlanish va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz, to‘yxona ularga yaqin turadi. Shu nisha uchun ishonchli lid narxi raqami yo‘qligi sababli uni yozmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoamizda 25 dan ortiq mutaxassis, 200 dan ortiq loyiha bor, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Restoran, ovqatlanish va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz, to‘yxona ularga yaqin turadi. Shu nisha uchun ishonchli lid narxi raqami yo‘qligi sababli uni yozmaymiz.
 
 Reklama bilan ishlash jarayonimizdan olingan uchta amaliy qoida:
 

@@ -96,7 +96,7 @@ Haftasiga 3 soat — oyiga taxminan 12 soat. Soatiga 40 000 so‘mlik ish vaqti 
 
 ## Level Marketing tajribasi: loyihani tartibda ushlab turish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha. Loyiha boshqaruvi bizda tezkor ish bilan o‘lchanadi, chiroyli hujjat bilan emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha. Loyiha boshqaruvi bizda tezkor ish bilan o‘lchanadi, chiroyli hujjat bilan emas.
 
 Har loyihani 6 qadamda yuritamiz: brif va «A nuqta» → strategiya (reja va fakt) → kontent → ishga tushirish → optimallashtirish → hisobot va «B nuqta». «Reja va fakt» qadami AI qoralamasining eng yaxshi sinov joyi: reja matni tayyor bo‘lsa, haftalik fakt bilan solishtirish tez bo‘ladi.
 

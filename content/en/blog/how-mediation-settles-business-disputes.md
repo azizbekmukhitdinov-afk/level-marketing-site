@@ -44,7 +44,7 @@ The aim is to finish within 30 days, extendable by up to 30 more by consent (art
 
 ## From Level Marketing's experience: agreement starts with facts
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 50 projects. We have worked with more than 5 businesses in legal, accounting and business services. Each of our projects starts with a brief and point A, the strategy is built as plan versus actual, and results go into a monthly report presented in person at the client's office.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 200 projects. We have worked with more than 5 businesses in legal, accounting and business services. Each of our projects starts with a brief and point A, the strategy is built as plan versus actual, and results go into a monthly report presented in person at the client's office.
 
 When expectations, deadlines and payment are written down at the start, a mediation session talks about what was agreed and what was done instead of guesses. Our suggestion: ask your lawyer about a mediation clause in service contracts. For an outside look at your ads and reports, [request a free audit](/en/request/).
 

@@ -57,7 +57,7 @@ Shartli misol: 240 qatorli hisobotda 7 ta summa bo‘sh qolgan bo‘lsa, makros 
 
 ## Level Marketing tajribasi: avtomatlashtirishdan oldin tartib
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi; jamoada 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha qilingan. Jarayonimiz olti bosqichdan iborat: boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish va hisobot. Makros mavzusiga bu tartib ham mos keladi: avval hozirgi holatni yozib oling, keyin o‘zgartiring.
+Level Marketing Toshkentda 3 yildan beri ishlaydi; jamoada 25 dan ortiq mutaxassis bor, 200 dan ortiq loyiha qilingan. Jarayonimiz olti bosqichdan iborat: boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish va hisobot. Makros mavzusiga bu tartib ham mos keladi: avval hozirgi holatni yozib oling, keyin o‘zgartiring.
 
 Amaliy maslahat: AI dan kod so‘rashdan oldin ishni qo‘lda bir marta bajarib, har bir qadamni ro‘yxat qilib yozing. Shu ro‘yxat eng yaxshi prompt bo‘ladi. “Reja va fakt” ko‘rinishidagi hisobot uchun makros faqat ko‘chirish va formatlashni bajarsin, raqamlarni esa manbadagi formulalar hisoblasin — tekshirish oson bo‘ladi. Reklama va sotuv hisobotingizni tartibga solish kerakmi, [bepul auditga ariza qoldiring](/ariza/). Makros natijasi birinchi oyda qo‘lda tayyorlangan hisobot bilan yonma-yon tursa, farq darhol ko‘rinadi.
 

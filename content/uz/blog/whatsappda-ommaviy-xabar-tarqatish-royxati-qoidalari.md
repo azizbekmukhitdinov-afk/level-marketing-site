@@ -64,7 +64,7 @@ Bitta xabar, bitta taklif, bitta harakat. Har xabarda kim yozayotgani va qanday 
 
 ## Level Marketing tajribasi: baza sifati sondan muhim
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yil, 50 dan ortiq loyiha, 30 dan ortiq brend ishonchi. Ishimizda lidga 30 daqiqa ichida javob berish qoidasi bor, CRM’imizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yil, 200 dan ortiq loyiha, 30 dan ortiq brend ishonchi. Ishimizda lidga 30 daqiqa ichida javob berish qoidasi bor, CRM’imizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi.
 
 Tarqatma vaqtini javob bera oladigan sotuvchi ish joyida bo‘lgan soatga qo‘ying. Kechasi yoki dam olish kuni yuborilgan xabarga javob kechiksa, qiziqish soviydi.
 

@@ -52,7 +52,7 @@ Names and situations are illustrative:
 
 ## From Level Marketing's experience: written knowledge is part of the pool
 
-We are a marketing agency in Tashkent, 3 years old, with more than 25 specialists and more than 50 projects. Targeting, SMM, video and analytics need different skills, so knowledge held in one head is a real risk.
+We are a marketing agency in Tashkent, 3 years old, with more than 25 specialists and more than 200 projects. Targeting, SMM, video and analytics need different skills, so knowledge held in one head is a real risk.
 
 Our practical support is written order: a six-step process, a strategy comparing plan with actual results and a monthly client report. Documents like these help a new owner understand a project faster. Our advice to small businesses: along with the candidate list, record key processes, such as which ads worked and who answered customers and how. We can discuss how much your sales and advertising depend on one person in a [free audit](/en/request/).
 

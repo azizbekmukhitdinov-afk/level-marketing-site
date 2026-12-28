@@ -44,7 +44,7 @@ A one-off prompt is a single question and answer. A prompt with examples shows o
 
 ## From Level Marketing's experience: a prompt starts with a brief
 
-Level Marketing is a Tashkent marketing agency with more than 30 brands and over 50 projects. We start every job with a brief and a clear starting point: who buys, what is sold and which promises are allowed. A prompt should answer the same questions, so we advise writing the brief on one page and moving it into the request.
+Level Marketing is a Tashkent marketing agency with more than 30 brands and over 200 projects. We start every job with a brief and a clear starting point: who buys, what is sold and which promises are allowed. A prompt should answer the same questions, so we advise writing the brief on one page and moving it into the request.
 
 We have compared about 3,000 of our own ad videos and seen how much the first seconds matter. When asking for a script, add "what is visible in the first three seconds". Across our ad accounts a lead averages $1.59 in education and $4.39 in furniture, so the same prompt behaves differently by niche and testing is essential.
 

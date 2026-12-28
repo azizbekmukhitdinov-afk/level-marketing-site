@@ -63,7 +63,7 @@ Ilovani ochib, ruxsatlarni bittalab bering: mikrofon ovozli savol uchun, kamera 
 
 ## Level Marketing tajribasi: ilovani kimga o‘rnatish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yillik ish va 50 dan ortiq loyiha. Ishimizdan olingan bir odat yangi vositaga ham yaraydi: biz mijozga hisobotni “reja va fakt” ko‘rinishida taqdim etamiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yillik ish va 200 dan ortiq loyiha. Ishimizdan olingan bir odat yangi vositaga ham yaraydi: biz mijozga hisobotni “reja va fakt” ko‘rinishida taqdim etamiz.
 
 Qwen uchun ham shunday qiling. Ilovani butun jamoaga emas, avval bir-ikki xodimga o‘rnating. Haftalik reja yozing: qaysi vazifa, hozir necha daqiqa ketadi, ilova bilan necha daqiqa. Hafta oxirida faktni qo‘ying. Mijoz telefoni va shartnoma matnini chatga yuklamang. Sinov uchun uchta xavfsiz vazifa yetadi: mahsulot tavsifi qoralamasi, inglizcha xatni tarjima qilish va e’tirozga javob variantlari. Har birida natijani odam o‘qib chiqsin. Marketing jarayonida vaqt qayerda ketayotganini birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

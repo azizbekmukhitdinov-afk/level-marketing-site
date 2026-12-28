@@ -35,7 +35,7 @@ Advantage+ auditoriyada siz bergan yosh, qiziqish va ro‘yxatlar ko‘pincha ma
 
 ## Level Marketing tajribasi: hudud va soha farqi
 
-Biz Level Marketing’da Toshkentda 3 yildan beri target bilan shug‘ullanamiz va 50 dan ortiq loyihada ishlaganmiz. Meta lid-formali reklama kabinetlarimizda Toshkentga cheklangan auditoriya ko‘pchilik sohalarda butun mamlakatga nisbatan qimmatroq chiqqan. Masalan, asbob do‘konida 0,68 va 0,45 dollar, kurslarda 1,58 va 0,55 dollar. Tibbiyot esa istisno: farq deyarli yo‘q. Bular reklama raqamlari, sotuv emas.
+Biz Level Marketing’da Toshkentda 3 yildan beri target bilan shug‘ullanamiz va 200 dan ortiq loyihada ishlaganmiz. Meta lid-formali reklama kabinetlarimizda Toshkentga cheklangan auditoriya ko‘pchilik sohalarda butun mamlakatga nisbatan qimmatroq chiqqan. Masalan, asbob do‘konida 0,68 va 0,45 dollar, kurslarda 1,58 va 0,55 dollar. Tibbiyot esa istisno: farq deyarli yo‘q. Bular reklama raqamlari, sotuv emas.
 
 Har guruhdan kelgan arizalarni CRM’ga manbasi bilan kiriting. Biz hisobotni mijoz ofisida shaxsan taqdim etamiz va reja bilan faktni yonma-yon ko‘rsatamiz; o‘zingiz ham har oy shunday jadval tuzsangiz, qaysi auditoriya pul olib kelishini tezroq ko‘rasiz.
 

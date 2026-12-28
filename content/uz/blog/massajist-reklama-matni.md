@@ -68,7 +68,7 @@ Rasm uchun qoida: kadrda yelka va qo‘l yetadi, ochiq tana yaqin planda bo‘lm
 
 ## Level Marketing tajribasi: matn reklamada nimani hal qiladi
 
-Toshkentdagi Level Marketing agentligi 3 yildan beri ishlaydi: jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama matnlari bilan har kuni ishlaymiz: yozamiz, tahlil qilamiz va qayta yozamiz.
+Toshkentdagi Level Marketing agentligi 3 yildan beri ishlaydi: jamoada 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama matnlari bilan har kuni ishlaymiz: yozamiz, tahlil qilamiz va qayta yozamiz.
 
 Taxminan 3 000 ta o‘z reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirdik; hook va video davomiyligi bo‘yicha qoidalarimiz shu ish asosida yozilgan. Matn uchun amaliy maslahat: massaj reklamasini xizmat nomi bilan boshlang. «Sizga yangilik!» kabi umumiy ibora o‘rniga aniq taklif yozing: «60 daqiqa, Chilonzor, 120 000 so‘m».
 

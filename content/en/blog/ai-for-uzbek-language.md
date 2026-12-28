@@ -90,7 +90,7 @@ There are separate tool types for checking text: [AI spell checker: a prompt and
 
 ## From Level Marketing's experience: answering a customer in their language
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, with more than 25 specialists (target, SMM, video, analytics), more than 30 brands and more than 50 projects. Below are only our own numbers and the rules that follow from them.
+Level Marketing is a marketing agency in Tashkent: 3 years old, with more than 25 specialists (target, SMM, video, analytics), more than 30 brands and more than 200 projects. Below are only our own numbers and the rules that follow from them.
 
 First fact: our reply time to a lead is 30 minutes. Second: across our ad accounts (Meta lead-form ads, all periods to November 2026) the average lead cost in education is $1.59, in Tashkent $1.27 and in the regions $2.13. These are ad numbers, not sales. Third: we produce Reels in 48 hours.
 

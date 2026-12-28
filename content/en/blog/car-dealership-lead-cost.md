@@ -75,7 +75,7 @@ This is not a promise but a method: plug in your own numbers. Take the lead-to-s
 
 ## From Level Marketing's experience: why to look at the process, not just the lead cost
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands trust us, more than 50 projects and over $700,000 of ad budgets across Meta accounts. We do not publish an average lead cost for car dealerships: there is no reliable general figure for this niche, so we do not invent one. Other niches are shown below separately for comparison.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands trust us, more than 200 projects and over $700,000 of ad budgets across Meta accounts. We do not publish an average lead cost for car dealerships: there is no reliable general figure for this niche, so we do not invent one. Other niches are shown below separately for comparison.
 
 We transcribed about 3,000 of our own ad videos and compared hold rate with lead cost. The practical conclusion: lead cost is often decided in the first seconds of a creative, so shooting in the showroom should be counted as part of the ad budget.
 

@@ -73,7 +73,7 @@ Toifali raqamlarning aksiyasiz narxi: Bronze 300 000, Silver Light 630 000, Silv
 
 ## Level Marketing tajribasi: xarajatni emas, o‘tkazib yuborilgan qo‘ng‘iroqni hisoblang
 
-Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassisimiz va 50 dan ortiq loyihamiz bor. Sotuv telefonida tarifni faqat narxiga qarab tanlash xato bo‘lishi mumkin: daqiqa yoki internet tugagan kuni mijoz bilan aloqa uziladi.
+Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassisimiz va 200 dan ortiq loyihamiz bor. Sotuv telefonida tarifni faqat narxiga qarab tanlash xato bo‘lishi mumkin: daqiqa yoki internet tugagan kuni mijoz bilan aloqa uziladi.
 
 **Shartli misol:** 5 ta sotuvchi L tarifida oyiga 275 000 so‘m, ORZU’da 400 000 so‘m sarflaydi. Farq 125 000 so‘m. Bir sotuvchi kuniga 40 marta 2 daqiqalik qo‘ng‘iroq qilsa, 22 ish kunida 1 760 daqiqa chiqadi, bu L’dagi 700 daqiqadan ko‘p. Shunda cheksiz daqiqali tarif arzonroq tushadi.
 

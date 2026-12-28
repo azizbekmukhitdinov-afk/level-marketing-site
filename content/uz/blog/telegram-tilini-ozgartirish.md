@@ -61,7 +61,7 @@ Rasmiy ro‘yxatda bo‘lmagan til yoki sheva uchun jamoat tarjima paketlari bor
 
 ## Level Marketing tajribasi: menyu tili va mijoz tili boshqa
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil, 50 dan ortiq loyiha. Telegram menyusini almashtirish faqat sizning ekraningizga ta’sir qiladi: mijozga boradigan salomlashuv, tezkor javob va bot matnlari o‘zicha tarjima bo‘lmaydi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil, 200 dan ortiq loyiha. Telegram menyusini almashtirish faqat sizning ekraningizga ta’sir qiladi: mijozga boradigan salomlashuv, tezkor javob va bot matnlari o‘zicha tarjima bo‘lmaydi.
 
 Maslahatimiz: biznes akkauntda har bir tayyor javobni ruscha va o‘zbekcha yozib chiqing, menejer esa mijoz qaysi tilda yozsa, shu tilda davom etsin. O‘tgan haftadagi o‘nta yozishmani ochib, tillar mos kelgan-kelmaganini tekshiring; sozlamalar [Telegram Business](/blog/telegram-business/) maqolasida. Reklama va chat tilini birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

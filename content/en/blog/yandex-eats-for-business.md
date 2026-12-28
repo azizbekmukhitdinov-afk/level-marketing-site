@@ -106,7 +106,7 @@ Read the reply yourself before sending. Do not paste the guest's name, address o
 
 ## From Level Marketing's experience: keeping a guest beyond the rating
 
-A rating measures the day of the order; keeping the guest is a separate job. We are a marketing agency in Tashkent: 3 years on the market, 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, 50+ projects delivered, and more than $700,000 of ad budgets managed in Meta ad accounts. We have worked with 10+ restaurant, food and hotel businesses. Our founder, Aziz Mukhitdinov, has 6 years in marketing.
+A rating measures the day of the order; keeping the guest is a separate job. We are a marketing agency in Tashkent: 3 years on the market, 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, 200+ projects delivered, and more than $700,000 of ad budgets managed in Meta ad accounts. We have worked with 10+ restaurant, food and hotel businesses. Our founder, Aziz Mukhitdinov, has 6 years in marketing.
 
 Practical rules for the owner:
 

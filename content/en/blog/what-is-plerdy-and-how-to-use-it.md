@@ -50,7 +50,7 @@ See our guide to [heatmaps](/en/blog/what-is-a-heatmap/).
 
 ## From Level Marketing's experience: site analytics next to ads
 
-Level Marketing is a Tashkent agency: 3 years, 25+ specialists, more than 50 projects and over $700,000 of Meta ad budgets managed. Ads only bring a person to the page; what happens next is decided by the page.
+Level Marketing is a Tashkent agency: 3 years, 25+ specialists, more than 200 projects and over $700,000 of Meta ad budgets managed. Ads only bring a person to the page; what happens next is decided by the page.
 
 In our lead-form accounts the average lead cost is $1.89 in B2B and production and $4.39 in furniture. Even when enquiries are collected inside Meta, ad conclusions are incomplete without watching behaviour on the site. To review page and ads together, [request a free audit](/en/request/).
 

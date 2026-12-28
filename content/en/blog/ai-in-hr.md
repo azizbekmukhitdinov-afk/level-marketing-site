@@ -93,7 +93,7 @@ To improve prompts, see [how to write prompts](/en/blog/how-to-write-prompts/).
 
 ## From Level Marketing's experience: a team and a system tied to results
 
-Level Marketing is a marketing agency in Tashkent: three years in business, 25+ specialists (targeting, SMM, video, analytics), 30+ brands trusting us, more than 50 projects and more than $700,000 of ad budgets managed in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent: three years in business, 25+ specialists (targeting, SMM, video, analytics), 30+ brands trusting us, more than 200 projects and more than $700,000 of ad budgets managed in Meta ad accounts.
 
 From an HR angle, our main lesson is that evaluation should depend on results, not on process. Our specialists' bonus depends on whether the client renews, and every month we present the report in person in the client's office. That makes "what is being measured" clear to both the employee and the client. The same principle applies to staff KPIs: tie the metric to what the person can influence ([KPIs for employees](/en/blog/kpis-for-employees/)).
 

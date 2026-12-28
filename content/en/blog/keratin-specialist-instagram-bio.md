@@ -88,7 +88,7 @@ Rule: next to "from" always give the reason ("price depends on length and thickn
 
 ## From Level Marketing's experience: a hair master's profile and numbers
 
-Level Marketing has more than 25 specialists, more than 50 projects completed and over $700,000 of Meta ad budgets managed. Three rules from that practice are useful for a hair master.
+Level Marketing has more than 25 specialists, more than 200 projects completed and over $700,000 of Meta ad budgets managed. Three rules from that practice are useful for a hair master.
 
 Rule one: a video starts with a hook. We transcribed about 3,000 of our own ad videos and compared hook rate and hold rate with lead cost; our hook rules came out of that work. For keratin the takeaway is: open a Reel with the smooth, shiny result (the "after") and show the process after that. Hook ideas are in [10 Reels hooks](/en/blog/reels-hooks/).
 

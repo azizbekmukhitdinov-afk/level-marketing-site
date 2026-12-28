@@ -88,7 +88,7 @@ Kadr: yorug‘ xona, ko‘z balandligida kamera, subtitr. Mijozlardan olingan ka
 
 ## Level Marketing tajribasi: ekspert brendi va ishonch
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq byudjet. Ekspertlar va shaxsiy brendlar bilan 5 dan ortiq loyihada ishlaganmiz; psixologlar bo‘yicha alohida lid narxi jadvalimiz yo‘q, shuning uchun raqam keltirmaymiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq byudjet. Ekspertlar va shaxsiy brendlar bilan 5 dan ortiq loyihada ishlaganmiz; psixologlar bo‘yicha alohida lid narxi jadvalimiz yo‘q, shuning uchun raqam keltirmaymiz.
 
 - **Shaxsiy brend ishonchdan boshlanadi.** Ekspert, shifokor va yuristlar bilan ishlagan tajribamiz [Shaxsiy brend keyslari](/blog/keys-shaxsiy-brend/) sahifasida. Psixolog uchun bu: reklamadan oldin profil, «men kimman» va birinchi 9 post tayyor bo‘lsin.
 - **Telegram orqali auditoriya.** Onlayn kurs va psixolog kanallarini noldan o‘stirgan tajribamiz: [Onlayn kurslar keysi: Telegram’da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/) va [Psixolog kanaliga 15 kunda 30 000 obunachi](/blog/psixolog-kanaliga-15-kunda-30-ming-obunachi/).

@@ -68,7 +68,7 @@ A loss without documents may be rejected in an audit. Update the schedule with e
 
 ## From Level Marketing's experience: a way out of a loss
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects. A loss-making business often stops advertising first. Our advice: measure which channel brings customers and only then cut. Across more than 25 education projects our average lead cost was $1.59; that is no promise for you, just a point of comparison. We present the monthly report in person at the client's office, so it is visible which spend works. We can review an advertising plan after a loss-making year in a [free audit](/en/request/).
+We are a marketing agency in Tashkent, three years old, with more than 200 projects. A loss-making business often stops advertising first. Our advice: measure which channel brings customers and only then cut. Across more than 25 education projects our average lead cost was $1.59; that is no promise for you, just a point of comparison. We present the monthly report in person at the client's office, so it is visible which spend works. We can review an advertising plan after a loss-making year in a [free audit](/en/request/).
 
 We work in six steps: starting point, strategy, content, launch, optimisation and report. After a loss the first step matters most: until you have written down how many customers each channel brought over three months and what they cost, cutting or raising the budget is guesswork.
 

@@ -53,7 +53,7 @@ The fee still has to pay coordinators, taxes and advertising, so 6.3 million sou
 
 ## From Level Marketing's experience: where event clients come from
 
-We are a marketing agency in Tashkent, three years old, with more than 25 specialists and over 50 projects behind us. We have no separate lead cost data for event agencies, so we will not quote a number. Three of our working rules do fit this business well.
+We are a marketing agency in Tashkent, three years old, with more than 25 specialists and over 200 projects behind us. We have no separate lead cost data for event agencies, so we will not quote a number. Three of our working rules do fit this business well.
 
 The first is response speed. Our internal target is 30 minutes. An event date cannot move, the client writes to several providers at once and keeps talking to whoever answers usefully first. The second is quick video. We produce Reels within 48 hours; after an event, publish the highlights while guests are still sharing them. The third is checking location. In our ad accounts, a Tashkent-only audience costs more than a nationwide one in many niches. Event work is local, though, so a cheap lead from a distant region may be useless. We suggest adding the event city as a question in your lead form.
 

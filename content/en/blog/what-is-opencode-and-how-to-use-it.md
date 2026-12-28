@@ -58,7 +58,7 @@ We found no official confirmation that cards issued in Uzbekistan are accepted, 
 
 ## From Level Marketing's experience: define the task before the agent
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists in ads, social media, video and analytics, and over 50 projects behind it.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists in ads, social media, video and analytics, and over 200 projects behind it.
 
 We run projects in six steps: brief and point A, strategy with plan against actual, content, launch, optimisation, and a report on point B. Our advice is to copy that order with a coding agent: write down what exists and what the result should look like, then delegate a single stage. Our own CRM has an AI assistant that checks the quality of sales calls, so “a person reviews what the model produced” is a practical matter for us.
 

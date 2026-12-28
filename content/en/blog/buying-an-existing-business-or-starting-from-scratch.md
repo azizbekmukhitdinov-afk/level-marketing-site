@@ -48,7 +48,7 @@ In small deals, however, the object is often equipment or a share in an LLC, not
 
 ## From Level Marketing's experience: ask where customers come from
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call.
 
 When buying a business ask similar questions: where do customers come from, who owns the database, whose name are the ad account and social pages in? If the Instagram page stays in the seller's personal account, the customer flow may leave with them. Put all of it in the handover list. To go through your launch plan, [book a free audit](/en/request/).
 

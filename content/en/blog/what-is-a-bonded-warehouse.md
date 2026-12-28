@@ -40,7 +40,7 @@ The declarant files a short cargo customs declaration, and customs may not deman
 
 ## From Level Marketing's experience: stored goods don't sell yet
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects behind it. For an importer the ad plan depends on where the goods are. In our ad accounts a Meta lead-form lead averaged $4.39 for furniture and interiors and $0.39 for electronics and tools stores, so in expensive niches advertising unreleased stock is especially risky.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects behind it. For an importer the ad plan depends on where the goods are. In our ad accounts a Meta lead-form lead averaged $4.39 for furniture and interiors and $0.39 for electronics and tools stores, so in expensive niches advertising unreleased stock is especially risky.
 
 We advise switching on the full budget after release, testing pre-orders with a limited one before that and replying within 30 minutes. A [free audit request](/en/request/) can help connect warehouse and sales plans.
 

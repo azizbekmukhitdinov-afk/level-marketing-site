@@ -55,7 +55,7 @@ Over 26 working days that is 9,100,000 so‘m before tax and rent. At 35 portion
 
 ## From Level Marketing's experience: a B2B approach to traders
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects. If you serve traders, your customer is a business owner. Across our Meta ad accounts a lead-form lead in manufacturing and B2B costs $1.89 on average: $2.18 in Tashkent and $1.33 in the regions. In B2B a call button often works better than a form.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects. If you serve traders, your customer is a business owner. Across our Meta ad accounts a lead-form lead in manufacturing and B2B costs $1.89 on average: $2.18 in Tashkent and $1.33 in the regions. In B2B a call button often works better than a form.
 
 For wholesale packaging we advise visiting 30 neighbouring traders in person before advertising and noting what they need and how often. Then send a price list and delivery times on Telegram. Paid ads help you reach outlets beyond the bazaar. Answer orders within 30 minutes. To check your plan, [request a free audit](/en/request/).
 

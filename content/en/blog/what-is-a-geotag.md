@@ -64,7 +64,7 @@ Repeat the landmark in the caption: the tag shows a point on the map, while the 
 
 ## From Level Marketing's experience: location changes the price
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects behind it. Across our ad accounts, lead-form ads aimed only at Tashkent cost more than country-wide ones in most niches: about $1.58 against $0.55 for courses, and $0.68 against $0.45 for a tools store. Medicine is the exception.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 200 projects behind it. Across our ad accounts, lead-form ads aimed only at Tashkent cost more than country-wide ones in most niches: about $1.58 against $0.55 for courses, and $0.68 against $0.45 for a tools store. Medicine is the exception.
 
 These are ad geography figures, not geotag results, yet the lesson carries over: choose the territory by how far your business really serves. A café that customers visit needs a precise tag and the nearby streets; a shop that delivers should not limit itself to one district. Our advice is to ask customers where they come from before picking a location. If you run a local business and are unsure where to start, [request a free audit](/en/request/).
 

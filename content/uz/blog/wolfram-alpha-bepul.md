@@ -80,7 +80,7 @@ So‘rovni aniq yozsangiz, pullik rejasiz ham ko‘p ish bitadi: birlikni ko‘r
 
 ## Level Marketing tajribasi: reklamadan oldin bitta hisob
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil davomida 50 dan ortiq loyiha. Tadbirkorga maslahatimiz: reklamani yoqishdan oldin bitta arizaga ko‘pi bilan qancha to‘lay olishingizni hisoblang. Shartli misol: bir sotuvdan marja 200 000 so‘m, 10 arizadan bittasi sotib oladi, demak ariza 20 000 so‘mdan qimmat bo‘lsa zarar. Buni `200000 * 1/10` so‘rovi bir zumda beradi, pullik reja shart emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil davomida 200 dan ortiq loyiha. Tadbirkorga maslahatimiz: reklamani yoqishdan oldin bitta arizaga ko‘pi bilan qancha to‘lay olishingizni hisoblang. Shartli misol: bir sotuvdan marja 200 000 so‘m, 10 arizadan bittasi sotib oladi, demak ariza 20 000 so‘mdan qimmat bo‘lsa zarar. Buni `200000 * 1/10` so‘rovi bir zumda beradi, pullik reja shart emas.
 
 Sohalar farqi katta: reklama kabinetlarimiz bo‘yicha lid-formadagi o‘rtacha ariza narxi klinikalarda $0,49, ta’limda $1,59. Bu reklama raqamlari, sotuv emas. Shuning uchun boshqaning raqamiga emas, o‘z marjangizga qarang. Hisobingizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

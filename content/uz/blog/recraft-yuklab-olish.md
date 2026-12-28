@@ -76,7 +76,7 @@ Qahvaxona misoli shartli. Ko‘p urinishdan oldin kredit qoldig‘ini ko‘ring.
 
 ## Level Marketing tajribasi: o‘rnatishdan oldin huquqni tekshiring
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha. Vizual materialni reklamaga qo‘yishdan oldin u kimniki ekanini aniqlashni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyiha. Vizual materialni reklamaga qo‘yishdan oldin u kimniki ekanini aniqlashni maslahat beramiz.
 
 [Recraft shartlariga](https://www.recraft.ai/docs/plans-and-billing/commercial-rights-and-ownership) ko‘ra bepul rejadagi rasm ochiq galereyada ko‘rinadi va tijoratda ishlatilmaydi. Shuning uchun telefonga o‘rnatib, mijoz logotipini tekin rejada yuklash yaramaydi. Ish uchun avval kerakli format va hajmni yozing: banner, menyu yoki qadoqqa qaysi fayl ketadi. Keyin pullik rejani hisoblang. Reklamangiz uchun vizual va matnni birga ko‘rishni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

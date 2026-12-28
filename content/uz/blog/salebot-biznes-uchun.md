@@ -75,7 +75,7 @@ Shartli misol: bazada botni boshlagan 400 ta eski lid bor. Xabarga 12 % javob be
 
 ## Level Marketing tajribasi: bot lid tezligini hal qilmaydi, qoida hal qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz, 50 dan ortiq loyihamiz bor. Botning vazifasi — ariza kelgandan keyin odamni yo‘qotmaslik. Lekin bot ham oxir-oqibat javobni menejerga topshiradi, shuning uchun tezlik qoidasi kerak.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz, 200 dan ortiq loyihamiz bor. Botning vazifasi — ariza kelgandan keyin odamni yo‘qotmaslik. Lekin bot ham oxir-oqibat javobni menejerga topshiradi, shuning uchun tezlik qoidasi kerak.
 
 Biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz va bu qoidani o‘z jarayonimizda ushlab turamiz. Bot ssenariysini ham shu qoida atrofida yozing: bot ma’lumot yig‘adi, 30 daqiqa ichida esa odam bog‘lanadi.
 

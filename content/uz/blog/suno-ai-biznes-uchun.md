@@ -64,7 +64,7 @@ Shartli misol: kichik biznes yiliga 5 ta jingl/fon musiqasi kerak. Pro yillik to
 
 ## Level Marketing tajribasi: musiqa va video natijasi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti tajribasi. Reels’ni 48 soatda tayyorlaymiz, shuning uchun musiqa masalasini tez va xavfsiz hal qilish kerak.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend, 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti tajribasi. Reels’ni 48 soatda tayyorlaymiz, shuning uchun musiqa masalasini tez va xavfsiz hal qilish kerak.
 
 O‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Shu tahlildan chiqqan qoidalarimiz asosan ssenariyning birinchi soniyalari va video uzunligi haqida, musiqa haqida emas: ya’ni musiqa tomoshabinni ushlab turmaydi, uni birinchi gap va ko‘rinish ushlaydi. Shuning uchun musiqaga ortiqcha vaqt sarflamang: fon past bo‘lsin, gapni bosmasin, ritm kadrlar almashishiga mos kelsin.
 

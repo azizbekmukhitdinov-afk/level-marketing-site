@@ -54,7 +54,7 @@ Be careful with the praise-criticism-praise "sandwich". Used mechanically, it hi
 
 ## From Level Marketing's experience: compare plan with fact
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects behind it. Our process has six steps: a starting brief, a strategy with planned and actual figures, content, launch, optimisation and a final report. We present the monthly report in person at the client's office, and a specialist's bonus depends on the client renewing.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects behind it. Our process has six steps: a starting brief, a strategy with planned and actual figures, content, launch, optimisation and a final report. We present the monthly report in person at the client's office, and a specialist's bonus depends on the client renewing.
 
 The lesson we would pass to any manager is to write two columns before a hard conversation: what was planned and what actually happened. If the plan was 20 enquiries a day and 12 arrived, you are no longer debating who tries hard enough. You are looking for the gap: budget, creative, reply speed or follow-up. Set the yardstick in advance, too. We work to clear ones, such as answering a lead within 30 minutes and producing a Reel in 48 hours. When people know the standard before the work starts, a correction stops sounding like personal taste.
 

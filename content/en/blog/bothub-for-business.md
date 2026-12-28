@@ -49,7 +49,7 @@ Uzbek depends on the model: strong ones write well, cheap ones make mistakes. A 
 
 ## From Level Marketing's experience: script first, model second
 
-Level Marketing is a marketing agency in Tashkent. We are 3 years old, with 25+ specialists (target ads, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta. Those are ad numbers, not client sales.
+Level Marketing is a marketing agency in Tashkent. We are 3 years old, with 25+ specialists (target ads, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta. Those are ad numbers, not client sales.
 
 We have a lot of video experience: we produce Reels in 48 hours and have analysed about 3,000 of our own ad videos, comparing hook rate, hold rate and cost per lead. Our advice from that: AI makes video fast, but the first seconds and your offer decide the result, not the model. So even when you generate video in an aggregator like BotHub, write the script first and choose the model afterwards.
 

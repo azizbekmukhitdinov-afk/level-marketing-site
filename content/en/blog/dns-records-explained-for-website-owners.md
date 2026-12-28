@@ -52,7 +52,7 @@ A domain should have only one SPF record, so a new service is added inside the e
 
 ## From Level Marketing's experience: advertising needs domain verification too
 
-Level Marketing is a marketing agency that has operated in Tashkent for three years, with over 50 projects and more than $700,000 managed in Meta ad accounts. DNS is not only a programmer's concern: verifying a domain on an ad platform is often done with a TXT record.
+Level Marketing is a marketing agency that has operated in Tashkent for three years, with over 200 projects and more than $700,000 managed in Meta ad accounts. DNS is not only a programmer's concern: verifying a domain on an ad platform is often done with a TXT record.
 
 We advise registering the domain and DNS access in the company's own name, not a contractor's personal account. Keep logins, renewal dates and the record list in one document; when a contractor changes it saves days of searching. The verification options are in [Meta domain verification](/en/blog/meta-domain-verification/).
 

@@ -72,7 +72,7 @@ Tejalgan 5–6 soatni ko‘rsatuv va yangi egalar bilan uchrashuvga sarflash mum
 
 ## Level Marketing tajribasi: ko‘chmas mulk va AI
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Ko‘chmas mulk va qurilish bo‘yicha biz 10 dan ortiq loyiha bilan ishlaganmiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Ko‘chmas mulk va qurilish bo‘yicha biz 10 dan ortiq loyiha bilan ishlaganmiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi, 2026-yil noyabrgacha): ko‘chmas mulk va qurilishda bitta lid taxminan 2,02 dollar. Butun mamlakat bo‘yicha o‘rtacha 1,29 dollar, viloyatlarda 2,75 dollar. Bular reklama raqamlari, sotuv emas.
 

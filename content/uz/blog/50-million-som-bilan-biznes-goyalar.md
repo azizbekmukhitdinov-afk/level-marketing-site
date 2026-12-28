@@ -46,7 +46,7 @@ Birinchi uch oydagi yetishmovchilik 10 500 000 so‘m — ya’ni 10 millionlik 
 
 ## Level Marketing tajribasi: ochilishda talabni reklama bilan sinash
 
-Level Marketing — Toshkentdagi agentlik, portfelida 50 dan ortiq loyiha va 700 ming dollardan ortiq boshqarilgan reklama budjeti bor. Kabinetlarimiz bo‘yicha qurilish va ko‘chmas mulkda o‘rtacha lid $2,02, mebel va interyerda $4,39, B2B va ishlab chiqarishda $1,89. Bu lid-forma narxlari, sotuv raqami emas.
+Level Marketing — Toshkentdagi agentlik, portfelida 200 dan ortiq loyiha va 700 ming dollardan ortiq boshqarilgan reklama budjeti bor. Kabinetlarimiz bo‘yicha qurilish va ko‘chmas mulkda o‘rtacha lid $2,02, mebel va interyerda $4,39, B2B va ishlab chiqarishda $1,89. Bu lid-forma narxlari, sotuv raqami emas.
 
 50 millionlik ishda reklamaga ajratilgan 3 million so‘m birdaniga sarflanmasin. Ochilishdan oldin e’lon qo‘yib, qiziqqanlarni ro‘yxatga yozing: bu ijaradan oldin talabni ko‘rsatadi. Kelgan murojaatga 30 daqiqada javob bering va har hafta reja-faktni solishtiring. Rejangizni ko‘rib chiqishga [bepul audit](/ariza/) orqali yordam so‘rashingiz mumkin.
 

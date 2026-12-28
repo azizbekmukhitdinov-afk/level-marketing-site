@@ -54,7 +54,7 @@ The first month costs 1,580,000 so‘m and later months 580,000. When comparing 
 
 ## From Level Marketing's experience: telephony should stop leads from vanishing
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects. We follow a rule of answering a lead within 30 minutes. When you set up telephony, make that the checkpoint: every missed call becomes a task with an owner.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects. We follow a rule of answering a lead within 30 minutes. When you set up telephony, make that the checkpoint: every missed call becomes a task with an owner.
 
 Across our ad accounts an average real estate and construction lead costs $2.02, so a client you do not call back is a lead you have already paid for. Turn on recording and reports from day one. Our CRM has an AI assistant that checks sales call quality and reminds the team about leads with no call; without such a tool, a manager should listen to a sample of recordings each week. We can trace where the chain from ad to call to deal breaks in a [free audit](/en/request/).
 

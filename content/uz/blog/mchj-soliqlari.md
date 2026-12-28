@@ -52,7 +52,7 @@ Umumiy rejimda natija xarajatlarning QQSli qismiga bog‘liq, shuning uchun aniq
 
 ## Level Marketing tajribasi: B2B mijoz va QQS
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 50 dan ortiq loyihada qatnashgan. B2B sotuvda rejim mijoz qaroriga ham ta’sir qiladi: QQS to‘lovchi mijoz hisob-fakturadagi soliqni hisobga olishni istaydi. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda o‘rtacha ariza $1,89; Toshkentda $2,18, viloyatlarda $1,33.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 200 dan ortiq loyihada qatnashgan. B2B sotuvda rejim mijoz qaroriga ham ta’sir qiladi: QQS to‘lovchi mijoz hisob-fakturadagi soliqni hisobga olishni istaydi. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda o‘rtacha ariza $1,89; Toshkentda $2,18, viloyatlarda $1,33.
 
 Maslahat: tijorat taklifida narxni QQS bilan yoki QQSsiz aniq yozing. Ulgurji savdo bo‘yicha [TEH keysi](/blog/keys-teh-elektr-asboblar/) ham foydali. Sotuv voronkangizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

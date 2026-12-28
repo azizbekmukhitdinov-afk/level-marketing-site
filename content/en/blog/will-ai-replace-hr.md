@@ -78,7 +78,7 @@ Our rule of replying to a lead within 30 minutes applies to hiring too: when a c
 | Specialists' bonus | depends on the client renewing |
 | Monthly client report | in person at the client's office |
 
-Two practical rules follow. First, start automation at the first contact with a client or a candidate, because delay costs money there. Second, every «score» from AI should be looked over by a person. We have worked on more than 50 projects and managed more than $700,000 of ad budgets, and the conclusion is the same everywhere: automation gives speed, but someone still has to carry the responsibility.
+Two practical rules follow. First, start automation at the first contact with a client or a candidate, because delay costs money there. Second, every «score» from AI should be looked over by a person. We have worked on more than 200 projects and managed more than $700,000 of ad budgets, and the conclusion is the same everywhere: automation gives speed, but someone still has to carry the responsibility.
 
 We can show which tasks in your company can go to AI during a [free audit](/en/request/).
 

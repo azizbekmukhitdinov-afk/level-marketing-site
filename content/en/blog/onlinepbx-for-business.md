@@ -76,7 +76,7 @@ Formula: loss = missed calls × cost per lead; recovered profit = missed × reco
 
 ## From Level Marketing's experience: the phone is half of an ad's result
 
-We are a marketing agency in Tashkent: 3 years of work, more than 25 specialists, more than 50 projects and more than $700,000 of ad budgets managed in Meta ad accounts. The figures below are averages across our ad accounts for lead-form ads; they are ad numbers, not sales.
+We are a marketing agency in Tashkent: 3 years of work, more than 25 specialists, more than 200 projects and more than $700,000 of ad budgets managed in Meta ad accounts. The figures below are averages across our ad accounts for lead-form ads; they are ad numbers, not sales.
 
 | Niche | Average cost per lead |
 |---|---|

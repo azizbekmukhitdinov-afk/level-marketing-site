@@ -66,7 +66,7 @@ People talk to a person more readily than to a logo.
 
 ## From Level Marketing's experience: where topics come from
 
-We are a marketing agency in Tashkent with more than 25 specialists and over 50 projects. We work in six steps: starting point, strategy, content, launch, optimisation and report. Post topics appear after strategy, once it is clear who buys what.
+We are a marketing agency in Tashkent with more than 25 specialists and over 200 projects. We work in six steps: starting point, strategy, content, launch, optimisation and report. Post topics appear after strategy, once it is clear who buys what.
 
 One practical point from our ad accounts: in education, a free first step such as a trial lesson or master class makes leads several times cheaper. So we advise a learning centre to mention the trial regularly. In other fields look for a similarly easy step: a measurement visit, a sample, a consultation. We can go through your topics in a [free audit](/en/request/).
 

@@ -102,7 +102,7 @@ Practical limits:
 
 ## From Level Marketing's experience: dental video and lead cost
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects and more than $700 000 of ad budgets managed in Meta accounts. On video, we transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost, and our rules about a question in the first seconds and short length come from that.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 200 projects and more than $700 000 of ad budgets managed in Meta accounts. On video, we transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost, and our rules about a question in the first seconds and short length come from that.
 
 Numbers for medicine (averages across our ad accounts, lead-form ads, up to November 2026):
 

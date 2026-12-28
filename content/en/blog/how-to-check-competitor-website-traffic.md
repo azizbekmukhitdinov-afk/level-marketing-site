@@ -60,7 +60,7 @@ Update quarterly and answer one question: what should we do differently?
 
 ## From Level Marketing's experience: measure your own funnel too
 
-Level Marketing is a Tashkent marketing agency with more than 50 projects and over 25 specialists, analysts included. We cannot tell you a competitor's numbers either: our verified data comes from our own Meta accounts, where the average lead costs $0.39 for electronics shops, $2.02 in real estate and $4.39 in furniture.
+Level Marketing is a Tashkent marketing agency with more than 200 projects and over 25 specialists, analysts included. We cannot tell you a competitor's numbers either: our verified data comes from our own Meta accounts, where the average lead costs $0.39 for electronics shops, $2.02 in real estate and $4.39 in furniture.
 
 These are ad costs, not sales, but they give a niche reference point. Our advice: do not spend long watching other people's traffic; set up click and enquiry tracking on your own site, because decisions rest on that. We can go through it in a [free audit](/en/request/).
 

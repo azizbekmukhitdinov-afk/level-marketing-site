@@ -71,7 +71,7 @@ Ilovani o‘chirib qayta o‘rnatsangiz, raqamni qayta tasdiqlash so‘raladi. S
 
 ## Level Marketing tajribasi: to‘lov ilovasi va sotuv
 
-Level Marketing — Toshkentdagi agentlik, 50 dan ortiq loyihada ishlagan. Reklama ko‘rgan mijoz buyurtmani to‘lov bosqichida tashlab ketmasligi muhim: to‘lov usuli tushunarli va tez bo‘lsin.
+Level Marketing — Toshkentdagi agentlik, 200 dan ortiq loyihada ishlagan. Reklama ko‘rgan mijoz buyurtmani to‘lov bosqichida tashlab ketmasligi muhim: to‘lov usuli tushunarli va tez bo‘lsin.
 
 Amaliy qoida: Click orqali to‘lov qabul qilsangiz, mijozga faqat rasmiy ilovadan to‘lashni ayting va to‘lov kelganini o‘z merchant kabinetingizda tekshiring. Skrinshot dalil emas.
 

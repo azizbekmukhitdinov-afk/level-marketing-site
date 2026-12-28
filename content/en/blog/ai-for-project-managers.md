@@ -96,7 +96,7 @@ Three hours a week is about 12 hours a month. At 40,000 soums per working hour t
 
 ## From Level Marketing's experience: keeping projects in order
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 25 specialists (targeting, SMM, video, analytics) and more than 50 projects. We measure project management by speed of work, not by how nice a document looks.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 25 specialists (targeting, SMM, video, analytics) and more than 200 projects. We measure project management by speed of work, not by how nice a document looks.
 
 Every project follows six steps: brief and "point A" → strategy (plan vs actual) → content → launch → optimisation → report and "point B". The "plan vs actual" step is where AI drafts help most: once the plan text exists, comparing it with the week's facts is quick.
 

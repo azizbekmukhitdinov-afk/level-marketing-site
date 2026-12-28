@@ -95,7 +95,7 @@ Birinchi rolikka taxminan 40–60 daqiqa ketadi, keyingilari tezroq bo‘ladi.
 
 ## Level Marketing tajribasi: matndan video va qisqa ro‘liklar
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25+ mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet. Bular reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25+ mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet. Bular reklama raqamlari, sotuv emas.
 
 Biz o‘zimizning taxminan 3 000 reklama videomizni matnga o‘girib, hook ko‘rilishi, ushlab turish va lid narxini solishtirdik. Bundan olgan asosiy saboq: video uzunligi emas, birinchi soniyalar va aniq taklif natijani belgilaydi. Pictory kabi vositalar tez montaj beradi, lekin hook va taklifni siz o‘zingiz yozishingiz kerak.
 

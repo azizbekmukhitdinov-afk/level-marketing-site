@@ -83,7 +83,7 @@ Structure: a headline (who and for whom), 3 services, 3 work examples or reviews
 
 ## From Level Marketing's experience: business cards and personal brands
 
-We are a marketing agency in Tashkent: 3 years in business, more than 50 projects, 30+ brands and 25+ specialists (targeting, SMM, video, analytics). We have worked on more than 5 projects for experts and personal brands. Below is advice that also fits a business card.
+We are a marketing agency in Tashkent: 3 years in business, more than 200 projects, 30+ brands and 25+ specialists (targeting, SMM, video, analytics). We have worked on more than 5 projects for experts and personal brands. Below is advice that also fits a business card.
 
 Rule one: a card is not the end of an introduction but the start of a follow-up. If there is no QR or Telegram on it, the next step is hard to take and the card gets lost. That is why we advise leaving one clear action on every printed item: a request form, Telegram or a call.
 

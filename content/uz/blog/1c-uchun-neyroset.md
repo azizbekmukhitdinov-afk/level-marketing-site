@@ -104,7 +104,7 @@ Oyiga: 8,5 soat o‘rniga 4 soat, tejalgani 4,5 soat. Agar soatiga 40 000 so‘m
 
 ## Level Marketing tajribasi: 1C raqamlari va reklama hisoboti yonma-yon
 
-Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bilan ishlaydi va 50 dan ortiq loyiha hamda Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Bu yerda bizning 1C’ga dasturiy aloqamiz haqida gap yo‘q: biz 1C’dagi sotuv va reklama raqamini solishtirish nuqtai nazaridan yozamiz.
+Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bilan ishlaydi va 200 dan ortiq loyiha hamda Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Bu yerda bizning 1C’ga dasturiy aloqamiz haqida gap yo‘q: biz 1C’dagi sotuv va reklama raqamini solishtirish nuqtai nazaridan yozamiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lead-forma reklamalari, 2026-yil noyabrigacha), B2B va ishlab chiqarish: o‘rtacha ariza narxi $1,89 (viloyatlarda $1,33, Toshkentda $2,18). Bu reklama raqami, sotuv emas. Sotuv — sizning 1C bazangizda. Shundan amaliy qoida chiqadi: arizani 1C’dagi shartnoma va to‘lov bilan bog‘lamasangiz, ariza narxi hech narsa demaydi.
 

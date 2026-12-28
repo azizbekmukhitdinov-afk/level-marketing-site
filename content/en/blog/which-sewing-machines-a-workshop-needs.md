@@ -56,7 +56,7 @@ Round fractions up, because operators do not keep one speed all shift. Measure y
 
 ## From Level Marketing's experience: capacity follows demand
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects. Over 10 of them are in B2B and production, where the average lead cost across our ad accounts is $1.89: $1.33 in the regions and $2.18 in Tashkent. That is the price of an enquiry, not of a sale. We also have more than 5 projects in clothing and children's goods, and we quote no figure for that group.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects. Over 10 of them are in B2B and production, where the average lead cost across our ad accounts is $1.89: $1.33 in the regions and $2.18 in Tashkent. That is the price of an enquiry, not of a sale. We also have more than 5 projects in clothing and children's goods, and we quote no figure for that group.
 
 The practical point: for B2B a call button often works better than a form. Before buying machines, ask several potential buyers about batch size and deadlines, and size capacity to those answers. If you need help finding orders, [book a free audit](/en/request/). Record batch size, fabric and delivery date from each enquiry in one sheet; after a few weeks you will see what is asked for most and can buy machines against that list.
 

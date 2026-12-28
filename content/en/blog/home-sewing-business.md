@@ -64,7 +64,7 @@ Most rework starts with a vague agreement. Record for each client:
 
 ## From Level Marketing's experience: an order channel for a maker
 
-We are Level Marketing, a three-year-old agency in Tashkent with more than 50 projects and over 25 specialists. We have worked with clothing and children's goods, but we have no reliable lead cost there. The closest niche is curtains and home textiles: in our ad accounts the average lead cost was $1.17, and $0.81 in Tashkent. Spend was small (about $600), so treat it as a rough guide.
+We are Level Marketing, a three-year-old agency in Tashkent with more than 200 projects and over 25 specialists. We have worked with clothing and children's goods, but we have no reliable lead cost there. The closest niche is curtains and home textiles: in our ad accounts the average lead cost was $1.17, and $0.81 in Tashkent. Spend was small (about $600), so treat it as a rough guide.
 
 The practical lesson: if you sew curtains, start a test in a small area with one specific service, answer leads within 30 minutes and record yourself how many become orders. A lead is not a sale. In content, show the process and the result on a real person or in a real room. To have your profile and offer reviewed, [request a free audit](/en/request/).
 

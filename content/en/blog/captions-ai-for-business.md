@@ -72,7 +72,7 @@ If you read a script from the screen, your eyes drift down. The eye contact feat
 
 ## From Level Marketing's experience: captions are part of the ad result
 
-Level Marketing is a marketing agency in Tashkent, working for 3 years: 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 50 projects. We transcribed about 3,000 of our own ad videos, so caption and transcript quality is not an abstraction for us but daily practice. By comparing those videos on hook rate, hold rate and lead cost we formed our rules on hooks and video length.
+Level Marketing is a marketing agency in Tashkent, working for 3 years: 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 200 projects. We transcribed about 3,000 of our own ad videos, so caption and transcript quality is not an abstraction for us but daily practice. By comparing those videos on hook rate, hold rate and lead cost we formed our rules on hooks and video length.
 
 The practical conclusion: treat captions like ad copy. A wrongly written price or phone number loses a lead. So make checking captions a separate step: we produce Reels in 48 hours, and speed is no reason to skip the check.
 

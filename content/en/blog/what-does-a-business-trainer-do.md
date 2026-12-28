@@ -51,7 +51,7 @@ A trainer teaches a skill, a coach helps a person find their own answer through 
 
 ## From Level Marketing's experience: training sells with a free first step
 
-Level Marketing has worked in Tashkent for three years, with over 25 specialists and more than 50 projects. In education (schools, learning centres, courses and trainers) our portfolio holds 25+ projects, and across our ad accounts the average cost per lead is 1.59 dollars: 1.27 in Tashkent and 2.13 in the regions.
+Level Marketing has worked in Tashkent for three years, with over 25 specialists and more than 200 projects. In education (schools, learning centres, courses and trainers) our portfolio holds 25+ projects, and across our ad accounts the average cost per lead is 1.59 dollars: 1.27 in Tashkent and 2.13 in the regions.
 
 The lesson for trainers: a free first step, an open master class or a trial session, makes leads several times cheaper, so do not try to sell the paid programme in the first ad. Let each participant get one visible result within 20 minutes of the master class and then offer the next step. We can review your ads and the path from trial session to payment in a [free audit](/en/request/).
 

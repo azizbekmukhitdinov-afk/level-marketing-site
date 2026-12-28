@@ -100,7 +100,7 @@ Umumiy prompt shabloni: «[Matn]. Ohang: iliq, ishonchli. Tezlik: o‘rtacha. Ra
 
 ## Level Marketing tajribasi: ovoz reklamada qanday ishlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi: bozorda 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Reklama videolarimizdan taxminan 3 000 tasini transkriptga o‘tkazib, hook rate, hold rate va lid narxini solishtirganmiz. Shu asosda tavsiyamiz: ko‘ruvchi videoni birinchi soniyalarda tashlab ketadi, shuning uchun ovozning aniqligi va birinchi gap muhimroq, ovoz «qimmat» yoki «arzon» ekani emas.
+Level Marketing — Toshkentdagi marketing agentligi: bozorda 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Reklama videolarimizdan taxminan 3 000 tasini transkriptga o‘tkazib, hook rate, hold rate va lid narxini solishtirganmiz. Shu asosda tavsiyamiz: ko‘ruvchi videoni birinchi soniyalarda tashlab ketadi, shuning uchun ovozning aniqligi va birinchi gap muhimroq, ovoz «qimmat» yoki «arzon» ekani emas.
 
 Bu ovozli AI-ga qanday tegishli (tavsiyamiz):
 

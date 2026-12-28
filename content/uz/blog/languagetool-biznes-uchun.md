@@ -88,7 +88,7 @@ Kengaytmada Word yoki Google Docs plagini bilan ishlasangiz, matn butun hujjat b
 
 ## Level Marketing tajribasi: matn sifati va ariza oqimi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha, 25 dan ortiq mutaxassis va Meta reklama kabinetlarimizda boshqarilgan 700 000 dollardan ortiq byudjet. Reklama matni bilan kundalik ishlaymiz, shuning uchun imlo vositasi haqida amaliy qoida bor: tekshiruv xatoni topadi, lekin taklifni kuchli qilmaydi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 200 dan ortiq loyiha, 25 dan ortiq mutaxassis va Meta reklama kabinetlarimizda boshqarilgan 700 000 dollardan ortiq byudjet. Reklama matni bilan kundalik ishlaymiz, shuning uchun imlo vositasi haqida amaliy qoida bor: tekshiruv xatoni topadi, lekin taklifni kuchli qilmaydi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (lid-forma reklamasi, sotuv emas):
 

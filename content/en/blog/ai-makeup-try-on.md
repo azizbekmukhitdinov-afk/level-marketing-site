@@ -86,7 +86,7 @@ If you have a skin problem (redness, rash, inflammation, an allergic reaction), 
 
 ## From Level Marketing's experience: the makeup artist as a personal brand
 
-A client sees a makeup artist first as a person and then as a service. Level Marketing is a marketing agency in Tashkent; we are three years old, have more than 25 specialists (targeting, SMM, video, analytics) and have done more than 50 projects.
+A client sees a makeup artist first as a person and then as a service. Level Marketing is a marketing agency in Tashkent; we are three years old, have more than 25 specialists (targeting, SMM, video, analytics) and have done more than 200 projects.
 
 We have more than 5 projects with personal brands and experts. A practical rule comes from that: in a personal brand, trust comes from real work results, process and communication with the client. That is why AI is a helper for a makeup artist, while the brand is the artist. Our public case: [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/).
 

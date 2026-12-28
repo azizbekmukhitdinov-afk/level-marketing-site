@@ -46,7 +46,7 @@ If survival falls to 70 percent, the catch is 1,680 kg and revenue 50.4 million 
 
 ## From Level Marketing's experience: sell before you net
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects. We have no separate statistics for fish farming. We have worked with over ten restaurant and food businesses, but we cannot quote a reliable lead cost for the niche.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects. We have no separate statistics for fish farming. We have worked with over ten restaurant and food businesses, but we cannot quote a reliable lead cost for the niche.
 
 One rule is clear anyway: perishable goods are sold before they are ready. Send canteens, banquet halls and shops the harvest date, approximate weight and minimum order. Keep a pre-order list in Telegram. In a video, show the net being pulled and the catch weighed, which builds trust. Limit family-oriented ads to the radius you can actually deliver live fish to, and do not leave an enquiry unanswered for more than 30 minutes. We can plan the campaign in a [free audit](/en/request/).
 

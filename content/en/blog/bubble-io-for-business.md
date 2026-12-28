@@ -57,7 +57,7 @@ Many small businesses do not need a mobile app at all: a Telegram bot or a web p
 
 ## From Level Marketing's experience: point A first, the app second
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands and more than 50 projects. Below are three marketing rules worth applying before you build the app.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands and more than 200 projects. Below are three marketing rules worth applying before you build the app.
 
 Rule one: our work starts with a brief and point A and ends at point B. Do the same for an app: do not write "booking portal", write "trial-lesson sign-ups should grow from 20 to 60". That figure decides which pages and fields you need in Bubble.
 

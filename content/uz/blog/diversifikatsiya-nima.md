@@ -44,7 +44,7 @@ Ikkinchi holatda ham zarar xavfi yo‘qolmaydi, chunki tushum foyda emas. Shunin
 
 ## Level Marketing tajribasi: avval bitta kanal ishlasin
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, portfelimizda 50 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi soha va hududga qarab keskin farq qiladi: mebel va interyorda taxminan $4,39, ta’limda $1,59, elektronika do‘konlarida $0,39. Bu sotuv emas, reklama ko‘rsatkichi, ammo undan amaliy xulosa chiqadi: yangi yo‘nalishning talab narxi eskisinikiga o‘xshaydi deb o‘ylamang.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, portfelimizda 200 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi soha va hududga qarab keskin farq qiladi: mebel va interyorda taxminan $4,39, ta’limda $1,59, elektronika do‘konlarida $0,39. Bu sotuv emas, reklama ko‘rsatkichi, ammo undan amaliy xulosa chiqadi: yangi yo‘nalishning talab narxi eskisinikiga o‘xshaydi deb o‘ylamang.
 
 Maslahatimiz: yangi mahsulot uchun alohida e’lon, alohida byudjet va alohida hisobot oching, aks holda kuchli mahsulot zaifining natijasini yopib qo‘yadi. Hududni ham sinang: ko‘p sohalarda faqat Toshkent auditoriyasi butun mamlakatga qaraganda qimmatroq tushadi.
 

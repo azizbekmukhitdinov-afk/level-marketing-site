@@ -50,7 +50,7 @@ Eng ko‘p uchraydigan xato: Intel protsessorli eski Mac yoki 8 GB’li Windows 
 
 ## Level Marketing tajribasi: o‘rnatishdan oldin vazifani aniqlang
 
-Level Marketing agentligi Toshkentda ishlaydi va 50 dan ortiq loyihada qatnashgan. Video jamoasiga maslahatimiz: og‘ir dasturni hamma kompyuterga o‘rnatishdan oldin kim nima qilishini yozib chiqing.
+Level Marketing agentligi Toshkentda ishlaydi va 200 dan ortiq loyihada qatnashgan. Video jamoasiga maslahatimiz: og‘ir dasturni hamma kompyuterga o‘rnatishdan oldin kim nima qilishini yozib chiqing.
 
 3 000 ga yaqin o‘z reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Hook va ritm — dastur emas, montaj qarorlari. Shuning uchun avval bitta xodim bepul versiyada sinov loyihasi qilsin: eksport tezligi, kompyuter qizishi, o‘zbekcha harflar ko‘rinishi. Natija yoqsa, keyin qolganlarga o‘tkazing. Reels muddati qisqa bo‘lsa, o‘rganish davrini rejaga kiriting.
 

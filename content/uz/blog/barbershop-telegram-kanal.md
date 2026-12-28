@@ -109,7 +109,7 @@ Odamga kanalga kirish uchun sabab kerak: ko‘zgu oldidagi “Bo‘sh vaqtlar ha
 
 ## Level Marketing tajribasi: kanalning vazifasi va hisob
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi: jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha. Quyida barbershop kanaliga ham to‘g‘ri keladigan to‘rtta amaliy fikr bor.
+Level Marketing Toshkentda 3 yildan beri ishlaydi: jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha. Quyida barbershop kanaliga ham to‘g‘ri keladigan to‘rtta amaliy fikr bor.
 
 - **Bitta vazifa.** Bizning ish tartibimiz 6 qadamdan iborat: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot. Kanalni ham shundan boshlang. A nuqta — haftada nechta soat bo‘sh turibdi, B nuqta — shundan nechtasini kanal to‘ldirishi kerak. Bu raqamsiz “kanal ishlayaptimi?” degan savolga javob yo‘q.
 - **Birinchi qator.** Biz taxminan 3 000 ta o‘z reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz; hook va video davomiyligi bo‘yicha qoidalarimiz shundan chiqqan. Kanal posti uchun maslahat: eng kerakli gapni birinchi qatorga qo‘ying. “Bugun 17:00 va 19:30 bo‘sh” ni obunachi o‘qiydi, “Hurmatli mijozlar!” ni o‘tkazib yuboradi.

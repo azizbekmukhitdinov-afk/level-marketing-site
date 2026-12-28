@@ -55,7 +55,7 @@ Check the result against each constraint separately: word count, no price, no pr
 
 ## From Level Marketing's experience: take context from the brief
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects in 3 years of work. Our process has 6 steps and the first is the brief, the “point A”. We advise the same order with AI: before prompting, put the current situation and goal on one page, then copy what is needed from it into each request.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects in 3 years of work. Our process has 6 steps and the first is the brief, the “point A”. We advise the same order with AI: before prompting, put the current situation and goal on one page, then copy what is needed from it into each request.
 
 Audience geography matters for constraints. Across our ad accounts, the average cost of a lead-form lead in education is $1.27 in Tashkent and $2.13 in the regions. This is an advertising figure, not sales, but it leads to a simple rule: state in the prompt whether you mean all of Uzbekistan or Tashkent only, because the address, class times and offer in the text depend on it. A [free audit](/en/request/) is a chance to review your “point A” together.
 

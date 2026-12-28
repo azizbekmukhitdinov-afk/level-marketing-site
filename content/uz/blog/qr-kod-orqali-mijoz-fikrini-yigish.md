@@ -69,7 +69,7 @@ Sinovdan keyin qaror qiling: boshqa filiallarga kengaytirasizmi yoki matn va joy
 
 ## Level Marketing tajribasi: fikr reklama uchun ham material
 
-Level Marketing — 3 yillik Toshkent marketing agentligi, 50 dan ortiq loyiha qilganmiz. Reklama kabinetlarimizda ta’lim yo‘nalishi lidining o‘rtacha narxi $1,59, klinikalarda $0,49. Pullik kelgan odamning fikri sizga qaysi va’da bajarilmayotganini ko‘rsatadi — buni e’lonni tahrirlashda ishlatish kerak.
+Level Marketing — 3 yillik Toshkent marketing agentligi, 200 dan ortiq loyiha qilganmiz. Reklama kabinetlarimizda ta’lim yo‘nalishi lidining o‘rtacha narxi $1,59, klinikalarda $0,49. Pullik kelgan odamning fikri sizga qaysi va’da bajarilmayotganini ko‘rsatadi — buni e’lonni tahrirlashda ishlatish kerak.
 
 Maslahatimiz: har hafta eng ko‘p takrorlangan 3 shikoyat va 3 maqtovni yozib chiqing. Maqtovdagi mijoz so‘zlari keyingi kontent va reklama sarlavhasiga mavzu beradi, shikoyat esa sotuv bo‘limiga vazifa bo‘ladi. Bizda lidga 30 daqiqa ichida javob berish qoidasi bor; norozi fikr qoldirgan mijozga ham shunday tezlik kerak. Fikr qoldirganlarning qaysi reklama yoki kanaldan kelganini ham so‘rab qo‘ysangiz, reklama byudjeti qayerda sifatli mijoz olib kelayotganini yanada aniqroq ko‘rasiz. Reklama va’dasi bilan mijoz tajribasi mos kelishini [bepul auditda](/ariza/) birga ko‘rib chiqamiz.
 

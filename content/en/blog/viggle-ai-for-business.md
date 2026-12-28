@@ -92,7 +92,7 @@ Go through six items before every video: it takes two minutes and prevents most 
 
 ## From Level Marketing's experience: hook and offer decide, not virality
 
-Level Marketing is a marketing agency in Tashkent, 3 years old. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 50 projects and more than $700,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, 3 years old. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 200 projects and more than $700,000 of ad budgets in Meta accounts.
 
 Meme formats like Viggle teach us one thing: a funny video can collect views, but views are not sales. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The conclusion: the phrase in the first seconds and then a concrete offer decide, not the technical effect itself. So we use a mascot or an AI character only as a way to carry the idea, and at the end we always place a concrete action: a form or a call.
 

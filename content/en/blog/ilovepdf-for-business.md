@@ -89,7 +89,7 @@ The licence scan (if it contains personal data) is not uploaded to an online ser
 
 ## From Level Marketing's experience: the document is part of the marketing result
 
-Level Marketing is a marketing agency in Tashkent: more than 50 projects and over 30 brands that trust us. Any work with a contractor rests on documents: a brief, a plan, an offer, a report. If they cannot be read on a phone, the decision is delayed.
+Level Marketing is a marketing agency in Tashkent: more than 200 projects and over 30 brands that trust us. Any work with a contractor rests on documents: a brief, a plan, an offer, a report. If they cannot be read on a phone, the decision is delayed.
 
 Practical rules for any business that works with contractors:
 

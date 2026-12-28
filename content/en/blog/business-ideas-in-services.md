@@ -58,7 +58,7 @@ A short form completed after each visit also helps settle disputes. Monthly, rev
 
 ## From Level Marketing's experience: leads in medicine and services
 
-Level Marketing is a three-year-old Tashkent agency with 50+ projects. Across our accounts clinic and medical leads averaged $0.49, ranging from $0.15 to $3 by service, while furniture and interiors averaged $4.39. Even among services the gap is wide. These are lead-form prices, not sales.
+Level Marketing is a three-year-old Tashkent agency with 200+ projects. Across our accounts clinic and medical leads averaged $0.49, ranging from $0.15 to $3 by service, while furniture and interiors averaged $4.39. Even among services the gap is wide. These are lead-form prices, not sales.
 
 Our advice to service businesses: speed of reply often matters more than the advert. Answer within 30 minutes, state the day and price range at once and ask for a review after the job. To calculate your niche together, request a [free audit](/en/request/).
 

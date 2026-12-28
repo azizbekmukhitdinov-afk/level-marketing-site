@@ -56,7 +56,7 @@ Bir suhbat yoki vebinardan 5–8 ta Reels olish — eng katta tejash. Vositalar 
 
 ## Level Marketing tajribasi: montaj reklamada nimani hal qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, yoshi 3 yil; 25 dan ortiq mutaxassisimiz (target, SMM, video, analitika) va 50 dan ortiq loyihamiz bor, Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, yoshi 3 yil; 25 dan ortiq mutaxassisimiz (target, SMM, video, analitika) va 200 dan ortiq loyihamiz bor, Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz.
 
 Montaj tezligi bizda reklama natijasiga bevosita bog‘liq: mijozlar uchun Reels’ni 48 soatda tayyorlaymiz, chunki reklama sinov tezligi bilan yutadi. Bitta suratga olishdan bir nechta kreativ chiqarishni ham shu sababli tartibga solganmiz: [bitta suratga olishdan 10 ta kreativ](/blog/bitta-suratga-olish-10-kreativ/) maqolasida montaj rejasi bor.
 

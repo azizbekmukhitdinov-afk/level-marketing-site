@@ -79,7 +79,7 @@ So treat the first video as a test, not a selling piece: the goal is to learn th
 
 ## From Level Marketing's experience: our rules for working with video
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $700,000 of ad budgets managed in Meta. Video is one of our core services: we produce Reels in 48 hours.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and more than $700,000 of ad budgets managed in Meta. Video is one of our core services: we produce Reels in 48 hours.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules for hooks and clip length came out of that analysis and are written up in our articles: [10 Reels hooks](/en/blog/reels-hooks/), [Reels length](/en/blog/instagram-reels-length/). It matters for AI too: a generator gives a pretty shot, but the first 3 seconds are decided by the script.
 

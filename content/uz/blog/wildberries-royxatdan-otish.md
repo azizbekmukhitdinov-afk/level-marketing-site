@@ -64,7 +64,7 @@ Sotishni boshlashdan oldin [Wildberries O‘zbekistonda](/blog/wildberries-ozbek
 
 ## Level Marketing tajribasi: kabinetni ochishdan oldin raqam
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yilda 50 dan ortiq loyiha qilganmiz, jamoada 25 dan ortiq mutaxassis bor. Ro‘yxatdan o‘tish oson qadam; qiyin qismi shundan keyin boshlanadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yilda 200 dan ortiq loyiha qilganmiz, jamoada 25 dan ortiq mutaxassis bor. Ro‘yxatdan o‘tish oson qadam; qiyin qismi shundan keyin boshlanadi.
 
 Sotuvchiga maslahatimiz: kabinet ochmasdan turib bitta mahsulot uchun tannarx, komissiya, logistika, qaytarish va reklama xarajatini jadvalga yozing. Foyda qolmasa, lisenziya to‘lovini to‘lamang. Tashqaridan reklama bilan xaridor olib kelishni rejalasangiz, avval bitta buyurtma narxining chegarasini belgilang: undan qimmat trafik zarar. Kabinetga kimlar kira olishini ham oldindan hal qiling va egasi raqamini egada qoldiring. Ariza va buyurtmalarga javob beradigan odamni ham oldindan belgilang: savol javobsiz qolsa, xaridor boshqa sotuvchiga o‘tib ketishi mumkin. Raqamlarni birga ko‘rib chiqishni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

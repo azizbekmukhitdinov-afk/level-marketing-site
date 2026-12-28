@@ -98,7 +98,7 @@ Umuman oyiga ~35–40 soat. Bunday partiyali ishlash tartibi [kontentni paketlab
 
 ## Level Marketing tajribasi: restoran kontentida nimani kuzatdik
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi. Bizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, 50 dan ortiq loyihani yuritganmiz va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi. Bizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, 200 dan ortiq loyihani yuritganmiz va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz.
 
 Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Bu sohada ishonchli o‘rtacha lid narxini keltirmaymiz: restoranning asosiy natijasi ariza emas, band stol, shuning uchun uni formadagi reklama raqamlari bilan baholash noto‘g‘ri.
 

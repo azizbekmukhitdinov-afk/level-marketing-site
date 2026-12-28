@@ -91,7 +91,7 @@ These are ad numbers, not sales, and not specifically about kindergartens. What 
 - **Our video rules came from analysis.** We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead. That is where a clear first frame and one idea per video come from.
 - **We present the report in person.** We deliver the monthly report in the client's office; for a kindergarten, too, show Reels results as a number of enquiries and tours.
 
-Level Marketing is a marketing agency in Tashkent, 3 years on the market, with 25+ specialists and 50+ projects. For a free audit of your kindergarten, [leave a request](/en/request/).
+Level Marketing is a marketing agency in Tashkent, 3 years on the market, with 25+ specialists and 200+ projects. For a free audit of your kindergarten, [leave a request](/en/request/).
 
 ## Posting rhythm and who films
 

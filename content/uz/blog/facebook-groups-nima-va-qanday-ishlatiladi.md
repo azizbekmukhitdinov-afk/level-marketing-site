@@ -54,7 +54,7 @@ Nusxa olib moslang:
 
 ## Level Marketing tajribasi: jamoa va so‘rov
 
-Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend ishonchi va 50 dan ortiq loyiha. Reklama kabinetlarimiz bo‘yicha ta’lim sohasida o‘rtacha lid narxi 1,59 dollar; bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha barobar arzonlashtiradi. Bu reklama raqamlari. Bizning standartimizda lidga 30 daqiqa ichida javob beriladi.
+Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend ishonchi va 200 dan ortiq loyiha. Reklama kabinetlarimiz bo‘yicha ta’lim sohasida o‘rtacha lid narxi 1,59 dollar; bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha barobar arzonlashtiradi. Bu reklama raqamlari. Bizning standartimizda lidga 30 daqiqa ichida javob beriladi.
 
 Guruh uchun shundan maslahat: faqat e’lon tashlamang, bepul foydali qadam bering — masalan, oyiga bir marta savol-javob kechasi. Guruhdan kelgan savolni ham lid kabi qayd etib, mas’ulni belgilang. Guruh, sahifa va reklama birga qanday ishlashini ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

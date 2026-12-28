@@ -81,7 +81,7 @@ Telegram orqali ariza yig‘ish — [Telegram bot orqali arizalar](/blog/telegra
 
 ## Level Marketing tajribasi: qo‘ng‘iroq — reklama natijasining yarmi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet. Reklama arizani keltiradi, sotuv esa telefonda hal bo‘ladi, shuning uchun qo‘ng‘iroq sifatini ham o‘zimiz kuzatamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 200 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet. Reklama arizani keltiradi, sotuv esa telefonda hal bo‘ladi, shuning uchun qo‘ng‘iroq sifatini ham o‘zimiz kuzatamiz.
 
 O‘z CRM’imizda AI yordamchi bor: u savdo qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatadi. Bu qoidaning mantiqi oddiy: qo‘ng‘iroq qilinmagan lid ham yo‘qotilgan lid. Shuning uchun biz arizaga 30 daqiqa ichida javob berishni qoida qilganmiz. Sizning call markazingizga ham shu tartibda boshlang: avval qo‘ng‘iroq qilinmagan lidlarni toping, keyin sifatni baholang.
 

@@ -64,7 +64,7 @@ Toshkentdagi agentlik xizmatlari qanday tuzilgani: [Reklama agentligi Toshkentda
 
 ## Level Marketing tajribasi: viloyatda lid narxi nima bilan o‘lchanadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, tahlil) bor, 50 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjetini Meta kabinetlari orqali boshqarganmiz. Quyidagi raqamlar — reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalari uchun va ular savdo emas, faqat reklama ko‘rsatkichi. Jadvaldagi «viloyatlar» ustuni butun viloyatlar bo‘yicha umumiy o‘rtacha; bu Andijon shahri uchun alohida raqam emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, tahlil) bor, 200 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjetini Meta kabinetlari orqali boshqarganmiz. Quyidagi raqamlar — reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalari uchun va ular savdo emas, faqat reklama ko‘rsatkichi. Jadvaldagi «viloyatlar» ustuni butun viloyatlar bo‘yicha umumiy o‘rtacha; bu Andijon shahri uchun alohida raqam emas.
 
 | Yo‘nalish | Toshkent | Viloyatlar |
 |---|---|---|

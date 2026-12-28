@@ -40,7 +40,7 @@ A ready suggestion beats "what do you need?": the owner only has to adjust it.
 
 ## From Level Marketing's experience: reaching B2B buyers
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects. Our portfolio includes over 10 B2B and manufacturing businesses. Across our Meta ad accounts, the average lead-form cost in this niche is $1.89: $2.18 in Tashkent and $1.33 in the regions. This is an advertising figure, not a sales figure.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects. Our portfolio includes over 10 B2B and manufacturing businesses. Across our Meta ad accounts, the average lead-form cost in this niche is $1.89: $2.18 in Tashkent and $1.33 in the regions. This is an advertising figure, not a sales figure.
 
 The practical lesson for B2B is that a call button often works better than a form, because a shop owner wants to talk at once. To a company looking for new outlets we suggest supporting the representative's route with ads: areas with enquiries join the next round and get a reply within 30 minutes. To review your offer together, [request a free audit](/en/request/).
 

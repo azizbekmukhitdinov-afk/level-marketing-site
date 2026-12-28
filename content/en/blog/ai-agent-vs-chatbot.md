@@ -40,7 +40,7 @@ Illustrative example: in the evening a customer writes, "I want to see a dentist
 
 ## From Level Marketing's experience: speed of reply first
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects. Our internal rule is simple: answer a lead within 30 minutes. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects. Our internal rule is simple: answer a lead within 30 minutes. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call.
 
 The advice that follows: before buying an agent, measure where enquiries get stuck today. In our ad accounts a lead-form lead in medicine averaged $0.49; when cheap leads arrive in numbers, too few people to answer them can become the main loss. If questions repeat, a chatbot is enough; if every enquiry needs recording, checking and reminding, consider an agent. To review your process, [request a free audit](/en/request/).
 

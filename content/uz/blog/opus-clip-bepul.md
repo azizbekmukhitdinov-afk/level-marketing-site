@@ -62,7 +62,7 @@ Saytda Pro imkoniyatlari uchun 7 kunlik sinov taklif qilinadi, karta so‘ralmas
 
 ## Level Marketing tajribasi: bepul klip reklamaga ketmaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 50 dan ortiq loyiha. O‘z reklama videolarimizdan taxminan 3 000 tasini matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Shu sababli klipning birinchi gapiga qarang: u fikr o‘rtasidan boshlansa, bepul tarifda uni to‘g‘rilab bo‘lmaydi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 200 dan ortiq loyiha. O‘z reklama videolarimizdan taxminan 3 000 tasini matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Shu sababli klipning birinchi gapiga qarang: u fikr o‘rtasidan boshlansa, bepul tarifda uni to‘g‘rilab bo‘lmaydi.
 
 Maslahatimiz: bepul tarifni qaysi mavzu va qaysi bo‘lak ishlashini topish uchun sinov deb oling. Tanlangan klipni montaj dasturida qo‘lda yig‘ing, keyin reklamaga qo‘ying. Ta’limda bizning kabinetlarda o‘rtacha lid narxi $1,59: bu reklama raqami, sotuv emas. Videolaringiz lid keltirayotganini tekshirish uchun [bepul auditga ariza qoldiring](/ariza/).
 

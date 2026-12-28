@@ -63,7 +63,7 @@ Replace the `[brackets]` with your own details. For voice practice see [ChatGPT 
 
 ## From Level Marketing's experience: what education numbers say about language schools
 
-Level Marketing is a marketing agency in Tashkent, three years old: more than 50 projects, more than 25 specialists, and more than $700,000 of ad budgets managed in Meta ad accounts. In education (schools, learning centres, courses, trainers) we have worked on more than 25 projects, so we see up close what AI English practice changes for a business that teaches the language.
+Level Marketing is a marketing agency in Tashkent, three years old: more than 200 projects, more than 25 specialists, and more than $700,000 of ad budgets managed in Meta ad accounts. In education (schools, learning centres, courses, trainers) we have worked on more than 25 projects, so we see up close what AI English practice changes for a business that teaches the language.
 
 Across our ad accounts, a lead-form lead in education costs about $1.59 on average: $1.27 in Tashkent and $2.13 in the regions. Language schools usually land at $2–4. A rule from practice: a free first step (a trial lesson or a master class) makes leads several times cheaper. The takeaway for a language school: a customer should try the teacher and the method before paying.
 

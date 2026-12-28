@@ -97,7 +97,7 @@ Boshqalari haqida: [CapCut AI nima: biznes uchun subtitr va video imkoniyatlari]
 
 ## Level Marketing tajribasi: montaj ilovasi emas, birinchi soniya hal qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan. Videoga oid qoidalarimiz o‘z reklama videolarimizni o‘rganishdan chiqqan: taxminan 3 000 ta videoni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend ishonadi, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan. Videoga oid qoidalarimiz o‘z reklama videolarimizni o‘rganishdan chiqqan: taxminan 3 000 ta videoni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik.
 
 Shundan chiqadigan amaliy xulosa: ilovani tanlashdan ko‘ra birinchi kadrdagi taklif muhimroq. KineMaster’da ham, boshqa muharrirda ham birinchi soniyalarda aniq taklif yoki savol bo‘lsin, pauzalarni kesing, subtitrni yoqing. Ilova faqat qulaylik beradi: hook va ssenariy yomon bo‘lsa, 4K eksport ham yordam bermaydi.
 

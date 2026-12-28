@@ -68,7 +68,7 @@ O‘zbekistondagi qoidalar uchun [AI va qonun: tadbirkor bilishi kerak bo‘lgan
 
 ## Level Marketing tajribasi: brifing, qo‘ng‘iroq va javob tezligi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ko‘p reklama byudjeti. Bizning ishimiz brifdan boshlanadi, shuning uchun uchrashuv qaydlari biz uchun abstrakt mavzu emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ko‘p reklama byudjeti. Bizning ishimiz brifdan boshlanadi, shuning uchun uchrashuv qaydlari biz uchun abstrakt mavzu emas.
 
 Oltita qadamimizning birinchisi — brif va A nuqta: mijoz hozir qayerda ekanini aniq yozib olamiz. Keyingisi — reja va fakt bilan strategiya. Brifing yaxshi yozilmasa, keyingi hamma narx va natija noto‘g‘ri asosga tayanadi. Shuning uchun uchrashuvdan keyingi qaydlarda uchta narsa albatta bo‘lishi kerak: raqamlar, qaror va mas’ul.
 

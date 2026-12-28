@@ -82,7 +82,7 @@ To the chosen supplier: "We have reviewed your quotation of [date]. We are ready
 
 ## From Level Marketing's experience: a precise brief gets a precise answer
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists, over 50 projects and more than 30 brands. Each of our projects begins with a brief and point A, followed by a plan-versus-actual strategy. The same order works for procurement: the clearer the requirement, the easier the answers are to compare.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists, over 200 projects and more than 30 brands. Each of our projects begins with a brief and point A, followed by a plan-versus-actual strategy. The same order works for procurement: the clearer the requirement, the easier the answers are to compare.
 
 We have run more than 10 B2B and production projects; across our ad accounts a Meta lead-form enquiry averages $1.89 (regions $1.33, Tashkent $2.18). In this field a call button often works better than a form. If you receive requests as a supplier, answer a lead-form enquiry within 30 minutes. [Request a free audit](/en/request/).
 

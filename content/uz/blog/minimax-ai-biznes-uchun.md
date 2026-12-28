@@ -51,7 +51,7 @@ Boshqa odamning ovozini uning roziligisiz klonlamang: bu axloqiy va huquqiy xavf
 
 ## Level Marketing tajribasi: AI video qachon reklamaga yaraydi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet.
 
 Biz taxminan 3 000 ta o‘z reklama videomizni matnga o‘girib, hook rate (birinchi soniyalarda to‘xtatish), hold rate (oxirigacha ko‘rish) va lead narxi bo‘yicha solishtirganmiz. Shundan amaliy qoida kelib chiqadi: videoning taqdirini birinchi soniyalar hal qiladi, ranglar yoki «chiroyli» generatsiya emas. Shuning uchun AI klip tanlayotganda savol «qanchalik realistik?» emas, balki «birinchi 2–3 soniyada nima ko‘rinadi va u taklifga bog‘liqmi?» bo‘lsin.
 

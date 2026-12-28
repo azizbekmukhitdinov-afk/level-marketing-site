@@ -76,7 +76,7 @@ Tekshiruv natijasini sana bilan yozib boring, keyingi safar o‘zgarish qayerda 
 
 ## Level Marketing tajribasi: xato arizada ko‘rinadi
 
-Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi va 50 dan ziyod loyiha qilganmiz. O‘z CRM’imizda ariza bo‘yicha qo‘ng‘iroq qilinmagan bo‘lsa, AI yordamchi jamoaga eslatadi: ariza saytdan keldi degani ishlandi degani emas.
+Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi va 200 dan ziyod loyiha qilganmiz. O‘z CRM’imizda ariza bo‘yicha qo‘ng‘iroq qilinmagan bo‘lsa, AI yordamchi jamoaga eslatadi: ariza saytdan keldi degani ishlandi degani emas.
 
 Amaliy maslahat: sayt xatosini qidirganda sahifa bilan cheklanmang, arizaning yo‘lini oxirigacha kuzating. Klinika va tibbiyot yo‘nalishida reklama kabinetlarimiz bo‘yicha o‘rtacha ariza 0,49 dollar — arizalar ko‘p bo‘lsa, bittasining yo‘qolishi sezilmay qoladi. Haftada bir marta test ariza yuborib, menejerga kelganini tekshiring. Zanjirni [bepul auditimizda](/ariza/) birga ko‘rib chiqamiz.
 

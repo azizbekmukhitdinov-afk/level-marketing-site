@@ -39,7 +39,7 @@ Mehnat shartnomasida ikki tomonning majburiyati hamda shartnoma tugagach xodim s
 
 ## Level Marketing tajribasi: agentlikka kirish huquqi berganda
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Reklama ishida pudratchi mijozning eng nozik ma’lumotlariga yaqin turadi: ariza qoldirgan odamlar, narxlar, qo‘ng‘iroqlar. Shu sabab tijorat siri faqat shtatdagi xodimlar masalasi emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Reklama ishida pudratchi mijozning eng nozik ma’lumotlariga yaqin turadi: ariza qoldirgan odamlar, narxlar, qo‘ng‘iroqlar. Shu sabab tijorat siri faqat shtatdagi xodimlar masalasi emas.
 
 Bizning CRM’imizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroq qilinmagan lidlarni eslatadigan AI-yordamchi bor, mijoz bazasi bilan ishlashda tartib qanchalik muhimligini shu ishda yaxshi his qilamiz. Meta reklama kabinetlarida esa $700 000 dan ortiq byudjetni boshqarganmiz.
 

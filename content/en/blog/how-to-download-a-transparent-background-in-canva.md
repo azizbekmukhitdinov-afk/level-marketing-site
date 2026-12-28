@@ -60,7 +60,7 @@ Over video, choose the version by background colour and a corner that hides noth
 
 ## From Level Marketing's experience: a logo is not one file
 
-We are a marketing agency in Tashkent with 3 years of work, more than 30 brands who trust us and over 50 projects. We have worked with 5 or more businesses in clothing, children's goods and jewellery; one public case is [Chorsu Gold Center](/en/blog/case-chorsu-gold-center/).
+We are a marketing agency in Tashkent with 3 years of work, more than 30 brands who trust us and over 200 projects. We have worked with 5 or more businesses in clothing, children's goods and jewellery; one public case is [Chorsu Gold Center](/en/blog/case-chorsu-gold-center/).
 
 We advise keeping several logo versions: white for dark backgrounds, dark for light ones and the symbol alone. Save each as a transparent PNG and, if possible, vector, in a shared folder. Then no white rectangle appears on Instagram, banners or packaging. Agree on file names too, for example "brand-logo-white.png".
 

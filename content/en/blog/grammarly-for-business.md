@@ -55,7 +55,7 @@ unchanged. Do not add promises I did not write.
 
 ## From Level Marketing's experience: B2B text and first impressions
 
-We are a marketing agency in Tashkent: 3 years in business, more than 50 projects, and more than $700,000 of Meta ad budgets managed. Our team has 25+ specialists across targeting, SMM, video and analytics.
+We are a marketing agency in Tashkent: 3 years in business, more than 200 projects, and more than $700,000 of Meta ad budgets managed. Our team has 25+ specialists across targeting, SMM, video and analytics.
 
 English correspondence is mostly B2B and production, so here are the numbers for that niche. Across our ad accounts (lead-form ads, all periods to November 2026; these are ad numbers, not sales):
 

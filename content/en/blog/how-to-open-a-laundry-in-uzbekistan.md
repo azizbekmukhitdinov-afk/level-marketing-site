@@ -43,7 +43,7 @@ Register a sole proprietorship or company at [birdarcha.uz](https://birdarcha.uz
 
 ## From Level Marketing's experience: selling laundry to organisations
 
-Level Marketing is a Tashkent agency that has worked on more than 50 projects and managed over $700,000 in ad budgets. Across our ad accounts, B2B and production leads average $1.89, with $1.33 in the regions and $2.18 in Tashkent. These are advertising figures, not sales. The lesson for a laundry is that a hotel manager rarely decides from a form alone: a call and a visit are usually needed. In B2B, a call button often works better for us than a lead form.
+Level Marketing is a Tashkent agency that has worked on more than 200 projects and managed over $700,000 in ad budgets. Across our ad accounts, B2B and production leads average $1.89, with $1.33 in the regions and $2.18 in Tashkent. These are advertising figures, not sales. The lesson for a laundry is that a hotel manager rarely decides from a form alone: a call and a visit are usually needed. In B2B, a call button often works better for us than a lead form.
 
 We suggest listing twenty nearby organisations, offering a trial batch and noting the result of every conversation. Run household advertising separately, because a family and a hotel manager ask different questions and one ad cannot answer both. If you would like your offer checked before launch, request a free audit through our [request page](/en/request/).
 

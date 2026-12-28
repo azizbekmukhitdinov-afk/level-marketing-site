@@ -51,7 +51,7 @@ Simple solutions open for free, while full steps and extra tools may sit behind 
 
 ## From Level Marketing's experience: show the working
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind it. We do not teach math, but explaining numbers is a monthly task: we present the report in person at the client's office, and our process runs in six steps from brief to final report.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind it. We do not teach math, but explaining numbers is a monthly task: we present the report in person at the client's office, and our process runs in six steps from brief to final report.
 
 The advice that follows is that in business the working matters as much as the answer. When you calculate lead cost, write the formula: spend ÷ enquiries. Illustratively, $300 and 150 enquiries means $2 each. For reference, across our ad accounts the average Meta lead-form cost is $1.59 in education and $4.39 in furniture and interior. These are ad numbers, not sales. To check your own calculation together, [request a free audit](/en/request/).
 

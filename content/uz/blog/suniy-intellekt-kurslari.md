@@ -118,7 +118,7 @@ Ya’ni kurs 3–4 oyda qoplanadi, agar o‘rganilganlar har hafta ishlatilsa. A
 
 ## Level Marketing tajribasi: ta’lim reklamasini ichkaridan ko‘ramiz
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Ta’lim sohasida (maktablar, o‘quv markazlari, kurslar, trenerlar) 25 dan ortiq loyihamiz bor, shuning uchun kurs reklamasi qanday yasalishini yaxshi bilamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Ta’lim sohasida (maktablar, o‘quv markazlari, kurslar, trenerlar) 25 dan ortiq loyihamiz bor, shuning uchun kurs reklamasi qanday yasalishini yaxshi bilamiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ma’lumot (lid-forma reklamalari):
 

@@ -66,7 +66,7 @@ Marketplaces set requirements for photo size and sharpness; exact numbers differ
 
 ## From Level Marketing's experience: when the picture limits ads and when the offer does
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists (paid social, SMM, video, analytics), and we have managed more than $700,000 of Meta ad budgets across 50+ projects. Below are averages across our ad accounts: the cost of a lead from lead-form ads. These are ad metrics, not sales.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists (paid social, SMM, video, analytics), and we have managed more than $700,000 of Meta ad budgets across 200+ projects. Below are averages across our ad accounts: the cost of a lead from lead-form ads. These are ad metrics, not sales.
 
 | Niche | Average cost per lead (lead form) |
 |---|---|

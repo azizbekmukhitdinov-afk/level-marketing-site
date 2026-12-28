@@ -102,7 +102,7 @@ Vaqt tejash ham shartli: haftasiga 5 ta modelning tech-pack matnini 6 soatda yoz
 
 ## Level Marketing tajribasi: ishlab chiqarish buyurtmalarini topish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet bilan ishlaganmiz. Ishlab chiqarish va B2B bo‘yicha 10 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet bilan ishlaganmiz. Ishlab chiqarish va B2B bo‘yicha 10 dan ortiq loyihamiz bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lead-forma reklamalari, 2026-yil noyabrgacha) B2B va ishlab chiqarishda bitta lid taxminan 1,89 dollar turadi: Toshkentda 2,18 dollar, viloyatlarda 1,33 dollar. Bular reklama raqamlari, sotuv emas.
 

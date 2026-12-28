@@ -49,7 +49,7 @@ O‘zbekistonda shartnoma ko‘pincha ikki tilda tuziladi va mayda farq katta ba
 
 ## Level Marketing tajribasi: hisobotda reja va haqiqat
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, 50 dan ortiq loyihada qatnashganmiz. Ishimizda solishtirish doim bor: 6 bosqichli jarayonda strategiyani reja va haqiqat bo‘yicha tekshiramiz, oxirida boshlang‘ich holat bilan yakuniy holatni taqqoslaymiz va oylik hisobotni mijoz ofisida shaxsan ko‘rsatamiz.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, 200 dan ortiq loyihada qatnashganmiz. Ishimizda solishtirish doim bor: 6 bosqichli jarayonda strategiyani reja va haqiqat bo‘yicha tekshiramiz, oxirida boshlang‘ich holat bilan yakuniy holatni taqqoslaymiz va oylik hisobotni mijoz ofisida shaxsan ko‘rsatamiz.
 
 Maslahat: hujjat yoki takliflarni solishtirganda avval mezonlarni yozing — narx, muddat, kafolat, kim nimani beradi. Mezonsiz jadval chiroyli, lekin qarorga yordam bermaydi. Meta reklamasi bo‘yicha taklif solishtirayotganda ham byudjet, ish haqi va natija ko‘rsatkichini alohida ustunga qo‘ying. Shunday qilsangiz, eng arzon ko‘ringan taklif ichida nima yo‘qligi ham ochiladi va keyin kutilmagan qo‘shimcha to‘lov chiqmaydi. Ikkinchi qoida: kelishilgan o‘zgarishlarni yozma tasdiqlang va yakuniy versiyaning sanasini belgilab qo‘ying. Agentlik takliflarini tekshirishda yordam kerak bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/).
 

@@ -56,7 +56,7 @@ Post the table by the till or in the warehouse so a new employee knows what to d
 
 ## From Level Marketing's experience: a written trail from lead to payment
 
-Level Marketing is a Tashkent marketing agency, three years old, with involvement in more than 50 projects. Our CRM reminds the team about leads that have had no call, and the general advice that follows is that every stage should be visible in a system rather than held in someone's memory.
+Level Marketing is a Tashkent marketing agency, three years old, with involvement in more than 200 projects. Our CRM reminds the team about leads that have had no call, and the general advice that follows is that every stage should be visible in a system rather than held in someone's memory.
 
 Apply it to payment. In the order card keep separate statuses for "awaiting payment", "confirmed in account" and "handed over", with the checker's name. The evening reconciliation of orders against money then takes a few minutes and a fake receipt surfaces the same day. To review the path from an ad enquiry to a sale together, [request a free audit](/en/request/).
 

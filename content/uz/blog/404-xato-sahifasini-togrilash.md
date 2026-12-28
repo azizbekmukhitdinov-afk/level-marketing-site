@@ -62,7 +62,7 @@ Zanjir yaratmang: A sahifa B ga, B esa C ga yo‘naltirilsa, A ni to‘g‘ridan
 
 ## Level Marketing tajribasi: reklama havolasi ham tekshiriladi
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 50 dan ortiq loyiha ustida ishlaganmiz va Meta reklama kabinetlarimiz orqali 700 000 dollardan ortiq byudjet o‘tgan. Ish jarayonimiz olti bosqichdan iborat: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Saytga trafik yuboradigan har qanday reklamada ishga tushirish bosqichi havola ochilishidan boshlanishi kerak.
+Level Marketing — Toshkentdagi marketing agentligi, biz 200 dan ortiq loyiha ustida ishlaganmiz va Meta reklama kabinetlarimiz orqali 700 000 dollardan ortiq byudjet o‘tgan. Ish jarayonimiz olti bosqichdan iborat: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Saytga trafik yuboradigan har qanday reklamada ishga tushirish bosqichi havola ochilishidan boshlanishi kerak.
 
 Maslahatimiz oddiy: e’lonni yoqishdan oldin uning havolasini telefonda o‘zingiz bosing, UTM belgilari bilan birga. Sahifa 404 bersa, to‘langan har bir bosish havoga ketadi, va buni faqat bir necha kundan keyin raqamlardan sezib qolasiz.
 

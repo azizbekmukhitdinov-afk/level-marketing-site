@@ -63,7 +63,7 @@ Misol (shartli): oyiga 2 000 mehmon keladi, 40 tasi ariza qoldiradi — konversi
 
 ## Level Marketing tajribasi: kuzatuv reklama bilan birga
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Reklama faqat odamni sahifaga olib keladi, keyin nima bo‘lishini sahifa hal qiladi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Reklama faqat odamni sahifaga olib keladi, keyin nima bo‘lishini sahifa hal qiladi.
 
 Meta lid-formalari bo‘yicha kabinetlarimizda o‘rtacha lid narxi B2B va ishlab chiqarishda 1,89 dollar, mebelda 4,39 dollar. Ariza saytda emas, Meta formasida yig‘ilganda ham, saytingizga kelgan mehmonlar xatti-harakatini kuzatmasdan reklama xulosasi yarim bo‘ladi. Sahifa va reklamani birga ko‘rish uchun [bepul audit so‘rang](/ariza/).
 

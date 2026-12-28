@@ -99,7 +99,7 @@ The set-up for a post with a button is in [Telegram channel post with a button](
 
 ## From Level Marketing's experience: from course to channel, from channel to enquiry
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of Meta ad budgets managed. In education our portfolio has more than 25 projects.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of Meta ad budgets managed. In education our portfolio has more than 25 projects.
 
 Averages across our ad accounts (cost of a lead-form enquiry, not sales):
 

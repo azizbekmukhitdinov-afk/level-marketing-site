@@ -51,7 +51,7 @@ Chora: har bir furnitura turi uchun minimal qoldiq yoziladi, omborchi har dushan
 
 ## Level Marketing tajribasi: javobsiz qolgan lidlar zanjiri
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qildik. Reklamada beshta nega eng ko‘p asqotadigan joy — «arizalar bor, sotuv yo‘q» vaziyati. Bu yerda birinchi javob odatda «lid sifatsiz» bo‘ladi, lekin uni tekshirmasdan qabul qilmaslikni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qildik. Reklamada beshta nega eng ko‘p asqotadigan joy — «arizalar bor, sotuv yo‘q» vaziyati. Bu yerda birinchi javob odatda «lid sifatsiz» bo‘ladi, lekin uni tekshirmasdan qabul qilmaslikni maslahat beramiz.
 
 Bizning qoidamiz: lidga 30 daqiqa ichida javob berish. O‘z CRM tizimimizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlar haqida jamoaga eslatadi. Shuning uchun zanjirni reklamadan emas, birinchi qo‘ng‘iroqdan boshlang: ariza qachon keldi, kim qo‘ng‘iroq qildi, nima dedi. Faqat shundan keyin auditoriya va kreativga o‘ting.
 

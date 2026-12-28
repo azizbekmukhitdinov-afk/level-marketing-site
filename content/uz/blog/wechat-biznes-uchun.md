@@ -60,7 +60,7 @@ Birinchi savdoni to‘liq oldindan to‘lov bilan boshlamang: avval namuna, keyi
 
 ## Level Marketing tajribasi: tovar import qiladigan egaga sotuv tomoni
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bilan 30 dan ortiq brend va 50 dan ortiq loyihaga xizmat ko‘rsatganmiz, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bilan 30 dan ortiq brend va 200 dan ortiq loyihaga xizmat ko‘rsatganmiz, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
 
 Importyor uchun xulosa shu: tovarni Xitoydan topish — vazifaning yarmi, ikkinchi yarmi uni Toshkentda sotish. Bizning reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (bular reklama raqamlari, sotuv emas): elektronika va asboblar do‘konlarida lid narxi taxminan 0,39 dollar, mebel va interyerda 4,39 dollar, B2B va ishlab chiqarishda 1,89 dollar. Demak, bir xil tovarni Xitoydan olib kelish tannarxi bir xil bo‘lsa ham, uni sotish xarajati toifaga qarab o‘n barobar farq qilishi mumkin.
 

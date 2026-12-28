@@ -37,7 +37,7 @@ A vector database stores text or images as lists of numbers and finds entries wi
 
 ## From Level Marketing's experience: order beats database type
 
-Level Marketing is a three-year-old marketing agency in Tashkent; more than 50 projects have passed through our ad accounts. The average cost of a Meta lead-form lead in our accounts is about $1.59 in education and $1.89 in B2B and manufacturing. Every lead is a new row, and a lost row is lost ad money.
+Level Marketing is a three-year-old marketing agency in Tashkent; more than 200 projects have passed through our ad accounts. The average cost of a Meta lead-form lead in our accounts is about $1.59 in education and $1.89 in B2B and manufacturing. Every lead is a new row, and a lost row is lost ad money.
 
 In our own CRM an AI assistant reminds the team about leads that were never called. The practical advice: before choosing a database type, make three fields mandatory on every record: source, owner and status. Without them even a powerful system cannot say whose customer this is or where they came from.
 

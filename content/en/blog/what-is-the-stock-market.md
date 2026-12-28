@@ -63,7 +63,7 @@ A rarely traded security may not sell quickly at the price you want.
 
 ## From Level Marketing's experience: in finance, explain rather than promise
 
-Level Marketing is a marketing agency in Tashkent with three years of work and more than 50 projects, including over five business service companies. In advertising financial services we advise not to promise a particular return but to explain how the product works and what can go wrong. It is honest with the audience and fits platform rules.
+Level Marketing is a marketing agency in Tashkent with three years of work and more than 200 projects, including over five business service companies. In advertising financial services we advise not to promise a particular return but to explain how the product works and what can go wrong. It is honest with the audience and fits platform rules.
 
 Educational content works well: a short video answers one question such as "what is a bond". In education the average lead-form cost in our ad accounts is $1.59, and a free first step lowers it further. Try to reply within 30 minutes. To review your content plan, [request a free audit](/en/request/). A source and date under a short video also add trust.
 

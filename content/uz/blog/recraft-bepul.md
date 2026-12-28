@@ -77,7 +77,7 @@ Oylik obuna kreditlari keyingi oyga o‘tmaydi. Shuning uchun ish to‘plangan o
 
 ## Level Marketing tajribasi: bepul sinov — qaror emas, tekshiruv
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi va 50 dan ortiq loyiha qilgan. Vizual vositani bitta savol bilan baholashni maslahat beramiz: u reklama yoki kontentda nimani o‘zgartiradi?
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi va 200 dan ortiq loyiha qilgan. Vizual vositani bitta savol bilan baholashni maslahat beramiz: u reklama yoki kontentda nimani o‘zgartiradi?
 
 Amaliy maslahat: tekin kreditlarni tasodifiy rasmlarga sarflamang. Haqiqiy vazifadan bittasini oling, masalan menyu uchun oltita ikonka, va uch narsani tekshiring: kichik o‘lchamda o‘qiladimi, bir uslubda chiqdimi, tozalashga qancha vaqt ketdi. Bizda Reels 48 soat ichida tayyorlanadi, va qisqa muddatda tuzatish vaqti ham hisobga kiradi: shuning uchun tozalashga ketgan daqiqalarni yozib qo‘ying. Ikkinchi maslahat: rasmni taklifdan oldin tanlamang. Avval mijozga nima va’da qilishingizni bir jumlada yozing, ikonka yoki bezak shunga xizmat qilsin. Natija yoqsa, ishga mo‘ljallangan nusxani pullik rejada qaytadan yarating: tekin rejadagi rasm tijoratga berilmagan. Reklama materiallaringizni birga ko‘rish uchun [bepul auditga ariza](/ariza/) qoldiring.
 

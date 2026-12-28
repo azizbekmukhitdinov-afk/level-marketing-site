@@ -46,7 +46,7 @@ Keep one idea per frame: one or two short sentences in large text, so it works w
 
 ## From Level Marketing's experience: stories support ads, they don't replace them
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 50 projects behind us. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our advice from that work: give the first Stories frame its own time, because if it does not hold people, the other four are never seen.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 200 projects behind us. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our advice from that work: give the first Stories frame its own time, because if it does not hold people, the other four are never seen.
 
 Stories work especially well where an expert's face does the selling; you can see such work in [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/). Reply speed matters too: our rule is to answer a lead within 30 minutes. If a "CAKE" or "PRICE" message from a story waits until evening, the effect is wasted.
 

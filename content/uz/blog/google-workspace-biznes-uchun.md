@@ -61,7 +61,7 @@ Muhim ogohlantirish: hisobni to‘g‘ridan-to‘g‘ri o‘chirish xodimning Dr
 
 ## Level Marketing tajribasi: fayllar odamga emas, kompaniyaga tegishli bo‘lsin
 
-Level Marketing — Toshkentdagi agentlik: bizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ko‘p reklama byudjeti boshqarilgan. Shu hajmdagi jamoada asosiy tavakkal xodimning shaxsiy hisobida qolib ketgan fayllar va ruxsatlardir.
+Level Marketing — Toshkentdagi agentlik: bizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ko‘p reklama byudjeti boshqarilgan. Shu hajmdagi jamoada asosiy tavakkal xodimning shaxsiy hisobida qolib ketgan fayllar va ruxsatlardir.
 
 Biz mijoz bilan ishlashni 6 qadamda quramiz: brif va "A nuqtasi", strategiya (reja va haqiqat), kontent, ishga tushirish, optimallashtirish, hisobot va "B nuqtasi". Har qadamning natijasi hujjat yoki jadval; ular kompaniya hisobida va umumiy papkada turishi kerak. Mutaxassisning bonusi mijoz ishni davom ettirishiga bog‘liq, shuning uchun mijoz tarixi xodim almashganda ham saqlanishi shart. Sizga amaliy qoida: har mijoz yoki loyiha uchun bitta umumiy papka, egasi kompaniya hisobi (shaxsiy emas); xodim kirishi rolga qarab beriladi; admin bir yilda bir marta kimda qanday ruxsat borligini ko‘rib chiqadi.
 

@@ -133,7 +133,7 @@ Note that claims such as "the best", "No. 1" and "100% guaranteed" need proof an
 
 ## From Level Marketing's experience: how a name looks in an ad
 
-We are a marketing agency in Tashkent: three years in business, 50+ projects and more than $700,000 of ad budgets managed in Meta accounts. In education we have 25+ projects. Averages across our ad accounts (lead-form ads; these are ad numbers, not sales):
+We are a marketing agency in Tashkent: three years in business, 200+ projects and more than $700,000 of ad budgets managed in Meta accounts. In education we have 25+ projects. Averages across our ad accounts (lead-form ads; these are ad numbers, not sales):
 
 | Metric | Education, average |
 |---|---|

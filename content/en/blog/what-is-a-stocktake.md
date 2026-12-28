@@ -67,7 +67,7 @@ The net gap is −720,000 UZS, but the extra kettle must not be used to "cover" 
 
 ## From Level Marketing's experience: comparing plan with fact
 
-We are a Tashkent agency, three years old, with more than 50 projects. The logic of a stocktake applies to marketing too: if you do not regularly compare report figures with reality, differences pile up. In our six-step process the strategy is kept as plan versus actual and ends in a report; we present the monthly report in person at the client's office.
+We are a Tashkent agency, three years old, with more than 200 projects. The logic of a stocktake applies to marketing too: if you do not regularly compare report figures with reality, differences pile up. In our six-step process the strategy is kept as plan versus actual and ends in a report; we present the monthly report in person at the client's office.
 
 Practical advice for a shop owner: count before launching an ad campaign. Advertising an item that the records show but the shelf does not costs money and trust. Then correct your [inventory accounting](/en/blog/what-is-inventory-accounting/) sheet so that next week starts with clean numbers.
 

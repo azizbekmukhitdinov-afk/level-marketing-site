@@ -59,7 +59,7 @@ Scoring is an automated model that assigns points to data, while underwriting is
 
 ## From Level Marketing's experience: sorting leads is a small underwriting
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and more than 50 projects. Sales teams face a similar question: which enquiry deserves a manager's time first.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and more than 200 projects. Sales teams face a similar question: which enquiry deserves a manager's time first.
 
 Across our ad accounts, the average lead-form cost is $1.89 in B2B and production and $2.02 in real estate and construction. That is the price of an enquiry, not of a sale: a cheap lead that nobody filters eats up the sales team's day. So we aim to reply to a lead within 30 minutes, and the AI assistant in our own CRM checks the quality of sales calls and flags leads that never got a call.
 

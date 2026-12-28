@@ -80,7 +80,7 @@ This group keeps the salon account alive even when masters change.
 
 ## From Level Marketing's experience: how a salon video reaches a booking
 
-Most is lost in a salon Reel in the minutes after the video: a person got interested, wrote, and the reply came later. We are Level Marketing, an agency in Tashkent: 3 years, 25+ specialists (paid ads, SMM, video, analytics), 30+ brands, more than 50 projects and more than $700 000 in ad budgets in Meta accounts.
+Most is lost in a salon Reel in the minutes after the video: a person got interested, wrote, and the reply came later. We are Level Marketing, an agency in Tashkent: 3 years, 25+ specialists (paid ads, SMM, video, analytics), 30+ brands, more than 200 projects and more than $700 000 in ad budgets in Meta accounts.
 
 Practical rules:
 

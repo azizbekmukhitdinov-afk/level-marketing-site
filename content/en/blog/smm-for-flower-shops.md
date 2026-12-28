@@ -79,7 +79,7 @@ Such frames remove the question "will the courier be late?" in advance. Promise 
 
 ## From Level Marketing's experience: what we measure in a flower shop's SMM
 
-We are a Tashkent agency, three years old. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, and across more than 50 projects we have managed over $700,000 of ad budgets. We have no separate figures for flower shops, so we don't quote ad costs here, only working methods from practice.
+We are a Tashkent agency, three years old. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, and across more than 200 projects we have managed over $700,000 of ad budgets. We have no separate figures for flower shops, so we don't quote ad costs here, only working methods from practice.
 
 First, reply speed. We answer a lead within 30 minutes and made that our own rule. In flowers 30 minutes is often too long, so someone has to be on duty in Direct.
 

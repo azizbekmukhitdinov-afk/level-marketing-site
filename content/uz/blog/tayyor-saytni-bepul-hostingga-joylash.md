@@ -49,7 +49,7 @@ GitHub Pages’da repozitoriy sozlamalarida Pages bo‘limidan manba tanlanadi; 
 
 ## Level Marketing tajribasi: hosting emas, arizaning yetib kelishi
 
-Level Marketing — Toshkentdagi marketing agentligi, jamoada 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha qilganmiz. Bepul hosting sinov uchun yaxshi, ammo reklama pulini yo‘naltirishdan oldin bitta savolga javob bering: forma ma’lumoti qayerga tushadi va kim ko‘radi? Bizning maqsadimiz — arizaga 30 daqiqa ichida javob berish, shu sababli xabarnomani tekshirmasdan sahifani e’lon qilmaslikni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentligi, jamoada 25 dan ortiq mutaxassis bor, 200 dan ortiq loyiha qilganmiz. Bepul hosting sinov uchun yaxshi, ammo reklama pulini yo‘naltirishdan oldin bitta savolga javob bering: forma ma’lumoti qayerga tushadi va kim ko‘radi? Bizning maqsadimiz — arizaga 30 daqiqa ichida javob berish, shu sababli xabarnomani tekshirmasdan sahifani e’lon qilmaslikni maslahat beramiz.
 
 Reklama trafigi ko‘p bo‘lsa, bepul limit tez tugashi mumkin. Oylik ko‘rishlar sonini taxmin qiling va sahifadagi rasmlarni siqing. Ma’lumot uchun: hisoblarimizda ta’lim nishasida lid formasi o‘rtacha $1,59 turadi — ko‘pincha sayt o‘rniga Meta lid formasini ham sinab ko‘rsa bo‘ladi, bu reklama ko‘rsatkichi, sotuv emas.
 

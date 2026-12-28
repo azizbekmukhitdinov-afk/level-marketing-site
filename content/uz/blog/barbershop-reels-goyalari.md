@@ -84,7 +84,7 @@ Birinchi kadrda 3–5 so‘zli yozuv bo‘lsin. Interfeys yuqori va pastdagi mat
 
 ## Level Marketing tajribasi: barbershop videosi nimaga qarab baholanadi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet.
 
 Bizda video bilan ishlashning poydevori tahlil: taxminan 3 000 ta o‘z reklama videomizni matnga aylantirib, hook rate, hold rate va lid narxini yonma-yon qo‘yib chiqqanmiz. Shu tajribadan barbershop egasiga amaliy maslahat: videoni «chiroyli chiqdimi» deb emas, uchta raqam bilan baholang.
 

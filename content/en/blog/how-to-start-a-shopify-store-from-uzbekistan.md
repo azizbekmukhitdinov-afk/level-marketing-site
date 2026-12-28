@@ -47,7 +47,7 @@ For local sales only, [Tilda or WordPress](/en/blog/tilda-vs-wordpress/), a Tele
 
 ## From Level Marketing's experience: store first, traffic second
 
-Level Marketing is a marketing agency in Tashkent; we have worked on 50+ projects and managed over $700,000 of ad budgets. In our ad accounts, electronics and tool stores average $0.39 per lead-form enquiry, $0.16–0.47 with an instalment offer. These are Meta lead-form figures, not website sales.
+Level Marketing is a marketing agency in Tashkent; we have worked on 200+ projects and managed over $700,000 of ad budgets. In our ad accounts, electronics and tool stores average $0.39 per lead-form enquiry, $0.16–0.47 with an instalment offer. These are Meta lead-form figures, not website sales.
 
 Advertising a product that cannot yet be paid for wastes the money.
 

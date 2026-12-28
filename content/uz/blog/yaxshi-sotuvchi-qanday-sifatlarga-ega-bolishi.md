@@ -51,7 +51,7 @@ Suhbatni eshitib, har bandga 0–2 ball qo‘ying:
 
 ## Level Marketing tajribasi: qo‘ng‘iroq sifatini ko‘rish
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz, 50 dan ortiq loyihamiz bor. Savdo suhbatining sifatini o‘zimizning CRMdagi sun’iy intellekt yordamchisi tekshiradi; qo‘ng‘iroq qilinmagan lid bo‘lsa, jamoaga eslatma beradi. Lidga 30 daqiqa ichida javob berishga intilamiz.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz, 200 dan ortiq loyihamiz bor. Savdo suhbatining sifatini o‘zimizning CRMdagi sun’iy intellekt yordamchisi tekshiradi; qo‘ng‘iroq qilinmagan lid bo‘lsa, jamoaga eslatma beradi. Lidga 30 daqiqa ichida javob berishga intilamiz.
 
 Biznes egasiga maslahat: sotuvchini xotiraga qarab emas, yozilgan suhbatlarga qarab baholang va shaxsga doir ma’lumot qoidalariga rioya qiling. Reklama arizalari bilan ishlashni ham tekshiring: [bepul audit arizasi](/ariza/) qoldirishingiz mumkin.
 

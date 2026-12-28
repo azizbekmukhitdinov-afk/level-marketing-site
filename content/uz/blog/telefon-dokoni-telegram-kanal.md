@@ -81,7 +81,7 @@ Haftada 7 post: 2 narx, 5 boshqa. Oyiga taxminan 28 post. Doimiy rubrikalar mijo
 
 ## Level Marketing tajribasi: elektronika savdosida Telegram va nasiya
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihani yuritgan. Elektronika va asbob-uskunalar do‘konlari bilan 5 dan ortiq loyihada ishlaganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 25 dan ortiq mutaxassis bilan 200 dan ortiq loyihani yuritgan. Elektronika va asbob-uskunalar do‘konlari bilan 5 dan ortiq loyihada ishlaganmiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha: bu nishada Meta lid-forma reklamasidan bitta so‘rov narxi taxminan $0,39, nasiya taklif qilinganda esa $0,16–0,47 oralig‘ida. Bu reklama raqamlari, sotuv emas. Mijoz uchun xulosa shunday: nasiya telefon savdosining asosiy taklifi, shuning uchun kanalning birinchi qadalgan posti ham nasiya shartini ko‘rsatishi kerak.
 

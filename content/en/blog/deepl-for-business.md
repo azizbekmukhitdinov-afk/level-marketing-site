@@ -69,7 +69,7 @@ General approach: [AI translation for business](/en/blog/ai-translation-for-busi
 
 ## From Level Marketing's experience: AI drafts, a person answers
 
-We are a marketing agency in Tashkent: 3 years of work, more than 50 projects, and more than $700,000 of Meta ad budgets managed. Our team has 25+ specialists in targeting, SMM, video and analytics.
+We are a marketing agency in Tashkent: 3 years of work, more than 200 projects, and more than $700,000 of Meta ad budgets managed. Our team has 25+ specialists in targeting, SMM, video and analytics.
 
 Our experience with AI is practical. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead: our rules on hooks and video length come from that analysis. A machine produces text fast, but a person draws the conclusion. The same goes for translation: DeepL is a quick draft, but do not publish ad or contract text until a native speaker has read it.
 

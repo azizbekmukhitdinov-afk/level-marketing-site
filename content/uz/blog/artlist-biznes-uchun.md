@@ -59,7 +59,7 @@ Nimalar tasdiqlanmagan: rasmiy matnlarda O‘zbekistondan ro‘yxatdan o‘tish 
 
 ## Level Marketing tajribasi: ko‘chmas mulk videosi va reklama raqamlari
 
-Ko‘chmas mulk uchun video odatda reklama va qarorga uzoq yo‘l bilan bog‘liq, shuning uchun footage va musiqa litsenziyasini oldindan tekshirgan ma’qul. Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan.
+Ko‘chmas mulk uchun video odatda reklama va qarorga uzoq yo‘l bilan bog‘liq, shuning uchun footage va musiqa litsenziyasini oldindan tekshirgan ma’qul. Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan.
 
 Video lid keltirgandan keyin gap tezlikda: lidga 30 daqiqa ichida javob berish qoidasini jamoangizga yozib qo‘ying. CRM’imizdagi AI yordamchi qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi; sizda bunday vosita bo‘lmasa ham, oddiy jadval va javobgar xodim shu vazifani bajaradi. Ko‘chmas mulkda video faqat qiziqish uyg‘otadi, kvartirani esa tezkor suhbat sotadi.
 

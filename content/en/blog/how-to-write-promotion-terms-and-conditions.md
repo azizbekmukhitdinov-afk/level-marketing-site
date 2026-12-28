@@ -66,7 +66,7 @@ Hiding important information or making it unreadable may count as improper adver
 
 ## From Level Marketing's experience: terms come before ad copy
 
-Level Marketing is a Tashkent marketing agency with more than 50 projects and over 25 specialists. In our six-step process strategy comes before content. We advise the same order for promotions: write the terms on one page, have the owner and cashier read and confirm them, then produce images and video.
+Level Marketing is a Tashkent marketing agency with more than 200 projects and over 25 specialists. In our six-step process strategy comes before content. We advise the same order for promotions: write the terms on one page, have the owner and cashier read and confirm them, then produce images and video.
 
 The reason is simple: if staff learn the terms from the ad, the argument with a customer starts in the shop. Honouring the promise the same way at every till keeps the chance of a return visit. We can check your promotion before it goes into ads in a [free audit](/en/request/).
 

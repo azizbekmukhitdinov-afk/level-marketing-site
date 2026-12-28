@@ -87,7 +87,7 @@ Bu tartib ham o‘zingizning saytingiz bo‘lsa, ham mijozniki bo‘lsa bir xil.
 
 ## Level Marketing tajribasi: sayt kirishi va reklama
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyihada reklama yuritgan. Reklama ko‘pincha mijozning saytiga yoki ariza sahifasiga olib boradi, shuning uchun hosting va panel nazorati aynan egasida bo‘lishi kerak: reklama byudjeti sarflanayotganda sayt ochilmasa yoki forma ishlamasa, har soat pul yo‘qotiladi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 200 dan ortiq loyihada reklama yuritgan. Reklama ko‘pincha mijozning saytiga yoki ariza sahifasiga olib boradi, shuning uchun hosting va panel nazorati aynan egasida bo‘lishi kerak: reklama byudjeti sarflanayotganda sayt ochilmasa yoki forma ishlamasa, har soat pul yo‘qotiladi.
 
 Amaliy tavsiya: cPanel kirish ma’lumotini fayl ichida emas, parol menejerida saqlang va faqat shu ishni bajarayotgan odamga alohida kirish bering (hoster imkon bersa, alohida foydalanuvchi). Ish tugagach kirishni yoping. Bu eng arzon xavfsizlik chorasi: u 25 kishilik jamoada ham, bitta egali kichik biznesda ham ishlaydi.
 

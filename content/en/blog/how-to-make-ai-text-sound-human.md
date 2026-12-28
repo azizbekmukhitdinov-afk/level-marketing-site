@@ -66,7 +66,7 @@ More options are in [AI rewriting tools](/en/blog/ai-rewriting-tools/).
 
 ## From Level Marketing's experience: borrow the customer's voice
 
-We are a marketing agency in Tashkent with three years of work and more than 50 projects. In our six-step process content follows strategy. We transcribed about 3,000 of our own ad videos and compared hold rate, hook rate and lead cost; our rules for openings and video length come from that.
+We are a marketing agency in Tashkent with three years of work and more than 200 projects. In our six-step process content follows strategy. We transcribed about 3,000 of our own ad videos and compared hold rate, hook rate and lead cost; our rules for openings and video length come from that.
 
 Our advice: before editing an AI draft, take three real customer sentences from sales: what they fear, what they ask and why they delay. Put them at the start and the text sounds alive. In education a free first step, such as a trial lesson or master class, makes leads several times cheaper, so offer a clear first step in your copy too.
 

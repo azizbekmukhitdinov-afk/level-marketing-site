@@ -54,7 +54,7 @@ Removing a voice from a song gives you no rights to it. Using an instrumental or
 
 ## From Level Marketing's experience: sound is half the video
 
-Level Marketing is a marketing agency in Tashkent. In 3 years we have had more than 50 projects, and we studied about 3,000 of our own ad videos, comparing hooks, hold rate and lead cost. Our video rules come from that analysis, and Reels are produced in 48 hours.
+Level Marketing is a marketing agency in Tashkent. In 3 years we have had more than 200 projects, and we studied about 3,000 of our own ad videos, comparing hooks, hold rate and lead cost. Our video rules come from that analysis, and Reels are produced in 48 hours.
 
 A practical tip: do not film in a noisy place hoping AI will clean it. Keep the microphone close, add soft furnishings and listen to a 10-second test before shooting. Treat processing as a backup. This matters where many videos are needed, such as learning centres: across our accounts an education lead averages 1.59 dollars, and the teacher's speech must be clear. To review your ad videos together, [request a free audit](/en/request/).
 

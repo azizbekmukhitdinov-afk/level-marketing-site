@@ -64,7 +64,7 @@ For budgets see [planning a marketing budget](/en/blog/planning-a-marketing-budg
 
 ## From Level Marketing's experience: different proof at each stage
 
-Level Marketing is a marketing agency in Tashkent; more than 30 brands trust us and we have done over 50 projects. Lead costs in our ad accounts vary sharply by niche: about $1.59 on average in education and $4.39 in furniture and interiors. At any stage, measure your own figure.
+Level Marketing is a marketing agency in Tashkent; more than 30 brands trust us and we have done over 200 projects. Lead costs in our ad accounts vary sharply by niche: about $1.59 on average in education and $4.39 in furniture and interiors. At any stage, measure your own figure.
 
 Our advice: at launch test one channel thoroughly, in growth strengthen how enquiries are handled, in maturity work with repeat customers. Our own standard is to answer a lead within 30 minutes; in a growing team the unanswered enquiry is the first thing lost.
 

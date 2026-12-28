@@ -106,7 +106,7 @@ Asosiy xarajat — pul emas, tinglash va tanlash vaqti. Shuning uchun prompt yoz
 
 ## Level Marketing tajribasi: musiqa videoning ushlab turishiga qanday ta’sir qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Video biz uchun markaziy ish: Reels’ni 48 soatda ishlab chiqaramiz, taxminan 3 000 reklama videomizni yozib olib, hook rate, hold rate va lid narxini solishtirganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 200 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Video biz uchun markaziy ish: Reels’ni 48 soatda ishlab chiqaramiz, taxminan 3 000 reklama videomizni yozib olib, hook rate, hold rate va lid narxini solishtirganmiz.
 
 Musiqa haqida o‘zimizning xulosamiz oddiy va Suno’ga ham taalluqli: musiqani «yoqadi-yoqmaydi» bilan emas, videoning ushlab turish ko‘rsatkichi bilan baholaymiz. Biz Suno’da yaratilgan trek haqida sotuv natijalarini keltirmaymiz; bu — sinash usuli. Shuning uchun amaliy qoida:
 

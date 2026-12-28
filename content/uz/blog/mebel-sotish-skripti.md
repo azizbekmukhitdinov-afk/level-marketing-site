@@ -60,7 +60,7 @@ O‘lchov bepul bo‘lsa ayting, pullik bo‘lsa oldindan ogohlantiring. Tashrif
 
 ## Level Marketing tajribasi: mebel arizalari
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz. Portfelimizda mebel, interyer va uy tovarlari bo‘yicha 20 dan ortiq biznes bor. Reklama kabinetlarimizda bu nishada lid-forma orqali o‘rtacha lid narxi $4,39, tayyor mebel va matraslarda $0,2 dan $3 gacha, Direct yozishmalari esa taxminan $1,2. Bu reklama raqami, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qilganmiz. Portfelimizda mebel, interyer va uy tovarlari bo‘yicha 20 dan ortiq biznes bor. Reklama kabinetlarimizda bu nishada lid-forma orqali o‘rtacha lid narxi $4,39, tayyor mebel va matraslarda $0,2 dan $3 gacha, Direct yozishmalari esa taxminan $1,2. Bu reklama raqami, sotuv emas.
 
 Ariza qimmatroq bo‘lgani uchun skript muhim: har bir murojaatga 30 daqiqa ichida javob bering va o‘lchovga yetib bormagan sababni yozing. Arzon ariza emas, o‘lchovga kelganlar soni hisoblansin. Mebel reklamasi va skriptini birga ko‘rib chiqish uchun [bepul auditga yozing](/ariza/).
 

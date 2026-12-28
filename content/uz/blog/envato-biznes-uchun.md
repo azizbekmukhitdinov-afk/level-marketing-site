@@ -87,7 +87,7 @@ Mezonlarni tekshirish uchun alohida maqolalar: [Freepik AI nima: Magnific, narx 
 
 ## Level Marketing tajribasi: shablon va musiqa emas, hook hal qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor. 50 dan ortiq loyiha bilan ishlaganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor. 200 dan ortiq loyiha bilan ishlaganmiz.
 
 Stock va shablonlar vaqtni tejaydi, lekin reklamaning natijasini ular belgilamaydi. Biz o‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz; videoning boshlanishi va uzunligi bo‘yicha qoidalarimiz shundan chiqqan. Amaliy qoida: shablon kirishi uzun bo‘lmasin. Chiroyli 3 soniyalik logotip animatsiyasi hook’ni yeb qo‘yadi, odam birinchi soniyalarda gap eshitmasa, ketadi.
 

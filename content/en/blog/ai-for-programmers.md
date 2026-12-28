@@ -89,7 +89,7 @@ At an illustrative rate of 150,000 soums an hour, 38 hours is 5,700,000 soums an
 
 ## From Level Marketing's experience: AI, speed and control
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists (target, SMM, video, analytics), more than 50 projects and over $700,000 in ad budgets managed in Meta accounts. We are not a software studio, so we speak not about code quality but about what a client can see.
+Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists (target, SMM, video, analytics), more than 200 projects and over $700,000 in ad budgets managed in Meta accounts. We are not a software studio, so we speak not about code quality but about what a client can see.
 
 First, the AI assistant in our CRM checks the quality of sales calls and reminds the team about leads with no call. This is the most useful kind of AI use: repeating control that people skip. Second, we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Doing it by hand was impossible; with AI it became a system, but the conclusions from the numbers are drawn by a person.
 

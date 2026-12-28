@@ -50,7 +50,7 @@ Illustrative calculation: 12 children paying 700,000 soums a month give 8,400,00
 
 ## From Level Marketing's experience: testing a new offer with ads
 
-We are a marketing agency in Tashkent, 3 years old, with more than 50 projects and over $700,000 of ad budgets managed. A blue ocean looks convincing on paper, but advertising shows whether demand is real.
+We are a marketing agency in Tashkent, 3 years old, with more than 200 projects and over $700,000 of ad budgets managed. A blue ocean looks convincing on paper, but advertising shows whether demand is real.
 
 Across our ad accounts the average cost per lead in education is $1.59, and a free first step such as a trial lesson or a master class makes leads several times cheaper. So we advise against opening the whole new format at once. First collect sign-ups for a free session on a small budget and see who actually responds.
 

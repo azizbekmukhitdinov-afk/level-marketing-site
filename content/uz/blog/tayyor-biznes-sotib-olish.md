@@ -50,7 +50,7 @@ Javoblarni yozib oling va hujjat bilan solishtiring.
 
 ## Level Marketing tajribasi: reklama tarixi nima deydi
 
-Level Marketing 50 dan ortiq loyihada ishlagan Toshkent marketing agentligi. «Mijozlar o‘zi keladi» degan gapni tekshiring: uning ortida doimiy reklama sarfi turgan bo‘lishi mumkin. Sotib olishdan oldin oxirgi oylardagi reklama xarajati va arizalar sonini so‘rang. Sarf to‘xtasa, tushum ham kamayishi mumkin.
+Level Marketing 200 dan ortiq loyihada ishlagan Toshkent marketing agentligi. «Mijozlar o‘zi keladi» degan gapni tekshiring: uning ortida doimiy reklama sarfi turgan bo‘lishi mumkin. Sotib olishdan oldin oxirgi oylardagi reklama xarajati va arizalar sonini so‘rang. Sarf to‘xtasa, tushum ham kamayishi mumkin.
 
 Maslahatimiz: reklama kabineti va sahifalar yangi egaga o‘tishi shartnomada yozilsin. Reklama kabinetlarimiz bo‘yicha o‘rtacha ariza narxi nishaga qarab farq qiladi, masalan tibbiyotda $0,49, mebel va interyerda $4,39; bu sotuv emas, faqat so‘rov narxi. Sizning nishangizdagi voronkani [bepul auditda](/ariza/) ko‘rib beramiz.
 

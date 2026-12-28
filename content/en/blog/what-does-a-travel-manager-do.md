@@ -64,7 +64,7 @@ Agencies often earn through commission. Illustrative example: a 20,000,000 soum 
 
 ## From Level Marketing's experience: travellers expect quick replies
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects, including 5 in tourism. We have no reliable average for this niche, so we do not quote a lead cost.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects, including 5 in tourism. We have no reliable average for this niche, so we do not quote a lead cost.
 
 Our general rule is to answer a lead within 30 minutes. Someone asking about a trip often writes to several places at once, so being first with precise questions helps. In content and ads, real photos and honest terms persuade better than big promises. We make Reels within 48 hours. To have your sales channel checked, request a [free audit](/en/request/). See also [marketing a travel agency](/en/blog/marketing-a-travel-agency/) and [travel agency Reels scripts](/en/blog/travel-agency-reels-scripts/).
 

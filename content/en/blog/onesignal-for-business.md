@@ -92,7 +92,7 @@ The numbers are not real; they show the formula. Measure your own permission rat
 
 ## From Level Marketing's experience: push and ads in one funnel
 
-We are a marketing agency in Tashkent: 3 years in the market, our founder has 6 years in marketing, 25+ specialists, 30+ brands and more than 50 projects. The practical rule: the more channels you run, the more important source tracking is. Give every channel its own UTM tag and tie orders to it: [UTM tags: how to know where every customer came from](/en/blog/utm-tags/).
+We are a marketing agency in Tashkent: 3 years in the market, our founder has 6 years in marketing, 25+ specialists, 30+ brands and more than 200 projects. The practical rule: the more channels you run, the more important source tracking is. Give every channel its own UTM tag and tie orders to it: [UTM tags: how to know where every customer came from](/en/blog/utm-tags/).
 
 Across our ad accounts: for electronics and tool stores the average lead cost is about $0.39, and with installments offered $0.16–0.47; in furniture a message to Direct costs about $1.2. A Tashkent-only audience is often pricier than the whole country (tools store: $0.68 versus $0.45). For push the lesson is: split subscribers by city, and do not send Tashkent delivery news to people in the regions.
 

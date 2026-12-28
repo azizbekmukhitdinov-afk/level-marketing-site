@@ -129,7 +129,7 @@ Shu hisobda reklama xarajati kurs narxining ~5,5% ini tashkil qiladi. Bo‘lib t
 
 ## Level Marketing tajribasi: avtomaktab va ta’lim sohasida reklama
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $700 000 dan ortiq reklama byudjeti. Ta’lim sohasida (maktablar, o‘quv markazlari, kurslar, trenerlar) 25 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis, 200 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $700 000 dan ortiq reklama byudjeti. Ta’lim sohasida (maktablar, o‘quv markazlari, kurslar, trenerlar) 25 dan ortiq loyihamiz bor.
 
 Reklama kabinetlarimiz bo‘yicha (lid-forma reklamalari, 2026-yil noyabrgacha) ta’lim sohasi raqamlari:
 

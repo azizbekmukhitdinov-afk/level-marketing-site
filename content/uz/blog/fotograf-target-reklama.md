@@ -81,7 +81,7 @@ Bolalar suratlarini reklamada ishlatishdan oldin ota-onaning yozma roziligi kera
 
 ## Level Marketing tajribasi: portfolio va tezkor javob reklamada
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $700 000 dan ortiq reklama byudjeti. Bu tajribadan fotograf uchun ham bir nechta amaliy qoida kelib chiqadi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $700 000 dan ortiq reklama byudjeti. Bu tajribadan fotograf uchun ham bir nechta amaliy qoida kelib chiqadi.
 
 Birinchisi — kreativ haqida. Biz taxminan 3 000 ta o‘z reklama videomizni matnga o‘tkazib, ularning hook rate, hold rate va lid narxini solishtirdik. Shu tahlildan chiqqan qoida fotograf uchun ham to‘g‘ri: odam birinchi soniyalarda to‘xtashi kerak, shuning uchun videoni eng yaxshi kadrdan boshlang, tayyorgarlik va uzoq tanishuvdan emas. Rasmlar uchun ham xuddi shunday: karuselning birinchi slaydi eng kuchli ish bo‘lsin.
 

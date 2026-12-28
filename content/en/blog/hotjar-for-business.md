@@ -65,7 +65,7 @@ When a visitor is about to leave, ask one question: "What stopped you from sendi
 
 ## From Level Marketing's experience: know your lead cost before analysing the page
 
-We are a marketing agency in Tashkent: 3 years of work, more than 50 projects and more than $700,000 of ad budgets managed. A working rule for tools like Hotjar: find out what a lead costs first, then decide how much time the page deserves. Across our ad accounts, the average lead cost (Meta lead-form ads, data to November 2026) varies sharply by niche:
+We are a marketing agency in Tashkent: 3 years of work, more than 200 projects and more than $700,000 of ad budgets managed. A working rule for tools like Hotjar: find out what a lead costs first, then decide how much time the page deserves. Across our ad accounts, the average lead cost (Meta lead-form ads, data to November 2026) varies sharply by niche:
 
 | Niche | Average lead cost |
 |---|---|

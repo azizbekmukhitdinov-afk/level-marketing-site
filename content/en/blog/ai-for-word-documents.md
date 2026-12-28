@@ -78,7 +78,7 @@ A full proposal template is in [commercial proposals with AI](/en/blog/ai-commer
 
 ## From Level Marketing's experience: speed and accuracy in documents
 
-The costliest delay is the first reply to a client. Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands and 50+ projects, and more than $700,000 of Meta ad budgets managed.
+The costliest delay is the first reply to a client. Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands and 200+ projects, and more than $700,000 of Meta ad budgets managed.
 
 Three agency habits carry over to documents.
 

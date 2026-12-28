@@ -54,7 +54,7 @@ Biznes uchun hisob oddiy: bitta xodimning ish kompyuteri ostidagi mijozlar bazas
 
 ## Level Marketing tajribasi: hisobot va mijozlar jadvali uchun bitta fayl
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 50 dan ortiq loyiha, 30 dan ortiq brend va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Har oy mijozga hisobotni uning ofisida shaxsan taqdim etamiz, shuning uchun raqamlar bir manbadan kelishi muhim.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 200 dan ortiq loyiha, 30 dan ortiq brend va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Har oy mijozga hisobotni uning ofisida shaxsan taqdim etamiz, shuning uchun raqamlar bir manbadan kelishi muhim.
 
 Bu tajribadan olingan qoida Microsoft 365 tanlayotgan egasiga ham tegishli: ofis dasturlari narxi emas, **fayl tartibi** pul yo‘qotadi. Lidga 30 daqiqa ichida javob berishni qoida qilganmiz, bu esa lidlar jadvali bir joyda, hamma uchun ochiq va bitta egaga ega bo‘lishini talab qiladi. Excel faylini OneDrive’ga qo‘yib, ulashish orqali tahrir huquqini bering — nusxalar «_final_2» kabi ko‘paymaydi.
 

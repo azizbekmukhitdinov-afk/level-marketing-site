@@ -83,7 +83,7 @@ Trafik bir xil, lekin aniq bio va bitta havola bilan yozilganlar 4 dan 8 gacha o
 
 ## Level Marketing tajribasi: ekspert profili va birinchi seans
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqargan jamoamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqargan jamoamiz.
 
 Ekspertlar va shaxsiy brendlar bilan 5 dan ortiq loyihada ishlaganmiz. Bu sohada ishonchli lid narxi raqamini keltirmaymiz: bir xil o‘rtacha ko‘rsatkich yo‘q, chunki murojaat narxi mutaxassisning mavzusi, kontenti va profiliga bog‘liq. Shuning uchun biz boshqa narsaga tayanamiz: reklama yoki Reels’dan kelgan odam birinchi bo‘lib profilga kiradi, va profil uni yo‘qotsa, byudjet bekor ketadi.
 

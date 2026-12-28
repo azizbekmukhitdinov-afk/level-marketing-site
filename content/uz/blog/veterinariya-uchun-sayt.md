@@ -75,7 +75,7 @@ Trafikning katta qismi telefondan keladi. Birinchi ekran 3 soniyada yuklansin, r
 
 ## Level Marketing tajribasi: sayt reklamadan keyin ham ishlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqargan. Veterinariya uchun alohida raqam e’lon qilmaymiz: inson klinikalaridagi lid narxini hayvon klinikasiga ko‘chirish noto‘g‘ri bo‘lardi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqargan. Veterinariya uchun alohida raqam e’lon qilmaymiz: inson klinikalaridagi lid narxini hayvon klinikasiga ko‘chirish noto‘g‘ri bo‘lardi.
 
 Saytga oid umumiy kuzatuvlarimiz:
 

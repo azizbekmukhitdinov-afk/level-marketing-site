@@ -51,7 +51,7 @@ Prompt namunasi daraja tavsifi uchun:
 
 ## Level Marketing tajribasi: pullik auditoriya avval ochiq auditoriyadan o‘sadi
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi: 25+ mutaxassis, 30+ brend ishonadi, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq reklama byudjeti. Bu reklama raqamlari, sotuv emas.
+Level Marketing Toshkentda 3 yildan beri ishlaydi: 25+ mutaxassis, 30+ brend ishonadi, 200 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq reklama byudjeti. Bu reklama raqamlari, sotuv emas.
 
 Pullik obuna ochiq auditoriya ustiga quriladi: obunani sotib olish uchun odam avval sizning bepul kontentingizga ishonishi kerak. Reels’ni biz 48 soat ichida tayyorlaymiz, lidga 30 daqiqa ichida javob beramiz. Bu tezlik qoidasini o‘z yopiq klubingizga ham ko‘chiring: yangi obunachi yoki ariza qoldirganga ertasigacha javob bermang.
 

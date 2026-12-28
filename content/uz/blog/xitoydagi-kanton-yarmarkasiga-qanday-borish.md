@@ -51,7 +51,7 @@ Agar safar natijasida 2 000 dona tovar buyurtma qilinsa, safar xarajati har dona
 
 ## Level Marketing tajribasi: ko‘rgazmadan oldin xaridorni aniqlang
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 25 dan ortiq mutaxassisi va 50 dan ortiq loyihasi bor. Ishlab chiqarish va B2B yo‘nalishida portfelimizda 10 dan ortiq loyiha bor. Meta reklama kabinetlarimiz bo‘yicha bu yo‘nalishda o‘rtacha lid narxi 1,89 dollar, viloyatlarda 1,33, Toshkentda 2,18 dollar chiqqan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 25 dan ortiq mutaxassisi va 200 dan ortiq loyihasi bor. Ishlab chiqarish va B2B yo‘nalishida portfelimizda 10 dan ortiq loyiha bor. Meta reklama kabinetlarimiz bo‘yicha bu yo‘nalishda o‘rtacha lid narxi 1,89 dollar, viloyatlarda 1,33, Toshkentda 2,18 dollar chiqqan.
 
 Kanton yarmarkasiga ketayotgan ulgurji savdogar uchun xulosa: safardan oldin kichik so‘rov kampaniyasi bilan do‘kon va distribyutorlardan qaysi tovarni kutayotganini bilib olish mumkin, shunda stendlar orasida ro‘yxat bilan yurasiz. B2B auditoriyada lid formasidan ko‘ra qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlashini ham hisobga olishni maslahat beramiz. Misol uchun [TEH keysi: elektr asboblari ulgurjichisi onlayn savdoga chiqdi — $0,51 dan 18 661 ta murojaat](/blog/keys-teh-elektr-asboblar/). Talab tekshiruvini [bepul auditda](/ariza/) birga rejalashtiramiz.
 

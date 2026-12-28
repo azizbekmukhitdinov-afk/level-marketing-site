@@ -74,7 +74,7 @@ Rule of choice: put the checklist where the employee starts work. If they open T
 
 ## From Level Marketing's experience: lead handling needs a checklist
 
-Our process has 6 steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists and 50+ projects. Our advice to you: write your own process as steps like these and put a check before each next step.
+Our process has 6 steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists and 200+ projects. Our advice to you: write your own process as steps like these and put a check before each next step.
 
 Three facts from practice and the rules that follow:
 

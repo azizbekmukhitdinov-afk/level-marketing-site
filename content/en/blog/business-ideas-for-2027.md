@@ -67,7 +67,7 @@ If you leave your own labour out, the business looks more profitable than it is.
 
 ## From Level Marketing's experience: reading demand from ad data
 
-Level Marketing is a three-year-old agency in Tashkent with more than 50 projects and over $700,000 in ad budgets managed. In our Meta lead-form accounts the average lead cost differs sharply by niche.
+Level Marketing is a three-year-old agency in Tashkent with more than 200 projects and over $700,000 in ad budgets managed. In our Meta lead-form accounts the average lead cost differs sharply by niche.
 
 | Niche | Average lead cost |
 |---|---|

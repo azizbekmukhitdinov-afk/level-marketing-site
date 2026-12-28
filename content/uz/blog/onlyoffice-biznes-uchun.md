@@ -75,7 +75,7 @@ Faqat Desktop Editors noutbukda xat, jadval va taqdimotni .docx va .xlsx moslik 
 
 ## Level Marketing tajribasi: B2B ma’lumotlari va nimani himoya qilish kerak
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyiha va boshqarilgan 700 000 dollardan ortiq reklama byudjeti bilan. B2B va ishlab chiqarish — biz bilgan nisha: unda 10 dan ortiq loyiha bilan ishlaganmiz, Meta lid-forma reklamalarimizda o‘rtacha lid taxminan 1,89 dollar, taxminan 37 000 dollar xarajat va 20 000 lid bo‘yicha. Hududlar kesimida: Toshkentdan tashqarida 1,33 dollar, poytaxtda 2,18 dollar. Bu reklama kabinetlarimizdagi reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyiha va boshqarilgan 700 000 dollardan ortiq reklama byudjeti bilan. B2B va ishlab chiqarish — biz bilgan nisha: unda 10 dan ortiq loyiha bilan ishlaganmiz, Meta lid-forma reklamalarimizda o‘rtacha lid taxminan 1,89 dollar, taxminan 37 000 dollar xarajat va 20 000 lid bo‘yicha. Hududlar kesimida: Toshkentdan tashqarida 1,33 dollar, poytaxtda 2,18 dollar. Bu reklama kabinetlarimizdagi reklama raqamlari, sotuv emas.
 
 B2B egasi uchun bundan chiqadigan xulosa: lidlar ro‘yxati — himoya qilinadigan aktiv. B2B’da ko‘pincha forma emas, qo‘ng‘iroq tugmasi yaxshiroq ishlaydi, shuning uchun telefonlar bir necha kanaldan keladi va ular o‘nlab shaxsiy jadvallarda emas, cheklangan kirishli bitta joyda tugashi kerak. O‘z CRM’imizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan lidlar haqida jamoaga eslatadigan AI yordamchi bor; qaysi vositani tanlamang, lidlar ro‘yxatiga bitta egasi va bitta joy bering.
 

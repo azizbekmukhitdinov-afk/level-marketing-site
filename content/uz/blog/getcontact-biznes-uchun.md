@@ -73,7 +73,7 @@ Sovuq qo‘ng‘iroq qilish uchun alohida raqam ajratib, ariza qoldirgan mijozla
 
 ## Level Marketing tajribasi: reklamadan keyingi qo‘ng‘iroq — pul shu yerda yo‘qoladi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi), sotuv emas.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi), sotuv emas.
 
 | Soha | O‘rtacha lid narxi |
 |---|---|

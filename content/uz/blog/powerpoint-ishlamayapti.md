@@ -55,7 +55,7 @@ Muhim taqdimotning har doim bitta zaxira nusxasi bulutda yoki flesh-xotirada bo�
 
 ## Level Marketing tajribasi: mijoz oldida taqdimot qotsa
 
-Level Marketing — Toshkentdagi marketing agentligi: 50 dan ortiq loyiha, 30 dan ortiq brend. Oylik hisobotni mijoz ofisida shaxsan taqdim qilamiz, shuning uchun texnik tayyorgarlikni jiddiy qabul qilamiz. Uchrashuvdan oldin tavsiya qiladigan tartibimiz:
+Level Marketing — Toshkentdagi marketing agentligi: 200 dan ortiq loyiha, 30 dan ortiq brend. Oylik hisobotni mijoz ofisida shaxsan taqdim qilamiz, shuning uchun texnik tayyorgarlikni jiddiy qabul qilamiz. Uchrashuvdan oldin tavsiya qiladigan tartibimiz:
 
 1. Faylning PDF nusxasi ham bo‘lsin: PowerPoint ochilmasa, ko‘rsatasiz.
 2. Videoni faylga biriktirib, ko‘rsatiladigan kompyuterda bir marta sinang.

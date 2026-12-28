@@ -101,7 +101,7 @@ Nothing can be promised. Check taxes and payments with your accountant and on so
 
 ## From Level Marketing's experience: online retail and CPA maths
 
-We are a marketing agency in Tashkent: 3 years of work, 25+ specialists, more than 50 projects, more than $700,000 of Meta ad budgets managed.
+We are a marketing agency in Tashkent: 3 years of work, 25+ specialists, more than 200 projects, more than $700,000 of Meta ad budgets managed.
 
 For electronics and tools stores the average lead cost across our ad accounts is $0.39; with installments it is $0.16 to $0.47. The practical conclusion: commission in a CPA programme should not cost more than an order costs in your own ads, or the affiliate channel ends up dearer than your paid social. So learn your own cost per order first, then set the commission rate.
 

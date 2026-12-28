@@ -73,7 +73,7 @@ Once you get results, ask three control questions. Is the sample large enough (h
 
 ## From Level Marketing's experience: evidence-based content in education and medicine
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (target, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets managed in Meta accounts. The numbers below are averages across our ad accounts (lead-form ads); they are ad numbers, not sales:
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (target, SMM, video, analytics), 200+ projects and more than $700,000 of ad budgets managed in Meta accounts. The numbers below are averages across our ad accounts (lead-form ads); they are ad numbers, not sales:
 
 | Niche | Average lead cost in our lead-form ads |
 |---|---|

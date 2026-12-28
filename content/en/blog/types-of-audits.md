@@ -50,7 +50,7 @@ By subject, audits cover finance, tax, operations and more. A financial audit re
 
 ## From Level Marketing's experience: starting a marketing check
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and more than 50 projects behind it. Our work follows six steps and begins by recording point A, then strategy, content, launch, optimisation and a point B report. That is the logic of any audit: without a written starting position you have nothing to compare results with.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and more than 200 projects behind it. Our work follows six steps and begins by recording point A, then strategy, content, launch, optimisation and a point B report. That is the logic of any audit: without a written starting position you have nothing to compare results with.
 
 If you are checking advertising costs, we suggest working out the price of one lead first. Across our ad accounts the average cost per Meta lead-form lead is $1.59 in education, $4.39 in furniture and interiors and $2.02 in real estate. These are advertising figures, not sales, so count separately how many leads became customers. If your number is far higher, review the offer and audience. In a [free audit](/en/request/) we look at the account and the sales path together.
 

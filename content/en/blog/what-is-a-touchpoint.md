@@ -44,7 +44,7 @@ Hardly any line costs money, yet every empty cell may cost a student. Copy the t
 
 ## From Level Marketing's experience: the touchpoint right after the ad
 
-We are a marketing agency in Tashkent, three years old, and have worked on more than 50 projects. In our view an ad only opens the first door; the next touchpoint is the answer to the enquiry. That is why replying to a lead within 30 minutes is a working standard for us, and in our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads that have had no call.
+We are a marketing agency in Tashkent, three years old, and have worked on more than 200 projects. In our view an ad only opens the first door; the next touchpoint is the answer to the enquiry. That is why replying to a lead within 30 minutes is a working standard for us, and in our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads that have had no call.
 
 Our practical advice: start your map with the first 24 hours after an enquiry, not with creatives. Who calls, what is sent if nobody picks up, when the second attempt happens — each of these is a touchpoint of its own. Fixing that stretch is often cheaper than raising the ad budget, because new leads would fall into the same hole. If you want an outside view of the weak spot, [ask for a free audit](/en/request/) and we will walk the path from ad to payment with you.
 

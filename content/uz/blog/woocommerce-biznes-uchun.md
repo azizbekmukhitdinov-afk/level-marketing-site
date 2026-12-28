@@ -52,7 +52,7 @@ Kurs, shablon, PDF yoki dasturiy fayl sotuvida WooCommerce «virtual» va «yukl
 
 ## Level Marketing tajribasi: do‘kon qurilishi — yarmi, qolgani trafik
 
-Onlayn do‘kon reklamasiz bo‘sh vitrina. Level Marketing’da 3 yildan beri reklama bilan ishlaymiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 $ dan ortiq byudjet. Elektronika va asbob-uskuna do‘konlari bo‘yicha o‘z reklama kabinetlarimizdagi o‘rtacha lid narxi 0,39 $ (Meta lid-forma reklamalari; bu reklama raqamlari, sotuv emas), muddatli to‘lov ulangan holatda esa 0,16–0,47 $ oralig‘iga tushadi. Mebel va interer esa o‘rtacha 4,39 $.
+Onlayn do‘kon reklamasiz bo‘sh vitrina. Level Marketing’da 3 yildan beri reklama bilan ishlaymiz: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta kabinetlarida 700 000 $ dan ortiq byudjet. Elektronika va asbob-uskuna do‘konlari bo‘yicha o‘z reklama kabinetlarimizdagi o‘rtacha lid narxi 0,39 $ (Meta lid-forma reklamalari; bu reklama raqamlari, sotuv emas), muddatli to‘lov ulangan holatda esa 0,16–0,47 $ oralig‘iga tushadi. Mebel va interer esa o‘rtacha 4,39 $.
 
 Shundan do‘kon egasi uchun xulosa:
 - Muddatli to‘lov (rassrochka)ni savatga ulash lidni sezilarli arzonlashtirishi mumkin: shuning uchun to‘lov modulini tanlaganda bo‘lib to‘lash imkoniyatini ham so‘rang. Batafsil: [Onlayn do‘konda muddatli to‘lov](/blog/onlayn-dokonda-muddatli-tolov/).

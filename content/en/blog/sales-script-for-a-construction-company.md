@@ -59,7 +59,7 @@ See [handling objections](/en/blog/handling-objections/).
 
 ## From Level Marketing's experience: construction enquiries
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects, including over 10 businesses in real estate and construction. Across our ad accounts the average lead-form cost in this niche is about $2.02: $1.29 country-wide and $2.75 in the regions. It is an advertising figure, not a sales result.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects, including over 10 businesses in real estate and construction. Across our ad accounts the average lead-form cost in this niche is about $2.02: $1.29 country-wide and $2.75 in the regions. It is an advertising figure, not a sales result.
 
 Even a cheap lead is useless if the script does not learn budget and timing, because talks without a visit pile up. Reply within 30 minutes and record the outcome in a CRM. See the [Global Avenue case](/en/blog/case-global-avenue/). To check ads and script together, [request a free audit](/en/request/).
 

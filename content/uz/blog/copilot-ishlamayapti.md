@@ -66,7 +66,7 @@ Microsoft yozishicha, Copilot 170 dan ortiq bozorda mavjud; istisnolar Xitoy (Go
 
 ## Level Marketing tajribasi: bitta vositaga bog‘lanib qolmang
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qildik. Har qanday AI vositasi bir kun ishlamay qolishi mumkin, shuning uchun jamoalarga amaliy maslahatimiz shunday.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qildik. Har qanday AI vositasi bir kun ishlamay qolishi mumkin, shuning uchun jamoalarga amaliy maslahatimiz shunday.
 
 Kontent reja, taklif matni va mijozga javob shablonlari faqat chat tarixida qolmasin: ularni umumiy hujjatga saqlang. Har bir muhim ish uchun zaxira yo‘l belgilang, masalan boshqa assistent yoki qo‘lda yozilgan shablon. Ayniqsa mijozga javob tezligi muhim: arizaga 30 daqiqa ichida javob beradigan tartib AI yo‘qligida ham ishlashi kerak. O‘z CRM’imizda qo‘ng‘iroqlar sifatini tekshiradigan AI yordamchi bor, lekin u odamning o‘rnini bosmaydi.
 

@@ -57,7 +57,7 @@ Use Plan mode: let the agent show a plan first, remove what is unnecessary and o
 
 ## From Level Marketing's experience: test demand with a prototype
 
-Level Marketing is a marketing agency in Tashkent, three years old, and has taken part in more than 50 projects. Our process has six steps: brief and starting point, strategy, content, launch, optimisation and a report on where you ended up. For an app we suggest the same: write down the starting point and what you will measure.
+Level Marketing is a marketing agency in Tashkent, three years old, and has taken part in more than 200 projects. Our process has six steps: brief and starting point, strategy, content, launch, optimisation and a report on where you ended up. For an app we suggest the same: write down the starting point and what you will measure.
 
 In our ad accounts the average lead cost in education is $1.59, and a free first step such as a trial lesson or master class makes leads several times cheaper. Apply that logic to a prototype: instead of a whole system make one clear free offer and let people see the app and leave a phone number. If numbers collect, spending on the build is justified; if they do not, change the idea rather than buy more credits.
 

@@ -69,7 +69,7 @@ Keep every number, date, model name and unit unchanged.
 
 ## From Level Marketing's experience: text works together with speed
 
-We are a marketing agency in Tashkent: 3 years in business, more than 50 projects and more than $700,000 of Meta ad budgets managed. The team has 25+ specialists across targeting, SMM, video and analytics.
+We are a marketing agency in Tashkent: 3 years in business, more than 200 projects and more than $700,000 of Meta ad budgets managed. The team has 25+ specialists across targeting, SMM, video and analytics.
 
 English letters are most often needed in B2B and production (suppliers, partners); we have 10+ projects in this niche. Averages across our ad accounts (lead-form ads, up to November 2026; these are ad numbers, not sales):
 

@@ -55,7 +55,7 @@ With FBS a fixed routine protects you from penalties. For example: confirm new o
 
 ## From Level Marketing's experience: the scheme and your ads are linked
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects. Across our ad accounts an electronics or tool store lead averages $0.39 and a furniture and interior lead $4.39, so niches differ a lot. Marketplaces are the same: in one category stock turns fast, in another it sits for months.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects. Across our ad accounts an electronics or tool store lead averages $0.39 and a furniture and interior lead $4.39, so niches differ a lot. Marketplaces are the same: in one category stock turns fast, in another it sits for months.
 
 Our advice is to check before an ad or promotion that FBO stock is enough and that you have people to pack FBS orders. Advertising an out-of-stock item costs money and hurts your rating. The [TEH power tools case](/en/blog/case-teh-power-tools/) shows how a wholesaler built an online channel. We can review ads and stock together in a [free audit](/en/request/).
 

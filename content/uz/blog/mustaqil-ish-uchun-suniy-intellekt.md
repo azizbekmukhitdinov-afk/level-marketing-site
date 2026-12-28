@@ -80,7 +80,7 @@ Ko‘p mustaqil ishlar taqdimot bilan himoya qilinadi. Tartib: avval ish matni t
 
 ## Level Marketing tajribasi: o‘quv markazlari uchun reklama hisobi
 
-Level Marketing — Toshkentdagi agentlik, 3 yildan beri bozorda; asoschimiz Aziz Muxitdinov marketingda 6 yildan beri ishlaydi. 25 dan ortiq mutaxassisimiz va 50 dan ortiq loyihamiz bor, ularning 25 dan ortig‘i ta’lim sohasida. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lead-forma reklamasi, 2026-yil noyabrgacha) va ular sotuv emas, reklama ko‘rsatkichlari.
+Level Marketing — Toshkentdagi agentlik, 3 yildan beri bozorda; asoschimiz Aziz Muxitdinov marketingda 6 yildan beri ishlaydi. 25 dan ortiq mutaxassisimiz va 200 dan ortiq loyihamiz bor, ularning 25 dan ortig‘i ta’lim sohasida. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lead-forma reklamasi, 2026-yil noyabrgacha) va ular sotuv emas, reklama ko‘rsatkichlari.
 
 | Yo‘nalish | O‘rtacha lead narxi |
 |---|---|

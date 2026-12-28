@@ -44,7 +44,7 @@ Manba fayl sizniki bo‘lmasa, unga ko‘rish huquqi so‘rashingiz kerak. Diqqa
 
 ## Level Marketing tajribasi: hisobot manbasi bitta bo‘lsin
 
-Level Marketing — Toshkentdagi 25 dan ortiq mutaxassisli marketing agentligi, 50 dan ortiq loyiha tajribasi bilan. Reklama kabinetlarimizda arizaning o‘rtacha narxi sohaga qarab keskin farq qiladi: ta’limda $1,59, tibbiyotda $0,49, mebelda $4,39. Shuning uchun filial yoki yo‘nalishlar hisobotini bitta jadvalga yig‘ganda har qatorga «soha» va «hudud» ustunini qo‘shishni maslahat beramiz: aks holda umumiy o‘rtacha hech nimani tushuntirmaydi. Masalan, ta’limda Toshkentda ariza $1,27, viloyatlarda $2,13.
+Level Marketing — Toshkentdagi 25 dan ortiq mutaxassisli marketing agentligi, 200 dan ortiq loyiha tajribasi bilan. Reklama kabinetlarimizda arizaning o‘rtacha narxi sohaga qarab keskin farq qiladi: ta’limda $1,59, tibbiyotda $0,49, mebelda $4,39. Shuning uchun filial yoki yo‘nalishlar hisobotini bitta jadvalga yig‘ganda har qatorga «soha» va «hudud» ustunini qo‘shishni maslahat beramiz: aks holda umumiy o‘rtacha hech nimani tushuntirmaydi. Masalan, ta’limda Toshkentda ariza $1,27, viloyatlarda $2,13.
 
 Amaliy qoida: manbada qo‘lda kiritiladigan varaq, jamlovchida esa faqat formulalar bo‘lsin. Xarajat va arizalar qanday bog‘lanishini ko‘rmoqchi bo‘lsangiz, [bepul auditga](/ariza/) yozing.
 

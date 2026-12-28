@@ -61,7 +61,7 @@ E’tibor bering: sotuvchi hali mahsulot haqida gapirmadi, lekin taklifning ucht
 
 ## Level Marketing tajribasi: qo‘ng‘iroq sifatini tekshirish
 
-Level Marketing Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyihada qatnashganmiz. O‘z CRM tizimimizda sun’iy intellekt yordamchisi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz arizalarni eslatadi.
+Level Marketing Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyihada qatnashganmiz. O‘z CRM tizimimizda sun’iy intellekt yordamchisi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz arizalarni eslatadi.
 
 Reklama ariza olib keladi, lekin sotuvni suhbat hal qiladi. Maslahatimiz: haftada bir necha qo‘ng‘iroqni tinglab, beshta savoldan qaysi biri tushib qolganini belgilang. Ta’lim yo‘nalishida reklama kabinetlarimizda ariza o‘rtacha 1,59 dollar, klinikalarda 0,49 dollar bo‘lgan: har bir shunday arizani savolsiz narx aytib yo‘qotmang. Bu reklama ko‘rsatkichlari, sotuv emas. Sotuv jarayonini reklama bilan birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

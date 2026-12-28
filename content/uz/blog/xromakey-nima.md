@@ -43,7 +43,7 @@ Cheklovlari ham bor. Shisha idish, yaltiroq metall va mayda tukli buyumlarni ajr
 
 ## Level Marketing tajribasi: fon kerakmi o‘zi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, jamoada target, SMM, video va tahlil bo‘yicha 25 dan ortiq mutaxassis ishlaydi; 50 dan ko‘p loyiha qilganmiz. Reels’ni 48 soatda tayyorlaymiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, jamoada target, SMM, video va tahlil bo‘yicha 25 dan ortiq mutaxassis ishlaydi; 200 dan ko‘p loyiha qilganmiz. Reels’ni 48 soatda tayyorlaymiz.
 
 Tadbirkorga maslahatimiz: xromakeyni «chiroyli bo‘lsin» deb emas, haqiqiy zarurat bo‘lganda tanlang. Do‘koningiz, ustaxonangiz yoki sinf xonangiz bor bo‘lsa, ko‘pincha shu joyning o‘zida suratga olish soddaroq va tomoshabin uchun tushunarliroq: u mahsulot qayerda va kim tomonidan taklif qilinayotganini ko‘radi. Yashil fon mavzu ko‘p almashadigan darslik videolari, ekran ko‘rsatiladigan sharhlar va joy ijaraga olish qimmat bo‘lgan sahnalar uchun qulay. Ikkala variantni ham sinab, qaysi birida odamlar uzoqroq qolishini statistikadan ko‘ring. Kontent rejangizni ko‘rib chiqishimizni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

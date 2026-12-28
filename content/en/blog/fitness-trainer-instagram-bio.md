@@ -66,7 +66,7 @@ For every photo under Results, get written consent from the client (a Telegram m
 
 ## From Level Marketing's experience: your bio is the first hook
 
-We are a marketing agency in Tashkent: three years in business, 25+ specialists, 30+ brands and more than 50 projects. We transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on hooks and video length come from that review.
+We are a marketing agency in Tashkent: three years in business, 25+ specialists, 30+ brands and more than 200 projects. We transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on hooks and video length come from that review.
 
 What does that mean for a trainer's profile? First, a visitor decides in one or two seconds whether it is for them. In Reels those are the first 3 seconds; on a profile they are the avatar, the name and the first bio line. So put the most specific thing in line one: "Personal trainer, Tashkent, Chilonzor". Second, the hook must be precise rather than general: write "for women, 8 weeks" instead of "a programme for everyone".
 

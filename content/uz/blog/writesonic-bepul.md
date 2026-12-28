@@ -82,7 +82,7 @@ Sinovni boshlashdan oldin savollar ro‘yxati, sayt manzili va raqobatchilar nom
 
 ## Level Marketing tajribasi: bepul vosita va haqiqiy sinov
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Biz taxminan 3 000 ta o‘z reklama videomizni matnga o‘girib, ilgak, ushlab qolish va lid narxini solishtirganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Biz taxminan 3 000 ta o‘z reklama videomizni matnga o‘girib, ilgak, ushlab qolish va lid narxini solishtirganmiz.
 
 Shundan kelib chiqadigan maslahat: AI yozgan matnni ekranda baholamang. Bitta taklifga ikki-uch xil boshlanish yozdiring, faktlarini o‘zingiz tekshiring va reklamada kichik byudjet bilan sinang. Qaysi biri yaxshiligini ariza narxi ko‘rsatadi. Pullik obunani esa bepul vositalarda vazifangiz haqiqatan hal bo‘lmaganini ko‘rgandan keyin oling, aks holda u har oy jim yechiladi. Matn va reklamangizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

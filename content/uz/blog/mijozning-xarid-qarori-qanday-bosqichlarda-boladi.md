@@ -60,7 +60,7 @@ Ota-ona farzandi uchun ingliz tili kursini tanlayapti (shartli misol).
 
 ## Level Marketing tajribasi: bepul birinchi qadam va javob tezligi
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qildik. Reklama kabinetlarimiz bo‘yicha ta’limda o‘rtacha lead-forma lidi $1.59, Toshkentda $1.27, viloyatlarda $2.13. Sinov darsi yoki master-klass kabi bepul birinchi qadam lidni bir necha baravar arzonlashtirishi ham shu raqamlarda ko‘rinadi. Ish tartibimizda arizaga 30 daqiqada javob berish bor.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz va 200 dan ortiq loyiha qildik. Reklama kabinetlarimiz bo‘yicha ta’limda o‘rtacha lead-forma lidi $1.59, Toshkentda $1.27, viloyatlarda $2.13. Sinov darsi yoki master-klass kabi bepul birinchi qadam lidni bir necha baravar arzonlashtirishi ham shu raqamlarda ko‘rinadi. Ish tartibimizda arizaga 30 daqiqada javob berish bor.
 
 Bosqichlar bo‘yicha maslahatimiz: taqqoslash bosqichidagi odamga kichik qadam taklif qiling va javobni kechiktirmang, chunki u ayni paytda boshqa variantlarga ham yozayotgan bo‘lishi mumkin. Bu raqamlar reklama arizalari, sotuv emas. Mijoz yo‘lingizni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/). Har ariza qaysi bosqichdan kelganini belgilang: narx so‘ragan odam bilan endigina qiziqqan odamga bir xil javob yozmaslik uchun shu belgi kerak bo‘ladi.
 

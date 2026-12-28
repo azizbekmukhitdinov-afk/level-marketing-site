@@ -74,7 +74,7 @@ Joylashdan oldin narx, sana va faktlarni o‘zingiz tekshiring.
 
 ## Level Marketing tajribasi: kichik biznesga bepul yordamchi
 
-Biz — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, ortimizda 50 dan ortiq loyiha. O‘zimizning 3 000 ga yaqin reklama videomizni o‘rganib, sodda qoidaga kelganmiz: g‘oya va hook raqam bilan tekshiriladi, kim o‘ylab topgani bilan emas.
+Biz — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, ortimizda 200 dan ortiq loyiha. O‘zimizning 3 000 ga yaqin reklama videomizni o‘rganib, sodda qoidaga kelganmiz: g‘oya va hook raqam bilan tekshiriladi, kim o‘ylab topgani bilan emas.
 
 Alisa bilan ham shunday: birinchi gapning o‘nta variantini so‘rang, ikkitasini tanlab, qaysi biri reklama yoki storisda yaxshiroq ushlab turishini tekshiring. Bunday qoralama ishga bepul chat yetadi. Mijoz ismi va telefonini so‘rovga qo‘shmang. Jamoada matnni joylashdan oldin kim o‘qishini kelishib oling: odatda narx va qoldiqni biladigan odam. Yaxshi chiqqan so‘rovlarni umumiy hujjatga yozib boring, xodimlar har safar bo‘sh satrdan boshlamaydi va javoblar bir ohangda bo‘ladi. Matnlarni arizaga aylantirish yo‘lini bilmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

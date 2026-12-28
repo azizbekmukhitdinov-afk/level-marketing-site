@@ -43,7 +43,7 @@ There is a flip side: frequent delivery costs more. Four trips a month instead o
 
 ## From Level Marketing's experience: ads should be on time too
 
-Level Marketing is a Tashkent agency with more than 25 specialists and over 50 projects. The just in time logic applies to marketing as well: a large library of content shot months ahead goes stale when the season changes.
+Level Marketing is a Tashkent agency with more than 25 specialists and over 200 projects. The just in time logic applies to marketing as well: a large library of content shot months ahead goes stale when the season changes.
 
 We produce Reels in 48 hours, so when the range or an offer changes, the creative can be refreshed quickly. We have studied about 3,000 of our own ad videos and built our rules for hooks and video length on that work.
 

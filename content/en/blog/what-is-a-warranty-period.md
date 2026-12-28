@@ -65,7 +65,7 @@ Exclusions should be specific and checkable. A phrase such as "at the seller's d
 
 ## From Level Marketing's experience: warranty inside the offer
 
-We are a marketing agency in Tashkent, 3 years old, with more than 50 projects and over $700,000 of Meta ad budgets managed. Our portfolio includes 5+ electronics and tool stores, where the average lead-form lead costs $0.39 across our ad accounts. In production and B2B the average is $1.89, with $1.33 in the regions against $2.18 in Tashkent.
+We are a marketing agency in Tashkent, 3 years old, with more than 200 projects and over $700,000 of Meta ad budgets managed. Our portfolio includes 5+ electronics and tool stores, where the average lead-form lead costs $0.39 across our ad accounts. In production and B2B the average is $1.89, with $1.33 in the regions against $2.18 in Tashkent.
 
 These figures describe the cost of an enquiry, not of a sale. After leaving a request, a buyer of equipment usually asks what happens if it breaks, so we advise that the manager states the warranty length and the claim steps in the first conversation. From the wholesale tools niche we have a public write-up: the [TEH power tools case](/en/blog/case-teh-power-tools/). If you want your offer checked, [request a free audit](/en/request/).
 

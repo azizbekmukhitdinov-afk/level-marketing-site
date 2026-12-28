@@ -54,7 +54,7 @@ Tekshiruv ro‘yxati:
 
 ## Level Marketing tajribasi: restoran va kafe bilan ishlash
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, tahlil) bor, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, tahlil) bor, 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz.
 
 Restoran, oziq-ovqat va mehmonxona sohasida 10 dan ortiq biznes bilan ishlaganmiz. Bu soha uchun ishonchli o‘rtacha lid narxini aytmaymiz: ma’lumot yetarli emas, shuning uchun uydirma raqam keltirmaymiz. Ammo ishlash tamoyillarimiz aniq va ularni sizga ham tavsiya qilamiz.
 

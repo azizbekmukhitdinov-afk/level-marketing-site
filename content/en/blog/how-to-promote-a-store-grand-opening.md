@@ -72,7 +72,7 @@ With a gross profit of 70,000 soums per purchase, simply recovering the opening 
 
 ## From Level Marketing's experience: measure the offer you announced
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects. Our process has six steps: the starting point, a strategy with plan against actual, content, launch, optimisation and a report.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects. Our process has six steps: the starting point, a strategy with plan against actual, content, launch, optimisation and a report.
 
 We suggest running an opening the same way. Before the start, write down the plan: visitors, receipts and revenue. Afterwards put the actual figures beside it and see which channel brought people. Give the flyer, the blogger and the targeted ad different code words so that you can tell them apart. We aim to answer ad leads within 30 minutes, and during opening days it matters just as much to assign one person to Telegram and the phone. A customer who gets an answer only in the evening goes to another shop.
 

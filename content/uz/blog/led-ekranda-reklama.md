@@ -42,7 +42,7 @@ Matn davlat tilida bo‘lishi va chalg‘ituvchi bo‘lmasligi kerak.
 
 ## Level Marketing tajribasi: ovozsiz ko‘rishga tayyorlash
 
-Level Marketing — 3 yillik marketing agentligi; asoschisi Aziz Muxitdinov marketingda 6 yil ishlagan. Biz 50 dan ortiq loyihada qatnashganmiz va o‘zimizning 3 000 ga yaqin reklama videomizni matnga aylantirib, hook rate va hold rate ko‘rsatkichlarini solishtirganmiz.
+Level Marketing — 3 yillik marketing agentligi; asoschisi Aziz Muxitdinov marketingda 6 yil ishlagan. Biz 200 dan ortiq loyihada qatnashganmiz va o‘zimizning 3 000 ga yaqin reklama videomizni matnga aylantirib, hook rate va hold rate ko‘rsatkichlarini solishtirganmiz.
 
 Bu kuzatuvlar onlayn videoga tegishli, ko‘chadagi ekranga avtomatik ko‘chirib bo‘lmaydi. Lekin tayyorlashda foydasi bor: rolikni telefonda ovozsiz va uzoqdan qarab tekshiring, birinchi kadr mazmunni o‘zi aytsin. Reels bizda 48 soat ichida tayyorlanadi, shuning uchun LED uchun olingan materialni ijtimoiy tarmoqqa ham moslab, bitta suratga olishdan ikki kanalga foydalanishni maslahat beramiz.
 

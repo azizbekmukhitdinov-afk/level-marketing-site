@@ -47,7 +47,7 @@ If the shop sells 8 units a day, it needs 288 units for those 36 days. Safety st
 
 ## From Level Marketing's experience: ads and stock in one plan
 
-We are a Tashkent agency, 3 years old, with more than 50 projects behind us. Advertising and supply are closely linked: a campaign speeds up demand, and the warehouse may not be ready for it.
+We are a Tashkent agency, 3 years old, with more than 200 projects behind us. Advertising and supply are closely linked: a campaign speeds up demand, and the warehouse may not be ready for it.
 
 Across our ad accounts a lead costs $0.39 on average for electronics and tools stores, and $1.89 in B2B and production. Cheap leads pile up fast, so before launch we advise checking stock and the date of the next delivery.
 

@@ -63,7 +63,7 @@ For minutes use [Meeting minutes template with an example](/en/blog/meeting-minu
 
 ## From Level Marketing's experience: the report meeting
 
-Level Marketing is a marketing agency in Tashkent: 3 years, trusted by more than 30 brands, with over 50 projects. Our process has six steps: brief, strategy, content, launch, optimisation and report. We present the monthly report in person at the client's office, plan beside fact.
+Level Marketing is a marketing agency in Tashkent: 3 years, trusted by more than 30 brands, with over 200 projects. Our process has six steps: brief, strategy, content, launch, optimisation and report. We present the monthly report in person at the client's office, plan beside fact.
 
 A practical tip follows: start a report meeting with the numbers already on screen and, at the end, give every decision an owner and a date. If your marketing meetings end without outcomes, [request a free audit](/en/request/).
 

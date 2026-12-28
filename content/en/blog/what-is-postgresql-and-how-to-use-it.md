@@ -57,7 +57,7 @@ As tables grow, searches can slow. Put an index on a frequently searched column,
 
 ## From Level Marketing's experience: messy customer data
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects in three years, and we use our own CRM. Its AI assistant checks sales call quality and reminds the team about leads with no call, which is only possible with orderly data.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects in three years, and we use our own CRM. Its AI assistant checks sales call quality and reminds the team about leads with no call, which is only possible with orderly data.
 
 Before choosing technology, write down the required fields: phone, source, date, status, owner. If an ad lead has no source recorded, you cannot tell which advert worked. In B2B and production our ad accounts showed about $1.89 per lead, $1.33 in the regions against $2.18 in Tashkent, and that comparison needs a region field. To review how you collect data, [request a free audit](/en/request/).
 

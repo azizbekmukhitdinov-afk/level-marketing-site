@@ -52,7 +52,7 @@ Formula: sof natija = savdo − tannarx − yetkazish − reklama − soliq va t
 
 ## Level Marketing tajribasi: daromad like’da emas, javobda
 
-Biz Toshkentdagi marketing agentlikmiz, 50 dan ortiq loyihada ishlaganmiz va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha kuzatuv: ta’lim sohasida bitta lid taxminan 1,59 dollar, mebel va interyerda 4,39 dollar (lid formali reklamalar, 2026-yil noyabrigacha). Bular reklama raqamlari, sotuv emas.
+Biz Toshkentdagi marketing agentlikmiz, 200 dan ortiq loyihada ishlaganmiz va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha kuzatuv: ta’lim sohasida bitta lid taxminan 1,59 dollar, mebel va interyerda 4,39 dollar (lid formali reklamalar, 2026-yil noyabrigacha). Bular reklama raqamlari, sotuv emas.
 
 Bundan amaliy xulosa: reklamadan oldin bitta mijoz sizga qancha foyda keltirishini hisoblang va lidga to‘lay oladigan narxingizni biling. Kelgan xabarga 30 daqiqa ichida javob bering — biz o‘zimiz shu qoidaga amal qilamiz. Agar sahifada qiziqish bor, sotuv yo‘q bo‘lsa, [bepul auditga yoziling](/ariza/).
 

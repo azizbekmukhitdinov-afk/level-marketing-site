@@ -123,7 +123,7 @@ Notanish havolalarga e’tibor bering: «hisobingiz tekshirilishi kerak» degan 
 
 ## Level Marketing tajribasi: matnli kontentni ariza bilan bog‘lash
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: jamoada target, SMM, video va analitika bo‘yicha 25+ mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Threads’ga bir savol bilan yondashishni maslahat beramiz: bu yerdagi suhbat qayerga olib boradi?
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: jamoada target, SMM, video va analitika bo‘yicha 25+ mutaxassis, 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Threads’ga bir savol bilan yondashishni maslahat beramiz: bu yerdagi suhbat qayerga olib boradi?
 
 Amaliy qoidalar, o‘z jarayonimizdan:
 

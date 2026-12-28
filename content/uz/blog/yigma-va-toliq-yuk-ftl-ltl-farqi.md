@@ -66,7 +66,7 @@ Kelishuvda yetkazib beruvchi bilan qaysi tomon yuklashga javob berishini ham ani
 
 ## Level Marketing tajribasi: yetkazish sharti e’londa ko‘rinsin
 
-Level Marketing Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, reklama kabinetlarida 700 ming dollardan ortiq byudjet. Mebel va uy buyumlarida kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi $4,39, ichki dizaynda u eng qimmat; B2B va ishlab chiqarishda $1,89.
+Level Marketing Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, reklama kabinetlarida 700 ming dollardan ortiq byudjet. Mebel va uy buyumlarida kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi $4,39, ichki dizaynda u eng qimmat; B2B va ishlab chiqarishda $1,89.
 
 Yirik va og‘ir buyum sotuvchiga maslahatimiz: e’londa yetkazib berish hududini va shartini yozing. Mijoz viloyatdan yozsa-yu, tashish narxi kutilmagan bo‘lsa, ariza bekor bo‘ladi. Viloyat buyurtmalarini yig‘ma tarzda haftasiga belgilangan kunda jo‘natsangiz, mijozga aniq muddat aytasiz. Yetkazib berish shartini sotuvchi xodim ham bir xil aytishi kerak, shuning uchun uni qisqa matn qilib yozib qo‘ying.
 

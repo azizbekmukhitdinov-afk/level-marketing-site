@@ -77,7 +77,7 @@ Trust comes from openness: real year, mileage, number of owners if known, repain
 
 ## From Level Marketing's experience: listings and enquiries
 
-Level Marketing is a three-year-old Tashkent marketing agency with more than 50 projects. Our car-related work includes organic content for a premium detailing studio: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/). We do not quote a separate lead cost for car trading.
+Level Marketing is a three-year-old Tashkent marketing agency with more than 200 projects. Our car-related work includes organic content for a premium detailing studio: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/). We do not quote a separate lead cost for car trading.
 
 A tip: state year, mileage, condition, price and faults, add 5–8 clear photos and a short video, and reply within 30 minutes. A [free audit](/en/request/) reviews your sales path.
 

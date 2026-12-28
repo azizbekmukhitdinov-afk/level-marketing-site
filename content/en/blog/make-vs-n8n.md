@@ -42,7 +42,7 @@ The same chain is built in both:
 
 ## From Level Marketing's experience: automation does not replace replying
 
-We are a three-year-old Tashkent agency with more than 25 specialists and over 50 projects. The AI assistant in our CRM reminds the team about leads with no call and checks call quality.
+We are a three-year-old Tashkent agency with more than 25 specialists and over 200 projects. The AI assistant in our CRM reminds the team about leads with no call and checks call quality.
 
 Our rule: a lead must not just sit in a sheet; it has to reach a person at once. Across our ad accounts the average lead costs $1.59 in education, $0.49 in clinics and $4.39 in furniture and interiors. The pricier the lead, the pricier each loss. Automation exposes delay, but the manager replies, and we hold a 30-minute standard. To check your lead path, [request a free audit](/en/request/).
 

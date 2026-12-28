@@ -53,7 +53,7 @@ Agar stavka 40% bo‘lsa, komissiya 480 000 so‘m, qoladigani 120 000 so‘m bo
 
 ## Level Marketing tajribasi: hamkordan kelgan ariza ham sovib qoladi
 
-Biz 30 dan ortiq brend ishonadigan Toshkentdagi marketing agentlikmiz, 50 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimiz ko‘rsatadiki, ariza narxi sohaga bog‘liq: kurs va o‘quv markazlarida o‘rtacha 1,59 dollar, klinikalarda 0,49 dollar. Sizning komissiyangiz reklama orqali mijoz olish narxidan arzon yoki qimmatligini shu kabi raqam bilan solishtirib ko‘rasiz.
+Biz 30 dan ortiq brend ishonadigan Toshkentdagi marketing agentlikmiz, 200 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimiz ko‘rsatadiki, ariza narxi sohaga bog‘liq: kurs va o‘quv markazlarida o‘rtacha 1,59 dollar, klinikalarda 0,49 dollar. Sizning komissiyangiz reklama orqali mijoz olish narxidan arzon yoki qimmatligini shu kabi raqam bilan solishtirib ko‘rasiz.
 
 Ikkinchidan, ariza 30 daqiqa ichida ishlanmasa, hamkor olib kelgan mijoz yo‘qoladi va hamkor «sotuvlarim hisoblanmadi» deb ketadi. Onlayn kurs uchun auditoriya yig‘ish bo‘yicha [Onlayn kurslar keysi: Telegram'da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/) maqolamizni ko‘ring. Hamkorlik sxemasi va reklamani birga baholash uchun [bepul auditga ariza qoldiring](/ariza/).
 

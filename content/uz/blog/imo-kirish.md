@@ -54,7 +54,7 @@ Qo‘llab-quvvatlashga yozganda raqamni davlat kodi bilan ko‘rsating, lekin ta
 
 ## Level Marketing tajribasi: ish yozishmasi bitta telefonda qolmasin
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyihada ishlaganmiz. Reklamadan kelgan arizaga 30 daqiqa ichida javob berish bizning ish tartibimiz: kech yozilgan mijoz boshqa joyga ketib bo‘lishi mumkin.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyihada ishlaganmiz. Reklamadan kelgan arizaga 30 daqiqa ichida javob berish bizning ish tartibimiz: kech yozilgan mijoz boshqa joyga ketib bo‘lishi mumkin.
 
 imo ko‘pincha chet eldagi qarindosh va mijozlar bilan qo‘ng‘iroq uchun ishlatiladi. Agar ish mijozlaringiz ham shu yerda yozsa, maslahatimiz: xodimning shaxsiy raqamida emas, kompaniya raqamida akkaunt oching; har bir yangi mijozning ismi va raqamini o‘sha kuni umumiy jadval yoki CRM’ga ko‘chiring; xodim ketganda **Manage devices** ro‘yxatidan uning qurilmasini o‘chiring. Aks holda baza bir odam bilan birga ketadi.
 

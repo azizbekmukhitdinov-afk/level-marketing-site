@@ -64,7 +64,7 @@ Shartli misol, savdo menejeri uchun:
 
 ## Level Marketing tajribasi: yangi odam uchun aniq standartlar
 
-Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassisdan iborat jamoa va 50 dan ortiq loyiha tajribasiga egamiz. Yangi kelgan xodim ishni tushunishi uchun eng foydali narsa — umumiy nutq emas, aniq standartlar. Bizda ular quyidagicha: ish olti bosqichda boradi (brif, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot), Reels 48 soatda tayyorlanadi, lidga 30 daqiqa ichida javob beriladi, hisobot har oy mijoz ofisida taqdim etiladi.
+Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassisdan iborat jamoa va 200 dan ortiq loyiha tajribasiga egamiz. Yangi kelgan xodim ishni tushunishi uchun eng foydali narsa — umumiy nutq emas, aniq standartlar. Bizda ular quyidagicha: ish olti bosqichda boradi (brif, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot), Reels 48 soatda tayyorlanadi, lidga 30 daqiqa ichida javob beriladi, hisobot har oy mijoz ofisida taqdim etiladi.
 
 Mijozlarimizga maslahat ham shunday: sotuv bo‘limiga kelgan odamga birinchi kuni uch-to‘rtta o‘lchanadigan qoida bering. Reklamadan kelgan ariza yangi xodim qo‘lida kutib qolmasligi uchun javob muddati va mas’ul shaxs yozib qo‘yilsin. Arizalar yo‘lingizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

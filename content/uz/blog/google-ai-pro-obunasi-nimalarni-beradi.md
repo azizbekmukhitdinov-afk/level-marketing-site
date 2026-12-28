@@ -38,7 +38,7 @@ Google AI Pro’dagi oila a’zolari ayrim AI imkoniyatlarini qo‘shimcha to‘
 
 ## Level Marketing tajribasi: obuna kimga o‘zini oqlaydi
 
-Level Marketing Toshkentdagi marketing agentligi: jamoamizda 25 dan ortiq mutaxassis, 50 dan ortiq loyiha tajribasi bor. Har kimga Pro kerak emas, degan qoidaga amal qilishni maslahat beramiz.
+Level Marketing Toshkentdagi marketing agentligi: jamoamizda 25 dan ortiq mutaxassis, 200 dan ortiq loyiha tajribasi bor. Har kimga Pro kerak emas, degan qoidaga amal qilishni maslahat beramiz.
 
 Sinovdan keyin bir oy o‘tgach hisoblang: Pro funksiyalarini necha marta ishlatdingiz, xotiraning qancha qismi band. Ishlatilmagan imkoniyat uchun to‘lash o‘rniga pastroq tarifga o‘tish mumkin.
 

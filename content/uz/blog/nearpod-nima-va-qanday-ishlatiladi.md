@@ -55,7 +55,7 @@ Chiqish savoli («bugun nima tushunarsiz qoldi?») keyingi darsni rejalashtirish
 
 ## Level Marketing tajribasi: o‘quv markaz uchun interaktiv dars va reklama
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha. Ta’lim yo‘nalishida (maktab, o‘quv markazi, kurs va trenerlar) 25 dan ortiq loyihamiz bor. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha lid 1,59 dollar, Toshkentda 1,27, viloyatlarda 2,13; til maktablarida odatda 2–4 dollar atrofida. Bu reklama raqamlari, sotuv emas.
+Level Marketing Toshkentdagi marketing agentligi: 3 yil, 200 dan ortiq loyiha. Ta’lim yo‘nalishida (maktab, o‘quv markazi, kurs va trenerlar) 25 dan ortiq loyihamiz bor. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha lid 1,59 dollar, Toshkentda 1,27, viloyatlarda 2,13; til maktablarida odatda 2–4 dollar atrofida. Bu reklama raqamlari, sotuv emas.
 
 Bepul sinov darsi yoki master-klass lidni bir necha barobar arzonlashtiradi. Shuning uchun o‘quv markazga maslahatimiz: sinov darsini jonli va interaktiv qiling, mehmon o‘zini ishtirokchi his qilsin. Dars oxirida uni keyingi qadamga chaqiring va ariza kimga tushishini belgilang. Sinov darsiga lid yig‘ish bo‘yicha [bepul auditga yoziling](/ariza/). Sinov darsidan keyin mehmonga qisqa savol bering: nima yoqdi va nima tushunarsiz qoldi. Javoblar keyingi darsni ham, reklama matnini ham yaxshilaydi. Sinov darsiga kelganlar va keyin o‘qishga yozilganlar sonini ham hisoblang: shunda reklama emas, voronka qayerda uzilayotgani ko‘rinadi.
 

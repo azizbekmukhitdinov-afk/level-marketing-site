@@ -42,7 +42,7 @@ Umumiy omborlar har kim uchun ochiq, yopiq omborlar esa muayyan shaxslar uchun b
 
 ## Level Marketing tajribasi: omborda turgan tovar sotilmaydi
 
-Level Marketing — Toshkentda marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz. Import qiluvchi mijoz uchun reklama rejasi tovarning qayerda turganiga bog‘liq. Mebel va interyer yo‘nalishida kabinetlarimiz bo‘yicha Meta lid-forma murojaati o‘rtacha $4,39, elektronika va asbob do‘konlarida $0,39 bo‘lgan. Murojaat qimmat yo‘nalishda tovar hali chiqmagan bo‘lsa, reklama byudjeti behuda ketishi oson.
+Level Marketing — Toshkentda marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qilganmiz. Import qiluvchi mijoz uchun reklama rejasi tovarning qayerda turganiga bog‘liq. Mebel va interyer yo‘nalishida kabinetlarimiz bo‘yicha Meta lid-forma murojaati o‘rtacha $4,39, elektronika va asbob do‘konlarida $0,39 bo‘lgan. Murojaat qimmat yo‘nalishda tovar hali chiqmagan bo‘lsa, reklama byudjeti behuda ketishi oson.
 
 Maslahat: reklamani yuk bojxonadan chiqqanidan keyin to‘liq yoqing, ungacha «oldindan buyurtma» formatida cheklangan byudjet bilan sinang va murojaatlarga 30 daqiqa ichida javob bering. Ombor va sotuv rejasini birlashtirishda yordam kerak bo‘lsa, [bepul auditga ariza qoldiring](/ariza/).
 

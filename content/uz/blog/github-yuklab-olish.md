@@ -80,7 +80,7 @@ Ko‘p dasturlar o‘rnatuvchi faylni alohida chiqaradi. Loyiha sahifasida o‘n
 
 ## Level Marketing tajribasi: begona kodni tekshirmasdan ishga tushirmang
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 50 dan ortiq loyihada ishlaganmiz va CRM’imizda savdo qo‘ng‘iroqlarini tekshiradigan AI yordamchi bor. Biz sizga kod yozishni o‘rgatmaymiz, biznes egasiga bitta amaliy maslahat beramiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 200 dan ortiq loyihada ishlaganmiz va CRM’imizda savdo qo‘ng‘iroqlarini tekshiradigan AI yordamchi bor. Biz sizga kod yozishni o‘rgatmaymiz, biznes egasiga bitta amaliy maslahat beramiz.
 
 Dasturchingiz «GitHub’dan tayyor yechim topdim» desa, uchta savol bering: loyiha egasi kim, oxirgi marta qachon yangilangan va litsenziyasi tijoratda ishlatishga ruxsat beradimi. Keyin uni mijoz bazasi yo‘q alohida kompyuter yoki serverda sinating. Sayt formasi yoki bot kodini shunday tekshirsangiz, arizalar begona serverga ketmaydi. Saytingizdan keladigan arizalar yo‘lini birga ko‘rmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

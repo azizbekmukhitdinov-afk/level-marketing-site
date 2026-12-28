@@ -57,7 +57,7 @@ At a price of 60,000 soum, each part leaves 31,600. Do not price by weight alone
 
 ## From Level Marketing's experience: where small producers find buyers
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects behind it. The closest match to a print studio is our B2B and production work, with over 10 projects in the portfolio. Across our Meta ad accounts, the average cost of a lead-form lead in this segment is $1.89: $1.33 in the regions and $2.18 in Tashkent. These are advertising figures, not sales figures.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects behind it. The closest match to a print studio is our B2B and production work, with over 10 projects in the portfolio. Across our Meta ad accounts, the average cost of a lead-form lead in this segment is $1.89: $1.33 in the regions and $2.18 in Tashkent. These are advertising figures, not sales figures.
 
 Two practical points follow. First, for B2B a call button often works better than a form, because a workshop owner would rather explain a part by voice. Second, show a "broken part, finished copy" pair in your ads instead of the printer. Also aim to answer every enquiry within 30 minutes, since someone with a broken part usually writes to several suppliers at once. If you want your budget and audience checked before launch, [request a free audit](/en/request/).
 

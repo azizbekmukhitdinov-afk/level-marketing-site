@@ -43,7 +43,7 @@ Wage cost per order: 4,800,000 / 480 = 10,000 soums. Compare it with your delive
 
 ## From Level Marketing's experience: delivery and advertising
 
-Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over 50 projects completed. In delivery businesses advertising brings the order, but a late courier loses the customer. Before raising the budget, count how many orders you can really deliver per shift.
+Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over 200 projects completed. In delivery businesses advertising brings the order, but a late courier loses the customer. Before raising the budget, count how many orders you can really deliver per shift.
 
 We follow a rule of replying to a lead within 30 minutes, and delivery customers also value a timely status update. Across our Meta ad accounts a Tashkent-only audience costs more than a country-wide one in most niches, so match your delivery zone with your ad zone. To review the chain from ad to doorstep, [request a free audit](/en/request/).
 

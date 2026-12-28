@@ -62,7 +62,7 @@ Oylik doimiy xarajat (ijara, oshpaz, kommunal) 30 000 000 so‘m bo‘lsa, zarar
 
 ## Level Marketing tajribasi: ovqat bizneslariga mijoz jalb qilishda nimaga qaraymiz
 
-Biz Toshkentdagi marketing agentlikmiz: 3 yillik tajriba, 30 dan ortiq brend ishonchi va 50 dan ortiq loyiha. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Bu nisha bo‘yicha ishonchli o‘rtacha lid narximiz yo‘q, shuning uchun sizga «bitta buyurtma shuncha turadi» degan raqam bermaymiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yillik tajriba, 30 dan ortiq brend ishonchi va 200 dan ortiq loyiha. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Bu nisha bo‘yicha ishonchli o‘rtacha lid narximiz yo‘q, shuning uchun sizga «bitta buyurtma shuncha turadi» degan raqam bermaymiz.
 
 Ish tartibimiz olti bosqichdan iborat: boshlang‘ich holat (brif), strategiya, kontent, ishga tushirish, optimallashtirish va yakuniy hisobot. Yetkazib berish uchun bu shuni anglatadi: avval hozirgi buyurtma soni, o‘rtacha chek va takroriy xaridni yozib oling, keyin reklamani yoqing. Arizaga 30 daqiqa ichida javob berish qoidasi ovqatda yanada keskin: och odam kutmaydi, shuning uchun direkt va qo‘ng‘iroqqa navbatchi belgilang. Hisobot har oy mijoz ofisida shaxsan taqdim etiladi, mutaxassis mukofoti mijoz xizmatni davom ettirishiga bog‘liq. Menyu, kontent va reklamani tekshirib berishni xohlasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

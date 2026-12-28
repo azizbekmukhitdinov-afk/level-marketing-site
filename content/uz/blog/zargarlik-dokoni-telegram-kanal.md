@@ -70,7 +70,7 @@ Haftalik ritm: dushanba — maslahat, chorshanba — yangi kelganlar yoki sana e
 
 ## Level Marketing tajribasi: Telegram va zargarlik bo‘yicha amaliyot
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor (target, SMM, video, analitika), 50 dan ortiq loyihada ishlaganmiz. Kiyim, bolalar tovarlari va zargarlik sohasida 5 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor (target, SMM, video, analitika), 200 dan ortiq loyihada ishlaganmiz. Kiyim, bolalar tovarlari va zargarlik sohasida 5 dan ortiq loyihamiz bor.
 
 Zargarlik bo‘yicha lid narxining o‘rtacha raqamini keltirmaymiz: bu sohada natija do‘konning ishonchi, narx siyosati va sotuvchi javobiga bog‘liq. Telegram kanal bilan ishlashdan chiqargan qoidalarimiz:
 

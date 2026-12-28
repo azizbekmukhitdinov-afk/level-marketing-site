@@ -62,7 +62,7 @@ Har ssenariyda qaror chegarasini oldindan yozing: masalan, ikki oy ketma-ket tus
 
 ## Level Marketing tajribasi: marketing qatorini qanday to‘ldirish
 
-Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentligi, 50 dan ortiq loyiha qildik. Byudjetda «reklama» qatori ko‘pincha taxminan yoziladi. Uni kutilayotgan lidlar sonidan hisoblash osonroq.
+Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentligi, 200 dan ortiq loyiha qildik. Byudjetda «reklama» qatori ko‘pincha taxminan yoziladi. Uni kutilayotgan lidlar sonidan hisoblash osonroq.
 
 Kabinetlarimiz bo‘yicha o‘rtacha lid narxi: ta’limda 1,59 dollar, mebel va interyerda 4,39 dollar, B2B va ishlab chiqarishda 1,89 dollar, ko‘chmas mulkda 2,02 dollar. Bu ariza narxi, sotuv emas va o‘z bozoringizda boshqacha bo‘lishi mumkin. Maslahatimiz: avval kichik test o‘tkazing, o‘z lid narxingizni va lidning xaridga aylanishini oling, keyin yillik qatorni oylik mavsumga qarab taqsimlang.
 

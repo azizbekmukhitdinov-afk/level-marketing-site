@@ -64,7 +64,7 @@ Prepare the unloading spot, people and equipment before the truck arrives; waiti
 
 ## From Level Marketing's experience: put delivery terms in the ad
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists, over 50 projects and more than 700,000 dollars of ad budget in its accounts. In furniture and home goods our accounts show an average lead-form enquiry of $4.39, with interior design the most expensive; in B2B and manufacturing it is $1.89.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists, over 200 projects and more than 700,000 dollars of ad budget in its accounts. In furniture and home goods our accounts show an average lead-form enquiry of $4.39, with interior design the most expensive; in B2B and manufacturing it is $1.89.
 
 We advise sellers of bulky goods to state delivery regions and terms in the ad. If a person in a province learns of an unexpected freight price only after writing, the lead is lost. Sending provincial orders by groupage on a fixed weekday lets you quote an exact date. An online wholesale example is the [TEH case](/en/blog/case-teh-power-tools/). We can review ads and delivery in a [free audit](/en/request/).
 

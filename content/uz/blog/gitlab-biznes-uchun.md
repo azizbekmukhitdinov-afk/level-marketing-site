@@ -72,7 +72,7 @@ Tadbirkor uchun muhim emas, qaysi platforma — muhim, kim egasi. Dasturchi o‘
 
 ## Level Marketing tajribasi: raqam bilan topshirish talabi
 
-Level Marketing — Toshkentdagi marketing agentligi; 25+ mutaxassis (target, SMM, video, analitika) ishlaydi, 50+ loyiha bajarilgan. Texnik loyihani topshirish ham marketing ishi bilan bir xil: «tayyor» so‘zi emas, tekshiriladigan natija kerak.
+Level Marketing — Toshkentdagi marketing agentligi; 25+ mutaxassis (target, SMM, video, analitika) ishlaydi, 200+ loyiha bajarilgan. Texnik loyihani topshirish ham marketing ishi bilan bir xil: «tayyor» so‘zi emas, tekshiriladigan natija kerak.
 
 Bizdan olingan faktlar tadbirkorga quyidagicha tushuntiriladi:
 

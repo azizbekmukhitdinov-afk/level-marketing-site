@@ -102,7 +102,7 @@ Postlarni qanday formatlash (qalin, havola, tugma): [Telegram post formatlash](/
 
 ## Level Marketing tajribasi: Telegram va uy tekstili
 
-Level Marketing — Toshkentdagi marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti Meta kabinetlarida.
+Level Marketing — Toshkentdagi marketing agentligi: 25+ mutaxassis, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti Meta kabinetlarida.
 
 Parda va uy tekstili bo‘yicha ma’lumot kam: reklama kabinetlarimiz bo‘yicha taxminan 500 ta lid-forma lidi, o‘rtacha narxi 1,17 dollar, Toshkentda 0,81 dollar. Bu kichik tanlov, uni qoida deb olmang — faqat yo‘nalish sifatida ishlating. Mebel va uy buyumlari bo‘yicha esa 20 dan ortiq loyihamiz bor, direktga xabar narxi taxminan 1,2 dollar.
 

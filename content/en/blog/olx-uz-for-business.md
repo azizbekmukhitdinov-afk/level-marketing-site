@@ -100,7 +100,7 @@ Result: the ad cost per sale takes 8% of the profit (20,000 ÷ 250,000), so the 
 
 ## From Level Marketing's experience: keeping the enquiries you pay for
 
-Level Marketing is a marketing agency in Tashkent: three years on the market, more than 50 projects and over $700,000 of ad budgets managed. Below are rules that come from our ad accounts and carry over to classified ads.
+Level Marketing is a marketing agency in Tashkent: three years on the market, more than 200 projects and over $700,000 of ad budgets managed. Below are rules that come from our ad accounts and carry over to classified ads.
 
 First, the price of an enquiry depends heavily on the niche. Across our Meta ad accounts (lead-form ads, period up to November 2026):
 

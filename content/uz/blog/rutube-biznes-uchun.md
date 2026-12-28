@@ -77,7 +77,7 @@ Sinovni boshlashdan oldin kanalni tartibga keltiring:
 
 ## Level Marketing tajribasi: platformani video natijasi bilan baholash
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $700 000 dan ortiq byudjet. Biz o‘z reklama videolarimizdan taxminan 3 000 tasini transkriptga aylantirdik va hook rate, hold rate hamda lid narxini solishtirdik; hook va video davomiyligi qoidalarimiz shundan chiqqan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend, 200 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $700 000 dan ortiq byudjet. Biz o‘z reklama videolarimizdan taxminan 3 000 tasini transkriptga aylantirdik va hook rate, hold rate hamda lid narxini solishtirdik; hook va video davomiyligi qoidalarimiz shundan chiqqan.
 
 Shundan bitta amaliy xulosa: videoni ko‘rishlar soniga qarab emas, lid narxiga qarab baholang. Platforma uchun ham shu qoida. RUTUBE’ga joylangan video 5 000 marta ko‘rilgan bo‘lsa-yu, bitta ham murojaat bo‘lmasa, u kanal sifatida ishlamayapti. Shuning uchun har bir repostga alohida havola va hisob qo‘ying.
 

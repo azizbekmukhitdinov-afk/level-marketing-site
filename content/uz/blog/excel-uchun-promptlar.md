@@ -55,7 +55,7 @@ Bu eng ko‘p vaqt tejaydigan guruh: formulani siz ham yozasiz, lekin 500 qatorn
 
 ## Level Marketing tajribasi: jadvaldagi raqam nimani anglatadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Ish jarayonimizning ikkinchi qadami — strategiya, ya’ni «reja va fakt», oylik hisobotni esa mijozning ofisida shaxsan taqdim etamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Ish jarayonimizning ikkinchi qadami — strategiya, ya’ni «reja va fakt», oylik hisobotni esa mijozning ofisida shaxsan taqdim etamiz.
 
 Shu tajribadan uchta maslahat. Birinchi: jadvalga raqam emas, **savol** bilan kiring. Reklama kabinetlarimiz bo‘yicha o‘rtacha ariza narxi ta’limda taxminan 1,59 dollar, elektronika va asbob-uskuna do‘konlarida 0,39 dollar, mebel va interyerda 4,39 dollar. Bir xil formula uchala sohada ishlaydi, ammo «yaxshi» ariza narxi har sohada boshqa, shuning uchun hisobotga soha benchmark’ini alohida ustun qilib qo‘ying. Bu — reklama raqamlari, sotuv emas.
 

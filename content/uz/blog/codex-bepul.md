@@ -73,7 +73,7 @@ Ochiq kodli loyiha yuritsangiz, [Codex for Open Source](https://developers.opena
 
 ## Level Marketing tajribasi: bepul limitni bitta ishga sarflang
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Kichik biznesga AI vositasi bo‘yicha maslahatimiz bitta: bepul limitni «nima qila olarkan» deb sinashga emas, har hafta qaytariladigan bitta ishga sarflang.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Kichik biznesga AI vositasi bo‘yicha maslahatimiz bitta: bepul limitni «nima qila olarkan» deb sinashga emas, har hafta qaytariladigan bitta ishga sarflang.
 
 Masalan, reklamadan tushgan arizalar ro‘yxati: takror raqamlarni olib tashlash, manba bo‘yicha sanash, javobsiz qolganlarni ajratish. Topshiriqni shunday yozing: «Ushbu CSV fayldagi takror telefonlarni belgilang, asl faylni o‘zgartirmang, natijani yangi faylga yozing». Mijozlarning haqiqiy raqamlarini sinov uchun yuklamang, o‘ylab topilgan 20 qatorli nusxa yetadi.
 

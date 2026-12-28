@@ -49,7 +49,7 @@ Keep receiving documents, temperature logs and the expiry list in order. Do a mo
 
 ## From Level Marketing's experience: promoting a pharmacy within the rules
 
-Level Marketing is a marketing agency in Tashkent with three years of work, over 30 brands and 50 projects. We have more than 15 medical and clinic projects, and across our ad accounts the average lead cost for clinics is 0.49 US dollars. That figure is for clinics and is no promise for a pharmacy, since medicine advertising has its own rules.
+Level Marketing is a marketing agency in Tashkent with three years of work, over 30 brands and 200 projects. We have more than 15 medical and clinic projects, and across our ad accounts the average lead cost for clinics is 0.49 US dollars. That figure is for clinics and is no promise for a pharmacy, since medicine advertising has its own rules.
 
 Our advice: do not advertise prescription drugs or claims of a cure. Show the address, hours, convenience, care products and general health information. Keep your map pin accurate, because people look for a pharmacy nearby. Answer questions within 30 minutes and leave medicine choice to a specialist. Check ad copy against current rules before launch.
 

@@ -81,7 +81,7 @@ Mashqlar va xato tahlilidan qamrov oling, taklif postlarini esa mavsumga qarab k
 
 ## Level Marketing tajribasi: repetitor reja bilan nimani yutadi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri bozorda, 50 dan ortiq loyiha va 25 dan ortiq mutaxassis (target, SMM, video, analitika). Ta’lim sohasida 25+ loyiha bilan ishlaganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri bozorda, 200 dan ortiq loyiha va 25 dan ortiq mutaxassis (target, SMM, video, analitika). Ta’lim sohasida 25+ loyiha bilan ishlaganmiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid forma reklamalari, 2026-yil noyabrgacha) ta’lim sohasida bitta lid taxminan 1,59 dollar turadi: Toshkentda 1,27, viloyatlarda 2,13 dollar. Bu reklama raqami, sotuv emas.
 

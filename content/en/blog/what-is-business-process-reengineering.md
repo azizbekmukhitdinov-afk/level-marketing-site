@@ -67,7 +67,7 @@ The gain comes not from people rushing but from entering information once.
 
 ## From Level Marketing's experience: the path of an enquiry
 
-We are a marketing agency in Tashkent with more than 25 specialists and more than 50 projects behind us. We run our own work in six steps: brief and point A, strategy, content, launch, optimisation, report and point B. When each step has a clear output, fewer people ask who is handling what.
+We are a marketing agency in Tashkent with more than 25 specialists and more than 200 projects behind us. We run our own work in six steps: brief and point A, strategy, content, launch, optimisation, report and point B. When each step has a clear output, fewer people ask who is handling what.
 
 For an advertiser, one process is often worth rebuilding before raising the budget: handling enquiries. Our rule is to reply to a lead within 30 minutes, and the AI assistant in our CRM flags leads that have had no call and checks the quality of sales conversations.
 

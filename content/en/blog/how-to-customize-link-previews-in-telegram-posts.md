@@ -55,7 +55,7 @@ For bot messages the preview is controlled by link_preview_options ([Bot API](ht
 
 ## From Level Marketing's experience: image and title sell first
 
-We are a marketing agency in Tashkent with more than 50 projects behind us. Studying about 3,000 of our own ad videos (transcribing them and comparing hook and hold rates) taught us that the first seconds decide. In a channel post, the link card and the first sentence play that role.
+We are a marketing agency in Tashkent with more than 200 projects behind us. Studying about 3,000 of our own ad videos (transcribing them and comparing hook and hold rates) taught us that the first seconds decide. In a channel post, the link card and the first sentence play that role.
 
 Our advice: one idea on the image, a concrete benefit in the title and one proof in the description. To track clicks, use a separate address or tag for each campaign and count leads in a CRM or spreadsheet.
 

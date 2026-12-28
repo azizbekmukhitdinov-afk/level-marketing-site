@@ -58,7 +58,7 @@ Illustrative example: if you never said "our sales grew by 30%" and it appears, 
 
 ## From Level Marketing's experience: the decision matters more than the slide
 
-Level Marketing is a marketing agency in Tashkent with 30+ brands trusting us and more than 50 projects behind it. We present the monthly report in person at the client's office, and we advise that a presentation should first answer "what do we do next".
+Level Marketing is a marketing agency in Tashkent with 30+ brands trusting us and more than 200 projects behind it. We present the monthly report in person at the client's office, and we advise that a presentation should first answer "what do we do next".
 
 Our advice: ask the tool for a clear structure rather than a pretty slide: where we are, what changed, next step. If you quote a number, name its source and do not present an estimate as a result. Across our ad accounts the average lead costs $1.59 in education and $4.39 in furniture, so a budget plan should respect the difference between niches, because one average does not fit all. We can review the advertising part in a [free audit](/en/request/).
 

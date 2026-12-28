@@ -50,7 +50,7 @@ Birinchi ikki holatda javob uchun kompaniya mas’ul: narx noto‘g‘ri bo‘ls
 
 ## Level Marketing tajribasi: javob tezligi va odam
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Ishimizdagi qoidalardan biri — lidga 30 daqiqa ichida javob berish. Chatbot kechqurun va dam olish kuni birinchi javobni berishi mumkin, ammo sotuvni yakunlash va shikoyat odamda qoladi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Ishimizdagi qoidalardan biri — lidga 30 daqiqa ichida javob berish. Chatbot kechqurun va dam olish kuni birinchi javobni berishi mumkin, ammo sotuvni yakunlash va shikoyat odamda qoladi.
 
 Maslahatimiz: botni «menejer o‘rniga» emas, «menejerga yordam» deb quring: u savolni qabul qiladi, ism va raqamni oladi, kerak bo‘lsa odamga o‘tkazadi. Reklamadan keladigan arizalarning qayerga tushishini oldindan hal qiling — formaga, botga yoki to‘g‘ridan-to‘g‘ri qo‘ng‘iroqqa. Masalan, B2B yo‘nalishida qo‘ng‘iroq tugmasi ko‘pincha formadan yaxshi ishlaydi. Sizning oqimingizga qaysi biri mosligini ko‘rib chiqish uchun [bepul auditga yozing](/ariza/).
 

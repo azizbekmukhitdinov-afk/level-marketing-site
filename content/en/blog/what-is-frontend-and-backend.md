@@ -50,7 +50,7 @@ Illustrative example: a simple landing page hardly needs a backend, since the fo
 
 ## From Level Marketing's experience: a lead crosses both sides
 
-Level Marketing is a Tashkent agency with more than 50 projects behind it. A visitor from an ad meets the frontend first: did the page open quickly, is the form easy on a phone. Then the backend takes over: was the enquiry saved and did it reach a manager. A fault on either side wipes out the ad money.
+Level Marketing is a Tashkent agency with more than 200 projects behind it. A visitor from an ad meets the frontend first: did the page open quickly, is the form easy on a phone. Then the backend takes over: was the enquiry saved and did it reach a manager. A fault on either side wipes out the ad money.
 
 Our process has six steps: brief, strategy, content, launch, optimisation and report. A website is one link in that chain, so we advise writing down at the brief stage where an enquiry lands and who receives it. Give that answer to the developer with the task and there will be less rework.
 

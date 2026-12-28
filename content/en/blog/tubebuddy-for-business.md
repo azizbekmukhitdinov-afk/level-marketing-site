@@ -82,7 +82,7 @@ B wins: CTR is 1.5 points higher, a 33% relative gain. But one test is not a con
 
 ## From Level Marketing's experience: when a test result can be trusted
 
-Level Marketing is a marketing agency in Tashkent: more than 50 projects, 30+ brands trust us, and we have managed over $700,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent: more than 200 projects, 30+ brands trust us, and we have managed over $700,000 of ad budgets in Meta accounts.
 
 A practical rule for tests: one change, one test. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The lesson: if the viewer stays through the first seconds, everything else depends on that. On YouTube the thumbnail and title are the "first second": they decide the click, while the video decides whether people keep watching. Judge CTR and retention separately.
 

@@ -71,7 +71,7 @@ Shartli misol (haqiqiy hisob emas): kabinetdan 300 ta ariza yuklandi. Qo‘lda t
 
 ## Level Marketing tajribasi: ro‘yxat tozalash lidga javob tezligini saqlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri 50 dan ortiq loyihada ishlaymiz va 30 dan ortiq brend bilan hamkorlikdamiz. Reklama arizasiga 30 daqiqa ichida javob berish bizning qoidamiz. Aynan shu tez javob telefon raqami yoki ismi buzilgan qatorda uziladi: noto‘g‘ri yozilgan raqamga qo‘ng‘iroq qilib bo‘lmaydi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri 200 dan ortiq loyihada ishlaymiz va 30 dan ortiq brend bilan hamkorlikdamiz. Reklama arizasiga 30 daqiqa ichida javob berish bizning qoidamiz. Aynan shu tez javob telefon raqami yoki ismi buzilgan qatorda uziladi: noto‘g‘ri yozilgan raqamga qo‘ng‘iroq qilib bo‘lmaydi.
 
 Bundan chiqadigan qoida: arizalar fayli kelgan zahoti uni tekshiring, kechiktirmang. Quyidagi jadval minimal tekshiruv ro‘yxati:
 

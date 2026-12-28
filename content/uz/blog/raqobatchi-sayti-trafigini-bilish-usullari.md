@@ -60,7 +60,7 @@ Jadvalni choraklik yangilang va faqat bitta savolga javob bering: biz nimani bos
 
 ## Level Marketing tajribasi: raqobatchini emas, o‘z voronkangizni ham o‘lchang
 
-Level Marketing — Toshkentdagi marketing agentlik, 50 dan ortiq loyihada ishlagan, jamoada 25 dan ortiq mutaxassis, jumladan analitika. Raqobatchi raqamini biz ham sizga aytib bera olmaymiz: bizning tasdiqlangan ma’lumotimiz o‘z Meta reklama kabinetlarimizdan. Ulardagi o‘rtacha lid narxi elektronika do‘konlarida 0,39 dollar, ko‘chmas mulkda 2,02 dollar, mebelda 4,39 dollar.
+Level Marketing — Toshkentdagi marketing agentlik, 200 dan ortiq loyihada ishlagan, jamoada 25 dan ortiq mutaxassis, jumladan analitika. Raqobatchi raqamini biz ham sizga aytib bera olmaymiz: bizning tasdiqlangan ma’lumotimiz o‘z Meta reklama kabinetlarimizdan. Ulardagi o‘rtacha lid narxi elektronika do‘konlarida 0,39 dollar, ko‘chmas mulkda 2,02 dollar, mebelda 4,39 dollar.
 
 Bu reklama narxlari, sotuv emas, lekin nishangizdagi mo‘ljalni beradi. Maslahat: raqobatchi trafigini kuzatishga ko‘p vaqt sarflamang, o‘z saytingizda bosish va ariza hisobini sozlang — qaror shu raqamlarga tayanadi. Buni birga ko‘rib chiqish uchun [bepul auditga yozing](/ariza/).
 

@@ -61,7 +61,7 @@ Offer A gives a cheap lead, offer B gives a cheap sale. The algorithm minimises 
 
 ## From Level Marketing's experience: what a person decides inside automation
 
-Level Marketing is a marketing agency in Tashkent, working for three years; we have run more than 50 projects and managed more than $700,000 of ad budgets in Meta accounts. The team has more than 25 specialists.
+Level Marketing is a marketing agency in Tashkent, working for three years; we have run more than 200 projects and managed more than $700,000 of ad budgets in Meta accounts. The team has more than 25 specialists.
 
 Here is our experience with automation: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules on hooks and video length come from that analysis. The algorithm does not do this: it chooses which video to show, but a good video idea is found by a person.
 

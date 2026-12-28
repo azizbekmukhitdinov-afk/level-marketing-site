@@ -44,7 +44,7 @@ Muddat 6 oygacha bo‘lgan mehnat shartnomalarida sinov muddati belgilanmaydi (1
 
 ## Level Marketing tajribasi: amaliyotchiga aniq vazifa bering
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, 3 yillik faoliyat. Reels’ni 48 soatda tayyorlaymiz va 3 000 ga yaqin o‘z reklama videomizni o‘rganib chiqqanmiz. Marketingga yangi kelgan odamga ham muddati aniq va natijasi o‘lchanadigan vazifa bering.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, 3 yillik faoliyat. Reels’ni 48 soatda tayyorlaymiz va 3 000 ga yaqin o‘z reklama videomizni o‘rganib chiqqanmiz. Marketingga yangi kelgan odamga ham muddati aniq va natijasi o‘lchanadigan vazifa bering.
 
 Maslahatimiz: amaliyotchiga birinchi haftadan bitta yopiq vazifa bering — masalan, rolik ssenariysi yoki arizalar jadvalini yuritish — va natijani rahbar bilan haftada bir marta ko‘rib chiqing. Unga mijoz bazasiga kirishni faqat maxfiylik majburiyatidan keyin va cheklangan huquq bilan bering. Kompaniyangiz marketingini tashqaridan ko‘rib berishimizni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

@@ -55,7 +55,7 @@ The interface is in English. Prompts are usually more stable in English; Uzbek L
 
 ## From Level Marketing's experience: the gap between a creative and an ad result
 
-We are a marketing agency in Tashkent: three years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets in Meta accounts. An image generator makes creatives cheap, but the niche decides the cost of a lead. Averages across our ad accounts (lead-form ads; these are ad metrics, not sales):
+We are a marketing agency in Tashkent: three years in business, 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets in Meta accounts. An image generator makes creatives cheap, but the niche decides the cost of a lead. Averages across our ad accounts (lead-form ads; these are ad metrics, not sales):
 
 | Niche | Average cost per lead |
 |---|---|

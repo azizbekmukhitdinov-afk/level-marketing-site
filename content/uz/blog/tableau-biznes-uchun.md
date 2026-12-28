@@ -55,7 +55,7 @@ Ba’zi AI funksiyalari yuqori nashrlarda (Tableau+) beriladi va sozlamalarda su
 
 ## Level Marketing tajribasi: dashboardga qaysi raqamlar kirishi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan byudjetlar $700 000 dan oshgan. Har oy hisobotni mijoz ofisida yuzma-yuz taqdim etamiz, shuning uchun qaysi raqam dashboardda bo‘lishi kerakligini yaxshi bilamiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan byudjetlar $700 000 dan oshgan. Har oy hisobotni mijoz ofisida yuzma-yuz taqdim etamiz, shuning uchun qaysi raqam dashboardda bo‘lishi kerakligini yaxshi bilamiz.
 
 Birinchi qoida: dashboardga xarajat, lid soni va lid narxi (CPL) — uchalasi birga kirsin, alohida emas. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi niyaga qarab keskin farq qiladi (lid-forma reklamalari, 2026-yil noyabrgacha):
 

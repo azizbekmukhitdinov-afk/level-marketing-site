@@ -44,7 +44,7 @@ With monthly revenue of 200,000,000 soum, a 28% margin is 56,000,000 soum and 33
 
 ## From Level Marketing's experience: a measure should change behaviour
 
-Level Marketing is a Tashkent marketing agency with more than 50 projects in three years and over 700,000 dollars of ad budgets managed in Meta accounts. Two things from our own work show the scorecard logic. First, a specialist's bonus depends on the client renewing, so a result in the customer view matters to the employee too. Second, we present the monthly report in person at the client's office.
+Level Marketing is a Tashkent marketing agency with more than 200 projects in three years and over 700,000 dollars of ad budgets managed in Meta accounts. Two things from our own work show the scorecard logic. First, a specialist's bonus depends on the client renewing, so a result in the customer view matters to the employee too. Second, we present the monthly report in person at the client's office.
 
 The AI assistant in our CRM checks the quality of sales calls and reminds the team about leads that received no call, which is an internal process measure. Our advice: do not judge marketing by lead cost alone. The price of a lead-form lead is an advertising figure, not a sale, so place reply speed, the share of leads that reach a meeting and repeat purchases next to it. To find out which numbers you are missing, [request a free audit](/en/request/).
 

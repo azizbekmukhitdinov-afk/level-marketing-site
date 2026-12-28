@@ -66,7 +66,7 @@ The first six months come out cheaper, with one condition: somebody maintains th
 
 ## From Level Marketing's experience: what to settle before building an internal tool
 
-We are a marketing agency in Tashkent, in business for 3 years. Our team has 25+ specialists, we have worked on more than 50 projects and managed more than $700,000 of ad budgets in Meta accounts.
+We are a marketing agency in Tashkent, in business for 3 years. Our team has 25+ specialists, we have worked on more than 200 projects and managed more than $700,000 of ad budgets in Meta accounts.
 
 If you are thinking about an internal tool, three things from our own practice:
 

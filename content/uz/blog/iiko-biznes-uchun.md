@@ -64,7 +64,7 @@ Bir odat foydali: haftada bir marta A guruhidagi 5–10 taomning retsepti, xarid
 
 ## Level Marketing tajribasi: restoran ma’lumotlari reklama qarorlariga qanday aylanadi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Restoran, oziq-ovqat va mehmonxona bizneslari bilan 10 dan ortiq loyihada ishlaganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Restoran, oziq-ovqat va mehmonxona bizneslari bilan 10 dan ortiq loyihada ishlaganmiz.
 
 Amaliy qoida birinchi: reklama oldidan ma’lumot tayyorlang. iiko’dan so‘nggi 60 kunning ABC tahlilini olib, A guruhidan 3–5 taomni tanlang: Reels va reklama shu taomlar atrofida bo‘lsin, chunki ularning marjasi va oshxona tezligi sinalgan. Food-costi yuqori taomni reklama qilmang: ko‘p sotilsa ham, har bir portsiya pul yeydi.
 

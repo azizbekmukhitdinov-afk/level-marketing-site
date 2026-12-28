@@ -85,7 +85,7 @@ Ya’ni matnga o‘girish arzon; asosiy xarajat — natijani o‘qiydigan odamni
 
 ## Level Marketing tajribasi: 3 000 ta videoni matnga o‘girgandan keyin
 
-Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yil; jamoada 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjeti boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yil; jamoada 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 200 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjeti boshqarilgan.
 
 Matnga o‘girish bizda amaliy ish. Biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga o‘girib, ularning hook rate, hold rate va lid narxini solishtirdik. Bu ishdan chiqqan xulosa: matn qo‘lingizda bo‘lganda videoning birinchi jumlalarini yuzlab nusxa bilan yonma-yon qo‘yib ko‘rish mumkin — quloq bilan buni qilib bo‘lmaydi. Shundan bizning hook va video uzunligi qoidalarimiz paydo bo‘ldi.
 

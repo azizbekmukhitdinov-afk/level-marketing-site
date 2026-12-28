@@ -98,7 +98,7 @@ Chat havolasini sayt, Instagram bio yoki menyudagi QR kodga qo‘ying: bosgan od
 
 ## Level Marketing tajribasi: javob tezligi obunadan muhimroq
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilganmiz. Telegram’ni tadbirkorlar ko‘pincha «yana bir ilova» deb sozlaydi, biz esa uni ariza tushadigan eshik deb qarashni maslahat beramiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha qilganmiz. Telegram’ni tadbirkorlar ko‘pincha «yana bir ilova» deb sozlaydi, biz esa uni ariza tushadigan eshik deb qarashni maslahat beramiz.
 
 Jarayonimizda lidga 30 daqiqa ichida javob beriladi. Shu mezonni Premium bilan ham qo‘llang: salomlashish xabari darhol ketadi, lekin u javob emas, faqat kutishni yumshatadi. Odam ismini, ehtiyojini va raqamini olgach, suhbatni CRM yoki jadvalga yozing. O‘zimizning CRM’da sun’iy intellekt yordamchisi qo‘ng‘iroqsiz qolgan lidlarni eslatib turadi. Telegram jildi bunday nazorat o‘rnini bosmaydi, u faqat tartib beradi.
 

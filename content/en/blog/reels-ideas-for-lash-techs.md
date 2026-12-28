@@ -78,7 +78,7 @@ This group often gives the hook through mood rather than words. Get written cons
 
 ## From Level Marketing's experience: judge a video by numbers, not by feel
 
-We are Level Marketing, a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700 000 of ad budgets managed in Meta ad accounts.
+We are Level Marketing, a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700 000 of ad budgets managed in Meta ad accounts.
 
 Our work with video rests on analysis: we transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost. A practical rule for a lash tech follows: do not judge a video by «it looks pretty», use three numbers.
 

@@ -47,7 +47,7 @@ Call once if there is no reply. If manual sending is too heavy, a [beauty salon 
 
 ## From Level Marketing's experience: from enquiry to visit
 
-Our agency has worked in Tashkent for 3 years and has run ads and content for more than 50 projects. We do not publish separate figures for beauty salons, but we keep a general rule: try to answer an enquiry within 30 minutes, because a client who has cooled off changes their mind more easily, even after booking.
+Our agency has worked in Tashkent for 3 years and has run ads and content for more than 200 projects. We do not publish separate figures for beauty salons, but we keep a general rule: try to answer an enquiry within 30 minutes, because a client who has cooled off changes their mind more easily, even after booking.
 
 We advise salon owners to track no-shows separately for new clients from ads and for regulars. If new ones miss more often, check what was promised at booking, whether the price was named and whether the address is clear. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call; without such a system, have one person review tomorrow’s bookings every evening.
 

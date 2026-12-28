@@ -39,7 +39,7 @@ The law asks concrete things of a seller: give full information about goods and 
 
 ## From Level Marketing's experience: hearing the consumer
 
-Level Marketing is a three-year-old Tashkent agency with more than 50 projects behind it. Age and city are not enough to understand a consumer: you also need their questions and doubts. We transcribed about 3,000 of our own ad videos and compared whether the opening seconds hold viewers, how long they watch and what a lead costs. Our rules on video openings and length come from that work.
+Level Marketing is a three-year-old Tashkent agency with more than 200 projects behind it. Age and city are not enough to understand a consumer: you also need their questions and doubts. We transcribed about 3,000 of our own ad videos and compared whether the opening seconds hold viewers, how long they watch and what a lead costs. Our rules on video openings and length come from that work.
 
 Speed matters to consumers too. We aim to reply to a lead within 30 minutes, and an AI assistant in our CRM reminds the team about leads that have not been called. Our advice: write down the ten questions buyers ask most often and put the answers into your ads, website and manager script. A [free audit](/en/request/) can show which questions still go unanswered.
 

@@ -91,7 +91,7 @@ Do not criticise competitors or compete on "cheapest". Trust signals (ingredient
 
 ## From Level Marketing's experience: SMM for food businesses
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists (targeting, SMM, video, analytics), more than 30 brands and more than 50 projects. Our portfolio includes over 10 restaurant, food and hotel businesses, and that experience carries over to a confectioner. We do not quote a reliable lead cost for this niche: there is too little data, and every business structures its orders differently.
+Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists (targeting, SMM, video, analytics), more than 30 brands and more than 200 projects. Our portfolio includes over 10 restaurant, food and hotel businesses, and that experience carries over to a confectioner. We do not quote a reliable lead cost for this niche: there is too little data, and every business structures its orders differently.
 
 Three practical rules:
 

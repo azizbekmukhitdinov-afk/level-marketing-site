@@ -110,7 +110,7 @@ Free akkaunt to‘lovsiz ochiladi, lekin oylik kredit yo‘q, modellar to‘plam
 
 ## Level Marketing tajribasi: klip tahrirda emas, reklamada sinaladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil ishlaymiz, target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassisimiz bor, 50 dan ko‘p loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil ishlaymiz, target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassisimiz bor, 200 dan ko‘p loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti.
 
 AI video uchun o‘zimizning 3 000 ga yaqin reklama rolikimizni tahlil qilganimizdan bitta amaliy xulosa qo‘l keladi: biz ularni matnga o‘girib, boshidagi va oxirigacha qolgan tomoshabin ulushini hamda lid narxini solishtirganmiz. Shu sababli Higgsfield’dan quyidagicha foydalanishni maslahat beramiz. Avval birinchi jumla va birinchi harakatni qog‘ozga yozing. Keyin bitta taklifga ikkita turli boshlanish yasang. Teng byudjet bilan ishga tushirib, jamoaga qaysi biri yoqqanini emas, ushlab qolish va lid narxini ko‘ring.
 

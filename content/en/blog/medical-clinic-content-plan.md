@@ -91,7 +91,7 @@ Rules on medicines and supplements are separate: [medicine and supplement advert
 
 ## From Level Marketing's experience: clinic ads and content
 
-Level Marketing is a 3-year-old marketing agency in Tashkent. We have 25+ specialists (ads, SMM, video, analytics), more than 50 projects and over $700 000 of ad budgets in Meta accounts.
+Level Marketing is a 3-year-old marketing agency in Tashkent. We have 25+ specialists (ads, SMM, video, analytics), more than 200 projects and over $700 000 of ad budgets in Meta accounts.
 
 Our portfolio has more than 15 projects in medicine and clinics. Here are the averages across our ad accounts for Meta lead-form ads:
 

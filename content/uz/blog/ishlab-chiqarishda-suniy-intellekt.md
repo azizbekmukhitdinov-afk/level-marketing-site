@@ -94,7 +94,7 @@ Muhim: bu tejalgan vaqt, kassadagi pul emas. U faqat bo‘shagan soatni yangi mi
 
 ## Level Marketing tajribasi: B2B va ishlab chiqarish reklamasi, AI bilan ishlash
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Ishlab chiqaruvchilar bilan ham ishlaymiz: portfelimizda B2B va ishlab chiqarish bo‘yicha 10 dan ortiq loyiha bor.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Ishlab chiqaruvchilar bilan ham ishlaymiz: portfelimizda B2B va ishlab chiqarish bo‘yicha 10 dan ortiq loyiha bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lead-forma reklamasi, 2026-yil noyabrgacha):
 

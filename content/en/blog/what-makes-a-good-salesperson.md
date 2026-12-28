@@ -51,7 +51,7 @@ Seven or more of ten may count as good, but test the threshold on your team.
 
 ## From Level Marketing's experience: seeing call quality
 
-Level Marketing is a marketing agency in Tashkent with 3 years of work and more than 50 projects. Our CRM's AI assistant checks the quality of sales calls and reminds the team about leads with no call. We aim to answer a lead within 30 minutes.
+Level Marketing is a marketing agency in Tashkent with 3 years of work and more than 200 projects. Our CRM's AI assistant checks the quality of sales calls and reminds the team about leads with no call. We aim to answer a lead within 30 minutes.
 
 For owners: judge a seller from recorded conversations rather than memory, following personal data rules. Also check how ad enquiries are handled; you can [request a free audit](/en/request/).
 

@@ -44,7 +44,7 @@ If you do not own the source, ask its owner for view access. Note that once acce
 
 ## From Level Marketing's experience: one source for every report
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects. Across our ad accounts the average cost of a lead differs a lot by niche: $1.59 in education, $0.49 in medicine and $4.39 in furniture and interiors. So when you merge branch or service reports into one sheet, we advise adding niche and region columns; a single blended average explains very little. In education, for instance, a lead costs $1.27 in Tashkent and $2.13 in the regions.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects. Across our ad accounts the average cost of a lead differs a lot by niche: $1.59 in education, $0.49 in medicine and $4.39 in furniture and interiors. So when you merge branch or service reports into one sheet, we advise adding niche and region columns; a single blended average explains very little. In education, for instance, a lead costs $1.27 in Tashkent and $2.13 in the regions.
 
 A practical rule: keep a manual-entry tab in the source file and only formulas in the summary. If you want to see how spend connects to leads, request a [free audit](/en/request/).
 

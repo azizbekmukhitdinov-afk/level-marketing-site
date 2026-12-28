@@ -49,7 +49,7 @@ Anyone earning income should register the activity. According to the [tax commit
 
 ## From Level Marketing's experience: service ads and fast replies
 
-We are a Tashkent agency, 3 years old, with more than 50 projects behind us. We have no separate lead cost for repair craftsmen, so we quote none and promise no orders.
+We are a Tashkent agency, 3 years old, with more than 200 projects behind us. We have no separate lead cost for repair craftsmen, so we quote none and promise no orders.
 
 Our practical advice: answer an enquiry within 30 minutes, because a client with a leak writes to others too. If you are on a job, set an auto-reply saying you will write at 18:00. If you advertise, pick a narrow area and show only your own work. To plan it, [request a free audit](/en/request/).
 

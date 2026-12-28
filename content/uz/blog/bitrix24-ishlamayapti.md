@@ -64,7 +64,7 @@ CRM voqealari alohida yoqiladi: sukut bo‘yicha faqat ishlar eslatmasi ishlaydi
 
 ## Level Marketing tajribasi: CRM jim turganda pul ketadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Bizda reklamadan kelgan arizaga 30 daqiqada javob berish tartibi bor, CRM’imizdagi AI yordamchi esa qo‘ng‘iroq qilinmagan lidlarni eslatadi.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Bizda reklamadan kelgan arizaga 30 daqiqada javob berish tartibi bor, CRM’imizdagi AI yordamchi esa qo‘ng‘iroq qilinmagan lidlarni eslatadi.
 
 Shuning uchun maslahatimiz: Bitrix24 muammosini «dasturchi keladi» deb qoldirmang. Nosozlik paytida arizalar qayerga tushishini oldindan yozib qo‘ying: masalan, lid formasi egasining telefoniga SMS yoki Telegram xabar ham yuborsin. Har kuni kechqurun reklama kabinetidagi lidlar sonini CRM’dagi sonlar bilan solishtiring. Farq bo‘lsa, integratsiya uzilgan bo‘lishi mumkin. Solishtirish tartibi: [kabinet va CRM lidlari](/blog/kabinet-va-crm-lidlar/). Lidlaringiz qayerda yo‘qolayotganini [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

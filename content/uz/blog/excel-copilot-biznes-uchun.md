@@ -81,7 +81,7 @@ Copilot diagramma yoki Pivot jadval qo‘shadi. Taqdimot uchun tayyor ko‘rinis
 
 ## Level Marketing tajribasi: raqamlar bilan ishlaganda AI’ga qanday qarash kerak
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ko‘p byudjet. Reklama hisobotini har oy mijoz ofisida shaxsan taqdim etamiz, shuning uchun jadvaldagi har bir raqam uchun javob berishga odatlanganmiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ko‘p byudjet. Reklama hisobotini har oy mijoz ofisida shaxsan taqdim etamiz, shuning uchun jadvaldagi har bir raqam uchun javob berishga odatlanganmiz.
 
 Shundan olgan qoidamiz: AI jadvalni tez o‘qiydi, lekin ma’no berish odamning ishi. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi nishaga qarab keskin farq qiladi (bu reklama raqamlari, sotuv emas):
 

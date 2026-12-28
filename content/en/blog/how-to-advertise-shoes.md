@@ -71,7 +71,7 @@ A test of 150,000 so‘m a day for 7 days costs 1,050,000. At 45,000 per sale th
 
 ## From Level Marketing's experience: geography and price
 
-We are a marketing agency in Tashkent that has worked with more than 5 businesses in clothing, children's goods and jewellery and delivered over 50 projects. We quote no lead cost for shoes because we have no reliable average. In many niches, though, our accounts show a Tashkent-only audience costing more than a country-wide one, for example $0.68 against $0.45 for a tools store.
+We are a marketing agency in Tashkent that has worked with more than 5 businesses in clothing, children's goods and jewellery and delivered over 200 projects. We quote no lead cost for shoes because we have no reliable average. In many niches, though, our accounts show a Tashkent-only audience costing more than a country-wide one, for example $0.68 against $0.45 for a tools store.
 
 The practical step: if you deliver to the regions, test a separate country-wide ad and compare return rates by region. A cheap lead that comes back in the box is expensive. We also advise comparing lead forms and direct messages by pairs sold. For a free review of your ads, [send a request](/en/request/).
 

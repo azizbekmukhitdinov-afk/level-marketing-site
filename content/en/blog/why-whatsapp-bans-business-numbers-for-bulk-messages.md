@@ -51,7 +51,7 @@ Be short, specific and personal.
 
 ## From Level Marketing's experience: fast and with consent
 
-Level Marketing is a Tashkent agency with three years of work, more than 50 projects and over 25 specialists. Our Meta ad accounts have handled more than $700,000 of budgets, and we aim to reply to leads within 30 minutes.
+Level Marketing is a Tashkent agency with three years of work, more than 200 projects and over 25 specialists. Our Meta ad accounts have handled more than $700,000 of budgets, and we aim to reply to leads within 30 minutes.
 
 Before handing the database to a new employee, explain this rule and check their first messages; a few minutes of attention protect the company's working number.
 

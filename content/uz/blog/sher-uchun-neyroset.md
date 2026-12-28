@@ -58,7 +58,7 @@ Rus tilida muammo boshqacha: urg‘u erkin, shuning uchun model so‘zni noto‘
 
 ## Level Marketing tajribasi: she’riy matn reklamada qanday ishlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri bozorda, 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va $700 000 dan ortiq reklama byudjeti boshqarilgan. She’r va tabrik matnlari uchun muhim bo‘lgan ikki fakt:
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri bozorda, 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonadi, 200 dan ortiq loyiha va $700 000 dan ortiq reklama byudjeti boshqarilgan. She’r va tabrik matnlari uchun muhim bo‘lgan ikki fakt:
 
 **Birinchidan, o‘z reklama videolarimizni o‘rgandik.** Taxminan 3 000 ta videoni matnga aylantirib, hook rate, hold rate va lid narxini solishtirdik: hook va video uzunligi qoidalarimiz shundan chiqqan. Shundan kelib chiqib qoida: she’r yoki jingl videoda ishlatilsa, eng kuchli misrani boshiga qo‘ying va uzun tabrik o‘rniga qisqa variantni oling. Birinchi soniyalarda ushlab qolish haqida [Reels uchun hooklar](/blog/reels-uchun-hooklar/) maqolasida yozilgan.
 

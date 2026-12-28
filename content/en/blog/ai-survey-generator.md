@@ -84,7 +84,7 @@ First conclusion: time and price together make 57%. But 62 answers are a slice o
 
 ## From Level Marketing's experience: what to do with survey results
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (target, SMM, video, analytics), 30+ brands, 50+ projects and more than $700,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (target, SMM, video, analytics), 30+ brands, 200+ projects and more than $700,000 of ad budgets managed in Meta accounts.
 
 Three rules follow from our practice.
 

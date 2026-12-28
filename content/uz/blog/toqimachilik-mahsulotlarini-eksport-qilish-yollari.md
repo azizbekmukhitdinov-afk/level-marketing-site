@@ -63,7 +63,7 @@ Foyda 12 000 000 so‘m, rentabellik tushumga nisbatan 6,25 foiz. Kurs 3 foiz tu
 
 ## Level Marketing tajribasi: ishonchni ko‘rsatadigan materiallar
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Ishlab chiqarish va B2B bo‘yicha 10 dan ortiq loyihamiz bor. Meta kabinetlarimizda bu yo‘nalishda o‘rtacha lid narxi 1,89 dollar (viloyatlarda 1,33, Toshkentda 2,18).
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Ishlab chiqarish va B2B bo‘yicha 10 dan ortiq loyihamiz bor. Meta kabinetlarimizda bu yo‘nalishda o‘rtacha lid narxi 1,89 dollar (viloyatlarda 1,33, Toshkentda 2,18).
 
 Bu ichki bozor lidlari, eksport uchun va’da emas. Maslahatimiz: eksport boshlashdan oldin ishlab chiqarish videosi, rangli katalog, o‘lcham jadvali va sertifikat nusxalari to‘plamini tayyorlang. Jamoamizda video montajyorlar bor, reels tayyorlash 48 soatda. B2B auditoriyada qo‘ng‘iroq tugmasi formadan yaxshiroq ishlashi mumkin. Xorijdan kelgan so‘rovga tez javob bering, chunki xaridor bir vaqtda bir necha fabrikaga yozadi. Rejani [bepul auditda](/ariza/) tuzamiz. Fabrika marketingi: [Tikuv fabrikasi marketingi: brendlar va eksport buyurtmalari](/blog/tikuv-fabrikasi-marketing/).
 

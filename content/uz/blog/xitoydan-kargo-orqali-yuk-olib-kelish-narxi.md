@@ -57,7 +57,7 @@ Eng arzon tarif har doim eng arzon jami narx emas: qo‘shimcha yig‘im va sug�
 
 ## Level Marketing tajribasi: tovar kelguncha sotuv tayyorlanadi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid formasi arizasi o‘rtacha $0.39, bo‘lib to‘lash taklifi bilan $0.16–0.47 oralig‘ida o‘zgaradi. Bu reklama arizasi narxi, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 200 dan ortiq loyihada qatnashganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid formasi arizasi o‘rtacha $0.39, bo‘lib to‘lash taklifi bilan $0.16–0.47 oralig‘ida o‘zgaradi. Bu reklama arizasi narxi, sotuv emas.
 
 Tannarxni bilmay reklamaga pul sarflamang: avval birlik narxini, keyin eng past sotuv narxini aniqlang.
 

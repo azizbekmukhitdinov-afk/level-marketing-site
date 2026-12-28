@@ -44,7 +44,7 @@ Foyda savdo tushganda ham qolishini tekshiring. Agar qoplanish muddati ijara sha
 
 ## Level Marketing tajribasi: narxga mijoz olish xarajati ham kiradi
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, asoschisi marketingda 6 yillik tajribaga ega; 50 dan ortiq loyihada qatnashganmiz va 25 dan ortiq mutaxassis target, SMM, video va analitika bo‘yicha ishlaydi. Franshizaning ham ikki xaridori bor: franshiza oluvchi va uning mijozi.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, asoschisi marketingda 6 yillik tajribaga ega; 200 dan ortiq loyihada qatnashganmiz va 25 dan ortiq mutaxassis target, SMM, video va analitika bo‘yicha ishlaydi. Franshizaning ham ikki xaridori bor: franshiza oluvchi va uning mijozi.
 
 Shuning uchun maslahatimiz: franshiza sotish uchun alohida voronka va byudjet ajrating, uni bir martalik to‘lov ichidagi «tekin» qism deb hisoblamang — ariza narxi, uchrashuv soni va shartnomagacha foiz jadvalda tursin. O‘zimizda ish jarayoni olti bosqichdan iborat va rejani fakt bilan solishtiramiz; franshiza rejasida ham shunday nazorat qo‘ying. Sotuv rejasini muhokama qilish uchun [bepul audit so‘rang](/ariza/).
 

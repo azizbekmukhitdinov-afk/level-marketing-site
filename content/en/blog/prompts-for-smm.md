@@ -96,7 +96,7 @@ With prompts: plan 1 hour, posts 12 × 12 minutes = 2.4 hours, scripts 8 × 15 m
 
 ## From Level Marketing's experience: what you need before a prompt
 
-Level Marketing is a marketing agency in Tashkent: we have worked for 3 years, with more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent: we have worked for 3 years, with more than 25 specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta ad accounts.
 
 In our practice the prompt comes second and the work plan comes first. With every client we follow 6 steps: brief and point A, strategy (we compare plan and actual), content, launch, optimisation, report and point B. Prompts speed up the third step, content production, and do not replace the others.
 

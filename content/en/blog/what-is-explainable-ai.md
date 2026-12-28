@@ -48,7 +48,7 @@ Explaining afterwards is convenient but may oversimplify what happens inside.
 
 ## From Level Marketing's experience: open up the reason behind a number
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and more than 50 projects. An ad report raises the same question: why is the figure like that? Across our ad accounts the average lead cost is $1.59 in education and $4.39 in furniture (Meta lead forms). One overall score cannot explain such a gap; niche, region and offer have to be read separately.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and more than 200 projects. An ad report raises the same question: why is the figure like that? Across our ad accounts the average lead cost is $1.59 in education and $4.39 in furniture (Meta lead forms). One overall score cannot explain such a gap; niche, region and offer have to be read separately.
 
 Our advice: add a column "which data is this based on" to every important AI conclusion. We present reports in person at the client's office, which is a good moment to ask why. To look at the reasons behind your own numbers together, [request a free audit](/en/request/).
 

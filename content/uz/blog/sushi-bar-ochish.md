@@ -60,7 +60,7 @@ Ijara shartnomasini imzolashdan oldin [ijara bandlarini](/blog/ijara-shartnomasi
 
 ## Level Marketing tajribasi: ochilishdan oldin talabni o‘lchash
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 30 dan ortiq brend va 50 dan ortiq loyiha. Restoran, ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Bu sohada ishonchli o‘rtacha lid narximiz yo‘q, shuning uchun sushi-bar uchun raqam va’da qilmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 30 dan ortiq brend va 200 dan ortiq loyiha. Restoran, ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Bu sohada ishonchli o‘rtacha lid narximiz yo‘q, shuning uchun sushi-bar uchun raqam va’da qilmaymiz.
 
 Amaliy maslahatimiz: ochilishdan oldin kichik test o‘tkazing. 3–4 ta roll surati va videosi bilan Instagram reklamasi ishga tushirib, qaysi hudud va qaysi set ko‘proq yozishga undashini ko‘ring. Reels ssenariysini tayyorlashda ichki qoidamiz — 48 soat ichida video tayyorlash; yangi ochilgan joyga tez kontent ayniqsa kerak. Lidga javob berish muddatini ham 30 daqiqadan oshirmang: och odam kutmaydi va boshqa joyga yozadi.
 

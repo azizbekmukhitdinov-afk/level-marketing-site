@@ -60,7 +60,7 @@ Make the name match your shop sign and leave out extra keywords.
 
 ## From Level Marketing's experience: maps and ads for a business with an address
 
-Level Marketing is a marketing agency in Tashkent; in three years we have completed more than 50 projects. Across our ad accounts, clinics and medicine averaged about $0.49 per lead-form lead, and dentistry, where data is thinner, about $1.71. These are ad account figures, not client sales. Where location matters, plan the advertising and the map card together, because someone who sees an ad will check the address.
+Level Marketing is a marketing agency in Tashkent; in three years we have completed more than 200 projects. Across our ad accounts, clinics and medicine averaged about $0.49 per lead-form lead, and dentistry, where data is thinner, about $1.71. These are ad account figures, not client sales. Where location matters, plan the advertising and the map card together, because someone who sees an ad will check the address.
 
 A practical tip: phone, hours and storefront photo should match what the advertisement says, and answering a lead within 30 minutes is a good standard. To spot mismatches between your ads and listings, [request a free audit](/en/request/).
 

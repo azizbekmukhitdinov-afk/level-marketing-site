@@ -56,7 +56,7 @@ Har birida kamida bitta qism 14 kundan kam emas, jami 21 kun. Grafik kalendar yi
 
 ## Level Marketing tajribasi: ta’tilni reklama rejasi bilan bog‘lash
 
-Level Marketing — Toshkentdagi marketing agentligi: jamoada 25 dan ortiq mutaxassis, 3 yil ichida 50 dan ortiq loyiha. Biz 6 bosqichda ishlaymiz — brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot — va reja bilan faktni yonma-yon ko‘rsatamiz. Ta’tillar shu rejada ko‘rinmasa, aksiya mas’ul odamsiz qolishi mumkin.
+Level Marketing — Toshkentdagi marketing agentligi: jamoada 25 dan ortiq mutaxassis, 3 yil ichida 200 dan ortiq loyiha. Biz 6 bosqichda ishlaymiz — brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot — va reja bilan faktni yonma-yon ko‘rsatamiz. Ta’tillar shu rejada ko‘rinmasa, aksiya mas’ul odamsiz qolishi mumkin.
 
 Maslahatimiz: ta’til grafigini marketing taqvimi bilan birga oching. Katta mavsum va aksiya haftalariga asosiy ijrochilarning ta’tilini qo‘ymang yoki oldindan o‘rinbosar belgilang. Buyruqdagi 3-bandga o‘xshab, reklama kabineti va javob berilmagan arizalar kimda qolishini yozing. Marketing rejangizni ko‘rib berishimizni xohlasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

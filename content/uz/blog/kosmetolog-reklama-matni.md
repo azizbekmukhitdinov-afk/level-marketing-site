@@ -108,7 +108,7 @@ Sharh va oldin–keyin o‘rniga: protsedura jarayoni (qo‘l va asboblar, yuzsi
 
 ## Level Marketing tajribasi: tibbiy yo‘nalishda reklama bilan nima o‘rgandik
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 30 dan ortiq brend va 50 dan ortiq loyiha bilan ishlagan. Reklama kabinetlarimiz orqali $700 000 dan ortiq byudjetni boshqarganmiz. Kosmetologiyaning o‘zi bo‘yicha alohida narx ko‘rsatmaymiz, ammo umumiy tibbiyot yo‘nalishi bo‘yicha raqamlarimiz bor.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 30 dan ortiq brend va 200 dan ortiq loyiha bilan ishlagan. Reklama kabinetlarimiz orqali $700 000 dan ortiq byudjetni boshqarganmiz. Kosmetologiyaning o‘zi bo‘yicha alohida narx ko‘rsatmaymiz, ammo umumiy tibbiyot yo‘nalishi bo‘yicha raqamlarimiz bor.
 
 Meta lid-forma reklamalarimiz bo‘yicha o‘rtacha: klinika va tibbiyot niche’sida 15 dan ortiq loyiha, taxminan $65 000 sarf va 132 000 ga yaqin lid, o‘rtacha lid narxi $0,49. Xizmat turiga qarab $0,15 dan $3 gacha farq qiladi. Toshkent va viloyatlar o‘rtasida deyarli farq yo‘q — bu kosmetologga viloyatdan ham lid olish mumkinligini bildiradi.
 

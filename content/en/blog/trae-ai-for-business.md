@@ -78,7 +78,7 @@ Then ask: "What do we need to send the form to a Google Sheet?" and show the ans
 
 ## From Level Marketing's experience: what to settle before handing a site or bot to AI
 
-Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, more than 50 projects, over $700,000 of ad budgets run in Meta accounts. A few pieces of advice for anyone planning a site or a bot.
+Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, more than 200 projects, over $700,000 of ad budgets run in Meta accounts. A few pieces of advice for anyone planning a site or a bot.
 
 First, the brief comes before the code. Our work starts with a brief and point A, then strategy, content, launch, optimisation, and a report with point B. With Trae it is the same: not "make a site" but for whom, what offer, which button, what result. Most rework comes from a vague brief.
 

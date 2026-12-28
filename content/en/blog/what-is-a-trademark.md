@@ -52,7 +52,7 @@ Illustrative example: a name change wastes 5,000 packs at 2,000 soums (10,000,00
 
 ## From Level Marketing's experience: settle the name before advertising
 
-Level Marketing is a three-year-old agency in Tashkent, trusted by more than 30 brands and involved in over 50 projects. Registering marks is not our service; work with a patent attorney or lawyer. Our experience is on the marketing side.
+Level Marketing is a three-year-old agency in Tashkent, trusted by more than 30 brands and involved in over 200 projects. Registering marks is not our service; work with a patent attorney or lawyer. Our experience is on the marketing side.
 
 Our advice is to check a new name before spending advertising budget on it. If the name changes after a campaign, the recognition built up is lost and the views must be bought again. In personal branding we have worked with lawyers and doctors, described in our [personal brand cases](/en/blog/case-personal-brand/). We can discuss your brand and ad plan in a [free audit](/en/request/).
 

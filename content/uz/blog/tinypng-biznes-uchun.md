@@ -70,7 +70,7 @@ Tartib muhim. Katta yutuq o‘lchamni kichraytirishdan keladi, siqish qolganini 
 
 ## Level Marketing tajribasi: yengil sahifa lidda qanday qaytadi
 
-Level Marketing — Toshkentdagi marketing agentligi. Uch yil ichida 50 dan ortiq loyihada ishlaganmiz, Meta reklama kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma reklamasida ta’lim sohasida lid taxminan $1,59, elektronika va asboblar do‘konlarida taxminan $0,39 turadi. Bu reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi. Uch yil ichida 200 dan ortiq loyihada ishlaganmiz, Meta reklama kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma reklamasida ta’lim sohasida lid taxminan $1,59, elektronika va asboblar do‘konlarida taxminan $0,39 turadi. Bu reklama raqamlari, sotuv emas.
 
 $0,39 yoki $1,59 lid narxida lid arzon, uni keltirgan bosish esa undan ham arzon. Aynan shu sababli og‘ir sahifa zarar qiladi: har bir bosish uchun to‘laysiz, sahifa esa ulardan nechtasi formaga yetishini hal qiladi. Reklama zanjirdagi eng arzon bo‘g‘in bo‘lsa, pul sahifada oqib ketadi.
 

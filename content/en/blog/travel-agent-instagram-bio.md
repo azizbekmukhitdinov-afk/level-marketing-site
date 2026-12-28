@@ -65,7 +65,7 @@ Where there is no document to show, other things carry the trust: an office addr
 
 ## From Level Marketing's experience: a travel profile and the first reply
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and more than $700 000 of ad budgets managed in Meta accounts. Five of those projects are in tourism, so the typical travel agent's problem is familiar: a person opens the profile, asks the price, the answer arrives in the evening and they have already gone to another agent.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 200 projects and more than $700 000 of ad budgets managed in Meta accounts. Five of those projects are in tourism, so the typical travel agent's problem is familiar: a person opens the profile, asks the price, the answer arrives in the evening and they have already gone to another agent.
 
 The practical rule that follows: a profile is not an ad, it is a road to a reply. If the bio is tuned but Direct is answered in 2–3 hours, a good bio will not help. We hold ourselves to replying to a lead within 30 minutes, and the same yardstick makes sense for a travel agent: someone choosing a trip writes to three or four agents at once and trusts the first concrete offer more.
 

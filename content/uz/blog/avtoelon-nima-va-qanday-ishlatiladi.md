@@ -68,7 +68,7 @@ Qisqa ro‘yxat tayyorlang: mashina holati, egalari soni, bo‘yalgan joylar, ko
 
 ## Level Marketing tajribasi: e’lon saytidan tashqari kanal
 
-Level Marketing — Toshkentdagi marketing agentlik, 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyihada ishlaganmiz. Avtomobil savdosi bo‘yicha bizda alohida e’lon qilinadigan o‘rtacha lid narxi yo‘q, shuning uchun raqam o‘ylab chiqarmaymiz. Ochiq keyslardan avtoga yaqini premium avtodeteyling studiyasining organik kontenti: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/).
+Level Marketing — Toshkentdagi marketing agentlik, 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyihada ishlaganmiz. Avtomobil savdosi bo‘yicha bizda alohida e’lon qilinadigan o‘rtacha lid narxi yo‘q, shuning uchun raqam o‘ylab chiqarmaymiz. Ochiq keyslardan avtoga yaqini premium avtodeteyling studiyasining organik kontenti: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/).
 
 Byudjetni ko‘rishlar soni bilan emas, qo‘ng‘iroq va salonga kelganlar bilan o‘lchang.
 

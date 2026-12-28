@@ -54,7 +54,7 @@ Birinchi oyda 15–20 ta potensial mijoz bilan suhbat va kichik sinov buyurtmala
 
 ## Level Marketing tajribasi: birinchi sotuv kanalini sinash
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilingan. Reklama kabinetlarimizdagi o‘rtacha lid narxlari nishaga qarab keskin farq qiladi: elektronika va asbob do‘konlarida 0,39 dollar, mebel va interyerda 4,39 dollar, ta’limda 1,59 dollar.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha qilingan. Reklama kabinetlarimizdagi o‘rtacha lid narxlari nishaga qarab keskin farq qiladi: elektronika va asbob do‘konlarida 0,39 dollar, mebel va interyerda 4,39 dollar, ta’limda 1,59 dollar.
 
 Yangi tadbirkorga maslahat: byudjetni darhol katta qilmang. Bitta taklif, bitta auditoriya va bitta javob tartibini tanlang, ariza kelsa 30 daqiqa ichida javob bering va qo‘ng‘iroq natijasini yozing. Faqat Toshkent auditoriyasi ko‘p nishalarda butun mamlakatdan qimmatroq chiqishini ham bizning kabinetlarda ko‘rganmiz (tibbiyot bundan mustasno). Lid sotuv emas, shuning uchun natijani to‘lovgacha kuzating. Birinchi kanalni to‘g‘ri tanlash uchun [bepul auditga](/ariza/) yoziling. Unda taklifingiz, auditoriyangiz va javob berish tartibingizni birga ko‘rib chiqamiz.
 

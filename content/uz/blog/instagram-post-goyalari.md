@@ -66,7 +66,7 @@ Odamlar logotipdan ko‘ra odam bilan tezroq gaplashadi.
 
 ## Level Marketing tajribasi: g‘oyani qayerdan olamiz
 
-Biz Toshkentda ishlaydigan marketing agentlikmiz: jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Ishimiz olti bosqichda boradi: hozirgi holat, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Kontent g‘oyasi ikkinchi bosqichdan keyin keladi, ya’ni avval qaysi mijozga nima sotilayotgani aniqlanadi.
+Biz Toshkentda ishlaydigan marketing agentlikmiz: jamoada 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Ishimiz olti bosqichda boradi: hozirgi holat, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Kontent g‘oyasi ikkinchi bosqichdan keyin keladi, ya’ni avval qaysi mijozga nima sotilayotgani aniqlanadi.
 
 Reklama kabinetlarimizdagi kuzatuvdan bitta maslahat: ta’lim sohasida bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha baravar arzonlashtiradi. Shuning uchun o‘quv markazi postlari orasida sinov darsiga taklif muntazam turishi foydali. Boshqa sohada ham shunga o‘xshash kichik qadam toping: o‘lchov olish, namuna, konsultatsiya. Sahifangiz mavzularini birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

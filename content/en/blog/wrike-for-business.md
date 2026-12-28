@@ -98,7 +98,7 @@ Because of the dependencies, if the copy is 2 days late, design and the followin
 
 ## From Level Marketing's experience: a deadline and an owner in a multi-specialist team
 
-Level Marketing is a marketing agency in Tashkent, three years on the market. The team has 25+ specialists (targeting, SMM, video, analytics), 30+ brands and more than 50 projects.
+Level Marketing is a marketing agency in Tashkent, three years on the market. The team has 25+ specialists (targeting, SMM, video, analytics), 30+ brands and more than 200 projects.
 
 In a team of many specialists what breaks most often is not the tool but the agreement: every task needs one owner and one deadline. Our process has six steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. When you move these steps into a task list, write a result for each stage ("brief signed", "plan approved") and a person who checks it.
 

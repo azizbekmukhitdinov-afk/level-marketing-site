@@ -59,7 +59,7 @@ Do not waste requests. On day one pick a single task and collect 10 real example
 
 ## From Level Marketing's experience: start with a safe task
 
-Level Marketing is a marketing agency in Tashkent with three years of work, more than 30 brands and over 50 projects.
+Level Marketing is a marketing agency in Tashkent with three years of work, more than 30 brands and over 200 projects.
 
 We advise using a free key first on tasks without customer data: ad copy variants, a draft FAQ, a simpler internal instruction. We transcribed and analysed about 3,000 of our own ad videos, and the lesson carries over: pick a high-volume repetitive task first and measure the result.
 

@@ -70,7 +70,7 @@ A seventh-grader spends 90 minutes a day on homework, five days: 450 minutes a w
 
 ## From Level Marketing's experience: where parents' trust starts
 
-Schools, learning centres, courses and trainers are among the largest directions in Level Marketing's portfolio: we have more than 25 such projects. We are a marketing agency in Tashkent, three years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed.
+Schools, learning centres, courses and trainers are among the largest directions in Level Marketing's portfolio: we have more than 25 such projects. We are a marketing agency in Tashkent, three years old, with 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed.
 
 Across our ad accounts a lead-form lead in education costs $1.59 on average. But three different situations hide inside that average:
 

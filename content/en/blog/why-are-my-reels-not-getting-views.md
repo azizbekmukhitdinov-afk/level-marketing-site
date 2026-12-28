@@ -34,7 +34,7 @@ Our [Reels hooks](/en/blog/reels-hooks/) help with openings. If quality drops on
 
 ## From Level Marketing's experience: the first seconds come first
 
-To introduce ourselves briefly: Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, and our rules about first frames and length come from that.
+To introduce ourselves briefly: Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, and our rules about first frames and length come from that.
 
 Our practical advice: do not stop at «the algorithm dislikes us». For each video record three numbers: how many stayed past the first seconds, average watch time and number of shares. In the next video change only one thing, the opening or the length. We produce Reels in 48 hours, which makes it possible to test several variants in a week. The final measure is still leads and questions, not views.
 

@@ -56,7 +56,7 @@ Hudud va eksklyuzivlik, sotuv rejasi, narx va chegirma tartibi, to‘lov muddati
 
 ## Level Marketing tajribasi: B2B mijoz topish
 
-Level Marketing Toshkentda 3 yildan buyon ishlaydi, hisobimizda 50 dan oshiq loyiha bor. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda lid formasidagi ariza o‘rtacha 1,89 dollar, viloyatlarda 1,33, Toshkentda 2,18 dollar bo‘lgan. Bu reklama ko‘rsatkichlari, sotuv emas.
+Level Marketing Toshkentda 3 yildan buyon ishlaydi, hisobimizda 200 dan oshiq loyiha bor. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda lid formasidagi ariza o‘rtacha 1,89 dollar, viloyatlarda 1,33, Toshkentda 2,18 dollar bo‘lgan. Bu reklama ko‘rsatkichlari, sotuv emas.
 
 B2B’da qo‘ng‘iroq tugmasi ko‘pincha formadan yaxshi ishlaydi. Dilerlar qidirayotgan bo‘lsangiz, viloyatlarni alohida sinab ko‘ring. Ulgurji savdoda onlayn kanal ochgan mijoz misoli [TEH keysimizda](/blog/keys-teh-elektr-asboblar/). Dilerlik tarmog‘ini reklama qilish rejasi uchun [bepul auditga yoziling](/ariza/).
 

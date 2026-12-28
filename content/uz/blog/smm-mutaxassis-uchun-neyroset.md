@@ -55,7 +55,7 @@ Bepul tarifda ko‘pincha so‘rovlaringiz modelni o‘qitish uchun ishlatilishi
 
 ## Level Marketing tajribasi: AI’ni SMM’da qayerga qo‘yamiz
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; jamoada 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) va 50 dan ortiq loyiha bor. Shu tajribadan SMM va AI haqida bir necha qoida chiqardik.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; jamoada 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) va 200 dan ortiq loyiha bor. Shu tajribadan SMM va AI haqida bir necha qoida chiqardik.
 
 Birinchi: g‘oyani AI beradi, tanlovni inson qiladi. O‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, ushlab turish va lid narxi bo‘yicha solishtirdik. Xulosa: ko‘rishning boshidagi birinchi jumla natijani hal qiladi, shuning uchun hook variantlarini AI’dan ko‘p olamiz, lekin tanlashni o‘rganilgan qoidalarga ko‘ra o‘zimiz qilamiz.
 

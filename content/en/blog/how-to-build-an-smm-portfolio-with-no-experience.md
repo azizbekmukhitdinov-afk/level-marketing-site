@@ -55,7 +55,7 @@ The word "assumption" matters: a practice project proves nothing.
 
 ## From Level Marketing's experience: show the process
 
-Level Marketing has worked in Tashkent for three years, with more than 25 specialists and over 50 projects. Our work runs in six steps: brief, strategy, content, launch, optimisation and report.
+Level Marketing has worked in Tashkent for three years, with more than 25 specialists and over 200 projects. Our work runs in six steps: brief, strategy, content, launch, optimisation and report.
 
 We advise newcomers to show not only finished posts but the trail of those steps: a short brief, a plan, a post and a conclusion. We compare plan with actual, so do the same in a practice case: what you planned, what happened and what you would change next time. Include weak results too, since a candidate who can explain them looks more reliable. To get better at video, practise openings: we transcribed about 3,000 of our own ad videos and compared hook rate and hold rate. If you own a business and need a team, [request a free audit](/en/request/). An organic video example is [iTOPS case: 6 million organic views in 3 months](/en/blog/case-itops/).
 

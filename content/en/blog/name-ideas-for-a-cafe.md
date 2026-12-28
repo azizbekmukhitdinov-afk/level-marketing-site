@@ -49,7 +49,7 @@ Choose with criteria rather than taste. This is an illustrative example: a famil
 
 ## From Level Marketing's experience: how a name survives advertising
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects behind it. We have worked with over ten restaurant, food and hotel businesses, but we do not have a reliable average lead cost for this niche, so we will not quote one. What we have done is study about 3,000 of our own ad videos and compare what happens in the first seconds, and we produce Reels within 48 hours. Our advice to a cafe owner is to film a five-second clip before approving the name: can it be read on the sign and crockery, and is it clear when spoken? Long or decorated spellings vanish first on a phone screen. If you are planning opening ads, [request a free audit](/en/request/) and we will look at the audience and first creatives together.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects behind it. We have worked with over ten restaurant, food and hotel businesses, but we do not have a reliable average lead cost for this niche, so we will not quote one. What we have done is study about 3,000 of our own ad videos and compare what happens in the first seconds, and we produce Reels within 48 hours. Our advice to a cafe owner is to film a five-second clip before approving the name: can it be read on the sign and crockery, and is it clear when spoken? Long or decorated spellings vanish first on a phone screen. If you are planning opening ads, [request a free audit](/en/request/) and we will look at the audience and first creatives together.
 
 ## Legal and online checks
 

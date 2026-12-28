@@ -55,7 +55,7 @@ Say a coffee shop issues 120 receipts a day. Illustrative example: if one guest 
 
 ## From Level Marketing's experience: what happens after the tap
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects behind it. NFC does not bring customers by itself; it only opens a door, and what sits behind it matters.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects behind it. NFC does not bring customers by itself; it only opens a door, and what sits behind it matters.
 
 We work a lot with lead forms in advertising, and we strongly advise answering an enquiry within 30 minutes. A tag enquiry is no different: the person is in your shop or interested right now. A reply sent tomorrow wastes the speed of the tap. Our CRM has an AI assistant that reminds the team about leads with no call, but a small business can manage with a simple sheet and one named person.
 

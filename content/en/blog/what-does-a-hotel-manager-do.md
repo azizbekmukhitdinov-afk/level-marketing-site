@@ -66,7 +66,7 @@ Bookings arrive from online travel agencies, phone, messengers and your own site
 
 ## From Level Marketing's experience: do not keep a guest waiting
 
-Level Marketing is a marketing agency in Tashkent; in 3 years we have run more than 50 projects and worked with over 10 hotel and food businesses. We have no reliable lead cost for this area, so we give none.
+Level Marketing is a marketing agency in Tashkent; in 3 years we have run more than 200 projects and worked with over 10 hotel and food businesses. We have no reliable lead cost for this area, so we give none.
 
 Our advice: set a response time for booking enquiries. We answer a lead within 30 minutes. A hotel should not leave a late-night message from abroad unanswered either, so write down who is on duty. On the content side, honest videos of a room, breakfast and the neighbourhood work. To check which channels your bookings come from, request a [free audit](/en/request/).
 

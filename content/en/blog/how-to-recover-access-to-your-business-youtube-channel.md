@@ -42,7 +42,7 @@ Many companies use channel permissions instead: roles are more precise, but they
 
 ## From Level Marketing's experience: access is a business asset
 
-Level Marketing is a marketing agency in Tashkent. In three years we have completed more than 50 projects with a team of over 25 specialists. We present the monthly report in person at the client’s office.
+Level Marketing is a marketing agency in Tashkent. In three years we have completed more than 200 projects with a team of over 25 specialists. We present the monthly report in person at the client’s office.
 
 From that experience, one tip: the channel should belong to a company account, not to an agency or an employee. Give a contractor a role, not the password. When the cooperation ends, you remove the role and the channel stays yours. Review the access list every quarter and remove those who left. Keep the list as a simple table: who, from which account, which role, when and why it was granted. Excess rights show at a glance. Add your ad account and social pages too, and nothing gets forgotten when staff change. If you need help tidying access to your channel and ads, [request a free audit](/en/request/).
 

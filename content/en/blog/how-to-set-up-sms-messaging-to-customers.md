@@ -52,7 +52,7 @@ Under PQ-265, companies providing advertising SMS distribution must register the
 
 ## From Level Marketing's experience: SMS returns you to your own base
 
-Level Marketing has worked in Tashkent for three years with more than 50 projects. In our ad accounts the average education lead costs $1.59 ($1.27 in Tashkent, $2.13 in the regions) and a clinic lead $0.49, advertising figures rather than sales.
+Level Marketing has worked in Tashkent for three years with more than 200 projects. In our ad accounts the average education lead costs $1.59 ($1.27 in Tashkent, $2.13 in the regions) and a clinic lead $0.49, advertising figures rather than sales.
 
 You pay for new leads, so a timely reminder to a past customer who consented is a useful extra channel. SMS does not replace finding new people. Our advice: start with a small segment and mark the source of repeat requests in your CRM. Before sending, warn whoever answers calls: questions rise on the day of an offer, and an unanswered customer wastes the money spent. Note the result after every send. We can talk about splitting budget between channels in a [free audit](/en/request/).
 

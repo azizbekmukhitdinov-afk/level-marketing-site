@@ -58,7 +58,7 @@ CTR hisobi: bosishlarni ko‘rishlarga bo‘lib, 100 ga ko‘paytiring (21 ÷ 52
 
 ## Level Marketing tajribasi: ko‘rinishdan arizagacha
 
-Level Marketing — Toshkentdagi marketing agentlik; 3 yillik faoliyatimizda 50 dan ortiq loyiha qilganmiz. Qidiruv panelidagi raqamlar o‘zi maqsad emas — oxirida ariza va qo‘ng‘iroq sanaladi.
+Level Marketing — Toshkentdagi marketing agentlik; 3 yillik faoliyatimizda 200 dan ortiq loyiha qilganmiz. Qidiruv panelidagi raqamlar o‘zi maqsad emas — oxirida ariza va qo‘ng‘iroq sanaladi.
 
 Shu sababli maslahatimiz: webmaster hisobotini sotuv ma’lumoti bilan yonma-yon qo‘ying. Masalan, qaysi sahifadan ariza kelganini CRM’da belgilang va uni bosishlar bilan taqqoslang. O‘z CRM tizimimizda AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatadi: qidiruvdan kelgan so‘rov ham javobsiz qolmasligi kerak. Ishimizda oylik hisobotni mijoz ofisiga borib taqdim etamiz va rejani haqiqiy natija bilan solishtiramiz. Saytingiz va reklamangizni birga ko‘rib chiqishimizni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

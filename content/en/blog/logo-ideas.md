@@ -54,7 +54,7 @@ View the mark in a 32-pixel square, as it appears in a profile picture. It shoul
 
 ## From Level Marketing's experience: a logo is only the start
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects. In our ad accounts lead cost differs sharply by niche: education averages $1.59 and furniture and interior $4.39 (Meta lead forms). These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects. In our ad accounts lead cost differs sharply by niche: education averages $1.59 and furniture and interior $4.39 (Meta lead forms). These are advertising figures, not sales.
 
 Our advice: do not spend months on a logo — customers also judge you by offer, price and reply speed. Make a visible, readable mark first, then test it in ads and on your page. To review brand and ads together, [request a free audit](/en/request/).
 

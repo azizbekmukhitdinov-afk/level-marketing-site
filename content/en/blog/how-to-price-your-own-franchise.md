@@ -44,7 +44,7 @@ Test whether profit survives lower sales. If payback is longer than the lease, c
 
 ## From Level Marketing's experience: finding buyers costs money
 
-Level Marketing has worked in Tashkent for three years, our founder has six years in marketing, and we have more than 50 projects with 25+ specialists in ads, social media, video and analytics. A franchise has two buyers: the franchisee and the outlet's customer.
+Level Marketing has worked in Tashkent for three years, our founder has six years in marketing, and we have more than 200 projects with 25+ specialists in ads, social media, video and analytics. A franchise has two buyers: the franchisee and the outlet's customer.
 
 So we advise a separate funnel and budget for selling the franchise instead of treating it as a free part of the entry fee: track lead cost, meetings and the share that reaches a contract. We work in six steps and compare plan with actual, and we suggest the same control for your franchise sales plan. We can discuss it at a [free audit](/en/request/).
 

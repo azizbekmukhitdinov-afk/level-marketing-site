@@ -32,7 +32,7 @@ Ask without trying to sell again: "Hello, you asked us about a product. I am not
 
 ## From Level Marketing's experience: response speed and call quality
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects delivered. An ad brings the lead, but the sale is decided in the conversation that follows.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects delivered. An ad brings the lead, but the sale is decided in the conversation that follows.
 
 That is why our standard is to reply to a lead within 30 minutes. Our CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call.
 

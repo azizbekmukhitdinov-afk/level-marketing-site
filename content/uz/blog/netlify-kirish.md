@@ -58,7 +58,7 @@ Shuning uchun eng to‘g‘ri tartib: avval kirish, keyin papkani tashlash.
 
 ## Level Marketing tajribasi: hisob kimniki
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyihada ishlaganmiz. Landing sahifasi reklama uchun yasalsa, maslahatimiz: Netlify hisobi frilanserning emas, buyurtmachining kompaniya pochtasida ochilsin va uni egasi nazorat qilsin. Aks holda hamkorlik tugaganda sayt va manzil u bilan qoladi.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyihada ishlaganmiz. Landing sahifasi reklama uchun yasalsa, maslahatimiz: Netlify hisobi frilanserning emas, buyurtmachining kompaniya pochtasida ochilsin va uni egasi nazorat qilsin. Aks holda hamkorlik tugaganda sayt va manzil u bilan qoladi.
 
 Ikkinchi qoida — reklama yoqishdan oldin sahifani telefonda begona brauzerda ochib ko‘ring va sinov arizasi qoldiring. Ariza qayerga tushganini o‘z ko‘zingiz bilan tekshiring: biz lidga 30 daqiqa ichida javob berishni ish tartibi deb bilamiz, yo‘qolgan forma esa hech qanday byudjet bilan qaytmaydi. Bepul tarifda oylik 300 kredit limiti bor, reklama trafigi katta bo‘lsa, sarfni oldindan hisoblang. Sahifa va reklama rejangizni birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

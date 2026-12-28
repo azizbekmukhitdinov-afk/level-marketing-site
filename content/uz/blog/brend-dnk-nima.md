@@ -63,7 +63,7 @@ Bunday DNK yangi taklifni tez saralaydi: «kechqurun chegirmali non» mos, «muz
 
 ## Level Marketing tajribasi: DNK reklamada tekshiriladi
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyiha qilganmiz. Ishimiz 6 bosqichdan iborat: brief va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. DNK savollarini brief va strategiya bosqichida hal qilishni maslahat beramiz: mohiyat aniq bo‘lmasa, kontent har safar boshqa ohangda chiqishi mumkin.
+Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyiha qilganmiz. Ishimiz 6 bosqichdan iborat: brief va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. DNK savollarini brief va strategiya bosqichida hal qilishni maslahat beramiz: mohiyat aniq bo‘lmasa, kontent har safar boshqa ohangda chiqishi mumkin.
 
 Reklama videolarimizdan taxminan 3 000 tasini o‘rganib chiqdik, hook qoidalarimiz shundan kelib chiqqan. Va’dangiz bir qisqa jumlaga sig‘sa, uni hook qilish oson.
 

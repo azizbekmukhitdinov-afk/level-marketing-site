@@ -60,7 +60,7 @@ Yo‘q mahsulotni «ertaga keladi» deb ushlab turmang: mijoz boshqa joydan soti
 
 ## Level Marketing tajribasi: kechikish reklama pulini yeydi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, biz 50 dan ortiq loyiha ustida ishlaganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid o‘rtacha $0,39, mebel va interyerda $4,39. Arzon lid sohasida buyurtma ko‘p, kechikishlar ham ko‘proq ko‘rinadi; qimmat lid sohasida esa har bir norozi mijoz qimmatga tushadi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, biz 200 dan ortiq loyiha ustida ishlaganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid o‘rtacha $0,39, mebel va interyerda $4,39. Arzon lid sohasida buyurtma ko‘p, kechikishlar ham ko‘proq ko‘rinadi; qimmat lid sohasida esa har bir norozi mijoz qimmatga tushadi.
 
 Maslahatimiz: e’londa va’da qilgan yetkazish muddatini ombor imkoni bilan moslang. Bajarolmaydigan «bugun yetkazamiz» reklamasi shikoyat ko‘paytiradi. Bizda lidga 30 daqiqa ichida javob berish qoida; kechikayotgan buyurtma savoliga ham shunday tezlik kerak. Reklamadagi va’da va logistika mos kelishini [bepul auditda](/ariza/) birga tekshiramiz. Kechikishlar ko‘payganda reklama byudjetini vaqtincha qisqartirish ham aqlli qaror bo‘lishi mumkin: ombor yetkaza olmaydigan buyurtmani sotib olish foyda emas, yangi shikoyat keltiradi. Elektronika do‘konidagi ishimizga misol — [iComfort keysi](/blog/keys-icomfort/).
 

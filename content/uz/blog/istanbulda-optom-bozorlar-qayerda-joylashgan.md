@@ -56,7 +56,7 @@ Hisob: 7 000 dollarlik tovarga 3 000 dollar qo‘shimcha xarajat to‘g‘ri kel
 
 ## Level Marketing tajribasi: safardan oldin assortimentni sinash
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Kiyim, bolalar tovarlari va zargarlik bo‘yicha 5 dan ortiq loyihamiz bor, ammo bu nisha uchun ishonchli o‘rtacha lid narxi yo‘q, shuning uchun raqam aytmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Kiyim, bolalar tovarlari va zargarlik bo‘yicha 5 dan ortiq loyihamiz bor, ammo bu nisha uchun ishonchli o‘rtacha lid narxi yo‘q, shuning uchun raqam aytmaymiz.
 
 Umumiy kuzatuvimiz: ko‘p nishalarda Toshkent auditoriyasi butun mamlakatga nisbatan qimmatroq chiqqan. Do‘konlarga ulgurji sotmoqchi bo‘lsangiz, viloyatlarni alohida sinab ko‘rishni maslahat beramiz. Safardan oldin o‘tgan partiyadagi eng ko‘p so‘ralgan model va o‘lchamlarni yozib chiqing; safar davomida Telegram kanalida namunalar suratini joylab, oldindan buyurtma yig‘ib ko‘rish mumkin. Kelgan arizaga tez javob bering — o‘zimiz 30 daqiqani me’yor qilganmiz. Sotuv rejasini [bepul auditda](/ariza/) tuzamiz.
 

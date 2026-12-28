@@ -45,7 +45,7 @@ When in doubt, archive. If you have already deleted something, go straight to [h
 
 ## From Level Marketing's experience: the profile before ads
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Our process has six steps: starting point, strategy, content, launch, optimisation and report. Tidying the profile belongs to the content step.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. Our process has six steps: starting point, strategy, content, launch, optimisation and report. Tidying the profile belongs to the content step.
 
 People who see an ad often visit the profile too, so before spending a budget we advise archiving finished promotions and posts with old prices. The arithmetic is plain: across our ad accounts the average lead-form lead costs $1.59 in education and $4.39 in furniture and interior. Every enquiry is paid for, and losing it because of an outdated post hurts. To look at your profile together before a launch, [request a free audit](/en/request/).
 

@@ -84,7 +84,7 @@ Vaqtingiz qayerga ketayotganini ko‘rish uchun [tadbirkor vaqtini boshqarish](/
 
 ## Level Marketing tajribasi: qoidalar raqam bilan yoziladi
 
-Raqamsiz qoida — niyat. Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha. Bu hajmda ish tartibi bir necha raqamga tayanadi va ularni vazifa ilovasida muddat sifatida yozish mumkin.
+Raqamsiz qoida — niyat. Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 25 dan ortiq mutaxassis, 30 dan ortiq brend, 200 dan ortiq loyiha. Bu hajmda ish tartibi bir necha raqamga tayanadi va ularni vazifa ilovasida muddat sifatida yozish mumkin.
 
 Birinchi raqam: lidga 30 daqiqa ichida javob. Reklamadan ariza qoldirgan odam bir necha kompaniyaga yozgan bo‘lishi mumkin, shuning uchun tezlik suhbat boshlanishiga ta’sir qiladi. TickTick’da buni takroriy vazifa qiling: «Yangi arizalarni ko‘rish» — ish kunlari 10:00, 13:00, 16:00. Rasmiy saytda «Constant Reminder» imkoniyati bor: u vazifa bajarilmaguncha bildirishnomani takrorlaydi. Qaysi tarifga kirishini narxlar sahifasidan tekshiring.
 

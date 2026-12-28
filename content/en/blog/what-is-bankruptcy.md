@@ -48,7 +48,7 @@ Article 9 makes filing mandatory in certain cases, for example when paying one c
 
 ## From Level Marketing's experience: spotting a sales decline early
 
-In many companies the money problem starts not with advertising but with missing control: a lead arrives, nobody answers, the customer leaves. Level Marketing is a marketing agency in Tashkent with more than 50 projects. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call. It is not a cure for bankruptcy, but it quickly shows where sales leak.
+In many companies the money problem starts not with advertising but with missing control: a lead arrives, nobody answers, the customer leaves. Level Marketing is a marketing agency in Tashkent with more than 200 projects. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call. It is not a cure for bankruptcy, but it quickly shows where sales leak.
 
 We suggest owners keep three numbers on one sheet every week: new leads, unanswered leads and payments expected in the next 30 days. In the monthly ad report, put plan beside actual. If you would like us to look at your funnel, [request a free audit](/en/request/).
 

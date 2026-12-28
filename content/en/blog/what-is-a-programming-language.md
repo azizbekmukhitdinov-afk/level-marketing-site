@@ -56,7 +56,7 @@ This is not a strict rule; a language your team already knows is often the best 
 
 ## From Level Marketing's experience: the task matters more than the language
 
-Level Marketing is a Tashkent marketing agency with three years of work, more than 25 specialists and over 50 projects. The AI assistant in our CRM checks call quality and reminds the team about leads nobody called. Users care that the reminder arrives on time, not what it was written in.
+Level Marketing is a Tashkent marketing agency with three years of work, more than 25 specialists and over 200 projects. The AI assistant in our CRM checks call quality and reminds the team about leads nobody called. Users care that the reminder arrives on time, not what it was written in.
 
 Our advice is to describe the task on one page before hiring a developer: who uses it, what data goes in and what result you need. A specialist can then choose language and technology with reasons. We can review your lead path in a [free audit](/en/request/) before you automate it.
 

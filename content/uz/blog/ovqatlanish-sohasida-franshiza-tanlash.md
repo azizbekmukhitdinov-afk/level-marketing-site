@@ -51,7 +51,7 @@ O‘zbekistonda franshiza «kompleks tadbirkorlik litsenziyasi» deb ataladi va 
 
 ## Level Marketing tajribasi: nuqta reklamasi brenddan alohida
 
-Level Marketing Toshkentdagi marketing agentligi: 50 dan ortiq loyiha, 30 dan ortiq brend bizga ishonadi. Restoran, oziq-ovqat va mehmonxona sohasida 10 dan ortiq biznes bilan ishlaganmiz. Bu yo‘nalishda ariza narxi bo‘yicha ishonchli o‘rtachamiz yo‘q, shuning uchun raqam aytmaymiz va franshiza sotuvchisidan ham «sizga mijoz shuncha turadi» degan va’dani dalilsiz qabul qilmaslikni maslahat beramiz.
+Level Marketing Toshkentdagi marketing agentligi: 200 dan ortiq loyiha, 30 dan ortiq brend bizga ishonadi. Restoran, oziq-ovqat va mehmonxona sohasida 10 dan ortiq biznes bilan ishlaganmiz. Bu yo‘nalishda ariza narxi bo‘yicha ishonchli o‘rtachamiz yo‘q, shuning uchun raqam aytmaymiz va franshiza sotuvchisidan ham «sizga mijoz shuncha turadi» degan va’dani dalilsiz qabul qilmaslikni maslahat beramiz.
 
 Amaliy maslahat: franshiza tanlashdan oldin reklama qismini alohida so‘rang — fond to‘lovi nimaga sarflanadi, mahalliy reklama uchun qancha o‘zingizdan talab qilinadi, hisobot kimga beriladi. Ochilish oyi uchun alohida byudjet qo‘ying va har bir kanaldan kelgan buyurtmani belgilab boring. Auditoriya, menyu va takliflarni rejalashtirishda jarayonimiz olti bosqichli: brif, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. Nuqtangiz uchun bepul audit: [ariza qoldiring](/ariza/).
 

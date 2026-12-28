@@ -52,7 +52,7 @@ Eng foydali saboq — katta brendni ko‘chirish emas, uning bitta odatini o‘z
 
 ## Level Marketing tajribasi: tanilish qanday o‘lchanadi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyihada qatnashgan. Reklama kabinetlarimiz bo‘yicha (Meta lid-forma reklamalari) kiyim, bolalar mahsulotlari va zargarlik yo‘nalishida 5 dan ortiq biznes, umumiy ovqatlanish va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Ko‘p sohada faqat Toshkentga qaratilgan auditoriya butun mamlakatga qaraganda qimmatroq chiqadi: masalan, asbob-uskuna do‘konida lid o‘rtacha 0,68 va 0,45 dollar.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 200 dan ortiq loyihada qatnashgan. Reklama kabinetlarimiz bo‘yicha (Meta lid-forma reklamalari) kiyim, bolalar mahsulotlari va zargarlik yo‘nalishida 5 dan ortiq biznes, umumiy ovqatlanish va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Ko‘p sohada faqat Toshkentga qaratilgan auditoriya butun mamlakatga qaraganda qimmatroq chiqadi: masalan, asbob-uskuna do‘konida lid o‘rtacha 0,68 va 0,45 dollar.
 
 Mahalliy brend uchun bundan amaliy maslahat: tanilishni faqat poytaxtdan boshlash shart emas. Yetkazib berish imkoni bo‘lsa, viloyatlarni alohida guruh qilib sinang va lid narxi bilan sifatini solishtiring. Ochiq keyslardan biri — [Chorsu Gold Center keysi](/blog/keys-chorsu-gold-center/). O‘z brendingiz uchun shunday sinovni rejalashtirishda [bepul auditga ariza qoldiring](/ariza/).
 

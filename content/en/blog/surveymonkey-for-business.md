@@ -100,7 +100,7 @@ SurveyMonkey publishes an article with a sample-size calculator on its site, but
 
 ## From Level Marketing's experience: from a survey answer to a cheaper lead
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and more than $700 000 of ad budgets managed in Meta accounts. Across our ad accounts, average cost per lead-form lead is about $1.59 in education and about $0.49 in clinics and medicine. Those are ad numbers, not sales.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects and more than $700 000 of ad budgets managed in Meta accounts. Across our ad accounts, average cost per lead-form lead is about $1.59 in education and about $0.49 in clinics and medicine. Those are ad numbers, not sales.
 
 What follows for a survey: the same lead cost differs by niche, and in education a free first step such as a trial lesson or master class makes leads several times cheaper. A short pre-launch survey is a way to test that first step with your own audience before paying for ads. Ask which free format they would actually attend, then build the ad around the most popular answer.
 

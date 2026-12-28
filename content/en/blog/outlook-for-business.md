@@ -74,7 +74,7 @@ Illustrative setup:
 
 ## From Level Marketing's experience: email and reply speed decide what ads earn
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. One practical lesson from that: ads bring an enquiry, but the first reply decides whether it is warm or cold. The address that receives enquiries, and the person watching it, matter as much as the ad.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. One practical lesson from that: ads bring an enquiry, but the first reply decides whether it is warm or cold. The address that receives enquiries, and the person watching it, matter as much as the ad.
 
 Our rule is to answer a lead within 30 minutes. Mail ties into it directly. If a form notification lands in a shared mailbox and push alerts are on, reply time drops. If it sits in one employee's personal Gmail, the lead is lost the day that person is on leave.
 

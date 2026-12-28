@@ -72,7 +72,7 @@ Shartli misol: bitta usta 4 000 000 so‘m, ikkinchisi 5 200 000 so‘m deydi. B
 
 ## Level Marketing tajribasi: ko‘cha va telefon bir xil ko‘rinsin
 
-Level Marketing Toshkentdagi marketing agentligi; bizga 30 dan ortiq brend ishonadi va 50 dan ortiq loyiha qilganmiz. Ishimiz olti bosqichda boradi: hozirgi holat, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot.
+Level Marketing Toshkentdagi marketing agentligi; bizga 30 dan ortiq brend ishonadi va 200 dan ortiq loyiha qilganmiz. Ishimiz olti bosqichda boradi: hozirgi holat, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot.
 
 Peshlavhani ham shu tartibda ko‘rishni maslahat beramiz: avval hozir qancha odam kirayotganini yozib qo‘ying, keyin yangi yozuvni o‘rnating va o‘sha ko‘rsatkichni qayta solishtiring. Aks holda «yangi peshlavha yordam berdimi» degan savol taxminga qoladi. Ko‘chadagi nom, ranglar va logotip reklamadagi va Instagram profilidagi bilan bir xil bo‘lsin: reklamani telefonda ko‘rgan odam do‘konni ko‘chada tanishi kerak. Onlayn reklama manzilga odam olib kelsa, lekin eshik topilmasa, byudjet behuda ketadi.
 

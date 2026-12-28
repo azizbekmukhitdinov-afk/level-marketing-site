@@ -74,7 +74,7 @@ A prototype is ready in a day, but you need a week of testing before calling it 
 
 ## From Level Marketing's experience: revenue comes from reply speed, not from the panel
 
-We are a marketing agency in Tashkent: 3 years of work, more than 50 projects, over $700,000 of ad budgets in Meta. Building a mini-CRM or a calculator is convenient, but we always watch one thing: what happens after an enquiry arrives.
+We are a marketing agency in Tashkent: 3 years of work, more than 200 projects, over $700,000 of ad budgets in Meta. Building a mini-CRM or a calculator is convenient, but we always watch one thing: what happens after an enquiry arrives.
 
 Across our ad accounts (lead forms, periods to November 2026), a lead in B2B and production costs about $1.89 on average: $1.33 in the regions and $2.18 in Tashkent. In B2B a call button often works better than a form, so put one next to your calculator and compare the two. These are ad numbers, not sales.
 

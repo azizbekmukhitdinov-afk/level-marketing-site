@@ -60,7 +60,7 @@ Illustrative example. A shop has monthly revenue of 200,000,000 soums, variable 
 
 ## From Level Marketing's experience: justifying marketing spend
 
-Level Marketing has worked in Tashkent for 3 years, with more than 25 specialists, over 50 projects and more than $700,000 of Meta ad budgets managed. Finance people usually ask marketing what a given sum will bring, and we suggest starting the answer with a number.
+Level Marketing has worked in Tashkent for 3 years, with more than 25 specialists, over 200 projects and more than $700,000 of Meta ad budgets managed. Finance people usually ask marketing what a given sum will bring, and we suggest starting the answer with a number.
 
 Across our ad accounts, the average lead-form lead costs $0.49 for clinics, $2.02 in real estate and $0.39 for electronics stores. The gap is several times over, so budget with the figure for your own niche rather than a market-wide average, and take the share of leads that buy from your own CRM. We cannot state that share for you: it differs by business, and a lead is not yet a sale.
 

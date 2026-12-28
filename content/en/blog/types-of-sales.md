@@ -47,7 +47,7 @@ A consultative seller studies the need first, then proposes a solution, which su
 
 ## From Level Marketing's experience: the channel follows the type of sale
 
-Level Marketing has worked in Tashkent for 3 years, with more than 30 brands trusting us and over 50 projects. Across our ad accounts, B2B and production brought about 20,000 lead-form leads at an average of $1.89, and electronics and tool stores about 30,000 at $0.39. These are advertising figures, not sales.
+Level Marketing has worked in Tashkent for 3 years, with more than 30 brands trusting us and over 200 projects. Across our ad accounts, B2B and production brought about 20,000 lead-form leads at an average of $1.89, and electronics and tool stores about 30,000 at $0.39. These are advertising figures, not sales.
 
 The point: the type of sale changes lead price and the way people get in touch. In B2B we advise testing a call button instead of a form, as it often works better; in tool retail, show instalment terms. For a wholesale example see [TEH case: a power tools wholesaler goes online — 18,661 enquiries at $0.51 each](/en/blog/case-teh-power-tools/). We can discuss which type suits you in a [free audit](/en/request/).
 

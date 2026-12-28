@@ -60,7 +60,7 @@ For more on domains see [Choosing a domain name](/en/blog/choosing-a-domain-name
 
 ## From Level Marketing's experience: lock down your "point A" before a launch
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $700,000 of ad budgets managed in Meta ad accounts. These are ad budgets, not sales.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and more than $700,000 of ad budgets managed in Meta ad accounts. These are ad budgets, not sales.
 
 Our work follows 6 steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. The Wayback Machine helps in the first two. If you look at a competitor's page history for a year or two before drafting a plan, "everyone in this market always sells this way" becomes a checked fact.
 

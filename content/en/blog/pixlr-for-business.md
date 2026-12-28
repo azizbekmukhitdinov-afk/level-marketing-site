@@ -92,7 +92,7 @@ Illustrative example (calculation): a shop with 150 products, one AI edit per pr
 
 ## From Level Marketing's experience: how a banner and a card work in advertising
 
-Level Marketing is a marketing agency in Tashkent, 3 years old. We have run more than 50 projects with 30+ brands using 25+ specialists, and managed more than $700,000 of Meta ad budgets.
+Level Marketing is a marketing agency in Tashkent, 3 years old. We have run more than 200 projects with 30+ brands using 25+ specialists, and managed more than $700,000 of Meta ad budgets.
 
 Our advice for cards and banners: offer first, design second. Across our ad accounts the average cost of a lead-form lead in electronics and tool stores is about $0.39, and with instalments it is $0.16–0.47 (an ad figure, not sales). So what stops the buyer is not a pretty background but a clear price and payment condition on the banner.
 

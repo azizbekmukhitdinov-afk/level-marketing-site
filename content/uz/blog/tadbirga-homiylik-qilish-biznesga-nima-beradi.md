@@ -82,7 +82,7 @@ Tadbirdan 120 kontakt, 18 uchrashuv va 6 buyurtma keldi deylik. Bir kontakt 100 
 
 ## Level Marketing tajribasi: maqsad va faktni yozib qo‘yish
 
-Level Marketing Toshkentdagi marketing agentligi; asoschimiz Aziz Muhitdinov 6 yildan beri marketingda, 50 dan ortiq loyiha qilganmiz. Jarayonimizda avval boshlang‘ich holat, keyin reja va fakt, oxirida hisobot turadi; mijozga hisobotni ofisida oylik ravishda taqdim etamiz.
+Level Marketing Toshkentdagi marketing agentligi; asoschimiz Aziz Muhitdinov 6 yildan beri marketingda, 200 dan ortiq loyiha qilganmiz. Jarayonimizda avval boshlang‘ich holat, keyin reja va fakt, oxirida hisobot turadi; mijozga hisobotni ofisida oylik ravishda taqdim etamiz.
 
 Homiylik uchun ham shu tartib foydali. Tadbirdan oldin bitta maqsad va uning raqamini yozing: necha kontakt, necha uchrashuv. Tadbirdan keyin faktni qo‘ying va keyingi yil davom etish-etmaslikni shunga qarab hal qiling. Ekspert sifatida chiqishni ham ko‘rib chiqing: shaxsiy brend bo‘yicha ishlarimiz [keyslarda](/blog/keys-shaxsiy-brend/) ko‘rinadi, lekin bu homiylik natijasi kafolati emas. Lidga 30 daqiqada javob berishni maqsad qiling.
 

@@ -52,7 +52,7 @@ Asosiy xavf — o‘quvchi fikrlash o‘rniga tayyor javobni ko‘chirishi. Qolg
 
 ## Level Marketing tajribasi: o‘quv markazlari va ota-onalar so‘rovi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Ta’lim bizning eng ko‘p ishlagan sohamiz: portfelimizda maktab, o‘quv markazi, kurs va trenerlardan 25 dan ortiq loyiha bor.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Ta’lim bizning eng ko‘p ishlagan sohamiz: portfelimizda maktab, o‘quv markazi, kurs va trenerlardan 25 dan ortiq loyiha bor.
 
 Ta’limdagi lid-forma reklamalari bo‘yicha reklama kabinetlarimizdan o‘rtacha raqamlar (barcha davrlar, 2026-yil noyabrgacha):
 

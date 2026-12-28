@@ -50,7 +50,7 @@ Nomlarni bir xil uslubda yozing va hujjatda saqlang. Telefon raqami, ism yoki pa
 
 ## Level Marketing tajribasi: raqam qarorga olib kelsin
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, 30+ brend, 50 dan ortiq loyiha. Ishni 6 bosqichda olib boramiz va oylik hisobotni mijozning ofisida shaxsan ko‘rsatamiz. O‘z CRM tizimimizda AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan arizalar haqida eslatadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, 30+ brend, 200 dan ortiq loyiha. Ishni 6 bosqichda olib boramiz va oylik hisobotni mijozning ofisida shaxsan ko‘rsatamiz. O‘z CRM tizimimizda AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan arizalar haqida eslatadi.
 
 Saboq: analitika faqat grafik emas. Meta lid-formalarida kabinetlarimiz bo‘yicha o‘rtacha lid narxi elektronika do‘konlarida 0,39 dollar, ko‘chmas mulkda 2,02 dollar (sayt hodisalari emas). Arzon arizaning keyin nima bo‘lishini faqat ichki hodisalar ko‘rsatadi. O‘lchashni birga rejalash uchun [bepul audit so‘rang](/ariza/).
 

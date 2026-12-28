@@ -44,7 +44,7 @@ The truck is a moving advert: large number, service name and area. Check the rul
 
 ## From Level Marketing's experience: advertising an urgent service
 
-Level Marketing is a three-year-old marketing agency in Tashkent, trusted by more than 30 brands, with over 50 projects. We have no average lead cost for tow trucks: competition, area and time of day change results a lot, so start with a small test and record every call. Our advice is to answer the phone immediately, not within 30 minutes, or the driver dials another number. In our CRM the team gets reminders about leads with no call, and a small service benefits from the same habit: check the missed-call log twice a day. We produce Reels within 48 hours. Then look at which hours bring most calls and adjust the ad schedule. We can review your funnel in a [free audit](/en/request/).
+Level Marketing is a three-year-old marketing agency in Tashkent, trusted by more than 30 brands, with over 200 projects. We have no average lead cost for tow trucks: competition, area and time of day change results a lot, so start with a small test and record every call. Our advice is to answer the phone immediately, not within 30 minutes, or the driver dials another number. In our CRM the team gets reminders about leads with no call, and a small service benefits from the same habit: check the missed-call log twice a day. We produce Reels within 48 hours. Then look at which hours bring most calls and adjust the ad schedule. We can review your funnel in a [free audit](/en/request/).
 
 ## Dispatch and driver routine
 

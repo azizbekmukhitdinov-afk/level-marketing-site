@@ -59,7 +59,7 @@ Zararsizlik: oylik doimiy xarajat 14 000 000 so‘m va marja 36 foiz bo‘lsa, t
 
 ## Level Marketing tajribasi: gul do‘koni mijozni qayerdan oladi
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 700 000 dollardan ortiq boshqarilgan reklama byudjeti. Gul do‘konlari bo‘yicha alohida lid narxi statistikamiz yo‘q, shuning uchun raqam o‘ylab topmaymiz.
+Level Marketing Toshkentda 3 yildan beri ishlaydi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va 700 000 dollardan ortiq boshqarilgan reklama byudjeti. Gul do‘konlari bo‘yicha alohida lid narxi statistikamiz yo‘q, shuning uchun raqam o‘ylab topmaymiz.
 
 Ishimiz olti bosqichdan iborat: brif va nuqta A, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Gul do‘koniga buni soddaroq qo‘llang: avval hozirgi buyurtma sonini va manbasini yozing, keyin bayramdan kamida uch hafta oldin kontent tayyorlang. Videoni buket yig‘ilishidan oling, chunki jarayon tayyor rasmdan ko‘proq e’tibor tortadi. Direct va Telegramdagi savolga tez javob bering: gul shoshilinch sovg‘a. Reja tuzishda yordam uchun [bepul audit](/ariza/)ga yoziling.
 

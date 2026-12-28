@@ -56,7 +56,7 @@ Jarayon 30 kundan oshmasligiga harakat qilinadi, kelishuv bilan yana 30 kungacha
 
 ## Level Marketing tajribasi: kelishuv aniq ma’lumotdan boshlanadi
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Huquqiy, buxgalteriya va biznes xizmatlari sohasidagi 5 dan ortiq biznes bilan ishlaganmiz. Bizda har bir loyiha brif va A nuqtadan boshlanadi, strategiya reja-fakt ko‘rinishida tuziladi, natija esa oylik hisobotda mijoz ofisida shaxsan taqdim etiladi.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Huquqiy, buxgalteriya va biznes xizmatlari sohasidagi 5 dan ortiq biznes bilan ishlaganmiz. Bizda har bir loyiha brif va A nuqtadan boshlanadi, strategiya reja-fakt ko‘rinishida tuziladi, natija esa oylik hisobotda mijoz ofisida shaxsan taqdim etiladi.
 
 Maslahatimiz: kutilgan natija, muddat va to‘lov boshidan yozilgan bo‘lsa, mediatsiyada muzokara «kim nima demoqchi edi» emas, «nima kelishilgan va nima bajarildi» ustida boradi. Yurist bilan xizmat shartnomasiga mediatsiya bandini qo‘shishni ham muhokama qiling. Reklama va hisobotlaringizni ko‘rib chiqishni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

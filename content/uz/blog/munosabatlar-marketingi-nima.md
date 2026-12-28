@@ -56,7 +56,7 @@ Hozir har 100 mijozdan 30 tasi ikki oy ichida qaytadi. Eslatma va xizmatni yaxsh
 
 ## Level Marketing tajribasi: mijozni saqlash bizning ham o‘lchovimiz
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyiha qilganmiz. O‘zimizda uzoq muddatli aloqa ish haqiga ham bog‘langan: mutaxassis mukofoti mijoz shartnomani uzaytirishiga bog‘liq. Oylik hisobot mijoz ofisida shaxsan taqdim etiladi.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, 25 dan ortiq mutaxassis bilan 200 dan ortiq loyiha qilganmiz. O‘zimizda uzoq muddatli aloqa ish haqiga ham bog‘langan: mutaxassis mukofoti mijoz shartnomani uzaytirishiga bog‘liq. Oylik hisobot mijoz ofisida shaxsan taqdim etiladi.
 
 Bundan kichik biznesga saboq: xizmat ko‘rsatuvchining natijasini faqat birinchi sotuv bilan emas, mijoz qaytishi bilan ham baholang. CRMimizdagi sun’iy intellekt yordamchisi qo‘ng‘iroqsiz qolgan arizalarni eslatadi; siz ham kamida bir jadval va haftalik eslatma yurityapsizmi, tekshiring. Baza va takroriy sotuv rejasini birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

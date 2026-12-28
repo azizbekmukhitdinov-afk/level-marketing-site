@@ -50,7 +50,7 @@ Break-even (illustrative): with 45,000,000 of monthly fixed costs and a 15% aver
 
 ## From Level Marketing's experience: reaching business buyers
 
-Level Marketing is a three-year-old Tashkent agency with 25+ specialists and more than 50 projects. In B2B and production, with over 10 projects, the average Meta lead-form lead across our ad accounts costs $1.89: $1.33 in the regions and $2.18 in Tashkent. That is a lead price, not a sale.
+Level Marketing is a three-year-old Tashkent agency with 25+ specialists and more than 200 projects. In B2B and production, with over 10 projects, the average Meta lead-form lead across our ad accounts costs $1.89: $1.33 in the regions and $2.18 in Tashkent. That is a lead price, not a sale.
 
 A practical rule: for B2B a call button often works better than a form. See the [TEH power tools wholesaler case](/en/blog/case-teh-power-tools/). We suggest a building materials store prepare a separate offer for tradespeople and site managers and decide up front how results will be counted. We can go through your situation in a [free audit](/en/request/).
 

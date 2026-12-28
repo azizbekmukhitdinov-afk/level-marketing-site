@@ -56,7 +56,7 @@ A site you control, original and useful content, compliance with Google's polici
 
 ## From Level Marketing's experience: count customers, not impressions
 
-Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over 50 projects behind it. We work on the advertiser's side: brief, strategy, content, launch, optimisation and reporting. Our advice comes from there: a business that sells should care less about what ads on its site would earn and more about what one enquiry costs.
+Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over 200 projects behind it. We work on the advertiser's side: brief, strategy, content, launch, optimisation and reporting. Our advice comes from there: a business that sells should care less about what ads on its site would earn and more about what one enquiry costs.
 
 In our Meta accounts, for instance, the average lead costs $0.39 for electronics and tool shops and $4.39 in furniture and interiors. These are not Google figures or a promise of sales, but they show niches can differ tenfold. Record three lines: money spent, enquiries received and sales made; without them you cannot say whether ads are expensive. Build your own estimate the same way; we can help in a [free audit](/en/request/).
 

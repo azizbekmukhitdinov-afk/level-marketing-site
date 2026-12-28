@@ -82,7 +82,7 @@ Bepul saqlash sotish bepul degani emas: har bir sotuvdan platforma haqi (turkumg
 
 ## Level Marketing tajribasi: bepul taklifni hisob bilan qiling
 
-Level Marketing — Toshkentdagi marketing agentligi; 50 dan ortiq loyiha qilganmiz. Marketpleysda sotuvchi ko‘pincha «bepul ombor» yoki «bepul yetkazish» so‘zini reklamaga qo‘yadi. Maslahatimiz: avval bir dona tovarning to‘liq xarajatini yozing, keyin taklifni e’lon qiling. Chegirma yoki bepul yetkazishni kim to‘lashini aniqlamasangiz, sotuv ko‘paygani sayin zarar ham o‘sadi. Reklama kabinetlarimizda elektronika va asbob do‘konlarida bitta ariza o‘rtacha $0,39 bo‘lgan: bu reklama ko‘rsatkichi, sotuv emas, lekin sinov byudjetini chamalashga yordam beradi. Foyda hisobida [marketpleys unit-ekonomikasi](/blog/marketpleys-unit-ekonomikasi/) jadvalidan foydalaning, taklifingizni ko‘rib chiqishimiz uchun esa [bepul auditga ariza qoldiring](/ariza/).
+Level Marketing — Toshkentdagi marketing agentligi; 200 dan ortiq loyiha qilganmiz. Marketpleysda sotuvchi ko‘pincha «bepul ombor» yoki «bepul yetkazish» so‘zini reklamaga qo‘yadi. Maslahatimiz: avval bir dona tovarning to‘liq xarajatini yozing, keyin taklifni e’lon qiling. Chegirma yoki bepul yetkazishni kim to‘lashini aniqlamasangiz, sotuv ko‘paygani sayin zarar ham o‘sadi. Reklama kabinetlarimizda elektronika va asbob do‘konlarida bitta ariza o‘rtacha $0,39 bo‘lgan: bu reklama ko‘rsatkichi, sotuv emas, lekin sinov byudjetini chamalashga yordam beradi. Foyda hisobida [marketpleys unit-ekonomikasi](/blog/marketpleys-unit-ekonomikasi/) jadvalidan foydalaning, taklifingizni ko‘rib chiqishimiz uchun esa [bepul auditga ariza qoldiring](/ariza/).
 
 ## Soxta «bepul» takliflar
 

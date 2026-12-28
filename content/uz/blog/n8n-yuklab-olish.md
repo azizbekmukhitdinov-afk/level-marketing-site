@@ -51,7 +51,7 @@ Community versiyasi o‘z serveringizda bepul va [Sustainable Use litsenziyasi](
 
 ## Level Marketing tajribasi: avval lid yo‘li, keyin o‘rnatish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis va 50 dan ko‘p loyiha. Biror narsa yuklab olishdan oldin uchta raqamni yozing: oyiga nechta ariza keladi, ularga necha daqiqada javob beriladi va nechtasi qo‘ng‘iroqqa yetadi. O‘zimiz 30 daqiqada javob berish qoidasiga amal qilamiz, avtomatlashtirish esa bu qoida menejer xotirasiga bog‘liq bo‘lib qolmasligi uchun kerak.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis va 200 dan ko‘p loyiha. Biror narsa yuklab olishdan oldin uchta raqamni yozing: oyiga nechta ariza keladi, ularga necha daqiqada javob beriladi va nechtasi qo‘ng‘iroqqa yetadi. O‘zimiz 30 daqiqada javob berish qoidasiga amal qilamiz, avtomatlashtirish esa bu qoida menejer xotirasiga bog‘liq bo‘lib qolmasligi uchun kerak.
 
 Ikkinchi maslahat: faqat jadvalda yotgan ariza oson yo‘qoladi. «Lid-forma → CRM → menejerga xabar» degan oddiy birinchi sxema o‘nta chiroyli jarayondan foydaliroq. Ish avtomatizatsiyasini xodim noutbukiga qo‘ymang: noutbuk o‘chsa, ariza yetib bormaydi. Reklama bor, ariza yo‘li tushunarsiz bo‘lsa, [bepul auditga ariza qoldiring](/ariza/).
 

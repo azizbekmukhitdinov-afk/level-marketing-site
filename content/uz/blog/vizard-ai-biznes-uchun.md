@@ -71,7 +71,7 @@ Shifokor 45 daqiqalik jonli efir o‘tkazdi. Biz 6 ta klip tanlaymiz, har biri 3
 
 ## Level Marketing tajribasi: uzun videodan qisqa klip qanday ishlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet.
 
 O‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirdik. Bundan olgan amaliy qoidamiz oddiy: video birinchi soniyalarda ushlab qolmasa, keyingi daqiqa hech kimga yetib bormaydi. Shu sababli avtomatik kesilgan klipni biz tayyor mahsulot deb emas, xomaki material deb ko‘ramiz: hookni va birinchi kadrni odam qayta ko‘radi.
 

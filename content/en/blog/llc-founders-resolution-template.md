@@ -66,7 +66,7 @@ With one participant no meeting is held; the decision is taken alone in writing 
 
 ## From Level Marketing's experience: update your ads after the decision
 
-Level Marketing is a three-year-old Tashkent marketing agency with more than 25 specialists, over 50 projects and more than 30 brands. We have worked with more than 5 businesses in legal, accounting and business services. We start with a brief and point A, run a plan-versus-actual strategy and present the monthly report in person at the client's office.
+Level Marketing is a three-year-old Tashkent marketing agency with more than 25 specialists, over 200 projects and more than 30 brands. We have worked with more than 5 businesses in legal, accounting and business services. We start with a brief and point A, run a plan-versus-actual strategy and present the monthly report in person at the client's office.
 
 If a decision changes the name, address or director, add a line about updating the ad account, website, maps and contracts, and name an owner. To check your channels, [request a free audit](/en/request/).
 

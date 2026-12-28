@@ -75,7 +75,7 @@ Qoida: mavsumiy ichimlik ro‘yxatda ko‘pi bilan 2–3 ta bo‘lsin, aks holda
 
 ## Level Marketing tajribasi: kofeyna va umumiy ovqatlanish bilan ish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha bajarganmiz va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha bajarganmiz va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjetni boshqarganmiz.
 
 Restoranlar, ovqatlanish va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Bu soha bo‘yicha lead narxi borasida ishonchli o‘rtacha raqam yo‘q, shuning uchun uni aytmaymiz: kofeyna uchun asosiy natija lead emas, kelgan mehmon va qaytish chastotasi. Aynan shu sababli biz kofeyna SMM’ini obuna soniga emas, mahalladagi doimiy mehmon va o‘rtacha chekka qarab quramiz.
 

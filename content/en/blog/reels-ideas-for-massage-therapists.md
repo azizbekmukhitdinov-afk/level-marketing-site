@@ -97,7 +97,7 @@ The contraindication list is a general guide. A doctor defines the full list for
 
 ## From Level Marketing's experience: rules from 3,000 videos
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands and more than 50 projects. To avoid guessing how Reels work, we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead. Our rules for hooks and length come from that work, and they are written up in [10 Reels hooks](/en/blog/reels-hooks/) and [Instagram Reels length](/en/blog/instagram-reels-length/).
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands and more than 200 projects. To avoid guessing how Reels work, we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead. Our rules for hooks and length come from that work, and they are written up in [10 Reels hooks](/en/blog/reels-hooks/) and [Instagram Reels length](/en/blog/instagram-reels-length/).
 
 What this means for a massage therapist:
 

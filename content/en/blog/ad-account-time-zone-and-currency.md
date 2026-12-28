@@ -80,7 +80,7 @@ One more detail is bookkeeping. If the account is in dollars and the company acc
 
 ## From Level Marketing's experience: one yardstick so numbers can be compared
 
-We are Level Marketing, an agency in Tashkent. In three years we have run more than 50 projects and managed over 700,000 dollars of ad budgets in Meta ad accounts. With that many accounts side by side, one thing is obvious: you can only compare numbers between accounts that are measured the same way.
+We are Level Marketing, an agency in Tashkent. In three years we have run more than 200 projects and managed over 700,000 dollars of ad budgets in Meta ad accounts. With that many accounts side by side, one thing is obvious: you can only compare numbers between accounts that are measured the same way.
 
 The table below shows the average cost per lead for lead-form ads across our ad accounts. These are ad numbers, not sales.
 

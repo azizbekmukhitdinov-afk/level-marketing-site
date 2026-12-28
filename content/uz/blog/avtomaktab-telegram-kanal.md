@@ -78,7 +78,7 @@ Bundan amaliy qoida: lid narxi shaharga bog‘liq, lekin undan ham muhimi — li
 
 Avtomaktab bilan bog‘liq ochiq keysimiz: [Express School avtomaktabi keysi: oyiga 40 tadan 300+ o‘quvchiga](/blog/keys-express-school-avtomaktab/). Keysni o‘qib, qanday bosqichlar kerakligini ko‘rishingiz mumkin.
 
-Biz Toshkentda 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis, 50 dan ortiq loyiha bor. Lidga 30 daqiqa ichida javob beramiz — avtomaktabda ham shunday bo‘lsin: ariza qoldirgan odam bir soatdan keyin boshqa maktabga yozishi mumkin. Taxminan 3 000 ta o‘z reklama videomizni o‘rganib, hook qoidalarini yozganmiz: birinchi gapda foydani ayting («Guruh 20-dekabrda, 6 joy qoldi»).
+Biz Toshkentda 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis, 200 dan ortiq loyiha bor. Lidga 30 daqiqa ichida javob beramiz — avtomaktabda ham shunday bo‘lsin: ariza qoldirgan odam bir soatdan keyin boshqa maktabga yozishi mumkin. Taxminan 3 000 ta o‘z reklama videomizni o‘rganib, hook qoidalarini yozganmiz: birinchi gapda foydani ayting («Guruh 20-dekabrda, 6 joy qoldi»).
 
 Reklama va kanal bog‘lanishini ko‘rishni xohlasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

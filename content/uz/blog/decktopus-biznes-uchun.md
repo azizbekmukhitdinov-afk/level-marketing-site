@@ -68,7 +68,7 @@ Forma va lid yig‘ish funksiyasi haqida: bu imkoniyat Decktopus sahifasida tasd
 
 ## Level Marketing tajribasi: taqdimot nega sotuvni emas, savolni yopadi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarganmiz. Taqdimotni sotuv quroli deb o‘ylamaymiz, u mijozning "bu odamlarga ishonsam bo‘ladimi" degan savoliga javob beradi.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarganmiz. Taqdimotni sotuv quroli deb o‘ylamaymiz, u mijozning "bu odamlarga ishonsam bo‘ladimi" degan savoliga javob beradi.
 
 Bizning amaliy qoidalarimiz:
 

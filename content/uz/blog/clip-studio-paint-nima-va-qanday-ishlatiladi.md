@@ -55,7 +55,7 @@ PRO va EX farqi asosan ko‘p sahifali ish va animatsiya imkoniyatlarida; sotib 
 
 ## Level Marketing tajribasi: rasmli qahramon qachon yordam beradi
 
-Level Marketing 3 yildan beri Toshkentda marketing bilan shug‘ullanadi, 30 dan ortiq brend bizga ishongan, 50 dan ortiq loyiha qilganmiz. Rasmli qahramon yoki komiks ekspert va shaxsiy brendga ham yaraydi: murakkab xizmatni bitta kadrda ko‘rsatadi. Portfelimizda ekspert va shaxsiy brend loyihalari bor; bu yo‘nalishdagi ochiq keysimiz: [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/).
+Level Marketing 3 yildan beri Toshkentda marketing bilan shug‘ullanadi, 30 dan ortiq brend bizga ishongan, 200 dan ortiq loyiha qilganmiz. Rasmli qahramon yoki komiks ekspert va shaxsiy brendga ham yaraydi: murakkab xizmatni bitta kadrda ko‘rsatadi. Portfelimizda ekspert va shaxsiy brend loyihalari bor; bu yo‘nalishdagi ochiq keysimiz: [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/).
 
 Ish tartibimiz 6 bosqichli: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Maslahatimiz: maskotni chizdirishdan oldin brifda kim bilan gaplashishi va qaysi muammoni yechishini yozing. Shundan keyin bir haftalik kontentda sinang, ariza va izoh sonini qarang, so‘ng to‘liq to‘plamga buyurtma bering. Ko‘zga chiroyli, lekin savolga javob bermaydigan qahramon foydasiz.
 

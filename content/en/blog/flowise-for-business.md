@@ -80,7 +80,7 @@ Suppose the bot handles 1,500 conversations a month, each with 6 exchanges, and 
 
 ## From Level Marketing's experience: what to watch when a bot works with leads
 
-Level Marketing is a marketing agency in Tashkent: we have worked for 3 years, with more than 25 specialists, more than 50 projects and over $700,000 of ad budgets managed. The numbers are averages across our Meta ad accounts and describe lead-form ads, not sales.
+Level Marketing is a marketing agency in Tashkent: we have worked for 3 years, with more than 25 specialists, more than 200 projects and over $700,000 of ad budgets managed. The numbers are averages across our Meta ad accounts and describe lead-form ads, not sales.
 
 A rule from working with leads: answer a request within 30 minutes. A chatbot or agent can speed up exactly that first reply, but the real value appears when it hands the conversation to a person: the bot must not lose an interested customer and must deliver full data to the manager. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call; the lesson is that automation does not replace a person, it watches their work.
 

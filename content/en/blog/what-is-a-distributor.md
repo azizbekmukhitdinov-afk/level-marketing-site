@@ -54,7 +54,7 @@ Territory and exclusivity, sales target, pricing and discounts, payment terms, r
 
 ## From Level Marketing's experience: finding B2B customers
 
-Level Marketing has worked in Tashkent for three years and has taken part in over 50 projects. Across our ad accounts a lead-form lead in B2B and production cost 1.89 dollars on average: 1.33 in the regions and 2.18 in Tashkent. These are advertising figures, not sales.
+Level Marketing has worked in Tashkent for three years and has taken part in over 200 projects. Across our ad accounts a lead-form lead in B2B and production cost 1.89 dollars on average: 1.33 in the regions and 2.18 in Tashkent. These are advertising figures, not sales.
 
 In B2B a call button often works better than a form. If you are looking for dealers, test the regions separately. A wholesaler that moved online is in our [TEH case](/en/blog/case-teh-power-tools/). To plan advertising for a dealer network, [book a free audit](/en/request/).
 

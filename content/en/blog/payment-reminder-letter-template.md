@@ -53,7 +53,7 @@ Show the claim to a lawyer first, because pre-court procedure and deadlines depe
 
 ## From Level Marketing's experience: avoiding debt in the first place
 
-Level Marketing is a Tashkent agency, three years old, with more than 50 projects and over 30 brands behind it. We do not give legal advice, but we value clearly documented work: our process has six steps, from the brief and point A to the report and point B, and we present the monthly report in person at the client's office.
+Level Marketing is a Tashkent agency, three years old, with more than 200 projects and over 30 brands behind it. We do not give legal advice, but we value clearly documented work: our process has six steps, from the brief and point A to the report and point B, and we present the monthly report in person at the client's office.
 
 To keep a sale from turning into a debt, we suggest writing payment stages and dates into the proposal, showing the result at the end of each stage and sending a reminder before the due date. Clients who can see what they are paying for argue less. To set up your sales process, [book a free audit](/en/request/).
 

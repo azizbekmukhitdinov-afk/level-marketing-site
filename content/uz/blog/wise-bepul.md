@@ -65,7 +65,7 @@ Wise [O‘zbekistonga o‘tkazma sahifasida](https://wise.com/gb/send-money/send
 
 ## Level Marketing tajribasi: «bepul» so‘zini invoysdan oldin tekshiring
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyiha qilganmiz. Xorijiy mijozga xizmat sotayotgan tadbirkorga maslahatimiz: xizmat narxini aytishdan oldin pul yo‘lidagi har bir haqni yozib chiqing.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyiha qilganmiz. Xorijiy mijozga xizmat sotayotgan tadbirkorga maslahatimiz: xizmat narxini aytishdan oldin pul yo‘lidagi har bir haqni yozib chiqing.
 
 | Savol | Kimdan so‘raladi |
 |---|---|

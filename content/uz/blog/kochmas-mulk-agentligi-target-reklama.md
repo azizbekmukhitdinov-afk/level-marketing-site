@@ -92,7 +92,7 @@ Sozlash tartibi: [Instagram'da target reklama qanday sozlanadi: bosqichma-bosqic
 
 ## Level Marketing tajribasi: ko‘chmas mulkda lid va tezlik
 
-Level Marketing — Toshkentdagi marketing agentligi: 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq reklama byudjeti. Ko‘chmas mulk va qurilish bo‘yicha 10 dan ortiq loyihamiz bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (lid-forma reklamasi):
+Level Marketing — Toshkentdagi marketing agentligi: 200 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq reklama byudjeti. Ko‘chmas mulk va qurilish bo‘yicha 10 dan ortiq loyihamiz bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (lid-forma reklamasi):
 
 | Ko‘rsatkich | Qiymat |
 |---|---|

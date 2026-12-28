@@ -41,7 +41,7 @@ Asosiy xizmatlar: to‘liq almashtirish (yechish, montaj, balanslash, o‘rnatis
 
 ## Level Marketing tajribasi: kichik ustaxona uchun reklama
 
-Level Marketing — Toshkentda 3 yildan beri faoliyat yuritayotgan marketing agentligi, 50 dan ortiq loyiha qilganmiz. Kichik ustaxonaga biz katta byudjetli kampaniyadan boshlashni tavsiya qilmaymiz. Avval bepul kanallarni tartibga keltiring: xaritadagi kartochka, aniq ko‘rsatkich va telefon. Pullik reklamani mavsum boshida, qisqa muddatga va kichik radiusda sinang.
+Level Marketing — Toshkentda 3 yildan beri faoliyat yuritayotgan marketing agentligi, 200 dan ortiq loyiha qilganmiz. Kichik ustaxonaga biz katta byudjetli kampaniyadan boshlashni tavsiya qilmaymiz. Avval bepul kanallarni tartibga keltiring: xaritadagi kartochka, aniq ko‘rsatkich va telefon. Pullik reklamani mavsum boshida, qisqa muddatga va kichik radiusda sinang.
 
 Mijozning murojaatiga tez javob berish ham reklama kabi muhim: agentlikda biz lidga 30 daqiqa ichida javob berish qoidasiga amal qilamiz. Yo‘lda qolgan haydovchi esa daqiqalab ham kutmaydi, shuning uchun ish vaqtida telefonni albatta kimdir olsin. Qo‘ng‘iroqlar qayerdan kelganini daftarga yozing — keyingi mavsumda qaysi e’lon ishlaganini bilasiz. Rejangizni bepul auditda birga ko‘ramiz: [ariza qoldiring](/ariza/).
 

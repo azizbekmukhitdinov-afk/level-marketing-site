@@ -103,7 +103,7 @@ There is no single answer to "best AI for workouts", because it depends on a few
 
 ## From Level Marketing's experience: what stands behind fitness content and leads
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists (targeting, SMM, video, analytics), more than 30 brands and more than 50 projects, and over $700,000 of ad budgets managed in Meta accounts. On the topic of workout plans, this is what we tell trainers and clubs.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists (targeting, SMM, video, analytics), more than 30 brands and more than 200 projects, and over $700,000 of ad budgets managed in Meta accounts. On the topic of workout plans, this is what we tell trainers and clubs.
 
 First: the text of a plan does not bring clients by itself. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on hooks and video length come from that analysis. The practical rule: for a "7-day plan" lead magnet, the opening seconds of the Reel matter more than the beauty of the PDF. Tell the person first what they will get.
 

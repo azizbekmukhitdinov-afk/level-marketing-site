@@ -84,7 +84,7 @@ About length: [Instagram Reels length: how long should a Reel be?](/en/blog/inst
 
 ## From Level Marketing's experience: what a stylist's content should rest on
 
-We are a marketing agency in Tashkent: 3 years, 25+ specialists (target, SMM, video, analytics), 30+ brands and more than 50 projects. We have also worked for experts and personal brands, and that work is described openly in [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/).
+We are a marketing agency in Tashkent: 3 years, 25+ specialists (target, SMM, video, analytics), 30+ brands and more than 200 projects. We have also worked for experts and personal brands, and that work is described openly in [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/).
 
 A typical problem for a service specialist: a person shows themselves but does not explain what the service is and how much it costs. In a stylist's content plan, fix this in two steps: once a week one post on what the service includes and its price, and one post showing how a consultation goes.
 

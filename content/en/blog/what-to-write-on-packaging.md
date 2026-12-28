@@ -31,7 +31,7 @@ Keep one main idea on the front. How to test readability on a shelf is covered i
 
 ## From Level Marketing's experience: pack and ads say the same
 
-Level Marketing is a Tashkent agency, three years old, with more than 50 projects. Across our ad accounts we have over 10 projects in B2B and production, with an average lead cost of about 1.89 US dollars; this is an advertising figure, not a sales result.
+Level Marketing is a Tashkent agency, three years old, with more than 200 projects. Across our ad accounts we have over 10 projects in B2B and production, with an average lead cost of about 1.89 US dollars; this is an advertising figure, not a sales result.
 
 Our advice: the main promise on the pack should match the promise in your ads. If a video says "no additives", the buyer should find that on the label and the maker should be able to prove it with documents. Before printing, show customers two versions of the text and record which one they understand faster. Ask the sales team which questions about the product come up most; their answers belong on the back. To check your packaging text together with your advertising, [request a free audit](/en/request/).
 

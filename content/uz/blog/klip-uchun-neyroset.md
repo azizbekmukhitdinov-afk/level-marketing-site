@@ -92,7 +92,7 @@ Natijada ishning asosiy qismi generatsiya emas, tanlash va montaj. Shuning uchun
 
 ## Level Marketing tajribasi: kliplar va birinchi soniyalar
 
-Biz o‘z reklama videolarimizdan taxminan 3 000 tasini o‘rganganmiz: matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik. Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan, 30 dan ortiq brend va 50 dan ortiq loyiha, Meta reklama byudjetlarida 700 000 dollardan ortiq mablag‘.
+Biz o‘z reklama videolarimizdan taxminan 3 000 tasini o‘rganganmiz: matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik. Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan, 30 dan ortiq brend va 200 dan ortiq loyiha, Meta reklama byudjetlarida 700 000 dollardan ortiq mablag‘.
 
 Bu tahlil klip yasovchi uchun amaliy xulosalarga olib keladi, ular maqolalarimizda yozilgan qoidalar bilan mos:
 

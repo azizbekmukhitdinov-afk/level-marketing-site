@@ -51,7 +51,7 @@ Tariflar, oila ulashuvi va Workspace farqi to‘liq [Google One maqolasida](/blo
 
 ## Level Marketing tajribasi: hajmdan oldin egalik
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Video va kreativlar bilan ishlaganda Drive tez to‘ladi, ammo bizning maslahatimiz avval tarif emas, egalik: ish materiallari kompaniya hisobida, umumiy papkada tursin, xodim ketganda ruxsat shu kuni olib tashlansin. Aks holda oyiga 23 880 so‘mlik obuna ham, 2 399 880 so‘mlik yillik to‘lov ham fayllaringizni qaytarib bermaydi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Video va kreativlar bilan ishlaganda Drive tez to‘ladi, ammo bizning maslahatimiz avval tarif emas, egalik: ish materiallari kompaniya hisobida, umumiy papkada tursin, xodim ketganda ruxsat shu kuni olib tashlansin. Aks holda oyiga 23 880 so‘mlik obuna ham, 2 399 880 so‘mlik yillik to‘lov ham fayllaringizni qaytarib bermaydi.
 
 Ikkinchi maslahat: xom videolarni loyiha tugagach tashqi diskka ko‘chiring, Drive’da tasdiqlangan tayyor versiyalarni qoldiring. Reklama materiallaringiz va jarayoningizdagi yo‘qotishlarni birga ko‘rib chiqishni istasangiz, [bepul auditga yoziling](/ariza/).
 

@@ -93,7 +93,7 @@ Shior nomga bitta va’da qo‘shadi. Pastdagi misollar o‘zbek tilida, kosmeti
 
 ## Level Marketing tajribasi: nom reklamada qanday ishlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Kosmetika do‘konlari uchun alohida lid narxini e’lon qilmaymiz, shuning uchun bu bo‘limda raqam yo‘q; faqat umumiy kuzatuvlar.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Kosmetika do‘konlari uchun alohida lid narxini e’lon qilmaymiz, shuning uchun bu bo‘limda raqam yo‘q; faqat umumiy kuzatuvlar.
 
 - **Reklama videolarini o‘rganganmiz.** O‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Shundan amaliy xulosa: videoning boshida odam foyda yoki taklifni eshitishi kerak, uzun nom va tushuntirish esa e’tiborni yo‘qotadi. Shu sababli nom qisqa va bir eshitishda tushunarli bo‘lgani ma’qul.
 - **Nom ovozda sinaladi.** Reels’ni biz 48 soatda tayyorlaymiz; murakkab nom har bir videoda tushuntirish vaqtini yeydi. Nomni diktor o‘qiganday ovoz chiqarib tekshiring.

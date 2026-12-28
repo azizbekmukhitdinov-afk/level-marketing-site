@@ -108,7 +108,7 @@ Vaqt tejaladi, lekin oxirgi qator — bosma fayl — o‘zgarmaydi: uni AI qisqa
 
 ## Level Marketing tajribasi: ishlab chiqarish va B2B raqamlari
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq byudjet. B2B va ishlab chiqarish bizning portfeldagi 10 dan ortiq loyihani tashkil qiladi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 200 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq byudjet. B2B va ishlab chiqarish bizning portfeldagi 10 dan ortiq loyihani tashkil qiladi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha: B2B va ishlab chiqarish yo‘nalishida lid-forma orqali lid narxi taxminan 1,89 dollar (37 000 dollar atrofida sarf, 20 000 ga yaqin lid). Viloyatlarda 1,33 dollar, Toshkentda 2,18 dollar. Bu reklama raqami, sotuv emas.
 

@@ -71,7 +71,7 @@ Kompaniya 2027-yil 5-aprelda (dushanba) kameral bildirishnoma oladi. Sanoq ertas
 
 ## Level Marketing tajribasi: raqamlar tartibda bo‘lsa, savol kam
 
-Level Marketing — Toshkentdagi marketing agentlik, 50 dan ortiq loyiha va 30 dan ortiq brend bilan ishlaganmiz. Tekshiruv soliq mutaxassisining ishi, lekin marketing tomonidan bir maslahatimiz bor: reklama xarajatlari va natijasini hujjat bilan yuritish kerak.
+Level Marketing — Toshkentdagi marketing agentlik, 200 dan ortiq loyiha va 30 dan ortiq brend bilan ishlaganmiz. Tekshiruv soliq mutaxassisining ishi, lekin marketing tomonidan bir maslahatimiz bor: reklama xarajatlari va natijasini hujjat bilan yuritish kerak.
 
 Reklama kabineti kompaniya nomida bo‘lsin, to‘lov kartasi aniq bo‘lsin, byudjet va natija har oy bir jadvalda ko‘rinsin. Bizning jarayonimizda hisobot oyda bir marta mijoz ofisida taqdim etiladi, ya’ni raqamlar muntazam solishtiriladi. Shuningdek, CRMda arizalarni qayd eting: sotuv qayerdan kelganini bilish keyingi byudjetni rejalashtirishga yordam beradi. Kabinet va hisobot tartibini [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

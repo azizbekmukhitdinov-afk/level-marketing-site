@@ -36,7 +36,7 @@ Jadval qoida emas, boshlang‘ich nuqta. Sinov natijasi boshqacha bo‘lsa, nati
 
 ## Level Marketing tajribasi: rasm chiroyli, savol boshqa
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil ichida 50 dan ortiq loyiha, 30 dan ortiq brend bizga ishonadi. Kontent jarayonimizda strategiyadan keyin kontent, so‘ng ishga tushirish va optimallashtirish bosqichlari keladi, ya’ni rasm o‘zi yakun emas, reklamada sinaladigan variant.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil ichida 200 dan ortiq loyiha, 30 dan ortiq brend bizga ishonadi. Kontent jarayonimizda strategiyadan keyin kontent, so‘ng ishga tushirish va optimallashtirish bosqichlari keladi, ya’ni rasm o‘zi yakun emas, reklamada sinaladigan variant.
 
 Biz o‘z reklama videolarimizdan taxminan 3 000 tasini transkripsiya qilib, birinchi soniyada ushlab qolish, ko‘rish davomiyligi va lid narxini solishtirganmiz. Shundan amaliy maslahat: rasm tili haqida uzoq bahslashmang, ikki variantni bir xil byudjetda qo‘ying va ariza narxini ko‘ring. Lid narxi sohaga qarab keskin farq qiladi: reklama kabinetlarimiz bo‘yicha klinikalarda o‘rtacha 0,49 dollar, mebel va interyerda 4,39 dollar. Videolarda Reels’ni 48 soatda tayyorlaymiz; rasmli kreativda ham avval tez variant chiqarib, keyin natijaga qarab yaxshilashni maslahat beramiz. Kreativlaringizni birga baholash uchun [bepul auditga yoziling](/ariza/).
 

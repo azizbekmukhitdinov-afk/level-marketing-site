@@ -56,7 +56,7 @@ Yangi mijoz yozganda u Telegram’da chat sifatida paydo bo‘ladi, kontaktga qo
 
 ## Level Marketing tajribasi: mijoz raqami shaxsiy telefonda qolmasin
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. O‘z CRM tizimimizda sun’iy intellekt yordamchisi qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatib turadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. O‘z CRM tizimimizda sun’iy intellekt yordamchisi qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatib turadi.
 
 Shu yerdan maslahat: mijozlar bazasi telefon kitobida emas, CRM yoki kamida umumiy jadvalda yashasin. Sotuvchi shaxsiy telefonida mijoz raqamlarini saqlasa va sinxronlash yoqiq bo‘lsa, ular shaxsiy akkauntga ham ko‘chadi, xodim ketganda esa baza u bilan ketadi. Ish uchun alohida raqam oching yoki sinxronlashni o‘chiring. Jamoada kim qaysi raqamdan yozayotganini bitta ro‘yxatda ko‘rsatib qo‘ying va yangi xodimga birinchi kuni tushuntiring: mijoz raqami shaxsiy kitobga emas, umumiy bazaga yoziladi. Har oy bazadagi takrorlarni tozalash ham foydali. Mijoz ma’lumotlari bilan ishlash tartibingizni ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

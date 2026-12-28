@@ -90,7 +90,7 @@ The official KeePassXC site says an Auto-Type placeholder for TOTP was added, so
 
 ## From Level Marketing's experience: ad account access belongs to the company
 
-Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. In this kind of work a password manager is not a convenience but a discipline: several people enter one account and you need to know who holds which access.
+Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta ad accounts. In this kind of work a password manager is not a convenience but a discipline: several people enter one account and you need to know who holds which access.
 
 Average lead cost across our ad accounts: electronics and tools stores $0.39, medicine $0.49, education $1.59, furniture and interior $4.39. These are Meta lead-form ad numbers, not sales. Losing access to an ad account means losing ad history, audiences and reports. A practical rule: the account owner should be the company, not an employee; in the password manager write down the owner and a backup person.
 

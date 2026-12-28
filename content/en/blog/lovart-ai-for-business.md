@@ -65,7 +65,7 @@ Illustrative example: if one poster variant on the canvas costs an average of 80
 
 ## From Level Marketing's experience: what to do with a good-looking set
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands and 50+ projects. We have worked with 10+ businesses in restaurants, food and hotels, so the cafe example is close to our work.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands and 200+ projects. We have worked with 10+ businesses in restaurants, food and hotels, so the cafe example is close to our work.
 
 Our process has 6 steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. Content is only the third step. So even a beautiful AI set should start from a brief: who your customer is, what the offer is, which channel carries it.
 

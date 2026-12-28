@@ -53,7 +53,7 @@ Oylik doimiy xarajat 30 million so‘m bo‘lsa va sotuvdan materialdan keyin 35
 
 Reklama kabinetlarimizda B2B va ishlab chiqarish bo‘yicha 10 dan ortiq loyiha bo‘lgan: taxminan 37 000 dollar sarf va 20 000 ga yaqin lid, o‘rtacha 1,89 dollar. Viloyatlarda 1,33, Toshkentda 2,18 dollar. Bu bosmaxonaga alohida hisoblangan raqam emas, B2B o‘rtachasi. B2B da lid formasidan ko‘ra qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi.
 
-Bosmaxona uchun amaliy xulosa: restoran, dorixona va ishlab chiqaruvchi kabi aniq segmentga alohida e’lon qiling, tiraj, muddat va namunani ko‘rsating. Qo‘ng‘iroqni tez oling va takroriy buyurtmalarni eslatma bilan yuriting. Level Marketing 50 dan ortiq loyihada ishlagan; rejani [bepul auditda](/ariza/) muhokama qilamiz.
+Bosmaxona uchun amaliy xulosa: restoran, dorixona va ishlab chiqaruvchi kabi aniq segmentga alohida e’lon qiling, tiraj, muddat va namunani ko‘rsating. Qo‘ng‘iroqni tez oling va takroriy buyurtmalarni eslatma bilan yuriting. Level Marketing 200 dan ortiq loyihada ishlagan; rejani [bepul auditda](/ariza/) muhokama qilamiz.
 
 Yana bir maslahat: narx so‘rovlarini bitta jadvalga yozing va javob bermaganlarga bir kundan keyin qayta yozing. Korxona xaridori odatda bir nechta taklifni solishtiradi, shuning uchun muddat va namuna narxdan kam emas.
 

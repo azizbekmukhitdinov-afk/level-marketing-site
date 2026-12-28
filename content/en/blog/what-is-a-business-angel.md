@@ -61,7 +61,7 @@ The stake, decision rights, the investor's role, priority in later rounds, what 
 
 ## From Level Marketing's experience: investors look at numbers
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind it. For a young business the most convincing evidence is test data: cost per lead, how many people answered and how many bought. Across our ad accounts, the average lead costs 0.39 dollars for electronics and tool shops and 1.59 dollars in education (Meta lead forms, up to November 2026). These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind it. For a young business the most convincing evidence is test data: cost per lead, how many people answered and how many bought. Across our ad accounts, the average lead costs 0.39 dollars for electronics and tool shops and 1.59 dollars in education (Meta lead forms, up to November 2026). These are advertising figures, not sales.
 
 Our advice: before meeting an investor, run a small ad test and collect your own numbers. To set it up properly, [request a free audit](/en/request/). Even a small test budget shows an investor your discipline. Keep your numbers in a sheet so they are easy to show at the meeting.
 

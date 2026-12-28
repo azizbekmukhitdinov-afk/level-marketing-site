@@ -58,7 +58,7 @@ Ikki hafta ketma-ket xato ko‘paysa, xodimlar vositani chetlab o‘tsa yoki tek
 
 ## Level Marketing tajribasi: o‘lchamasdan AI ham foydasiz
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Jarayonimiz olti bosqichli: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimizatsiya, hisobot va yakuniy nuqta.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Jarayonimiz olti bosqichli: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimizatsiya, hisobot va yakuniy nuqta.
 
 AI loyihasiga ham shu tartibni maslahat beramiz: boshlang‘ich nuqtasiz yakuniy nuqtani isbotlab bo‘lmaydi. Biz taxminan 3 000 ta reklama videomizni matnga o‘girib, ushlab qolish va lid narxini solishtirganmiz — ya’ni katta hajmli, takrorlanadigan va o‘lchanadigan vazifa AI uchun yaxshi boshlanish. CRM imizdagi yordamchi qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroqsiz lidlarni eslatadi: vazifa tor, natija ko‘rinadi.
 

@@ -64,7 +64,7 @@ When checking the result look at three things: did the logo and lettering surviv
 
 ## From Level Marketing's experience: when an AI frame is fit for ads
 
-Level Marketing is a marketing agency in Tashkent: three years in business, more than 25 specialists (target, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed.
+Level Marketing is a marketing agency in Tashkent: three years in business, more than 25 specialists (target, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on hooks and length rest on that. Three takeaways for your AI video decisions:
 

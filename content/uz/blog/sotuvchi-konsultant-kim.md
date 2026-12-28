@@ -58,7 +58,7 @@ Kuniga 40 kishi kirib, 10 tasi xarid qilsa, konversiya 25 %. O‘rtacha chek 150
 
 ## Level Marketing tajribasi: reklamadan kelgan odamni kim kutib oladi
 
-Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentligi; jamoada 25 dan ortiq mutaxassis bor va 50 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimizda Toshkentga yo‘naltirilgan auditoriya ko‘p nishalarda butun mamlakatdan qimmatroq tushadi, shuning uchun har bir kelgan xaridorni yo‘qotmaslik muhim.
+Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentligi; jamoada 25 dan ortiq mutaxassis bor va 200 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimizda Toshkentga yo‘naltirilgan auditoriya ko‘p nishalarda butun mamlakatdan qimmatroq tushadi, shuning uchun har bir kelgan xaridorni yo‘qotmaslik muhim.
 
 O‘z CRM tizimimizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshirishga yordam beradi. Do‘konda ham shu g‘oya ishlaydi, bu bizning maslahatimiz: haftada bir marta rahbar konsultant suhbatini kuzatib, bitta yaxshi va bitta tuzatiladigan jihatni aytsin. Telefon yoki Telegram orqali yozgan mijozga ham 30 daqiqa ichida javob berishni tavsiya qilamiz. Elektronika do‘konlariga oid [iComfort keysi](/blog/keys-icomfort/) foydali bo‘lishi mumkin. Reklama va sotuv yo‘lingizni birga ko‘rish uchun [bepul audit so‘rang](/ariza/).
 

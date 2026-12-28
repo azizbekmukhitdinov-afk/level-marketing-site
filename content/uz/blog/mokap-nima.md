@@ -67,7 +67,7 @@ Shartli misol. Ishlab chiqaruvchi ikki xil yorliq dizaynidan birini tanlamoqchi.
 
 ## Level Marketing tajribasi: tasdiq oldindan
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 30 dan ortiq brend bizga ishonadi va portfelimizda 50 dan ortiq loyiha bor. Jamoada 25 dan ortiq mutaxassis, ishimiz brif, strategiya, kontent, ishga tushirish, optimizatsiya va hisobot bosqichlaridan iborat.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 30 dan ortiq brend bizga ishonadi va portfelimizda 200 dan ortiq loyiha bor. Jamoada 25 dan ortiq mutaxassis, ishimiz brif, strategiya, kontent, ishga tushirish, optimizatsiya va hisobot bosqichlaridan iborat.
 
 Maslahatimiz: qimmat buyum yoki banner buyurtmasidan oldin mokapda tasdiq oling va tasdiqni yozma holda saqlang. Bu «men boshqacha tasavvur qilgandim» degan bahsni kamaytiradi. Uy tovarlari va mebel bo‘yicha reklama kabinetlarimizda lead-forma arizasi o‘rtacha $4.39 bo‘lgan — mahsulot ko‘rinishi ariza berish qaroriga ta’sir qiladigan nishada rasmni haqiqiy suratga olingan material bilan birga sinash foydali. Mokap reklamada ishlatilsa, mahsulot haqiqatda shunday bo‘lishi kerak. Tasdiqlovchi bitta odam bo‘lsin, shunda izohlar bir-biriga zid kelmaydi va muddat cho‘zilmaydi.
 

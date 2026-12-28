@@ -54,7 +54,7 @@ AI can also build the list: give it a month of anonymised complaints and questio
 
 ## From Level Marketing's experience: split the process into stages
 
-Level Marketing is a three-year-old agency in Tashkent with more than 50 projects behind it. Our work follows six stages: brief and starting point, strategy with plan against actual, content, launch, optimisation, and report with the end point. We present the monthly report in person in the client's office, and specialists' bonuses depend on the client renewing.
+Level Marketing is a three-year-old agency in Tashkent with more than 200 projects behind it. Our work follows six stages: brief and starting point, strategy with plan against actual, content, launch, optimisation, and report with the end point. We present the monthly report in person in the client's office, and specialists' bonuses depend on the client renewing.
 
 The lesson for you: a procedure works when it is tied to a result. Add a column “where the result is visible” to every step. Clear limits, such as Reels in 48 hours or a lead reply within 30 minutes, turn words into checkable rules. To see the losses in your process from the advertising side, [request a free audit](/en/request/).
 

@@ -91,7 +91,7 @@ Yorliq va qadoqdagi ma’lumot bozor talabiga mos bo‘lsin, sertifikat keraklig
 
 ## Level Marketing tajribasi: brend sotuvsiz faqat logotip
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida 700 ming dollardan ortiq byudjet. Geografiyaga qarab ariza narxi katta farq qiladi: kabinetlarimizda mebel arizasi Toshkent uchun taxminan $2, viloyatlarda taxminan $0,4; kurslarda Toshkent uchun $1,58, butun mamlakat bo‘yicha $0,55.
+Level Marketing Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta kabinetlarida 700 ming dollardan ortiq byudjet. Geografiyaga qarab ariza narxi katta farq qiladi: kabinetlarimizda mebel arizasi Toshkent uchun taxminan $2, viloyatlarda taxminan $0,4; kurslarda Toshkent uchun $1,58, butun mamlakat bo‘yicha $0,55.
 
 Yangi brendga maslahatimiz: katta partiyadan oldin kichik partiya bilan qaysi hudud va qaysi taklif ishlashini sinang. Birinchi oyda sotilgan dona, qaytarish va sharhlarni yozib boring. Oylik hisobotni ofisingizda birga ko‘rib chiqamiz, qaror raqamga asoslansin. Qisqa videoni namunadayoq oling. Har sinovda bitta narsani o‘zgartiring: hudud, taklif yoki video. Shunda natija nimadan chiqqani aniq bo‘ladi, byudjet esa taxminga emas, ko‘rsatkichga qarab ko‘payadi.
 

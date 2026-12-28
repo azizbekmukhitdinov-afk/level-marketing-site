@@ -71,7 +71,7 @@ In the fourth prompt the AI's answer is only a starting point. For toxicity, rel
 
 ## From Level Marketing's experience: from a photo to a lead
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We have no separate numbers for flower shops or nurseries.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. We have no separate numbers for flower shops or nurseries.
 
 Across our ad accounts (Meta lead-form ads, period up to November 2026) the average lead cost in real estate and construction is $2.02: $1.29 country-wide and $2.75 in the regions. Landscaping customers also come from there, so take this only as a general orientation: your own test will show your number. These are ad numbers, not sales.
 

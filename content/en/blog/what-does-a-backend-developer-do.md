@@ -50,7 +50,7 @@ An illustrative case: a lead system might have three tables.
 If phone numbers are stored in one format, repeat customers do not split in two. Agree statuses in advance: new, contacted, meeting, paid, lost. A status typed as free text cannot be counted later.
 
 ## From Level Marketing's experience: not losing an enquiry is back-end work
-Our three-year-old Tashkent agency has more than 25 specialists and over 50 projects. Our CRM has an AI assistant that checks call quality and reminds the team about leads with no call. Behind it is a simple requirement: the enquiry is stored, it has an owner, and a reminder fires if status does not change. We advise putting these three conditions in the developer brief. We answer leads within 30 minutes, and such a rule can appear in software as a reminder. To check that ad enquiries reach your system correctly, [book a free audit](/en/request/).
+Our three-year-old Tashkent agency has more than 25 specialists and over 200 projects. Our CRM has an AI assistant that checks call quality and reminds the team about leads with no call. Behind it is a simple requirement: the enquiry is stored, it has an owner, and a reminder fires if status does not change. We advise putting these three conditions in the developer brief. We answer leads within 30 minutes, and such a rule can appear in software as a reminder. To check that ad enquiries reach your system correctly, [book a free audit](/en/request/).
 
 One more tip: fill the source field automatically the moment a lead arrives, because it is hard to recover by hand afterwards.
 

@@ -56,7 +56,7 @@ Marka faqat yirik ishlab chiqaruvchiga kerak degan fikr noto‘g‘ri. Qadoqlang
 
 ## Level Marketing tajribasi: nom reklamadan oldin hal bo‘lsin
 
-Level Marketing Toshkentdagi 3 yillik marketing agentligi; 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyihada qatnashganmiz. Huquqiy ro‘yxatdan o‘tkazish bizning xizmatimiz emas, bu masalada patent vakili yoki yurist bilan ishlang. Bizning tajribamiz marketing tomonida.
+Level Marketing Toshkentdagi 3 yillik marketing agentligi; 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyihada qatnashganmiz. Huquqiy ro‘yxatdan o‘tkazish bizning xizmatimiz emas, bu masalada patent vakili yoki yurist bilan ishlang. Bizning tajribamiz marketing tomonida.
 
 Maslahatimiz: reklama budjetini yangi nomga sarflashdan oldin nomni bir marta tekshirtiring. Kampaniyadan keyin nom o‘zgarsa, to‘plangan tanilish yo‘qoladi va ko‘rishlar qayta sotib olinadi. Shaxsiy brend yo‘nalishida yurist va shifokorlar bilan ishlaganmiz, [shaxsiy brend keyslari](/blog/keys-shaxsiy-brend/) shu haqda. Brend va reklama rejasini [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

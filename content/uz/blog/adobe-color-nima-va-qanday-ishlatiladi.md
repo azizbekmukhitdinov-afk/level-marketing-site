@@ -77,7 +77,7 @@ Palitrani bo‘sh joyda emas, mijoz ko‘radigan muhitda tanlang. Ko‘changizda
 
 ## Level Marketing tajribasi: rang bahsini raqam hal qiladi
 
-Level Marketing Toshkentda ishlaydi, portfelimizda 50 dan ortiq loyiha bor va mijozlar uchun 700 000 dollardan oshiq reklama byudjetini boshqarganmiz. Jarayonimizda ishga tushirishdan keyin optimallashtirish bosqichi alohida turadi, oyda bir marta mijoz ofisida hisobot beramiz.
+Level Marketing Toshkentda ishlaydi, portfelimizda 200 dan ortiq loyiha bor va mijozlar uchun 700 000 dollardan oshiq reklama byudjetini boshqarganmiz. Jarayonimizda ishga tushirishdan keyin optimallashtirish bosqichi alohida turadi, oyda bir marta mijoz ofisida hisobot beramiz.
 
 Shu sababli maslahatimiz: “menga bu rang yoqmaydi” degan bahsni uzoq cho‘zmang. Ikki variantni bir xil auditoriyaga ko‘rsating, ariza narxini solishtiring va qarorni shunga qarab qabul qiling. Rang tanlovidan oldin taklif va auditoriya to‘g‘ri ekaniga ham ishonch hosil qiling. Reklama materiallaringizni tekshirtirish uchun [bepul auditga yoziling](/ariza/).
 

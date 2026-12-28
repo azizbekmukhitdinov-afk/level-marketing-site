@@ -57,7 +57,7 @@ Rule: the words "protects", "cures" and "guarantee" are only for strong, repeate
 
 ## From Level Marketing's experience: medical content and advertising
 
-Level Marketing is a Tashkent agency: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Our portfolio includes more than 15 medicine and clinic projects.
+Level Marketing is a Tashkent agency: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. Our portfolio includes more than 15 medicine and clinic projects.
 
 Across our ad accounts (lead-form ads; these are ad numbers, not sales), clinics and medicine saw about $65,000 spent and about 132,000 leads, with an average cost per lead of $0.49. It ranges from $0.15 to $3 depending on the service, and there is almost no gap between Tashkent and the regions. Dentistry has thinner data: about $1.71.
 

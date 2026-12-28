@@ -41,7 +41,7 @@ Property tax and land tax incentives for companies carry extra conditions based 
 
 ## From Level Marketing's experience: budgets that depend on a benefit
 
-Level Marketing is a marketing agency in Tashkent. We are 3 years old, work with a team of 25+ specialists and have had more than 50 projects. Over 5 of them were in legal, accounting and business services. We do not have reliable lead cost statistics for that niche, so we will not quote any.
+Level Marketing is a marketing agency in Tashkent. We are 3 years old, work with a team of 25+ specialists and have had more than 200 projects. Over 5 of them were in legal, accounting and business services. We do not have reliable lead cost statistics for that niche, so we will not quote any.
 
 What we can share is how planning works. Our process starts with a brief and a starting point, then a strategy written as plan against actual. If part of your promotion money comes from tax savings, that part has an expiry date, and we advise writing it into the media plan.
 

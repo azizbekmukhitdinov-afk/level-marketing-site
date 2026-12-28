@@ -39,7 +39,7 @@ Oxirgi jumla muhim: u modelni taxmin qilish o‘rniga aniqlashtirishga undaydi. 
 
 ## Level Marketing tajribasi: AI bilim emas, odat sifatida
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qilganmiz. O‘z reklama videolarimizdan taxminan 3 000 tasini o‘rgandik: ularni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik — hook va video davomiyligi bo‘yicha qoidalarimiz shundan kelib chiqqan. Shuningdek, o‘z CRM tizimimizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan AI yordamchi bor.
+Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz va 200 dan ortiq loyiha qilganmiz. O‘z reklama videolarimizdan taxminan 3 000 tasini o‘rgandik: ularni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik — hook va video davomiyligi bo‘yicha qoidalarimiz shundan kelib chiqqan. Shuningdek, o‘z CRM tizimimizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan AI yordamchi bor.
 
 Shu tajribadan yangi o‘rganuvchiga maslahatimiz: AI’ni alohida fan qilib o‘qimang, uni ma’lumoti bor ishga ulang. Qo‘lingizda o‘z xabarlaringiz, qo‘ng‘iroq yozuvlaringiz yoki reklama raqamlaringiz bo‘lsa, AI’dan umumiy maslahat emas, aniq tahlil so‘rash mumkin. Jamoada AI’ni kim va qayerda ishlatishini belgilashda yordam kerak bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/).
 

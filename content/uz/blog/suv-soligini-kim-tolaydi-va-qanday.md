@@ -67,7 +67,7 @@ Bundan tashqari, yil boshida 20-yanvargacha kutilayotgan soliq summasi haqida ma
 
 ## Level Marketing tajribasi: suv xarajati va narx
 
-Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, portfelimizda 50 dan ortiq loyiha bor. Restoran, ovqat va mehmonxona yo‘nalishida 10 dan ortiq brend bilan ishlaganmiz. Maslahatimiz: ichimlik yoki xizmat narxiga suv, soliq va boshqa kommunal xarajatni bir varaqda hisoblang, keyin reklama byudjetini shunga qarab belgilang. Aks holda mijoz ko‘payadi-yu, foyda kamayadi. Marketing rejasini tuzishda ishlaydigan tartibimiz olti bosqichli: boshlang‘ich nuqtani o‘lchaymiz, strategiya yozamiz, kontent tayyorlaymiz, ishga tushiramiz, optimallashtiramiz va hisobot beramiz. Xarajat va narxni birga ko‘rib chiqish uchun [bepul auditga](/ariza/) yozing.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, portfelimizda 200 dan ortiq loyiha bor. Restoran, ovqat va mehmonxona yo‘nalishida 10 dan ortiq brend bilan ishlaganmiz. Maslahatimiz: ichimlik yoki xizmat narxiga suv, soliq va boshqa kommunal xarajatni bir varaqda hisoblang, keyin reklama byudjetini shunga qarab belgilang. Aks holda mijoz ko‘payadi-yu, foyda kamayadi. Marketing rejasini tuzishda ishlaydigan tartibimiz olti bosqichli: boshlang‘ich nuqtani o‘lchaymiz, strategiya yozamiz, kontent tayyorlaymiz, ishga tushiramiz, optimallashtiramiz va hisobot beramiz. Xarajat va narxni birga ko‘rib chiqish uchun [bepul auditga](/ariza/) yozing.
 
 Restoran uchun amaliy usul: oy oxirida hisoblagich ko‘rsatkichini suratga oling, shu kuni sotilgan porsiyalar sonini yozing va bir porsiyaga to‘g‘ri keladigan suv xarajatini chiqaring. Raqam kichik chiqishi mumkin, lekin o‘sish keskin bo‘lsa, quvur sizib chiqishi yoki hisobdagi xatoni erta ko‘rasiz.
 

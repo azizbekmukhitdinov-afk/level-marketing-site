@@ -50,7 +50,7 @@ Quyidagi tuzilmani nusxalab, o‘z ishingizga moslang. Kvadrat qavsdagi joylarni
 
 ## Level Marketing tajribasi: xizmat ko‘rsatuvchi tomonidan qarash
 
-Biz — Toshkentdagi 3 yillik marketing agentligi, jamoada 25 dan ortiq mutaxassis va 50 dan ko‘p loyiha bor, ya’ni har kuni autsorsing ijrochisi rolidamiz. Ishimiz olti bosqichda boradi: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Shartnoma oldidan shu bosqichlarni yozib qo‘yish foydali, chunki har bir bosqichda buyurtmachi nimani olishini biladi.
+Biz — Toshkentdagi 3 yillik marketing agentligi, jamoada 25 dan ortiq mutaxassis va 200 dan ko‘p loyiha bor, ya’ni har kuni autsorsing ijrochisi rolidamiz. Ishimiz olti bosqichda boradi: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Shartnoma oldidan shu bosqichlarni yozib qo‘yish foydali, chunki har bir bosqichda buyurtmachi nimani olishini biladi.
 
 Bizda oylik hisobot mijoz ofisida shaxsan taqdim etiladi, mutaxassislarning mukofoti esa mijoz hamkorlikni davom ettirishiga bog‘langan. Xulosa sifatida maslahat: shartnomada faqat narx emas, hisobotning davriyligi va shakli, javob vaqti (bizda arizaga 30 daqiqa ichida javob beriladi), hamda akkauntlar kimda qolishi yozilgan bo‘lsin. Ijrochining rag‘bati natijaga qanday bog‘langanini ham so‘rang. Marketing vazifasini tashqariga berishni o‘ylayotgan bo‘lsangiz, avval [bepul auditga yoziling](/ariza/) — qaysi ishni o‘zingizda qoldirish kerakligini birga aniqlaymiz.
 

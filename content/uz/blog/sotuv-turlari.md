@@ -47,7 +47,7 @@ Maslahat sotuvida sotuvchi avval ehtiyojni o‘rganadi, keyin yechim taklif qila
 
 ## Level Marketing tajribasi: kanal sotuv turiga qarab tanlanadi
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyihada qatnashganmiz. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda taxminan 20 000 ta lid-forma arizasi o‘rtacha 1,89 dollardan, elektronika va asboblar do‘konlarida 30 000 ga yaqin ariza o‘rtacha 0,39 dollardan tushgan. Bu reklama raqamlari, sotuv emas.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyihada qatnashganmiz. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda taxminan 20 000 ta lid-forma arizasi o‘rtacha 1,89 dollardan, elektronika va asboblar do‘konlarida 30 000 ga yaqin ariza o‘rtacha 0,39 dollardan tushgan. Bu reklama raqamlari, sotuv emas.
 
 Xulosa: sotuv turiga qarab ariza narxi va so‘rov yo‘li o‘zgaradi. B2Bda forma o‘rniga qo‘ng‘iroq tugmasini sinashni maslahat beramiz, ko‘pincha yaxshiroq ishlaydi; chakana asboblarda bo‘lib to‘lash taklifini ko‘rsating. [TEH keysi: elektr asboblari ulgurjichisi onlayn savdoga chiqdi — $0,51 dan 18 661 ta murojaat](/blog/keys-teh-elektr-asboblar/) ulgurji biznes uchun misol. Qaysi tur sizga mos ekanini [bepul audit](/ariza/)da muhokama qilamiz.
 

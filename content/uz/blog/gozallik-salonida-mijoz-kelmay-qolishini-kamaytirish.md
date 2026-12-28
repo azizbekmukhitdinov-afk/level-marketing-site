@@ -47,7 +47,7 @@ Javob bermagan mijozga bir marta qo‘ng‘iroq qiling. Eslatmalarni qo‘lda yu
 
 ## Level Marketing tajribasi: yozilishdan tashrifgacha
 
-Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyihada reklama va kontent qildik. Go‘zallik salonlari bo‘yicha alohida raqam e’lon qilmaymiz, lekin bitta umumiy qoidamiz bor: kelgan arizaga 30 daqiqa ichida javob berishga harakat qilamiz, chunki sovigan mijoz yozilsa ham, keyin osonroq voz kechadi.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 200 dan ortiq loyihada reklama va kontent qildik. Go‘zallik salonlari bo‘yicha alohida raqam e’lon qilmaymiz, lekin bitta umumiy qoidamiz bor: kelgan arizaga 30 daqiqa ichida javob berishga harakat qilamiz, chunki sovigan mijoz yozilsa ham, keyin osonroq voz kechadi.
 
 Salon egasiga maslahatimiz: reklamadan kelgan yangi mijoz va doimiy mijozning kelmaslik ulushini alohida sanang. Yangi mijozda ulush yuqori bo‘lsa, yozilish paytida aytilgan va’da, narx va manzil aniqligini tekshiring. O‘zimizning CRMda qo‘ng‘iroqlar sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan lidlarni eslatadigan AI yordamchi bor; sizda bunday tizim bo‘lmasa, har kuni kechqurun ertangi ro‘yxatni bir kishi ko‘rib chiqsin.
 

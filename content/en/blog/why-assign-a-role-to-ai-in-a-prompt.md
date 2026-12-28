@@ -43,7 +43,7 @@ The second version names the reader, the length and the test. Praise such as “
 
 ## From Level Marketing's experience: borrow roles from real jobs
 
-Level Marketing is a marketing agency in Tashkent. We have been working for 3 years, our team has more than 25 specialists in targeting, SMM, video and analytics, and we have run over 50 projects. Each specialist looks at the same material with a different question, so we advise splitting AI roles the same way.
+Level Marketing is a marketing agency in Tashkent. We have been working for 3 years, our team has more than 25 specialists in targeting, SMM, video and analytics, and we have run over 200 projects. Each specialist looks at the same material with a different question, so we advise splitting AI roles the same way.
 
 For a video script, for instance, ask a “media buyer” to examine the opening seconds first, then a “videographer” to say whether the shots are realistic. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The practical lesson: a role can offer an opinion, but only the figures in your own ad account show which version works.
 

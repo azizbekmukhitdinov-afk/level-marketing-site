@@ -81,7 +81,7 @@ Jami: 6 soat o‘rniga taxminan 3,5 soat; o‘quvchi sonini oshirgan sari tejash
 
 ## Level Marketing tajribasi: ta’limda o‘quvchi topishning haqiqiy narxi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi. 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz. Ta’lim sohasida 25 dan ortiq loyiha bilan ishlaganmiz: maktablar, o‘quv markazlari, kurslar, trenerlar.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi. 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz. Ta’lim sohasida 25 dan ortiq loyiha bilan ishlaganmiz: maktablar, o‘quv markazlari, kurslar, trenerlar.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lead-forma reklamalari, 2026-yil noyabrigacha):
 

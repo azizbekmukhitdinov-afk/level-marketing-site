@@ -54,7 +54,7 @@ To‘lovni hujjatlashtiring: bloger YaTT yoki o‘zini o‘zi band qilgan shaxs 
 
 ## Level Marketing tajribasi: shartnomaga natijani qanday o‘lchashni yozing
 
-Level Marketing — Toshkentdagi marketing agentlik, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan ishlagan. Bizda Reels 48 soatda tayyorlanadi va arizaga 30 daqiqa ichida javob beriladi. Bloger bilan ishlashda ham ikkita narsani yozib qo‘yishni maslahat beramiz: video qachon tayyor bo‘ladi va uning ostidagi savollarga kim, qancha vaqtda javob beradi.
+Level Marketing — Toshkentdagi marketing agentlik, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan ishlagan. Bizda Reels 48 soatda tayyorlanadi va arizaga 30 daqiqa ichida javob beriladi. Bloger bilan ishlashda ham ikkita narsani yozib qo‘yishni maslahat beramiz: video qachon tayyor bo‘ladi va uning ostidagi savollarga kim, qancha vaqtda javob beradi.
 
 Reklama videolarimizning taxminan 3 000 tasini o‘rganib, birinchi soniyalar ko‘ruvchini ushlash-ushlamasligi lid narxiga ta’sirini solishtirganmiz. Shu sabab ssenariyda birinchi gapni alohida kelishib olish foydali. Shaxsiy brend yo‘nalishida natijalarimizni [shaxsiy brend keyslari](/blog/keys-shaxsiy-brend/)da ko‘rishingiz mumkin, o‘z loyihangiz bo‘yicha esa [bepul audit so‘rang](/ariza/).
 

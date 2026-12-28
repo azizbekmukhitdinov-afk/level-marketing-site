@@ -58,7 +58,7 @@ Hajm oshsa dona arzonlashadi, lekin faqat hammasi sotilsa. Batafsil [tannarxni h
 
 ## Level Marketing tajribasi: ishlab chiqaruvchiga mijoz
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz. Portfelimizda B2B va ishlab chiqarishda 10 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha bu sohada Meta lid formalarida o‘rtacha lid narxi $1,89, viloyatlarda $1,33, Toshkentda $2,18. Bular reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 200 dan ortiq loyihada qatnashganmiz. Portfelimizda B2B va ishlab chiqarishda 10 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha bu sohada Meta lid formalarida o‘rtacha lid narxi $1,89, viloyatlarda $1,33, Toshkentda $2,18. Bular reklama raqamlari, sotuv emas.
 
 Amaliy maslahat: B2B’da forma o‘rniga qo‘ng‘iroq tugmasini sinab ko‘ring — ko‘pincha yaxshiroq ishlaydi. Yakka ishlab chiqarishda portfolio va muddatni, seriyali va ommaviyda minimal partiya va yetkazib berishni ko‘rsating. Ulgurji sotuv uchun [TEH keysi](/blog/keys-teh-elektr-asboblar/) bilan tanishing. Har oylik hisobotda ariza soni, sotuv va ishlab chiqarish quvvatini yonma-yon qo‘ying: buyurtma quvvatdan oshib ketsa, reklamani vaqtincha kamaytirish ham to‘g‘ri qaror. Sexingiz uchun kanalni [bepul auditda](/ariza/) ko‘rib chiqamiz, shuningdek arizaga 30 daqiqa ichida javob berishni odat qiling.
 

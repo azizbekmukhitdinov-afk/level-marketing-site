@@ -55,7 +55,7 @@ Profil va gig yaratish uchun kirish haqini rasmiy qo‘llanmalarda ko‘rmadik; 
 
 ## Level Marketing tajribasi: «bepul» ijrochi qancha turadi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz. Tashqi ijrochiga buyurtma berayotgan egaga maslahatimiz: narxga vaqtni qo‘shing. Arzon gig uchun brif yozish, javob kutish va qayta tahrirlash ham pul.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qilganmiz. Tashqi ijrochiga buyurtma berayotgan egaga maslahatimiz: narxga vaqtni qo‘shing. Arzon gig uchun brif yozish, javob kutish va qayta tahrirlash ham pul.
 
 Reklama uchun ish buyursangiz, natijani lid narxi bilan o‘lchang. Kabinetlarimiz bo‘yicha (Meta lid-formalari) o‘rtacha lid ta’limda taxminan $1,59, mebel va interyerda $4,39; bu reklama raqami, sotuv emas. $56 ga olingan video shu narxni pasaytirmasa, qimmat tushdi. Buyurtmadan oldin o‘zingizga savol bering: bu ish qaysi ko‘rsatkichni yaxshilaydi va uni qachon tekshirasiz? Javob yozib qo‘yilmasa, arzon buyurtmalar ko‘payib ketadi. Reklama materialingizni tekshirishni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

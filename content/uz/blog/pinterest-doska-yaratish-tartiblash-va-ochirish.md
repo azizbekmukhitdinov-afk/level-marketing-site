@@ -54,7 +54,7 @@ Har bir doskaga avval 8–10 ta pin qo‘yib, keyin profilda ko‘rsating: bo‘
 
 ## Level Marketing tajribasi: doska tuzilmasi ham kontent-reja
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha. Oylik hisobotni mijoz ofisida shaxsan taqdim etamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 200 dan ortiq loyiha. Oylik hisobotni mijoz ofisida shaxsan taqdim etamiz.
 
 Hisobot tuzilganidek, doskalar ham aniq bo‘lsin: har biri bitta mijoz savoliga javob bersin. Mebel sotuvchisida «Kichik oshxona», «Bolalar xonasi», «Material va ranglar» kabi. Nomi chalkash va bo‘sh doskalarni arxivlang, o‘chirishga shoshmang: pinlar yo‘qoladi. Har oyda bir marta qaysi doska ko‘p saqlanayotganini ko‘rib, keyingi mavzuni shunga qarab tanlang. Doska nomlarini yozishdan oldin mijozlar xabarlarida qaysi so‘zlar ko‘p uchrashini ko‘ring va o‘sha tilni ishlating. O‘zbek va rus tilida so‘raydigan bo‘lsa, ikkala so‘zni tavsifda keltiring. Har bir doskaga kimdir mas’ul bo‘lsa, ular bo‘sh qolmaydi. Vizual kontentingiz sotuvga qanday bog‘lanishini tekshirish uchun [bepul auditga yoziling](/ariza/).
 

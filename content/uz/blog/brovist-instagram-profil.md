@@ -101,7 +101,7 @@ Qadalgan 3 post:
 
 ## Level Marketing tajribasi: usta profili va bitta ro‘yxat
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 50 dan ortiq loyiha bilan ishlaganmiz, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Ekspertlar va shaxsiy brendlar bilan ishlash tajribamiz ham bor, quyida shu asosdagi amaliy tavsiya.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 200 dan ortiq loyiha bilan ishlaganmiz, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Ekspertlar va shaxsiy brendlar bilan ishlash tajribamiz ham bor, quyida shu asosdagi amaliy tavsiya.
 
 Birinchi qoida: ariza kelganda javob tezligi profil dizaynidan muhimroq. Biz mijozlarga arizaga 30 daqiqa ichida javob berishni tavsiya qilamiz, chunki kechikkan javob ko‘pincha yo‘qotilgan yozilish. Brovist uchun bu «Direct’ni kuniga 3 marta tekshirish» degani emas: avtomatik salomlashuv va bo‘sh vaqtlar ro‘yxati tayyor tursin.
 

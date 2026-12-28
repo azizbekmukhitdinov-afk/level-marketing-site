@@ -78,7 +78,7 @@ Bayramlar highlights’ini har yili yangilang: o‘tgan yilgi narxlar tushib qol
 
 ## Level Marketing tajribasi: bayramda gul do‘koniga nima yetishmaydi
 
-Level Marketing — Toshkentdagi marketing agentligi: biz oltita qadamda ishlaymiz (brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta). 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq byudjet.
+Level Marketing — Toshkentdagi marketing agentligi: biz oltita qadamda ishlaymiz (brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta). 25 dan ortiq mutaxassis, 30 dan ortiq brend, 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq byudjet.
 
 Gul do‘koni uchun bu tartibni profilga qo‘llash mumkin. A nuqta: bugun profilda narx, yetkazish va ish vaqti ko‘rinadimi? B nuqta: bayram oldi kunlarida buyurtmalar oqimi. Orada rejadagi va haqiqiy holatni solishtirish turadi: sana yaqinlashganda highlights, qadalgan post va havolani sanaga moslab o‘zgartirasiz.
 

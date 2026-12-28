@@ -56,7 +56,7 @@ Be brief, ask one question and name a realistic reply time.
 
 ## From Level Marketing's experience: an auto reply is not an answer
 
-Level Marketing is a Tashkent agency with three years of work, more than 50 projects and over 25 specialists. One of our rules is to reply to a lead within 30 minutes, and our own CRM has an AI assistant that reminds the team about leads with no call.
+Level Marketing is a Tashkent agency with three years of work, more than 200 projects and over 25 specialists. One of our rules is to reply to a lead within 30 minutes, and our own CRM has an AI assistant that reminds the team about leads with no call.
 
 We advise treating automated text as a way to hold the customer, not to sell. Put a clear promise in it, who answers and by when, and give that promise an owner. Read evening messages first in the morning. Ask one question in the greeting so the salesperson does not start from zero.
 

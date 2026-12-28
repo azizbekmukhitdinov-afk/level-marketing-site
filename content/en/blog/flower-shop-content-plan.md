@@ -94,7 +94,7 @@ Many people drop a plan in week two because they never counted the time. Illustr
 
 ## From Level Marketing's experience: when the plan is right, content works on its own
 
-We are a marketing agency in Tashkent, three years old. More than 30 brands trust us, we have run over 50 projects and managed more than $700,000 in ad budgets. We have no separate statistics for the flower niche, so we don't quote lead costs for flower shops. But from our own practice there is something to say about content planning.
+We are a marketing agency in Tashkent, three years old. More than 30 brands trust us, we have run over 200 projects and managed more than $700,000 in ad budgets. We have no separate statistics for the flower niche, so we don't quote lead costs for flower shops. But from our own practice there is something to say about content planning.
 
 First, the opening seconds of a video. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Out of that came a rule: the result must be visible in the first 3 seconds. For flowers that means a close-up of the finished bouquet and its price, not an intro like "hello, we are...".
 

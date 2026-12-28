@@ -47,7 +47,7 @@ At 260,000 soums per backpack the campaign needs 165 pre-orders (42,900,000 ÷ 2
 
 ## From Level Marketing's experience: test demand before you ask for money
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects behind it. A common crowdfunding mistake is to publish a page and wait for people to arrive. Our advice is to build a list of interested people before the campaign opens.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects behind it. A common crowdfunding mistake is to publish a page and wait for people to arrive. Our advice is to build a list of interested people before the campaign opens.
 
 In our Meta ad accounts, the cost of that first step through a lead form depends heavily on the niche: about $1.59 on average in education and about $4.39 in furniture and interiors. These are advertising figures, not sales, and not everyone who leaves a contact will pay. Run a small test, count how many people are really ready to prepay, and set the goal after that. Reply to them quickly; our own target for a lead is 30 minutes. A [lead magnet](/en/blog/lead-magnet/) can also help collect contacts. We can review your audience and ad plan in a [free audit](/en/request/).
 

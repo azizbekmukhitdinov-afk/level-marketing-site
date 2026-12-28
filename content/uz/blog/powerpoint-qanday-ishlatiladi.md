@@ -132,7 +132,7 @@ Farq oyiga 400 000 so‘m. Shablonni yig‘ishga 3 soat (150 000 so‘m) ketsa, 
 
 ## Level Marketing tajribasi: hisobot slaydi nimani javoblashi kerak
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida boshqarilgan $700 000 dan ortiq reklama byudjeti. Oylik hisobotni mijozning ofisida yuzma-yuz taqdim etamiz va mutaxassisning mukofoti mijoz shartnomani davom ettirishiga bog‘liq. Shuning uchun slayd chiroyli ko‘rinishidan ko‘ra savolga javob berishi muhimroq.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta kabinetlarida boshqarilgan $700 000 dan ortiq reklama byudjeti. Oylik hisobotni mijozning ofisida yuzma-yuz taqdim etamiz va mutaxassisning mukofoti mijoz shartnomani davom ettirishiga bog‘liq. Shuning uchun slayd chiroyli ko‘rinishidan ko‘ra savolga javob berishi muhimroq.
 
 Bizning jarayon oltita bosqich: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Hisobot slaydlarini shu tartibda tuzsangiz, mijoz «nima qildingiz» emas, «qayerdan qayerga keldik» degan javobni oladi.
 

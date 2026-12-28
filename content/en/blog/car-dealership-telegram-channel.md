@@ -102,7 +102,7 @@ Today [name] received the keys to a new [model]. The photo is posted with the cl
 
 ## From Level Marketing's experience: following up on a big purchase
 
-We are a marketing agency in Tashkent: 3 years in business, more than 25 specialists (paid ads, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed. We do not quote a lead cost for car dealerships here: we have no reliable data for this niche, and a neighbouring niche's number would be the wrong thing to substitute.
+We are a marketing agency in Tashkent: 3 years in business, more than 25 specialists (paid ads, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed. We do not quote a lead cost for car dealerships here: we have no reliable data for this niche, and a neighbouring niche's number would be the wrong thing to substitute.
 
 For a big purchase we rely on three rules:
 

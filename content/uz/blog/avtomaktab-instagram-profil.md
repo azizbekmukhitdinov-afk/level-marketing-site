@@ -74,7 +74,7 @@ Hujjatlar va imtihon bo‘limida aniq muddat, to‘lov yoki talabni xotiradan yo
 
 ## Level Marketing tajribasi: avtomaktab profili reklama bilan qanday ishlaydi
 
-Avtomaktab yo‘nalishida bizda ochiq keys bor: [Express School avtomaktabi keysi](/blog/keys-express-school-avtomaktab/) — u yerda reklama va kontent qanday ishlagani yozilgan. Umuman olganda Level Marketing 50 dan ortiq loyiha qilgan va Meta kabinetlarida 700 000 dollardan ortiq byudjetni boshqargan Toshkent agentligi.
+Avtomaktab yo‘nalishida bizda ochiq keys bor: [Express School avtomaktabi keysi](/blog/keys-express-school-avtomaktab/) — u yerda reklama va kontent qanday ishlagani yozilgan. Umuman olganda Level Marketing 200 dan ortiq loyiha qilgan va Meta kabinetlarida 700 000 dollardan ortiq byudjetni boshqargan Toshkent agentligi.
 
 Qoida: reklamadan kelgan odam birinchi bo‘lib profilga kiradi. Agar bio’da narx, toifa va ariza havolasi yo‘q bo‘lsa, reklamaga sarflangan byudjet shu bosqichda yo‘qoladi. Shu sababli reklamani yoqishdan oldin profilni to‘rt narsaga tekshiring: ism maydoni, bio, havola, aktualdagi narx va jadval.
 

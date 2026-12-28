@@ -61,7 +61,7 @@ Telefondan nashr qilishda bitta narsaga e’tibor bering: [hujjatga ko‘ra](htt
 
 ## Level Marketing tajribasi: avval havolani telefonda sinang
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha B2B va ishlab chiqarishda lid-forma arizasi $1,89 turadi. Bu reklama raqami, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 200 dan ortiq loyiha. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha B2B va ishlab chiqarishda lid-forma arizasi $1,89 turadi. Bu reklama raqami, sotuv emas.
 
 Bolt’da yasalgan sahifaga reklama yo‘naltirmoqchi bo‘lsangiz, maslahatimiz oddiy. Havolani kamida ikki xil telefonda oching. Formaga o‘zingiz sinov arizasi yuboring va u qayerga tushganini ko‘ring. Ariza hech kimga yetib bormasa, reklama puli behuda ketadi. Qabul qiluvchi xodimni oldindan belgilang: bizda lidga 30 daqiqa ichida javob berish qoidasi bor.
 

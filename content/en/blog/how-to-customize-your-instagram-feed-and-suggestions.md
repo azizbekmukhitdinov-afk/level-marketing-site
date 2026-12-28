@@ -47,7 +47,7 @@ If a furniture maker has watched funny clips for a few days, humour replaces des
 
 ## From Level Marketing's experience: tune the feed for market research too
 
-Level Marketing is a marketing agency in Tashkent: three years, over 25 specialists, more than 30 brands and over 50 projects. We transcribed about 3,000 of our own ad videos and drew our rules for openings and length from them.
+Level Marketing is a marketing agency in Tashkent: three years, over 25 specialists, more than 30 brands and over 200 projects. We transcribed about 3,000 of our own ad videos and drew our rules for openings and length from them.
 
 A tip from that work: separate your work and personal accounts. In the work account, add good industry sources to Favorites and mark unrelated topics Not interested, and the feed becomes a place for ideas. Do not copy other people’s videos, though: study the structure and write your own words. Once a week note what you saw in a sheet. Note three things: the first line of a video, its length and what people ask in comments. After a month these notes give you a ready set of questions for your next content plan. If you want an outside view of your page, [book a free audit](/en/request/).
 

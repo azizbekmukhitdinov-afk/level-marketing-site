@@ -55,7 +55,7 @@ Bundan amaliy qoida: mijoz bazasi, shartnoma va moliyaviy ma’lumotni vositachi
 
 ## Level Marketing tajribasi: AI obunalarini reklama byudjeti kabi qanday hisoblash kerak
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis (target, SMM, video, tahlil), 30+ brend, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet. Reklamada har bir so‘mni natija bilan solishtirishga o‘rganganmiz va AI obunalariga ham shu yondashuvni tavsiya qilamiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis (target, SMM, video, tahlil), 30+ brend, 200 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet. Reklamada har bir so‘mni natija bilan solishtirishga o‘rganganmiz va AI obunalariga ham shu yondashuvni tavsiya qilamiz.
 
 Agregator tanlayotganda uchta qoidaga amal qilishni maslahat beramiz:
 

@@ -76,7 +76,7 @@ An illustrative example for a report: 12 million soums were spent on ads in a mo
 
 ## From Level Marketing's experience: infographics and working with numbers
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Once a month we present the report to the client in person in their office. The advice that follows: a number on a slide should be simple and checkable, because someone may ask about it on the spot.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. Once a month we present the report to the client in person in their office. The advice that follows: a number on a slide should be simple and checkable, because someone may ask about it on the spot.
 
 What in this is useful for infographics and AI:
 

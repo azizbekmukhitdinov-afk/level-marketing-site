@@ -74,7 +74,7 @@ AI can draft it, but the content should come from real customer words. A good or
 
 ## From Level Marketing's experience: from whiteboard to ad results
 
-Level Marketing is a marketing agency in Tashkent, three years in business: 25+ specialists, 30+ brands, more than 50 projects. Our six-step process begins with a brief and "point A", then strategy, content, launch, optimisation and a report ("point B"); a funnel map is a convenient way to draw that point A.
+Level Marketing is a marketing agency in Tashkent, three years in business: 25+ specialists, 30+ brands, more than 200 projects. Our six-step process begins with a brief and "point A", then strategy, content, launch, optimisation and a report ("point B"); a funnel map is a convenient way to draw that point A.
 
 A map alone brings no leads, and the ad-account numbers show it. Average cost per lead across our ad accounts (Meta lead-form ads, up to November 2026):
 

@@ -90,7 +90,7 @@ Few therapists add a contraindications highlight, yet it builds the most trust: 
 
 ## From Level Marketing's experience: the profile is the first page a client sees
 
-We are a marketing agency in Tashkent: three years in business, 25+ specialists (target, SMM, video, analytics), more than 50 projects, and more than $700 000 of ad budgets managed in Meta ad accounts. Ads and Reels both end up in one place — the profile. If it is weak, the rest of the spend loses force.
+We are a marketing agency in Tashkent: three years in business, 25+ specialists (target, SMM, video, analytics), more than 200 projects, and more than $700 000 of ad budgets managed in Meta ad accounts. Ads and Reels both end up in one place — the profile. If it is weak, the rest of the spend loses force.
 
 We studied about 3 000 of our own ad videos: we transcribed them and compared hook rate, hold rate and lead cost. The takeaway is that the first seconds must say who it is for and what it is about. The same rule fits a bio: the first line should not be a name but "massage therapist, sports massage, Chilanzar". The second line is trust (certificate, years), the third is booking.
 

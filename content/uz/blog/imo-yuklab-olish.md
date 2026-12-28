@@ -60,7 +60,7 @@ O‘rnatishni xohlamasangiz, brauzerda [web.imo.im](https://web.imo.im/) ishlayd
 
 ## Level Marketing tajribasi: ish telefoniga o‘rnatishda nimani tekshirish kerak
 
-Level Marketing — Toshkentdagi marketing agentligi, jamoamizda 25 dan ortiq mutaxassis bor va 50 dan ortiq loyihada ishlaganmiz. Reklamadan kelgan arizaga 30 daqiqa ichida javob berish bizning ish tartibimiz, shuning uchun ish messenjeri «bor» bo‘lishi yetmaydi: xabar o‘sha zahoti ko‘rinishi kerak.
+Level Marketing — Toshkentdagi marketing agentligi, jamoamizda 25 dan ortiq mutaxassis bor va 200 dan ortiq loyihada ishlaganmiz. Reklamadan kelgan arizaga 30 daqiqa ichida javob berish bizning ish tartibimiz, shuning uchun ish messenjeri «bor» bo‘lishi yetmaydi: xabar o‘sha zahoti ko‘rinishi kerak.
 
 Maslahatimiz: xodim telefoniga imo o‘rnatganda bildirishnomalar yoqilganini va batareyani tejash rejimi ilovani uxlatib qo‘ymasligini tekshiring. Sinov qiling: boshqa raqamdan xabar yozing va necha daqiqada ko‘rilganini belgilang. Akkauntni shaxsiy emas, kompaniya raqamiga oching.
 

@@ -63,7 +63,7 @@ Illustrative example. A furniture showroom in Tashkent films a new kitchen set. 
 
 ## From Level Marketing's experience: decide the format before filming
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects. We studied about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, and our rules on length and openings come from that.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects. We studied about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, and our rules on length and openings come from that.
 
 A practical tip: settle the format at the script stage, not on the shooting day. Write "main 9:16, extra 4:5" next to the script and the camera operator will frame accordingly. When a Reel has to be ready in 48 hours there is no time to reshoot, so one line in the brief prevents a large problem. In furniture and home goods, lead-form leads across our ad accounts averaged about $4.39, a niche where every creative needs to look right.
 

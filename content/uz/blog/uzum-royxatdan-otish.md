@@ -55,7 +55,7 @@ Birinchi partiyani olishdan oldin [marketpleys unit-ekonomikasini](/blog/marketp
 
 ## Level Marketing tajribasi: akkaunt kimning nomida
 
-Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyihada qatnashganmiz. Meta reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid o‘rtacha $0,39, muddatli to‘lov bilan $0,16–0,47. Bu reklama raqami, marketpleys sotuvi emas. Undan chiqadigan xulosa: qulay to‘lov shartini taklifning boshiga qo‘yib sinab ko‘rish kerak.
+Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyihada qatnashganmiz. Meta reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid o‘rtacha $0,39, muddatli to‘lov bilan $0,16–0,47. Bu reklama raqami, marketpleys sotuvi emas. Undan chiqadigan xulosa: qulay to‘lov shartini taklifning boshiga qo‘yib sinab ko‘rish kerak.
 
 Ro‘yxatdan o‘tayotgan biznesga maslahatimiz: telefon raqami va email firma yoki rahbarniki bo‘lsin, xodimning shaxsiy raqami emas. Kodlar shu yerga keladi, xodim ketsa, do‘kon ham u bilan ketib qolmasin. Marketpleysdan tashqari o‘z kanalingizni ham yuritmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

@@ -95,7 +95,7 @@ Add the question «How did you hear about us?» to the lead form. How to keep re
 
 ## From Level Marketing's experience: Telegram audiences and regional leads
 
-We are a marketing agency in Tashkent: three years old, 25+ specialists, 30+ brands and more than 50 projects. Telegram is a separate direction for us: in our [online courses case](/en/blog/case-online-courses-telegram-audience/) ads built Telegram audiences of 35,000 and 25,000 subscribers from zero.
+We are a marketing agency in Tashkent: three years old, 25+ specialists, 30+ brands and more than 200 projects. Telegram is a separate direction for us: in our [online courses case](/en/blog/case-online-courses-telegram-audience/) ads built Telegram audiences of 35,000 and 25,000 subscribers from zero.
 
 Our rules for selling from Telegram channels:
 

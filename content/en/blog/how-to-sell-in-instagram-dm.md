@@ -47,7 +47,7 @@ Every evening review unanswered messages. Split them in three: asked a question,
 
 ## From Level Marketing's experience: replies and leads
 
-Level Marketing is a Tashkent marketing agency that has delivered more than 50 projects in 3 years. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. The same idea applies to DMs: no enquiry should be left without an owner.
+Level Marketing is a Tashkent marketing agency that has delivered more than 200 projects in 3 years. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. The same idea applies to DMs: no enquiry should be left without an owner.
 
 In furniture and interiors, a message to DM cost about $1.2 in our ad accounts, while a lead form lead averaged $4.39. They measure different things, so choose by the path to sale rather than the price of an enquiry. [Lead form or messages](/en/blog/lead-form-or-messages/) compares them.
 

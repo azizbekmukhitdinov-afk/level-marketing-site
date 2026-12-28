@@ -53,7 +53,7 @@ Hudud tanlashda joylashuv doim ham aniq emas: Meta [bir nechta signaldan foydala
 
 ## Level Marketing tajribasi: narx hududga qarab boshqacha
 
-Level Marketing Toshkentda ishlaydi va 50 dan ortiq loyihada reklama yuritgan. Kabinetlarimizdagi lid forma ma’lumotida ko‘pchilik sohada faqat Toshkent auditoriyasi butun mamlakatga nisbatan qimmatroq chiqadi, tibbiyot esa istisno: u yerda farq deyarli yo‘q.
+Level Marketing Toshkentda ishlaydi va 200 dan ortiq loyihada reklama yuritgan. Kabinetlarimizdagi lid forma ma’lumotida ko‘pchilik sohada faqat Toshkent auditoriyasi butun mamlakatga nisbatan qimmatroq chiqadi, tibbiyot esa istisno: u yerda farq deyarli yo‘q.
 
 Ammo hamma joyda bir xil emas. B2B va ishlab chiqarishda o‘rtacha lid viloyatlarda 1,33 dollar, Toshkentda 2,18 dollar. Ta’limda esa aksincha: Toshkentda 1,27 dollar, viloyatlarda 2,13 dollar. Ko‘chmas mulkda butun mamlakat bo‘yicha 1,29 dollar, viloyatlarda 2,75 dollar. Shundan bizning maslahatimiz: «viloyat doim arzon» deb oldindan ajratmang, o‘z hisobotingizda hudud bo‘yicha raqamni ko‘ring. Arizalarni sotuvga aylanishi bilan birga solishtiring, chunki arzon lid yetkazib bo‘lmaydigan joydan kelgan bo‘lishi mumkin. Tuzilmangizni ko‘rib chiqishimizni istasangiz, [bepul audit so‘rang](/ariza/).
 

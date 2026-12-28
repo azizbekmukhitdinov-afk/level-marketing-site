@@ -60,7 +60,7 @@ Gul sotuvida hal qiluvchi narsa — so‘rovga javob tezligi. Bizning ishimizda 
 
 Yana bir amaliy qoida video tahlilidan: kimdir birinchi 2–3 soniyada to‘xtamasa, qolgan qismini ko‘rmaydi. Kanalga tushadigan qisqa video (buketni yig‘ish, 15 soniya) ham xuddi shunday ochilsin: avval tayyor buket, keyin jarayon. Pik kunlarda esa har buyurtmaga javobni bir xil qisqa shablon bilan boshlang: «Salom! Qaysi sana, manzil va byudjet?» — shunda siz uch savolni bitta xabarga sig‘dirasiz va mijoz sizni boshqa do‘kon bilan solishtirishga ulgurmaydi.
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend, 50 dan ortiq loyiha. Reels’ni 48 soatda tayyorlaymiz, oylik hisobotni mijoz ofisida shaxsan taqdim etamiz. Jarayonimiz 6 bosqichdan iborat: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Gul do‘koni uchun kanal va reklamani birga rejalashtirmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend, 200 dan ortiq loyiha. Reels’ni 48 soatda tayyorlaymiz, oylik hisobotni mijoz ofisida shaxsan taqdim etamiz. Jarayonimiz 6 bosqichdan iborat: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Gul do‘koni uchun kanal va reklamani birga rejalashtirmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 
 ## Obunachilar qayerdan keladi
 

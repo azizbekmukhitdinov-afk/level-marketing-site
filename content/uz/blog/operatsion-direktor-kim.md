@@ -51,7 +51,7 @@ COO ko‘p raqam emas, kam va ta’sirli raqam kuzatadi: o‘z vaqtida bajarilga
 
 ## Level Marketing tajribasi: ariza jarayoni ham operatsiya
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha. Bizning ish tartibimiz olti bosqich: brif va nuqta A, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot bilan nuqta B. Reels tayyorlash muddati 48 soat, lidga javob berish mo‘ljali 30 daqiqa.
+Level Marketing Toshkentda 3 yildan beri ishlaydi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 200 dan ortiq loyiha. Bizning ish tartibimiz olti bosqich: brif va nuqta A, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot bilan nuqta B. Reels tayyorlash muddati 48 soat, lidga javob berish mo‘ljali 30 daqiqa.
 
 COOlarga maslahatimiz: marketingdan kelgan arizani ham jarayon sifatida chizing. Kim qabul qiladi, nechanchi daqiqada qo‘ng‘iroq qiladi, javob bo‘lmasa qachon qayta qo‘ng‘iroq bo‘ladi, natija qayerga yoziladi. Ko‘pincha yo‘qotish reklamada emas, shu topshirish joyida. CRMimizda AI yordamchi qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroqsiz lidlarni eslatadi. Jarayoningizni ko‘rib chiqish uchun [bepul audit](/ariza/) so‘rang. Unda arizaning yo‘lini boshidan oxirigacha birga chizib chiqamiz.
 

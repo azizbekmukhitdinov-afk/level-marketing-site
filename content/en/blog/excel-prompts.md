@@ -55,7 +55,7 @@ This group saves the most time: you could write the formula yourself, but tidyin
 
 ## From Level Marketing's experience: what a number in a table really means
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. The second step of our process is strategy, that is plan versus actual, and we present the monthly report in person in the client's office.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta ad accounts. The second step of our process is strategy, that is plan versus actual, and we present the monthly report in person in the client's office.
 
 Three pieces of advice from that practice. First, open a table with a question, not with numbers. Across our ad accounts, the average lead cost is about $1.59 in education, $0.39 in electronics and tools stores and $4.39 in furniture and interior. The same formula works in all three niches, but a "good" lead cost is different in each, so put the niche benchmark in a separate column of your report. These are ad numbers, not sales.
 

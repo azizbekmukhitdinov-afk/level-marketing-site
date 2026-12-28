@@ -73,7 +73,7 @@ Noto‘g‘ri yechim bo‘lgan bo‘lsa, pul qaytarish so‘rovini to‘lov qili
 
 ## Level Marketing tajribasi: tekin kanalning narxi vaqt
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Mijoz bilan yozishadigan kanal tekin bo‘lsa ham, javobsiz qolgan xabar pullik reklamani yo‘qqa chiqaradi. Meta kabinetlarimiz bo‘yicha klinikalarda lid-formadagi o‘rtacha lid $0,49, mebel va interyerda $4,39 (reklama raqami, sotuv emas): har bir murojaat uchun allaqachon pul to‘langan.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Mijoz bilan yozishadigan kanal tekin bo‘lsa ham, javobsiz qolgan xabar pullik reklamani yo‘qqa chiqaradi. Meta kabinetlarimiz bo‘yicha klinikalarda lid-formadagi o‘rtacha lid $0,49, mebel va interyerda $4,39 (reklama raqami, sotuv emas): har bir murojaat uchun allaqachon pul to‘langan.
 
 Maslahatimiz: imo ishlatadigan mijozlar bo‘lsa, unga bitta mas’ul xodim biriktiring, ish raqamida akkaunt oching va xabarni 30 daqiqa ichida javoblang. Har yangi mijozning ismi va raqamini o‘sha kuni jadval yoki CRM’ga ko‘chiring, aks holda baza bitta telefonda qoladi. Xodim ketsa, qurilmani akkauntdan uzing. Arizalar qayerda yo‘qolayotganini [bepul auditda](/ariza/) ko‘rib beramiz. Yozishma ohangi haqida [messenjerda sotuv odobi](/blog/messenjerda-sotuv-odobi/) maqolasi bor.
 

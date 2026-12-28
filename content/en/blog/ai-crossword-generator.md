@@ -82,7 +82,7 @@ This is a rough estimate; real figures will differ. The point: checking time sta
 
 ## From Level Marketing's experience: the crossword as a free first step
 
-We are Level Marketing, a marketing agency in Tashkent: three years, more than 50 projects, 25+ specialists and over $700,000 of ad budgets managed in Meta accounts. Education has been part of more than 25 of those projects, so we look at "light" material such as crosswords with a marketer's eyes.
+We are Level Marketing, a marketing agency in Tashkent: three years, more than 200 projects, 25+ specialists and over $700,000 of ad budgets managed in Meta accounts. Education has been part of more than 25 of those projects, so we look at "light" material such as crosswords with a marketer's eyes.
 
 Across our ad accounts (Meta lead-form ads; these are ad figures, not sales), the average cost per lead in education is about $1.59: $1.27 in Tashkent, $2.13 in the regions, and usually $2–4 for language schools. The pattern we see is that a free first step, such as a trial lesson or a master class, makes leads several times cheaper.
 

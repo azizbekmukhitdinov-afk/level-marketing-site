@@ -59,7 +59,7 @@ Filming takes five minutes on the foreman’s phone; the technique is covered in
 
 ## From Level Marketing's experience: lead cost in construction and interiors
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 50+ projects and more than $700,000 of Meta ad budgets managed. The figures below are averages across our ad accounts and refer to lead-form leads, not sales.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 200+ projects and more than $700,000 of Meta ad budgets managed. The figures below are averages across our ad accounts and refer to lead-form leads, not sales.
 
 We do not have a renovation-only figure, so here are the neighbouring niches:
 

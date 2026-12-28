@@ -62,7 +62,7 @@ Rule: AI must say it is a bot and open the way to a person at any moment. Otherw
 
 ## From Level Marketing's experience: speed and control before AI
 
-We are Level Marketing, a marketing agency in Tashkent, working for 3 years, with more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. Working with sales teams we see one thing again and again: ads bring leads, but the manager's first reply decides the result.
+We are Level Marketing, a marketing agency in Tashkent, working for 3 years, with more than 200 projects and more than $700,000 of ad budgets managed in Meta accounts. Working with sales teams we see one thing again and again: ads bring leads, but the manager's first reply decides the result.
 
 That is why we made one rule part of our own work: reply to a lead within 30 minutes. It works without AI, and AI helps hold it at night and on holidays.
 

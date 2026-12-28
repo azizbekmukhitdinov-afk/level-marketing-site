@@ -84,7 +84,7 @@ Haydab ketayotganda faqat qo‘lsiz rejimda va yo‘l harakati qoidalariga muvof
 
 ## Level Marketing tajribasi: gapirib mashq qilish va nazorat
 
-Level Marketing — Toshkentdagi marketing agentligi: 25+ mutaxassis (target, SMM, video, analitika), 30+ brend va 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Ovoz va gap bizning ishimizning markazida: lidga javob berish va mijoz bilan gaplashish sotuv natijasini hal qiladi.
+Level Marketing — Toshkentdagi marketing agentligi: 25+ mutaxassis (target, SMM, video, analitika), 30+ brend va 200 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Ovoz va gap bizning ishimizning markazida: lidga javob berish va mijoz bilan gaplashish sotuv natijasini hal qiladi.
 
 Bizda qoida: reklamadan kelgan lidga 30 daqiqa ichida javob beriladi. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda taxminan $1,59, klinikalarda $0,49 atrofida (bu lid formasi reklamasi o‘rtachasi, sotuv emas), shuning uchun har bir sovuq qolgan lid pul. Ovozli rolli o‘yin menejerni aynan shu daqiqaga tayyorlaydi: birinchi gap, e’tiroz va keyingi qadam.
 

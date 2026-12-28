@@ -74,7 +74,7 @@ Bir xariddan yalpi foyda 70 000 so‘m bo‘lsa, faqat ochilish xarajatini qopla
 
 ## Level Marketing tajribasi: e’lon qilingan taklifni o‘lchash
 
-Level Marketing Toshkentdagi marketing agentligi; 25 dan ortiq mutaxassisimiz bor va 50 dan ortiq loyiha qilganmiz. Ishimiz olti bosqichga bo‘linadi: boshlang‘ich holat, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish va hisobot.
+Level Marketing Toshkentdagi marketing agentligi; 25 dan ortiq mutaxassisimiz bor va 200 dan ortiq loyiha qilganmiz. Ishimiz olti bosqichga bo‘linadi: boshlang‘ich holat, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish va hisobot.
 
 Ochilish uchun ham shu ketma-ketlikni tavsiya qilamiz. Boshlashdan oldin reja raqamini yozing: necha kishi kelishi, necha chek va qancha daromad. Ochilishdan keyin faktni yoniga qo‘yib, qaysi kanal odam olib kelganini ko‘ring. Kanallarni ajratish uchun flayerga, blogerga va targetga alohida kod so‘z bering. Reklamamizda lidga 30 daqiqa ichida javob berishga intilamiz; ochilish kunlarida Telegram va telefonga javob beradigan alohida odam tayinlash xuddi shunday muhim: savol bergan odamga kechqurun javob bersangiz, u boshqa do‘konga ketadi.
 

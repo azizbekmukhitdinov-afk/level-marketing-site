@@ -82,7 +82,7 @@ The year fits into 1 TB only while the offer is available; a free space that shr
 
 ## From Level Marketing's experience: files and video for ads
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands and more than $700 000 of ad budgets managed across 50+ projects. Our Reels are produced in 48 hours. If you want a similar pace, make sure raw footage, the brief and finished videos can be found without a search. For you the point is simple: a file nobody can find costs as much as a file nobody made.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands and more than $700 000 of ad budgets managed across 200+ projects. Our Reels are produced in 48 hours. If you want a similar pace, make sure raw footage, the brief and finished videos can be found without a search. For you the point is simple: a file nobody can find costs as much as a file nobody made.
 
 Our advice for a small company:
 

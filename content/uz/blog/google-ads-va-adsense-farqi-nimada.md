@@ -64,7 +64,7 @@ Qaror qabul qilish uchun o‘zingizdan so‘rang. Pulni kimdan olmoqchisiz: xari
 
 ## Level Marketing tajribasi: daromadni emas, mijozni hisoblang
 
-Level Marketing — Toshkentdagi marketing agentlik: 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyihada ishlaganmiz. Ishimiz reklama beruvchi tomonida: brif, strategiya, kontent, ishga tushirish, optimizatsiya va hisobot. Shuning uchun maslahatimiz ham shu tomondan: mahsulot sotadigan biznes uchun asosiy savol «saytimdan qancha reklama puli tushadi» emas, «bitta ariza menga qanchaga tushadi».
+Level Marketing — Toshkentdagi marketing agentlik: 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyihada ishlaganmiz. Ishimiz reklama beruvchi tomonida: brif, strategiya, kontent, ishga tushirish, optimizatsiya va hisobot. Shuning uchun maslahatimiz ham shu tomondan: mahsulot sotadigan biznes uchun asosiy savol «saytimdan qancha reklama puli tushadi» emas, «bitta ariza menga qanchaga tushadi».
 
 Masalan, Meta reklama kabinetlarimizda elektronika va asbob do‘konlarida o‘rtacha lid narxi 0,39 dollar, mebel va interyerda 4,39 dollar. Bu Google raqamlari emas va sotuv kafolati ham emas, ammo nishalar o‘rtasida farq o‘n baravargacha bo‘lishini ko‘rsatadi. Hisobni yuritishda uch qatorni alohida yozing: sarflangan pul, kelgan ariza va undan chiqqan sotuv. Shu uch raqam bo‘lmasa, reklama qimmatmi yoki arzonmi, aytib bo‘lmaydi. O‘z hisobingizni shu mantiq bilan tuzish uchun [bepul auditga ariza qoldiring](/ariza/).
 

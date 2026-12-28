@@ -44,7 +44,7 @@ Xira, past sifatli yoki yopilgan matnli video ham yomon ko‘riladi. Tekshiring:
 
 ## Level Marketing tajribasi: ko‘rishdan oldin birinchi soniyalar
 
-Avval tanishtirib o‘tsak. Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 25 dan ortiq mutaxassisimiz bor, 50 dan ortiq loyihada qatnashganmiz. O‘z reklama videolarimizdan 3 000 ga yaqinini matnga o‘girib, hook rate, hold rate va ariza narxini solishtirganmiz — birinchi kadr va davomiylikka oid qoidalarimiz shu tahlildan chiqqan.
+Avval tanishtirib o‘tsak. Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 25 dan ortiq mutaxassisimiz bor, 200 dan ortiq loyihada qatnashganmiz. O‘z reklama videolarimizdan 3 000 ga yaqinini matnga o‘girib, hook rate, hold rate va ariza narxini solishtirganmiz — birinchi kadr va davomiylikka oid qoidalarimiz shu tahlildan chiqqan.
 
 Amaliy maslahatimiz: «algoritm yoqtirmadi» deb to‘xtamang. Har video uchun uchta raqamni jadvalga yozing: necha kishi birinchi soniyalardan keyin qoldi, o‘rtacha qancha ko‘rdi va nechta ulashish bo‘ldi. Keyingi videoda faqat bitta narsani — boshlanishni yoki uzunlikni — o‘zgartiring. Reels’ni biz 48 soatda ishlab chiqaramiz, shu tezlik haftada bir nechta farqli variantni sinashga imkon beradi. Oxirgi o‘lchov baribir ko‘rish emas, kelgan ariza va savoldir.
 

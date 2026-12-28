@@ -60,7 +60,7 @@ For daily routine, such as a form lead landing in the CRM, a normal integration 
 
 ## From Level Marketing's experience: a rule before a protocol
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects behind us. We use AI ourselves too: the assistant in our own CRM checks the quality of sales calls and reminds the team about leads with no call.
+We are a marketing agency in Tashkent, three years old, with more than 200 projects behind us. We use AI ourselves too: the assistant in our own CRM checks the quality of sales calls and reminds the team about leads with no call.
 
 Our practical advice follows from that. Before picking a connector, write down the question the AI should answer. We reply to a lead within 30 minutes, and a rule that clear lets you ask "show me overdue leads". Without a standard, no protocol helps, because there is nothing to check against.
 

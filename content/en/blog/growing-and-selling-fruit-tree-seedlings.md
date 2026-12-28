@@ -47,7 +47,7 @@ Unit cost is 18,000,000 / 1,000 = 18,000 so‘m. If only 600 trees sell, revenue
 
 ## From Level Marketing's experience: selling a seasonal product early
 
-We are a marketing agency in Tashkent, 3 years old, with more than 25 specialists and more than 50 projects. We have no separate statistics on seedlings and will not invent any. Across our Meta ad accounts, a lead-form lead in manufacturing and B2B costs $1.89 on average: $1.33 in the regions and $2.18 in Tashkent. That is the cost of an enquiry, not of a sale.
+We are a marketing agency in Tashkent, 3 years old, with more than 25 specialists and more than 200 projects. We have no separate statistics on seedlings and will not invent any. Across our Meta ad accounts, a lead-form lead in manufacturing and B2B costs $1.89 on average: $1.33 in the regions and $2.18 in Tashkent. That is the cost of an enquiry, not of a sale.
 
 For a nursery the practical point is that a large grower or farmer often prefers a call button to a form, because they want to discuss variety, timing and volume by phone. Our advice is to start advertising at least two months before lifting and to ask three things in every enquiry: variety, quantity and district. By autumn you then know which rows are already spoken for. To check your sales and advertising plan, [request a free audit](/en/request/).
 

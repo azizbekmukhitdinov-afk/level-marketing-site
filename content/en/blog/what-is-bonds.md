@@ -60,7 +60,7 @@ Illustrative example: if 10,000,000 soum may be needed in three months, a three-
 
 ## From Level Marketing's experience: explain a complex product first
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 50 completed projects. Nobody buys a financial product such as a bond on a single click, so our advice is to explain first and offer second.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 200 completed projects. Nobody buys a financial product such as a bond on a single click, so our advice is to explain first and offer second.
 
 We work in six steps: a brief and the starting point, a strategy with plan and actuals, content, launch, optimisation and a report on the end point. Every month we present that report in person at the client's office. Response speed matters a great deal in money topics: we aim to reply to a lead within 30 minutes, because someone with a question about savings or debt rarely waits and will look elsewhere. For video, we studied about 3,000 of our own ad videos, transcribing and comparing them, and our rules on opening seconds and length come from that work.
 

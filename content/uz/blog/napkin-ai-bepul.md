@@ -65,7 +65,7 @@ Prezentatsiya (Napkin Slides) bo‘yicha alohida shart bor: akkauntdagi yagona b
 
 ## Level Marketing tajribasi: bepul tarifni qachon sinash kerak
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 50 dan ortiq loyihada ishlaganmiz. Bizda oylik hisobot mijozning ofisida shaxsan topshiriladi, shuning uchun bir qarashda tushunarli rasm qanchalik muhimligini bilamiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 200 dan ortiq loyihada ishlaganmiz. Bizda oylik hisobot mijozning ofisida shaxsan topshiriladi, shuning uchun bir qarashda tushunarli rasm qanchalik muhimligini bilamiz.
 
 Maslahat: bepul tarifni bir hafta davomida o‘z materialingizda sinang. Uch narsani yozib boring: o‘zbekcha harflar (o‘, g‘) to‘g‘ri chiqdimi, bitta rasmga necha kredit ketdi, belgi mijozga yuboriladigan hujjatga xalaqit beradimi. Uchinchisiga javob «ha» bo‘lsagina pullik tarifni ko‘rib chiqing. Raqam va narxlarni AI’ga to‘qitmang, o‘zingiz yozib bering va eksportdan oldin tekshiring.
 

@@ -51,7 +51,7 @@ Put in your own numbers. Then decide where the freed time goes: more orders, les
 
 ## From Level Marketing's experience: no measurement, no improvement
 
-We are a marketing agency in Tashkent, three years old, with experience on more than 50 projects. We will not claim to have introduced kaizen as a formal system, but we do have one habit: learning by comparison. We studied about 3,000 of our own ad videos, transcribed them and compared hook rate, hold rate and lead cost. Our rules for hooks and video length come from that work.
+We are a marketing agency in Tashkent, three years old, with experience on more than 200 projects. We will not claim to have introduced kaizen as a formal system, but we do have one habit: learning by comparison. We studied about 3,000 of our own ad videos, transcribed them and compared hook rate, hold rate and lead cost. Our rules for hooks and video length come from that work.
 
 We suggest the same to businesses: change one thing at a time in an ad, whether the first three seconds, the copy or the offer, and record the result. Otherwise you cannot tell what helped. The rule for enquiries is equally plain: reply within 30 minutes.
 

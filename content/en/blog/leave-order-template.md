@@ -56,7 +56,7 @@ Each has one part of at least 14 days and 21 in total. The schedule is approved 
 
 ## From Level Marketing's experience: leave in the ad plan
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects in 3 years. We work in six steps (brief, strategy, content, launch, optimisation, report) and keep plan next to actual. If leave is invisible in that plan, a campaign may be left with no owner.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects in 3 years. We work in six steps (brief, strategy, content, launch, optimisation, report) and keep plan next to actual. If leave is invisible in that plan, a campaign may be left with no owner.
 
 We advise opening the leave schedule together with the marketing calendar. Keep key people's leave away from seasonal peaks or name cover in advance. Like clause 3 of the order, write down who holds the ad account and unanswered leads. To have us look at your marketing plan, [request a free audit](/en/request/).
 

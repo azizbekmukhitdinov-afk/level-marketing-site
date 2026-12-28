@@ -49,7 +49,7 @@ Bir martalik xarajatga jihoz, mebel va ta’mir, oylik xarajatga ijara, material
 
 ## Level Marketing tajribasi: kichik studiya uchun reklama
 
-Level Marketing — Toshkentdagi agentlik, 30 dan ortiq brend bizga ishongan va 50 dan ortiq loyiha qilganmiz. Bitta-ikki stolli studiya uchun katta byudjet emas, to‘g‘ri portfel muhim. Har bir ishni bir xil fonda va yorug‘likda suratga oling: tirnoq shakli va qoplama sifati taqqoslanadi. O‘z reklama videolarimizdan 3 000 ga yaqinini solishtirib, boshlanishdagi soniyalarga katta e’tibor beramiz — videoni tayyor natija bilan boshlang.
+Level Marketing — Toshkentdagi agentlik, 30 dan ortiq brend bizga ishongan va 200 dan ortiq loyiha qilganmiz. Bitta-ikki stolli studiya uchun katta byudjet emas, to‘g‘ri portfel muhim. Har bir ishni bir xil fonda va yorug‘likda suratga oling: tirnoq shakli va qoplama sifati taqqoslanadi. O‘z reklama videolarimizdan 3 000 ga yaqinini solishtirib, boshlanishdagi soniyalarga katta e’tibor beramiz — videoni tayyor natija bilan boshlang.
 
 Reklamani uyingizga yaqin radiusga qarating va xabarga tez javob bering: biz lidga 30 daqiqada javob berishni qoida qilganmiz. Manikyurda mijoz bo‘sh vaqtni darhol bilmoqchi, shuning uchun javobda ikkita aniq soat taklif qiling. Profil va e’loningizni bepul auditda ko‘rib beramiz: [ariza qoldiring](/ariza/).
 

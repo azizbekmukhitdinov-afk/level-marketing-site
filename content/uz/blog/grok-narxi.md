@@ -61,7 +61,7 @@ Ha, Free tarifi bor: chat va rasm cheklangan miqdorda, video va Grok Bot yo‘q.
 
 ## Level Marketing tajribasi: tarifni vazifadan boshlab tanlash
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. AI obunasi bo‘yicha maslahatimiz: avval bepul tarifda bir hafta davomida aniq bir ishni bajaring, masalan reklama matni variantlari yoki mijoz savollariga javob qoralamasi. Limit ishga xalaqit bersa, eng arzon pullik tarifdan boshlang.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. AI obunasi bo‘yicha maslahatimiz: avval bepul tarifda bir hafta davomida aniq bir ishni bajaring, masalan reklama matni variantlari yoki mijoz savollariga javob qoralamasi. Limit ishga xalaqit bersa, eng arzon pullik tarifdan boshlang.
 
 Bir oydan keyin uch raqamni yozing: necha marta ishlatildi, qancha vaqt tejaldi, natija reklamada yoki sotuvda qo‘llandimi. Javob bo‘sh chiqsa, obunani to‘xtating. Yillik to‘lovni kamida bir oy sinamasdan qilmang.
 

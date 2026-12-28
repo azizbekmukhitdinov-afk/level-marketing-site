@@ -128,7 +128,7 @@ Natijani kuzatish uchun [konversiya nima](/blog/konversiya-nima/) maqolasidagi o
 
 ## Level Marketing tajribasi: mobilografdan nimani talab qilish kerak
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Reels’ni 48 soatda tayyorlaymiz. Uch mingga yaqin o‘z roligimizning matnini yozib chiqib, qaysi boshlanish va uzunlik yaxshiroq ushlashini ko‘rsatkichlar bo‘yicha taqqosladik.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha, Reels’ni 48 soatda tayyorlaymiz. Uch mingga yaqin o‘z roligimizning matnini yozib chiqib, qaysi boshlanish va uzunlik yaxshiroq ushlashini ko‘rsatkichlar bo‘yicha taqqosladik.
 
 Mobilograf bilan ishlashda shundan uch qoida chiqadi. Birinchisi: videoning birinchi soniyasi alohida ish, uni ssenariyda oldindan yozing. Ikkinchisi: chiroyli videoning baholash mezoni layk emas, reklama ko‘rsatkichi — odam qancha ko‘rdi va ariza qanchaga tushdi. Uchinchisi: bitta suratga olishdan bir nechta boshlanish oling, keyin reklamada qaysi biri ishlashini ko‘ring: [bitta suratga olishdan 10 ta kreativ](/blog/bitta-suratga-olish-10-kreativ/).
 

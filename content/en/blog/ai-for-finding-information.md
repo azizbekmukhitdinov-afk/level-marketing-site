@@ -66,7 +66,7 @@ Why models invent things and which errors are typical is covered in [AI hallucin
 
 ## From Level Marketing's experience: research tied to a decision
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $700,000 of Meta ad budgets managed. The first of the six steps in our process is the brief and "point A". The practical rule from that: do not start a search with "find out everything", start with one decision that needs facts.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 200 projects and over $700,000 of Meta ad budgets managed. The first of the six steps in our process is the brief and "point A". The practical rule from that: do not start a search with "find out everything", start with one decision that needs facts.
 
 In B2B and production, the average lead cost across our ad accounts is about $1.89: $1.33 in the regions and $2.18 in Tashkent. For your search this means that "the Tashkent market" and "the national market" are two separate queries. A general figure produced by an AI cannot be carried over to your own city. Write the city and the period into the prompt every time.
 

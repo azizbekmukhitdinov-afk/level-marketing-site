@@ -60,7 +60,7 @@ If scores are close, a small test decides. Record who gave the scores and why.
 
 ## From Level Marketing's experience: acquisition cost depends on the niche
 
-Level Marketing is a marketing agency in Tashkent, three years old, with over 50 projects and more than $700,000 of budgets managed in Meta. Across our ad accounts, the average lead-form lead cost differs greatly by niche:
+Level Marketing is a marketing agency in Tashkent, three years old, with over 200 projects and more than $700,000 of budgets managed in Meta. Across our ad accounts, the average lead-form lead cost differs greatly by niche:
 
 | Niche | Average lead |
 |---|---|

@@ -69,7 +69,7 @@ Tayyor matnni [prays-list shabloni](/blog/prays-list-shablon/) maqolasidagi tuzi
 
 ## Level Marketing tajribasi: salon bilan ishlashda AI qayerda foyda beradi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet. Quyida — tajribamizdan salon va AI uchun to‘g‘ri keladigan xulosalar.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet. Quyida — tajribamizdan salon va AI uchun to‘g‘ri keladigan xulosalar.
 
 Bizdan kutiladigan uchta amaliy xulosa:
 

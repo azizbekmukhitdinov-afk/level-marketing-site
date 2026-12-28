@@ -45,7 +45,7 @@ On Google and Yandex maps a "ceiling" search comes from a ready need, so fill th
 
 ## From Level Marketing's experience: advertising home services
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects. We have no separate average for stretch ceilings, so use neighbouring niches as a reference: across our ad accounts a lead averages $4.39 in furniture and interior and $1.17 in curtains and home textiles ($0.81 in Tashkent). It is not a promise of your result. We transcribed about 3,000 of our own videos and compared hook and hold rates. We suggest showing the finished result in the first second. Reply to enquiries within 30 minutes or the customer writes to another installer. Caption each video with room size and actual time, which cuts questions and builds trust. We can review your funnel in a [free audit](/en/request/).
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects. We have no separate average for stretch ceilings, so use neighbouring niches as a reference: across our ad accounts a lead averages $4.39 in furniture and interior and $1.17 in curtains and home textiles ($0.81 in Tashkent). It is not a promise of your result. We transcribed about 3,000 of our own videos and compared hook and hold rates. We suggest showing the finished result in the first second. Reply to enquiries within 30 minutes or the customer writes to another installer. Caption each video with room size and actual time, which cuts questions and builds trust. We can review your funnel in a [free audit](/en/request/).
 
 ## Budget calculation: illustrative example
 

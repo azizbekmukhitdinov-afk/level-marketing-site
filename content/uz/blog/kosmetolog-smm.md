@@ -71,7 +71,7 @@ Sharhlarni to‘plash uchun konsultatsiyadan keyin mijozga qisqa so‘rov yubori
 
 ## Level Marketing tajribasi: sahifa va reklama birga ishlaganda
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yillik tajriba, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Meta kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Kosmetologiyaning o‘zi uchun narx bermaymiz; umumiy tibbiyot niche’si bo‘yicha esa 15 dan ortiq loyiha asosida o‘rtacha lid $0,49 (xizmatga qarab $0,15–3) va viloyat bilan Toshkent o‘rtasida deyarli farq yo‘q.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yillik tajriba, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Meta kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Kosmetologiyaning o‘zi uchun narx bermaymiz; umumiy tibbiyot niche’si bo‘yicha esa 15 dan ortiq loyiha asosida o‘rtacha lid $0,49 (xizmatga qarab $0,15–3) va viloyat bilan Toshkent o‘rtasida deyarli farq yo‘q.
 
 Bu raqamlar kosmetologga SMM haqida uchta narsani aytadi:
 

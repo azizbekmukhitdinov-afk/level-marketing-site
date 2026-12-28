@@ -58,7 +58,7 @@ Competitors' plans change fast, so we did not put exact limits in the table. The
 
 ## From Level Marketing's experience: how the form changes lead cost
 
-Level Marketing in Tashkent has 25+ specialists, and more than 50 projects and over $700,000 of ad budgets have passed through our Meta accounts. We deal with forms daily: the cost of a lead in a Meta lead-form ad depends directly on how the form is built.
+Level Marketing in Tashkent has 25+ specialists, and more than 200 projects and over $700,000 of ad budgets have passed through our Meta accounts. We deal with forms daily: the cost of a lead in a Meta lead-form ad depends directly on how the form is built.
 
 Average cost per lead across our ad accounts (lead-form ads, all periods to November 2026):
 

@@ -50,7 +50,7 @@ Uchinchi yilda o‘sish ikkinchi yilga nisbatan sekinlashgan: bu yetuklik belgis
 
 ## Level Marketing tajribasi: bosqichga qarab lid narxini o‘qish
 
-Level Marketing — Toshkentdagi marketing agentligi; biz 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qildik. Reklama kabinetlarimiz bo‘yicha ta’lim sohasida lead-forma lidining o‘rtacha narxi $1.59, B2B va ishlab chiqarishda $1.89, mebel va interyerda $4.39. Bu farqlar mahsulot turi va xaridor qarorining og‘irligini aks ettiradi.
+Level Marketing — Toshkentdagi marketing agentligi; biz 3 yildan beri ishlaymiz va 200 dan ortiq loyiha qildik. Reklama kabinetlarimiz bo‘yicha ta’lim sohasida lead-forma lidining o‘rtacha narxi $1.59, B2B va ishlab chiqarishda $1.89, mebel va interyerda $4.39. Bu farqlar mahsulot turi va xaridor qarorining og‘irligini aks ettiradi.
 
 Hayot sikli bilan bog‘liq maslahatimiz: lid narxining o‘zini emas, uning vaqt bo‘yicha o‘zgarishini kuzating. Yangi mahsulotda tushuntirish qimmat bo‘lishi mumkin, yetuk mahsulotda esa bir xil auditoriya charchaydi. Shuning uchun har bosqichga alohida kreativ va taklif tayyorlang. Raqamlar reklama arizalariniki, sotuv natijasi emas. Mahsulotingiz qaysi davrda ekanini birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/). Har oy ikki raqamni yonma-yon yozing: lid narxi va sotuvchi bilan suhbatgacha yetgan lidlar ulushi. Birinchisi oshib, ikkinchisi pasaysa, xabar yoki auditoriyani o‘zgartirish vaqti keldi.
 

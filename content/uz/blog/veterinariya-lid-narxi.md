@@ -83,7 +83,7 @@ Bu va’da emas, hisob usuli. Aniqroq hisoblash: [Lid qiymati: bitta ariza qanch
 
 ## Level Marketing tajribasi: bitta raqam emas, zanjir
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil bozorda, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Veterinariya uchun alohida lid narxi raqamini e’lon qilmaymiz: bunday raqam hozircha ishonchli emas va inson klinikalari raqamini hayvonlar klinikasiga qo‘llash noto‘g‘ri bo‘lardi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil bozorda, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Veterinariya uchun alohida lid narxi raqamini e’lon qilmaymiz: bunday raqam hozircha ishonchli emas va inson klinikalari raqamini hayvonlar klinikasiga qo‘llash noto‘g‘ri bo‘lardi.
 
 Hisobga oladigan qoidalarimiz:
 

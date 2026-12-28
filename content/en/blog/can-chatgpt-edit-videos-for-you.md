@@ -41,7 +41,7 @@ You still need an editor for the cutting itself. Text-based tools such as Descri
 
 ## From Level Marketing's experience: the script saves the hours
 
-Level Marketing is a Tashkent agency with more than 50 projects behind it. We follow six steps: starting point, strategy, content, launch, optimisation and report. We produce Reels in 48 hours and have studied about 3,000 of our own ad videos as transcripts.
+Level Marketing is a Tashkent agency with more than 200 projects behind it. We follow six steps: starting point, strategy, content, launch, optimisation and report. We produce Reels in 48 hours and have studied about 3,000 of our own ad videos as transcripts.
 
 Our advice is to bring AI in at the start, not at the end. When the script states the first line, one offer and one call to action, the editor does not have to dig a story out of an hour of footage. Record two different openings in the same session: one body then gives two versions, and you can compare which brings a cheaper lead without reshooting. If your content production runs in bursts, [ask for a free audit](/en/request/).
 

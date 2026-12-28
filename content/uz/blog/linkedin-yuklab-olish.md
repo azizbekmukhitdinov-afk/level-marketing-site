@@ -78,7 +78,7 @@ Boshqa odamning videosini saqlaydigan rasmiy tugmani biz topmadik. «LinkedIn vi
 
 ## Level Marketing tajribasi: ilova o‘rnatildi, endi nima
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil ishlaymiz, 50 dan ortiq loyiha qilganmiz. B2B va ishlab chiqarish yo‘nalishida 10 dan ortiq loyiha bor, reklama kabinetlarimiz bo‘yicha bu yo‘nalishda Meta lid-forma arizasi o‘rtacha $1,89. Bu LinkedIn natijasi emas, lekin B2B mijoz qimmat emasligini, izchil ish kerakligini ko‘rsatadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil ishlaymiz, 200 dan ortiq loyiha qilganmiz. B2B va ishlab chiqarish yo‘nalishida 10 dan ortiq loyiha bor, reklama kabinetlarimiz bo‘yicha bu yo‘nalishda Meta lid-forma arizasi o‘rtacha $1,89. Bu LinkedIn natijasi emas, lekin B2B mijoz qimmat emasligini, izchil ish kerakligini ko‘rsatadi.
 
 Ilovani o‘rnatgach, uch ish qiling: profil sarlavhasida nima qilishingizni bir qatorda yozing, haftada bir aniq savolli post chiqaring va kelgan xabarlarni CRM’ga kiriting. Kompaniya uchun kanal kerakmi, [LinkedIn biznes uchun](/blog/linkedin-biznes-uchun/) maqolasida ko‘ring. Umumiy sotuv yo‘lingizni birga tekshirish uchun [bepul auditga ariza qoldiring](/ariza/).
 

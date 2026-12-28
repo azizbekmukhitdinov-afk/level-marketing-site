@@ -95,7 +95,7 @@ This keeps you out of the "I broke everything with one command" situation. Agent
 
 ## From Level Marketing's experience: file automation and leads
 
-Level Marketing has worked in Tashkent for 3 years. Over 25 specialists (targeting, SMM, video, analytics) handle more than 50 projects, and across Meta ad accounts we have managed over $700,000 of ad budgets. These are advertising metrics, not sales results.
+Level Marketing has worked in Tashkent for 3 years. Over 25 specialists (targeting, SMM, video, analytics) handle more than 200 projects, and across Meta ad accounts we have managed over $700,000 of ad budgets. These are advertising metrics, not sales results.
 
 A "report from CSV" is everyday work for us. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost: that kind of analysis only works on tidy files in one format. The conclusion applies to an AI agent too: sort out the file structure (columns, date format, source names) before the agent, otherwise a sped-up mistake multiplies faster.
 

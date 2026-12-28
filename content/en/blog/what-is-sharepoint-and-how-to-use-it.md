@@ -43,7 +43,7 @@ Button positions depend on your plan and updates, so check official help.
 
 ## From Level Marketing's experience: tidy files affect ads
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects in 3 years, and we produce Reels in 48 hours. That speed only works when materials are in order: brief, logo, product photos, prices and scripts must be in one place.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects in 3 years, and we produce Reels in 48 hours. That speed only works when materials are in order: brief, logo, product photos, prices and scripts must be in one place.
 
 We suggest folders for brief, raw material, finished work and report for each project, in SharePoint or any other store, with the date in file names. Our process has 6 steps, from the brief to the point B report, and keeping the output of each step separate makes the next month easier. To look at your content and advertising, [book a free audit](/en/request/). In practice much time goes on “which version is latest?”; a date and status in the file name speeds up approval.
 

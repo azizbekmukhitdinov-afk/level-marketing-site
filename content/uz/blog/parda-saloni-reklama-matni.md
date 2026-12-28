@@ -106,7 +106,7 @@ Bu yerda 5 narsa bor: taklif, narx qoidasi, muddat, dalil (tayyor ishlar), harak
 
 ## Level Marketing tajribasi: parda va uy matolari reklamasi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Mebel va uy buyumlari yo‘nalishida 20 dan ortiq loyiha bilan ishlaganmiz, parda va uy matolari esa bu yo‘nalishning kichik qismi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 200 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Mebel va uy buyumlari yo‘nalishida 20 dan ortiq loyiha bilan ishlaganmiz, parda va uy matolari esa bu yo‘nalishning kichik qismi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma narxi parda va uy matolarida taxminan $1,17, Toshkentda $0,81 bo‘ldi. Bu kichik namuna: bor-yo‘g‘i 500 ga yaqin lid, shuning uchun uni qat’iy norma emas, mo‘ljal deb oling. Mebel yo‘nalishida Direct’ga kelgan xabar narxi taxminan $1,2 atrofida bo‘ldi.
 

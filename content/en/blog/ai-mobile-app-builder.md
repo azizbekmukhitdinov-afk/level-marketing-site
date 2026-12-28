@@ -134,7 +134,7 @@ Conclusion: a Telegram bot first (catalogue, order form, link to an operator), a
 
 ## From Level Marketing's experience: will an app bring you customers
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $700 000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 200 projects and over $700 000 of ad budgets managed in Meta accounts.
 
 The app idea usually comes down to one question: where will people come from? Averages across our ad accounts (lead-form ads; these are ad numbers, not sales):
 

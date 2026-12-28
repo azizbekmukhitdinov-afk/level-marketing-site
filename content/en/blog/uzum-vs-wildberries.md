@@ -44,7 +44,7 @@ There is no single answer: demand, competition and price in your category decide
 
 ## From Level Marketing's experience: the listing before the budget
 
-We are a three-year-old Tashkent agency with more than 25 specialists and over 50 projects. We transcribed about 3,000 ad videos and compared retention and lead cost.
+We are a three-year-old Tashkent agency with more than 25 specialists and over 200 projects. We transcribed about 3,000 ad videos and compared retention and lead cost.
 
 Our advice to marketplace sellers: before buying outside advertising, fix the price, listing photos and replies to reviews. Across our ad accounts the average lead in electronics and tool stores costs $0.39, and $0.16–0.47 with instalments. These are ad leads, not marketplace sales, yet they show how much instalments matter to buyers. To have your ads reviewed, [request a free audit](/en/request/).
 

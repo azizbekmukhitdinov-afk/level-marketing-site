@@ -41,7 +41,7 @@ Ask whether the power supply can carry the compressor and machines, where custom
 
 ## From Level Marketing's experience: advertising a small workshop
 
-Level Marketing is a marketing agency that has operated in Tashkent for three years and completed more than 50 projects. We do not advise a small workshop to start with a large campaign. Put the free channels in order first: a map listing, a clear road sign and a phone number. Test paid ads at the start of the season, briefly and within a small radius.
+Level Marketing is a marketing agency that has operated in Tashkent for three years and completed more than 200 projects. We do not advise a small workshop to start with a large campaign. Put the free channels in order first: a map listing, a clear road sign and a phone number. Test paid ads at the start of the season, briefly and within a small radius.
 
 Answering fast matters as much as advertising. At the agency we follow a rule of replying to a lead within 30 minutes; a driver with a flat tyre will not wait even that long, so someone must pick up the phone during opening hours. Note where each call came from, and by next season you will know which message worked. We can go through your plan in a free audit: [send a request](/en/request/).
 

@@ -89,7 +89,7 @@ Consent and the format of minutes are covered in detail in [AI meeting notes: co
 
 ## From Level Marketing's experience: meeting and report discipline
 
-Level Marketing is a marketing agency in Tashkent, three years in business, with more than 25 specialists, more than 30 brands, more than 50 projects and over $700,000 of ad budgets managed.
+Level Marketing is a marketing agency in Tashkent, three years in business, with more than 25 specialists, more than 30 brands, more than 200 projects and over $700,000 of ad budgets managed.
 
 Meetings are central to our work: every month we present the report in person at the client's office, and the work itself follows 6 steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. In that chain the main job of minutes is to record agreements with a clear deadline and owner.
 

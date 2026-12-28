@@ -73,7 +73,7 @@ An unexpected but useful trick: play with Looka for 10 minutes, see which style 
 
 ## From Level Marketing's experience: how a logo performs in ads
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands that trust us, more than 50 projects and over $700,000 of Meta ad budgets managed. Working with brands, one rule has come out clearly: a logo does not bring in customers by itself; the offer and the trust under it do.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands that trust us, more than 200 projects and over $700,000 of Meta ad budgets managed. Working with brands, one rule has come out clearly: a logo does not bring in customers by itself; the offer and the trust under it do.
 
 In personal brand projects (lawyers, doctors, experts) the client remembers not the logo but the person, their face and voice. Read about this on the page [personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/). For a new business the conclusion is that a plain Looka logo with a clear offer beats a complex logo with vague promises.
 

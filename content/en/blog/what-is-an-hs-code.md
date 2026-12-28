@@ -61,7 +61,7 @@ So reverse the order: establish the code and requirements first, then pay the su
 
 ## From Level Marketing's experience: budget ads along with duty
 
-We are a marketing agency in Tashkent with more than 50 projects behind us. Imported goods must be cleared and then sold, and advertising is part of the unit cost.
+We are a marketing agency in Tashkent with more than 200 projects behind us. Imported goods must be cleared and then sold, and advertising is part of the unit cost.
 
 In our ad accounts, a lead-form lead for electronics and tool stores averages $0.39, and $0.16–0.47 where installment payment is offered. For curtains and home textiles it is $1.17. That is the price of an enquiry, not of a sale: the manager's reply and the price also matter. Our advice to an importer is to add a "cost per enquiry" line to the landed-cost sheet and scale the next batch only after a test campaign.
 

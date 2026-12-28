@@ -66,7 +66,7 @@ Make a banner or copy for each theme; one ad everywhere loses the advantage of c
 
 ## From Level Marketing's experience: topic matters, creative decides
 
-Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with more than 50 projects. We transcribed about 3,000 of our own ad videos and compared early retention, watch-through and lead cost. Our advice: with contextual placements, open the ad by continuing the page theme; a new-flat line sounds natural to someone reading about renovation.
+Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with more than 200 projects. We transcribed about 3,000 of our own ad videos and compared early retention, watch-through and lead cost. Our advice: with contextual placements, open the ad by continuing the page theme; a new-flat line sounds natural to someone reading about renovation.
 
 Prices also differ by geography: in our accounts a furniture lead costs about $0.4 in the regions and about $2 in Tashkent. These are lead-form ad figures, not sales. We can pick placements for your business in a [free audit](/en/request/).
 

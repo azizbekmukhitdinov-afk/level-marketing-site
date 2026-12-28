@@ -90,7 +90,7 @@ Mijoz materialidan foydalanishdan oldin quyidagi «Mijoz videolaridan qonuniy fo
 
 ## Level Marketing tajribasi: turizm loyihalarida video va tezkor javob
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi. Jamoamizda 25 dan ortiq mutaxassis bor (target, SMM, video, analitika), 50 dan ortiq loyiha yuritganmiz va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Turizm yo‘nalishida 5 ta loyiha bilan ishlaganmiz, quyidagi amaliy xulosalar shu tajribadan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi. Jamoamizda 25 dan ortiq mutaxassis bor (target, SMM, video, analitika), 200 dan ortiq loyiha yuritganmiz va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Turizm yo‘nalishida 5 ta loyiha bilan ishlaganmiz, quyidagi amaliy xulosalar shu tajribadan.
 
 Birinchi qoida — video uzunligi va hook emas, kuzatuvchining savoli. Taxminan 3 000 ta o‘z reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz; hook va uzunlik haqidagi qoidalarimiz o‘sha tahlildan chiqqan. Turagentlik uchun xulosa shunday: videoning birinchi jumlasi manzil yoki aniq savol bo‘lsin, tanishuv va logotip keyin kelsin.
 

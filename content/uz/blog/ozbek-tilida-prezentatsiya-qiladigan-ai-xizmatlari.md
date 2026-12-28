@@ -69,7 +69,7 @@ Tanlov faqat til sifatiga bog‘liq emas: eksport, jamoada tahrir va brend rangl
 
 ## Level Marketing tajribasi: slayd emas, qaror muhim
 
-Level Marketing (Toshkent) 50 dan ortiq loyihada qatnashgan marketing agentligi bo‘lib, 30 dan ziyod brend bilan ishlaydi. Oylik hisobotni mijozning ofisida shaxsan taqdim etamiz, shuning uchun taqdimotda birinchi navbatda «bundan keyin nima qilamiz» savoliga javob bering.
+Level Marketing (Toshkent) 200 dan ortiq loyihada qatnashgan marketing agentligi bo‘lib, 30 dan ziyod brend bilan ishlaydi. Oylik hisobotni mijozning ofisida shaxsan taqdim etamiz, shuning uchun taqdimotda birinchi navbatda «bundan keyin nima qilamiz» savoliga javob bering.
 
 Amaliy maslahat: AI’dan chiroyli slayd emas, aniq tuzilma so‘rang: holat, nima o‘zgardi, keyingi qadam. Raqam keltirsangiz, manbasini yozing va taxminiy sonni haqiqiy natija deb ko‘rsatmang. Ta’lim sohasida reklama kabinetlarimiz bo‘yicha o‘rtacha ariza narxi 1,59 dollar, mebelda 4,39 dollar; agar taqdimotda byudjet rejasi bo‘lsa, soha farqini inobatga oling, bitta o‘rtacha son hammaga to‘g‘ri kelmaydi. Reklama qismini [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

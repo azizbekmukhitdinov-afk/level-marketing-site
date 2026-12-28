@@ -43,7 +43,7 @@ Do‘kon tavsifiga ko‘ra Premium reklamasiz ishlash, profilingizni kim qidirga
 
 ## Level Marketing tajribasi: o‘rnatishdan oldin savol
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 50 dan ortiq loyiha qilganmiz. Sotuv jamoasi uchun muhim savol: ilova sizga o‘zingizni himoya qilish uchun kerakmi yoki mijozlar raqamingizni qanday ko‘rayotganini bilish uchunmi.
+Level Marketing — Toshkentdagi marketing agentligi, biz 200 dan ortiq loyiha qilganmiz. Sotuv jamoasi uchun muhim savol: ilova sizga o‘zingizni himoya qilish uchun kerakmi yoki mijozlar raqamingizni qanday ko‘rayotganini bilish uchunmi.
 
 Maslahat: ishchi telefonga o‘rnatishdan oldin u yerda qaysi kontaktlar saqlanishini tekshiring va ruxsatlar oynasini o‘qing. O‘zimizda lidga 30 daqiqa ichida javob berish mezon; reklamadan kelgan odam notanish raqamni ko‘tarmasa, qo‘ng‘iroq qilinadigan raqamni ariza tasdig‘ida oldindan yozib qo‘ying. Raqam «spam» deb belgilangan bo‘lsa, nima qilish alohida: [Truecaller: spam belgisi](/blog/truecaller-biznes-uchun/). Sotuv jarayonidagi yo‘qotishlarni ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

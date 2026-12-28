@@ -60,7 +60,7 @@ Bepul tarifning [standart chegaralari](https://docs.wisprflow.ai/articles/476079
 
 ## Level Marketing tajribasi: tez javob — sotuvning yarmi
 
-Level Marketing — Toshkentdagi marketing agentlik, jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis ishlaydi. Uch yil ichida 50 dan ortiq loyihada qatnashdik. Biz o‘zimizda lidga 30 daqiqa ichida javob berish qoidasini tutamiz va mijozning ofisida oylik hisobot taqdim etamiz.
+Level Marketing — Toshkentdagi marketing agentlik, jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis ishlaydi. Uch yil ichida 200 dan ortiq loyihada qatnashdik. Biz o‘zimizda lidga 30 daqiqa ichida javob berish qoidasini tutamiz va mijozning ofisida oylik hisobot taqdim etamiz.
 
 Ovoz bilan yozish shu ikki joyda vaqt tejashi mumkin: uchrashuvdan keyin darhol xulosa yozish va mijozga tez javob tayyorlash. Kabinetlarimizda tibbiyot yo‘nalishida o‘rtacha lid narxi 0,49 dollar: arizalar ko‘p kelgan joyda har daqiqa muhim. Maslahatimiz: diktovka qilingan javobni yuborishdan oldin narx, sana va ismlarni ko‘z bilan tekshiring — tezlik xato narxdan qimmat emas.
 

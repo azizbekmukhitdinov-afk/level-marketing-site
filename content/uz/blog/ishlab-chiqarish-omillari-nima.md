@@ -64,7 +64,7 @@ Omillar qisman bir-birining o‘rnini bosadi. Qo‘lda qadoqlash o‘rniga mashi
 
 ## Level Marketing tajribasi: mehnat va texnologiya muvozanati
 
-Marketing xizmatida ham xuddi shu omillar ishlaydi: odam, vosita va boshqaruv. Biz 3 yillik Toshkent agentlikmiz, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada ishlaganmiz va reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Ishda o‘zimizning CRM tizimimizdan ham foydalanamiz: undagi sun’iy intellekt yordamchisi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi. Bu kapital (dastur) mehnatni almashtirishi emas, to‘ldirishiga misol.
+Marketing xizmatida ham xuddi shu omillar ishlaydi: odam, vosita va boshqaruv. Biz 3 yillik Toshkent agentlikmiz, 25 dan ortiq mutaxassis bilan 200 dan ortiq loyihada ishlaganmiz va reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Ishda o‘zimizning CRM tizimimizdan ham foydalanamiz: undagi sun’iy intellekt yordamchisi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi. Bu kapital (dastur) mehnatni almashtirishi emas, to‘ldirishiga misol.
 
 Maslahat: yangi uskuna yoki dastur olishdan oldin qaysi ish soatini tejashini yozing. Reklama va sotuv tizimingizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

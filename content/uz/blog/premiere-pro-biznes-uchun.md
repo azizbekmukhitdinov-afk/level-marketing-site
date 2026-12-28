@@ -73,7 +73,7 @@ Bu misolda tejalgan vaqt qiymati ($384) obuna narxidan ($246.96) $137.04 ga ko�
 
 ## Level Marketing tajribasi: video hajmi va hook qoidasi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi; 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha. Reels’ni 48 soatda chiqaramiz. Bunday tezlikka intilsangiz, dasturdan oldin shablon va aniq ish tartibini o‘ylang.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi; 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 200 dan ortiq loyiha. Reels’ni 48 soatda chiqaramiz. Bunday tezlikka intilsangiz, dasturdan oldin shablon va aniq ish tartibini o‘ylang.
 
 Amaldagi xulosalar:
 

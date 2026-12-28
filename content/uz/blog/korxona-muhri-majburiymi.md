@@ -45,7 +45,7 @@ Muhr o‘zi vakolatni isbotlamaydi. Shuning uchun imzolovchining vakolatini teks
 
 ## Level Marketing tajribasi: mijoz bilan hujjat tartibi
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyiha qilganmiz. Jarayonimizda brief, strategiya va hisobot yozma bosqichlarga bo‘lingan. Hujjat masalasida ham shunday maslahat beramiz: shartnoma imzolovchi, muhr talabi va akt shakli oldindan kelishilsin.
+Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyiha qilganmiz. Jarayonimizda brief, strategiya va hisobot yozma bosqichlarga bo‘lingan. Hujjat masalasida ham shunday maslahat beramiz: shartnoma imzolovchi, muhr talabi va akt shakli oldindan kelishilsin.
 
 Reklama xizmatlarida oy oxirida akt imzolanadi; imzolovchi vakolati aniq bo‘lmasa, to‘lov cho‘zilishi mumkin. Mijoz bilan ishlash jarayonlarini bepul auditda ko‘rib chiqamiz: [ariza qoldiring](/ariza/). Huquqiy masalada yuristdan so‘rang. Qo‘shimcha: [MChJ ochish](/blog/mchj-ochish/) va [dalolatnoma namunasi](/blog/biznesda-dalolatnoma-namunasi/).
 

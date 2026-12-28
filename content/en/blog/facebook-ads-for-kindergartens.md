@@ -83,7 +83,7 @@ Replace the address, dates and offer. The call to action is always a form or lin
 
 ## From Level Marketing's experience: education and a parent audience
 
-Level Marketing is a marketing agency in Tashkent: 25+ specialists, more than 50 projects, over $700,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent: 25+ specialists, more than 200 projects, over $700,000 of ad budgets in Meta accounts.
 
 In education (schools, learning centres, courses, trainers) our portfolio holds 25+ projects. A kindergarten belongs to this niche; the education averages from our ad accounts (lead-form ads):
 

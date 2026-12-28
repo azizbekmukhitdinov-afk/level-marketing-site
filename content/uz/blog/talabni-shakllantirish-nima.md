@@ -63,7 +63,7 @@ Byudjetning 10 000 000 so‘mi qiziqish yaratishga, 3 000 000 so‘mi arizaga, 1
 
 ## Level Marketing tajribasi: issiq talab yetmaganda birinchi qadam
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yillik faoliyatimizda 50 dan ortiq loyiha qildik. Reklama kabinetlarimiz bo‘yicha ta’lim sohasida lead-forma lidining o‘rtacha narxi $1.59, Toshkentda $1.27, viloyatlarda $2.13. Shu sohada bepul birinchi qadam — sinov darsi yoki master-klass — lidni bir necha baravar arzonlashtirishi ham raqamlarimizda ko‘rinadi.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yillik faoliyatimizda 200 dan ortiq loyiha qildik. Reklama kabinetlarimiz bo‘yicha ta’lim sohasida lead-forma lidining o‘rtacha narxi $1.59, Toshkentda $1.27, viloyatlarda $2.13. Shu sohada bepul birinchi qadam — sinov darsi yoki master-klass — lidni bir necha baravar arzonlashtirishi ham raqamlarimizda ko‘rinadi.
 
 Bu talabni shakllantirish bilan bevosita bog‘liq: hali to‘lashga tayyor bo‘lmagan odamga kichik va xavfsiz qadam taklif qilinadi. Konditsioner do‘koni uchun bunday qadam bepul o‘lchov yoki xonaga mos quvvat hisobi bo‘lishi mumkin. Maslahatimiz: avval shu qadamni alohida sinab ko‘ring, keyin asosiy taklifni unga yozilganlarga ko‘rsating. Raqamlar reklama arizalariniki, sotuv emas. Qaysi bosqichda odam yo‘qolayotganini birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

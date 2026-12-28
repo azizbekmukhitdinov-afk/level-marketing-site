@@ -74,7 +74,7 @@ A request should land in two places: a CRM or sheet (for records) and a Telegram
 
 ## From Level Marketing's experience: a site after the ad click
 
-Level Marketing is a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $700 000 of ad budgets managed in Meta ad accounts. For cosmetics stores we do not publish a separate lead cost: we have no reliable average for this niche, and we will not insert a number from another niche here.
+Level Marketing is a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and more than $700 000 of ad budgets managed in Meta ad accounts. For cosmetics stores we do not publish a separate lead cost: we have no reliable average for this niche, and we will not insert a number from another niche here.
 
 What follows from our general practice:
 

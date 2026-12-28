@@ -79,7 +79,7 @@ If fewer than two apply, Zendesk AI is overkill for you.
 
 ## From Level Marketing's experience: first-reply speed before tools
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta ad accounts. We do not sell Zendesk and do not claim to have worked with it; below are only our own observations about requests that come from ads.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 200 projects and over $700,000 of ad budgets in Meta ad accounts. We do not sell Zendesk and do not claim to have worked with it; below are only our own observations about requests that come from ads.
 
 Averages across our ad accounts (lead-form ads, up to November 2026):
 

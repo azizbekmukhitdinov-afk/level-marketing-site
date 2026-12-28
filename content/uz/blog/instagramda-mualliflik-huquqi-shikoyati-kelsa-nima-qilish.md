@@ -55,7 +55,7 @@ Meta [intellektual mulkni himoya qilish siyosatida](https://transparency.meta.co
 
 ## Level Marketing tajribasi: material manbasi yozib borilsin
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, jamoada 25 dan ortiq mutaxassis bor va 50 dan ortiq loyihada ishlaganmiz. Ishimiz bosqichli: brief, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, jamoada 25 dan ortiq mutaxassis bor va 200 dan ortiq loyihada ishlaganmiz. Ishimiz bosqichli: brief, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot.
 
 Kontent bosqichi uchun maslahatimiz: har bir fayl yonida manbasini yozib qo‘ying — kim suratga oldi, musiqa qayerdan, ruxsat qayerda saqlanadi. Jadvalda besh ustun kifoya: fayl, muallif, litsenziya, sana, qayerda ishlatilgan. Bu shikoyat kelganda javobni bir necha daqiqaga qisqartiradi. O‘zingiz suratga olgan video eng xavfsiz manba: biz Reels’ni 48 soatda tayyorlaymiz, shuning uchun internetdan tayyor rolik olishga ehtiyoj kamayadi.
 

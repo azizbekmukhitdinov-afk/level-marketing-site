@@ -53,7 +53,7 @@ Yana bir muhim jihat: EBITDA xalqaro hisobot standartlarida belgilangan ko‘rsa
 
 ## Level Marketing tajribasi: reklama EBITDAga kiradi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz. Reklama byudjeti operatsion xarajat, ya’ni EBITDAni to‘g‘ridan-to‘g‘ri kamaytiradi. Uni «investitsiya» deb ajratib, hisobdan chiqarib tashlash raqamni sun’iy chiroyli qiladi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qilganmiz. Reklama byudjeti operatsion xarajat, ya’ni EBITDAni to‘g‘ridan-to‘g‘ri kamaytiradi. Uni «investitsiya» deb ajratib, hisobdan chiqarib tashlash raqamni sun’iy chiroyli qiladi.
 
 Misol sifatida ishlab chiqaruvchilar uchun: reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda o‘rtacha lid narxi 1,89 dollar; viloyatlarda 1,33, Toshkentda 2,18 dollar. Bu lid narxi, sotuv emas. Geografiyani o‘zgartirish arizalar narxiga ta’sir qiladi, lekin yetkazib berish va menejerlar yuki ham hisobga olinishi kerak. B2B uchun ko‘pincha forma o‘rniga qo‘ng‘iroq tugmasi yaxshiroq ishlaydi. Maslahatimiz: har bir kanal bo‘yicha oylik xarajatni va undan kelgan marjani bitta jadvalda saqlang.
 

@@ -59,7 +59,7 @@ Clear writing and order come first. The role needs confidence with documents and
 
 ## From Level Marketing's experience: response times and handovers
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects behind it. One of our rules suits an executive secretary too: we reply to a lead within 30 minutes. Letters and calls behave the same way. If no reply deadline is written down, the answer drifts for as long as it likes.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects behind it. One of our rules suits an executive secretary too: we reply to a lead within 30 minutes. Letters and calls behave the same way. If no reply deadline is written down, the answer drifts for as long as it likes.
 
 We present the monthly report in person at the client’s office and run projects in six steps: brief, strategy, content, launch, optimisation and report. An assistant benefits from an equally simple chain: who asked, who does it, when it will be ready and where the result is stored. Our CRM reminds the team about leads that have not been called. If you have nothing like that, start with the log above. If enquiries from your ads are slipping through, you can request a [free audit](/en/request/).
 

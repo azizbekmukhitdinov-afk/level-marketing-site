@@ -63,7 +63,7 @@ Ulush, qaror huquqi, investorning roli, keyingi sarmoyada ustuvorlik, asoschi ke
 
 ## Level Marketing tajribasi: investor raqam ko‘radi
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, 50 dan ortiq loyihada ishtirok etganmiz. Erta bosqichdagi biznes uchun investorga eng ishonarli dalil — sinovdan olingan raqam: ariza narxi, qancha kishi javob bergani va nechtasi sotib olgani. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida ariza narxi o‘rtacha 0,39 dollar, ta’lim sohasida 1,59 dollar (Meta lid formalari, 2026-yil noyabrgacha) — bu reklama ko‘rsatkichlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, 200 dan ortiq loyihada ishtirok etganmiz. Erta bosqichdagi biznes uchun investorga eng ishonarli dalil — sinovdan olingan raqam: ariza narxi, qancha kishi javob bergani va nechtasi sotib olgani. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida ariza narxi o‘rtacha 0,39 dollar, ta’lim sohasida 1,59 dollar (Meta lid formalari, 2026-yil noyabrgacha) — bu reklama ko‘rsatkichlari, sotuv emas.
 
 Maslahat: investor bilan uchrashishdan oldin kichik reklama sinovi o‘tkazib, o‘z raqamlaringizni oling. Sinovni to‘g‘ri sozlash uchun [bepul auditga ariza qoldiring](/ariza/). Kichik sinov byudjeti ham investorga sizning intizomingizni ko‘rsatadi. Raqamlaringizni jadvalda saqlang, uchrashuvda ko‘rsatish oson bo‘ladi. Har sinovdan keyin sana va natijani yozib boring.
 

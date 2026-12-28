@@ -60,7 +60,7 @@ Fix one rule per event: the manager adds an order right after the call, whoever 
 
 ## From Level Marketing's experience: why the Source column matters
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind it. An ad account shows enquiries and their price only. Whether someone became a customer is known by your sheet, so we advise filling in Source from day one.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind it. An ad account shows enquiries and their price only. Whether someone became a customer is known by your sheet, so we advise filling in Source from day one.
 
 A cheap lead and a useful one can differ. In our ad accounts a furniture lead from a Meta lead form averages 4.39 dollars, while a direct message costs about 1.2. Only your records show which brings more orders. We also set a standard of answering a lead within 30 minutes.
 

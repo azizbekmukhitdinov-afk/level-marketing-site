@@ -74,7 +74,7 @@ Video xaridorga ko‘rikka kelishdan oldin xonalarni, ko‘rinishni va hovlini k
 
 ## Level Marketing tajribasi: ko‘chmas mulk lidlari
 
-Ko‘chmas mulk va qurilish bo‘yicha 10 dan ortiq loyihada ishlaganmiz — umuman esa 50 dan ortiq loyiha va $700 000 dan ortiq reklama byudjetini Meta kabinetlarida boshqarganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (Meta lid-forma reklamalari, 2026-yil noyabrgacha; bu reklama raqamlari, sotuv emas):
+Ko‘chmas mulk va qurilish bo‘yicha 10 dan ortiq loyihada ishlaganmiz — umuman esa 200 dan ortiq loyiha va $700 000 dan ortiq reklama byudjetini Meta kabinetlarida boshqarganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (Meta lid-forma reklamalari, 2026-yil noyabrgacha; bu reklama raqamlari, sotuv emas):
 
 | Ko‘rsatkich | Ko‘chmas mulk va qurilish |
 |---|---|

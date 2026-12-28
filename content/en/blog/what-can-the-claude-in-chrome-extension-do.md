@@ -49,7 +49,7 @@ It helps where the action repeats and the result is easy to check. Illustrative 
 
 ## From Level Marketing's experience: agents and ad accounts
 
-Level Marketing is a three-year-old marketing agency in Tashkent. We have managed more than $700,000 of budgets in Meta ad accounts and run more than 50 projects. An ad account spends real money, so we advise against handing it to a browser agent. Start with read-only work, such as copying figures into a spreadsheet, and let a person change budgets and ads.
+Level Marketing is a three-year-old marketing agency in Tashkent. We have managed more than $700,000 of budgets in Meta ad accounts and run more than 200 projects. An ad account spends real money, so we advise against handing it to a browser agent. Start with read-only work, such as copying figures into a spreadsheet, and let a person change budgets and ads.
 
 Check the copied numbers too: the period, the currency and any filter. For context, across our ad accounts the average lead-form cost in real estate and construction was $2.02 and in electronics stores $0.39. These are advertising averages, not sales results, so test your own market before relying on them.
 

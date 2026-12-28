@@ -50,7 +50,7 @@ Quyida shartli misol, ism va raqamlar o‘ylab topilgan.
 
 ## Level Marketing tajribasi: raqam bilan gapirish
 
-Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentligi, 50 dan ortiq loyihada qatnashganmiz. O‘zimizning ishimizda ham gapni raqam bilan tekshirish odati bor: oylik hisobot mijozning ofisida shaxsan taqdim etiladi, qisqa videolarimizni esa matnga o‘girib, birinchi soniyalarda qancha odam qolganini solishtiramiz.
+Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentligi, 200 dan ortiq loyihada qatnashganmiz. O‘zimizning ishimizda ham gapni raqam bilan tekshirish odati bor: oylik hisobot mijozning ofisida shaxsan taqdim etiladi, qisqa videolarimizni esa matnga o‘girib, birinchi soniyalarda qancha odam qolganini solishtiramiz.
 
 Nomzodga maslahat: CV’da «ijodkorman» deyish o‘rniga bitta ishingizni ko‘rsating. Marketing yo‘nalishida portfolio havolasi (3 ta video yoki post va ularning natijasi) uzun ta’riflardan ko‘ra ko‘proq narsani aytadi. Agar biznesingiz uchun mutaxassis yollash yoki agentlik tanlash masalasi turgan bo‘lsa, [bepul auditda](/ariza/) vazifani birga aniqlab olamiz.
 

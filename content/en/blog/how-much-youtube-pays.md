@@ -47,7 +47,7 @@ YouTube's [list of available locations](https://support.google.com/youtube/answe
 
 ## From Level Marketing's experience: count enquiries, not just views
 
-We are a marketing agency in Tashkent with more than 25 specialists and over 50 projects, and we have studied about 3,000 of our own ad videos. Our video rules come from comparing hook rate, hold rate and lead cost.
+We are a marketing agency in Tashkent with more than 25 specialists and over 200 projects, and we have studied about 3,000 of our own ad videos. Our video rules come from comparing hook rate, hold rate and lead cost.
 
 A practical tip: for a business channel, count customers from videos rather than ad revenue. Illustratively, a video with 20,000 views brings 8 questions and two people buy a service at 1,500,000 soum: that is 3,000,000 soum, possibly far above an ad share. See [creating a channel](/en/blog/how-to-create-a-youtube-channel/) and [titles](/en/blog/youtube-titles-and-descriptions/). If videos do not turn into enquiries, request a [free audit](/en/request/).
 

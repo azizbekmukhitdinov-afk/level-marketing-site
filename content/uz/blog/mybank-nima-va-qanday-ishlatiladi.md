@@ -58,7 +58,7 @@ Shartli misol: oyiga 120 ta o‘tkazma qilasiz. Har biridan 3 000 so‘m komissi
 
 ## Level Marketing tajribasi: to‘lov va murojaatni bog‘lash
 
-Level Marketing — 3 yillik Toshkent marketing agentligi, jamoada 25 dan ortiq mutaxassis bor va 50 dan ortiq loyiha ustida ishlaganmiz. Bank ilovasi pul qachon tushganini ko‘rsatadi, lekin u qaysi reklamadan kelgan mijoz ekanini aytmaydi. Bizning ish jarayonimiz 6 bosqichdan iborat: brief, strategiyada reja va fakt, kontent, ishga tushirish, optimallashtirish va hisobot. Reklama hisobotini oyda bir marta mijoz ofisida shaxsan taqdim etamiz.
+Level Marketing — 3 yillik Toshkent marketing agentligi, jamoada 25 dan ortiq mutaxassis bor va 200 dan ortiq loyiha ustida ishlaganmiz. Bank ilovasi pul qachon tushganini ko‘rsatadi, lekin u qaysi reklamadan kelgan mijoz ekanini aytmaydi. Bizning ish jarayonimiz 6 bosqichdan iborat: brief, strategiyada reja va fakt, kontent, ishga tushirish, optimallashtirish va hisobot. Reklama hisobotini oyda bir marta mijoz ofisida shaxsan taqdim etamiz.
 
 Siz uchun amaliy maslahat: har bir to‘lovga qisqa izoh yoki buyurtma raqami yozdiring va oy oxirida bank ko‘chirmasini murojaatlar jadvali bilan solishtiring. Shunda qaysi kanal pul keltirayotgani ko‘rinadi. Birorta murojaatga 30 daqiqadan kech javob berilsa, sababini ham yozing — biz o‘zimiz lidga shu muddatda javob berishni qoida qilganmiz. Reklama va sotuv hisobingizni ko‘rib chiqish uchun [bepul audit](/ariza/) so‘rang.
 

@@ -86,7 +86,7 @@ Birinchi promptdan keyin shu ustunlarni so‘rab oling, so‘ng eskizlarni yonma
 
 ## Level Marketing tajribasi: reklamada kadrdan oldin hook hal bo‘ladi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi. Biz 50 dan ortiq loyihada ishlaganmiz, Meta reklama byudjetlaridan 700 000 dollardan ko‘pini boshqarganmiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi. Biz 200 dan ortiq loyihada ishlaganmiz, Meta reklama byudjetlaridan 700 000 dollardan ko‘pini boshqarganmiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor.
 
 Video bo‘yicha qoidalarimiz o‘zimizning reklama roliklarimizni o‘rganishdan kelgan: taxminan 3 000 ta roligni matnga o‘girdik va hook ushlab turish (hook rate), oxirigacha ko‘rish (hold rate) hamda lid narxini solishtirdik. Shu ishdan raskadrovka uchun amaliy xulosa: birinchi kadr — eng muhim kadr. Reklama xuddi shu yerda hal bo‘ladi, shuning uchun raskadrovkada 1-kadrga eng ko‘p vaqt ajrating va uning 2–3 variantini chizing.
 

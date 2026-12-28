@@ -48,7 +48,7 @@ A business owner needs the consequences, not the maths. A model only sees what y
 
 ## From Level Marketing's experience: using the technology
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects. Knowing how a model is built helps, but results depend on how the task is set. We transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost; AI makes such texts much easier to organise.
+We are a marketing agency in Tashkent, three years old, with more than 200 projects. Knowing how a model is built helps, but results depend on how the task is set. We transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost; AI makes such texts much easier to organise.
 
 Our advice: give the model one precise question, the facts it needs and the answer format, then check the result against your own numbers. We can review repetitive marketing tasks in a [free audit](/en/request/).
 

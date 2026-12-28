@@ -49,7 +49,7 @@ Edge’da [Microsoft ko‘rsatmasi](https://support.microsoft.com/en-us/edge/vie
 
 ## Level Marketing tajribasi: reklama va sayt tekshirishda kesh
 
-Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentligi, 50 dan ortiq loyihada ishtirok etganmiz.
+Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentligi, 200 dan ortiq loyihada ishtirok etganmiz.
 
 Marketingda sahifa o‘zgarganini tekshirishga to‘g‘ri keladi: narx, aksiya muddati, ariza shakli. Maslahatimiz: o‘zgarishdan keyin sahifani avval inkognito oynada yoki boshqa telefonda oching — shunda eski kesh sizni chalg‘itmaydi. Keyin ariza shaklini o‘zingiz to‘ldirib, ariza CRM yoki Telegramga tushganini tekshiring. Biz lidga 30 daqiqada javob berish tartibiga amal qilamiz, buning uchun ariza yo‘li ishlayotgani muhim.
 

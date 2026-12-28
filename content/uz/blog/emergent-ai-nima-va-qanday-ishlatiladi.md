@@ -57,7 +57,7 @@ Plan rejimidan foydalaning: agent avval rejani ko‘rsatsin, keraksiz qismlarni 
 
 ## Level Marketing tajribasi: prototip bilan talabni o‘lchang
 
-Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentlik; 50 dan ortiq loyihada qatnashganmiz. Bizning ish tartibimiz 6 bosqichli: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimallashtirish va yakuniy hisobot. Ilova bo‘yicha ham avval boshlang‘ich nuqtani va nimani o‘lchashni yozib qo‘yishni maslahat beramiz.
+Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentlik; 200 dan ortiq loyihada qatnashganmiz. Bizning ish tartibimiz 6 bosqichli: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimallashtirish va yakuniy hisobot. Ilova bo‘yicha ham avval boshlang‘ich nuqtani va nimani o‘lchashni yozib qo‘yishni maslahat beramiz.
 
 Reklama kabinetlarimizdagi ta’lim yo‘nalishida o‘rtacha lid narxi 1,59 dollar, va bepul birinchi qadam — sinov darsi yoki master-klass — lidni bir necha barobar arzonlashtiradi. Xuddi shu mantiqni prototipga qo‘llang: to‘liq tizim o‘rniga bitta bepul va tushunarli taklif qiling, odam ilovani ko‘rib telefon qoldirsin. Raqamlar yig‘ilsa, qurishga pul sarflash asosli bo‘ladi; yig‘ilmasa, kreditni emas, g‘oyani o‘zgartiring.
 

@@ -37,7 +37,7 @@ Tashkiliy shaklni [YaTT yoki MChJ taqqoslovi](/blog/yatt-yoki-mchj/) yordamida t
 
 ## Level Marketing tajribasi: ishlab chiqaruvchi mijozni qayerdan oladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarish yo‘nalishida 10 dan ortiq loyihada lid-forma reklamasiga taxminan 37 ming dollar sarflanib, 20 mingga yaqin murojaat olingan — o‘rtacha bitta lid 1,89 dollar. Viloyatlarda bu 1,33, Toshkentda 2,18 dollar.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarish yo‘nalishida 10 dan ortiq loyihada lid-forma reklamasiga taxminan 37 ming dollar sarflanib, 20 mingga yaqin murojaat olingan — o‘rtacha bitta lid 1,89 dollar. Viloyatlarda bu 1,33, Toshkentda 2,18 dollar.
 
 Plastik sexi uchun bundan ikki xulosa chiqadi. Birinchisi, reklamani faqat poytaxt bilan cheklamang: ulgurji xaridorlaringiz viloyatlarda ham bor va ular ko‘pincha arzonroq keladi. Ikkinchisi, B2B’da qo‘ng‘iroq tugmasi ko‘pincha anketadan yaxshi ishlaydi, chunki ta’minotchi narx va muddatni darhol so‘ramoqchi bo‘ladi. Javobni kechiktirmang — biz liddan keyin 30 daqiqa ichida bog‘lanishni qoida qilganmiz. Ulgurji onlayn savdo misoli: [TEH keysi](/blog/keys-teh-elektr-asboblar/). Sexingiz uchun reklama rejasini muhokama qilish kerak bo‘lsa, [bepul auditga yoziling](/ariza/).
 

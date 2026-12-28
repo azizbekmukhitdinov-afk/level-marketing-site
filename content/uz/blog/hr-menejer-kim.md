@@ -76,7 +76,7 @@ Stavka manbasi: [gov.uz tushuntirishi](https://gov.uz/oz/advice/590/document/314
 
 ## Level Marketing tajribasi: natijaga bog‘langan bonus va tezlik
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Bizda HR xizmati sotilmaydi, lekin jamoa bilan ishlashda ikkita tartib HR savollariga to‘g‘ridan-to‘g‘ri tegishli.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Bizda HR xizmati sotilmaydi, lekin jamoa bilan ishlashda ikkita tartib HR savollariga to‘g‘ridan-to‘g‘ri tegishli.
 
 Birinchisi: mutaxassisning bonusi mijoz shartnomani davom ettirishiga bog‘liq. Ya’ni haq bajarilgan harakat soniga emas, saqlanib qolgan natijaga to‘lanadi. HR uchun aynan shu mantiq: rekruterga «e’lon joylandi» yoki «10 ta suhbat o‘tkazildi» uchun emas, xodim sinovdan o‘tib, 90 kundan keyin ishlayotgani uchun mukofot bering.
 

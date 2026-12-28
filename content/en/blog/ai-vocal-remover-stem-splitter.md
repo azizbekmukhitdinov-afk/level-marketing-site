@@ -71,7 +71,7 @@ A simple check: take a 20-second excerpt of the finished file and listen in thre
 
 ## From Level Marketing's experience: sound is half of what holds a video
 
-We are a marketing agency in Tashkent: 3 years, 25+ specialists, 50+ projects. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on hooks and video length grew from that analysis. In an ad video the viewer decides in the first seconds, so sound has to be checked separately from the picture.
+We are a marketing agency in Tashkent: 3 years, 25+ specialists, 200+ projects. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on hooks and video length grew from that analysis. In an ad video the viewer decides in the first seconds, so sound has to be checked separately from the picture.
 
 What follows for you:
 

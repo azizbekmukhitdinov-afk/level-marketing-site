@@ -72,7 +72,7 @@ Qidiruvda «Humo gratis», «Play Sports» yoki «Streamz» bilan chiqadigan nat
 
 ## Level Marketing tajribasi: «bepul» so‘zi va mijoz ishonchi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha. Reklamada «bepul» so‘zi kuchli ishlaydi, shuning uchun uni aniq yozish kerak.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 200 dan ortiq loyiha. Reklamada «bepul» so‘zi kuchli ishlaydi, shuning uchun uni aniq yozish kerak.
 
 Bitta misol ta’lim sohasidan: reklama kabinetlarimiz bo‘yicha bepul sinov darsi yoki master-klass kabi birinchi qadam arizani bir necha baravar arzonlashtiradi. Lekin shart yashirilsa, mijoz ishonchi yo‘qoladi. Maslahatimiz: nima tekin, qaysi sanagacha va qaysi holatda ekanini bitta gapda ayting, xuddi yuqoridagi o‘tkazma aksiyasi kabi. To‘lov usulini ham ariza bosqichida aytib qo‘ying: «Humo’ga o‘tkazsangiz bo‘ladi» degan gap mijozning bitta savolini yopadi. Taklifingizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

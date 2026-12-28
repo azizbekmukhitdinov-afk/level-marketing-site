@@ -57,7 +57,7 @@ Raqamdan tashqari atrofni ham o‘qing. Qo‘shni do‘konlar tez-tez almashsa, 
 Yaqin atrofda ishlaydigan 3–4 tadbirkordan mavsumiy pasayishni ham so‘rang: yozda va qishda savdo qanchalik farq qilishini bilsangiz, naqd pul zaxirasini to‘g‘ri rejalaysiz.
 ## Level Marketing tajribasi: oflayn nuqta va reklama geografiyasi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 50 dan ortiq loyihada ishlaganmiz va o‘z reklama kabinetlarimizda lid narxlarini kuzatamiz. Do‘kon uchun joy tanlashda bizning maslahatimiz: nuqtani reklama qamrovi bilan birga o‘ylang, chunki auditoriya geografiyasi narxga ta’sir qiladi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 200 dan ortiq loyihada ishlaganmiz va o‘z reklama kabinetlarimizda lid narxlarini kuzatamiz. Do‘kon uchun joy tanlashda bizning maslahatimiz: nuqtani reklama qamrovi bilan birga o‘ylang, chunki auditoriya geografiyasi narxga ta’sir qiladi.
 
 Kabinetlarimiz bo‘yicha o‘rtacha hisobda elektronika va asbob-uskuna do‘konlarida lid $0,39 atrofida, butun mamlakatga reklama esa faqat Toshkentga qaraganda ko‘pincha arzon: asboblar do‘konida Toshkent auditoriyasi $0,68, mamlakat bo‘yicha $0,45. Mebel va uy jihozlarida ham viloyatlarda lid arzonroq. Bu reklama raqamlari, savdo emas; har bir joyda o‘zingiz sinang.
 

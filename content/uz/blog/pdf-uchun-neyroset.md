@@ -83,7 +83,7 @@ Tekshiruvdan so‘ng 400 qatordan, aytaylik, 12 tasi tuzatishni talab qildi, ya�
 
 ## Level Marketing tajribasi: yetkazuvchi, B2B va PDF’lar
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan. B2B va ishlab chiqarish bo‘yicha portfelimizda 10 dan ortiq loyiha bor. Meta reklama kabinetlarimiz bo‘yicha bu sohada lid-forma reklamasiga taxminan 37 000 dollar sarflangan va taxminan 20 000 lid olingan, o‘rtacha lid narxi 1,89 dollar.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan. B2B va ishlab chiqarish bo‘yicha portfelimizda 10 dan ortiq loyiha bor. Meta reklama kabinetlarimiz bo‘yicha bu sohada lid-forma reklamasiga taxminan 37 000 dollar sarflangan va taxminan 20 000 lid olingan, o‘rtacha lid narxi 1,89 dollar.
 
 | Ko‘rsatkich (B2B va ishlab chiqarish, Meta lid-forma reklamasi) | O‘rtacha lid narxi |
 |---|---|

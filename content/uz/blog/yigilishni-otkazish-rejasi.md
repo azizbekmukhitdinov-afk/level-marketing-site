@@ -63,7 +63,7 @@ Bayonnoma uchun [Uchrashuv bayonnomasi namuna: tayyor shablon](/blog/uchrashuv-b
 
 ## Level Marketing tajribasi: hisobot uchrashuvi
 
-Level Marketing Toshkentdagi marketing agentlik: 3 yil, 30 dan ortiq brend ishonchi, 50 dan ortiq loyiha. Bizning ish tartibimiz olti bosqichdan iborat: brif, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. Oylik hisobot mijoz ofisida shaxsan taqdim etiladi va reja bilan fakt yonma-yon qo‘yiladi.
+Level Marketing Toshkentdagi marketing agentlik: 3 yil, 30 dan ortiq brend ishonchi, 200 dan ortiq loyiha. Bizning ish tartibimiz olti bosqichdan iborat: brif, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. Oylik hisobot mijoz ofisida shaxsan taqdim etiladi va reja bilan fakt yonma-yon qo‘yiladi.
 
 Shundan amaliy maslahat: hisobot yig‘ilishini raqamlar ekranda turganida boshlang va oxirida har qarorga egasi hamda sanasini yozing. Kompaniyangizda marketing uchrashuvlari natijasiz tugayotgan bo‘lsa, [bepul audit so‘rang](/ariza/).
 

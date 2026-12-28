@@ -72,7 +72,7 @@ The 5–6 saved hours can go into viewings and meetings with new owners. If one 
 
 ## From Level Marketing's experience: real estate and AI
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and more than $700,000 of Meta ad budgets managed. We have worked on 10+ real estate and construction projects.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 200 projects and more than $700,000 of Meta ad budgets managed. We have worked on 10+ real estate and construction projects.
 
 Averages across our ad accounts (lead-form ads, up to November 2026): in real estate and construction one lead costs about $2.02. Country-wide the average is $1.29, in the regions $2.75. These are ad numbers, not sales.
 

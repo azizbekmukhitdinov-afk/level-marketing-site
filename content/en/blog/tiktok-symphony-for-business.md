@@ -58,7 +58,7 @@ These workflows work in TikTok and in other AI tools. If a feature is missing in
 
 ## From Level Marketing's experience: the real difference between AI video and ordinary video
 
-Level Marketing is a marketing agency in Tashkent: three years in business, more than 25 specialists (target, SMM, video, analytics), more than 50 projects and over $700,000 of Meta ad budgets managed.
+Level Marketing is a marketing agency in Tashkent: three years in business, more than 25 specialists (target, SMM, video, analytics), more than 200 projects and over $700,000 of Meta ad budgets managed.
 
 Our main video knowledge came from about 3,000 of our own ad videos: we transcribed them and compared hook rate, hold rate and lead cost. Our rules on hooks and video length rest on that. Three takeaways for you:
 

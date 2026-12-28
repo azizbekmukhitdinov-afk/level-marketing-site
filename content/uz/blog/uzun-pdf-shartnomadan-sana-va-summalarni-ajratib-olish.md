@@ -72,7 +72,7 @@ Birinchi jadvaldan keyin yangi so‘rov bering: «Shu jadvalni shartnoma matni b
 
 ## Level Marketing tajribasi: muddat eslatmaga aylanmasa, foydasi yo‘q
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha. O‘z CRM tizimimizdagi AI yordamchi qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatib turadi: ma’lumot yozib qo‘yilgani emas, o‘z vaqtida eslatilgani ishlaydi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha. O‘z CRM tizimimizdagi AI yordamchi qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatib turadi: ma’lumot yozib qo‘yilgani emas, o‘z vaqtida eslatilgani ishlaydi.
 
 Strategiyada rejani natija bilan solishtirishga odatlanganmiz, shartnomalarda ham shunday qarang: yozilgan muddat va amalda bajarilgan sana yonma-yon tursin.
 

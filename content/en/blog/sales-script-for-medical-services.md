@@ -44,7 +44,7 @@ Give the price in writing by stage: what is included, what is paid separately an
 
 ## From Level Marketing's experience: clinic enquiries
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects, including over 15 medical businesses. Across our ad accounts the average lead-form cost in this niche is $0.49, ranging from $0.15 to $3 by service, with almost no difference between Tashkent and the regions. It is an advertising figure, not a patient count.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects, including over 15 medical businesses. Across our ad accounts the average lead-form cost in this niche is $0.49, ranging from $0.15 to $3 by service, with almost no difference between Tashkent and the regions. It is an advertising figure, not a patient count.
 
 When cheap enquiries are plentiful, call quality decides. We advise replying within 30 minutes, recording who owns each request and sending one tactful reminder to people who have not decided. See [personal brand cases](/en/blog/case-personal-brand/) on building trust. To find where the flow breaks, [request a free audit](/en/request/).
 

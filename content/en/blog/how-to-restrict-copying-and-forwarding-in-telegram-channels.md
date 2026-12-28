@@ -44,7 +44,7 @@ You can also limit sharing in a one-to-one chat, but the feature is for Telegram
 
 ## From Level Marketing's experience: closed access or reach
 
-Level Marketing is a marketing agency in Tashkent with more than 50 completed projects and over 25 specialists. Our cases include [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/), where the Telegram audience was built from zero.
+Level Marketing is a marketing agency in Tashkent with more than 200 completed projects and over 25 specialists. Our cases include [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/), where the Telegram audience was built from zero.
 
 Our advice: decide what the channel is for before switching the restriction on. In an open promotional channel, forwarding is a source of growth, and turning it off stops a subscriber sending your post to a friend. In a paid course or closed community, the restriction makes sense. If you need both, run a public and a private channel separately. Before deciding, check in the statistics which posts get forwarded most, because that is the reach you would lose. Keep watching for a month after the change and revert if needed. Not sure which structure suits you? [Book a free audit](/en/request/).
 

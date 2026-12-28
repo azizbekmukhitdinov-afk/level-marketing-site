@@ -49,7 +49,7 @@ Har sinovda bitta o‘zgarishni qiling va qarorni sabab bilan yozing. Ariza arzo
 
 ## Level Marketing tajribasi: ariza narxi sohaga bog‘liq
 
-Level Marketing Toshkentdagi marketing agentligi: Meta reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan va 50 dan ortiq loyiha bo‘lgan. O‘z kabinetlarimiz bo‘yicha lid shakli orqali ariza o‘rtacha: klinikalarda 0,49 dollar, ta’limda 1,59 dollar, B2B va ishlab chiqarishda 1,89 dollar, ko‘chmas mulkda 2,02 dollar.
+Level Marketing Toshkentdagi marketing agentligi: Meta reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan va 200 dan ortiq loyiha bo‘lgan. O‘z kabinetlarimiz bo‘yicha lid shakli orqali ariza o‘rtacha: klinikalarda 0,49 dollar, ta’limda 1,59 dollar, B2B va ishlab chiqarishda 1,89 dollar, ko‘chmas mulkda 2,02 dollar.
 
 Bundan amaliy saboq: targetolog bitta «normal CPL»ni hamma sohaga qo‘llamasligi kerak. Tibbiyotda Toshkent va viloyat narxi deyarli farq qilmaydi, ta’limda esa Toshkent 1,27, viloyat 2,13 dollar. Bu raqamlar reklama ko‘rsatkichlari, sotuv emas. Biznesingiz uchun taxminni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

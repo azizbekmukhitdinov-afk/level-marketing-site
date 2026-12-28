@@ -48,7 +48,7 @@ Har birining narxi va imkoniyatlari alohida maqolada: [Premiere Pro](/blog/premi
 
 ## Level Marketing tajribasi: animatsiya reklamaga xizmat qilishi kerak
 
-O‘z reklama videolarimizni o‘rganish bizning eng yaxshi maktabimiz bo‘ldi: taxminan 3 000 ta videoni matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Bizning hook va davomiylik qoidalarimiz shu yerdan chiqqan. Level Marketing — Toshkentdagi agentlik, 3 yildan beri ishlaymiz, 25+ mutaxassis (target, SMM, video, analitika), 30+ brend va 50 dan ortiq loyiha bilan.
+O‘z reklama videolarimizni o‘rganish bizning eng yaxshi maktabimiz bo‘ldi: taxminan 3 000 ta videoni matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Bizning hook va davomiylik qoidalarimiz shu yerdan chiqqan. Level Marketing — Toshkentdagi agentlik, 3 yildan beri ishlaymiz, 25+ mutaxassis (target, SMM, video, analitika), 30+ brend va 200 dan ortiq loyiha bilan.
 
 Amaliyotchi sifatida After Effects haqida maslahatimiz: animatsiya videoning vazifasiga bo‘ysunsin. Logotip lavhasi mazmundan oldin kelib, tomoshabinni kutdirsa, siz uni aynan eng qimmat soniyalarda yo‘qotasiz. Shuning uchun animatsiyaga brif bering: u qaysi qismda (boshida, o‘rtada, oxirida) turadi va nega kerak.
 

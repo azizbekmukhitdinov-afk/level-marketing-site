@@ -56,7 +56,7 @@ Do not over-explain or share personal details.
 
 ## From Level Marketing's experience: speed and reminders
 
-Level Marketing is a Tashkent agency with three years of work, more than 30 brands and over 50 projects. We aim to reply to a lead within 30 minutes and hold the monthly report meeting in person at the client's office. The AI assistant in our CRM checks the quality of sales calls and reminds the team about leads with no call.
+Level Marketing is a Tashkent agency with three years of work, more than 30 brands and over 200 projects. We aim to reply to a lead within 30 minutes and hold the monthly report meeting in person at the client's office. The AI assistant in our CRM checks the quality of sales calls and reminds the team about leads with no call.
 
 Our advice when a meeting moves: put the new time in your CRM or calendar immediately, name the owner and set a reminder. A note saying "agree later" is usually forgotten. To see where meetings are lost in your funnel, [book a free audit](/en/request/).
 

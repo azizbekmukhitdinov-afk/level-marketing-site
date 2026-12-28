@@ -47,7 +47,7 @@ Kuryerlik yoki haydovchilik uchun Yandex Pro’ning O‘zbekiston sahifasida o�
 
 ## Level Marketing tajribasi: biznes akkaunti egalari
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Yandex xizmatlari (xaritalar, reklama, pochta) bitta akkauntga bog‘lanadi, shu sabab kompaniyada kirish tartibi muhim.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Yandex xizmatlari (xaritalar, reklama, pochta) bitta akkauntga bog‘lanadi, shu sabab kompaniyada kirish tartibi muhim.
 
 Bizning amaliy maslahatimiz: xaritadagi kartochka, reklama kabineti va statistikani xodimning shaxsiy akkauntida ochmang. Akkaunt egasi kompaniya bo‘lsin, pudratchiga esa alohida ruxsat bering — parolni emas. Shunda hamkorlik tugaganda ma’lumot va tarix sizda qoladi. Kirishda «parol + SMS» usulini yoqing. Qaysi xizmat kimning akkauntida ochilganini bitta jadvalga yozib qo‘ying: xizmat, login, mas’ul xodim, tiklash raqami. Xodim almashganda shu jadval bir necha kunlik yozishmadan qutqaradi.
 

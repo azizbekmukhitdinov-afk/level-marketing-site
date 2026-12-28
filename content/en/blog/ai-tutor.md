@@ -81,7 +81,7 @@ Say a family pays a tutor 120,000 soums an hour, twice a week: 8 lessons × 120,
 
 ## From Level Marketing's experience: what we see in education projects
 
-Level Marketing is a marketing agency in Tashkent. We are three years old, with more than 50 projects and over $700,000 in ad budgets managed. Education is a large part of our work: our portfolio has more than 25 schools, learning centres and course businesses. Across our ad accounts, a lead-form lead in education costs about $1.59 on average: $1.27 in Tashkent and $2.13 in the regions. Language schools usually pay $2–4. These are ad numbers, not sales.
+Level Marketing is a marketing agency in Tashkent. We are three years old, with more than 200 projects and over $700,000 in ad budgets managed. Education is a large part of our work: our portfolio has more than 25 schools, learning centres and course businesses. Across our ad accounts, a lead-form lead in education costs about $1.59 on average: $1.27 in Tashkent and $2.13 in the regions. Language schools usually pay $2–4. These are ad numbers, not sales.
 
 The practical rule for a tutor or centre owner: leads get several times cheaper when the first step is free, such as a trial lesson or a master class. That is where an AI tutor helps: after the trial lesson the student gets a three-day mini-plan and comes back. We advise offering AI as a homework trainer, not as a replacement for the lesson.
 

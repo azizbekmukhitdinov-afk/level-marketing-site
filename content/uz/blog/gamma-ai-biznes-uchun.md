@@ -47,7 +47,7 @@ Shartli misol: o‘quv markaz mijozga reklama xizmati taklif qilyapti. Matn: mua
 
 ## Level Marketing tajribasi: taqdimot va taklif tayyorlash
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Har oy mijoz ofisida shaxsan hisobot taqdim etamiz, shuning uchun tushunarli taqdimot biz uchun muhim.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend, 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Har oy mijoz ofisida shaxsan hisobot taqdim etamiz, shuning uchun tushunarli taqdimot biz uchun muhim.
 
 Amaliy kuzatuvimiz: taqdimotning kuchi dizaynda emas, tuzilmada va raqamlarda. Biz mijozga 6 qadamli jarayon bo‘yicha boramiz: brif va «A nuqta» → strategiya (reja va fakt) → kontent → ishga tushirish → optimallashtirish → hisobot va «B nuqta». Taqdimot ham shunday: avval holat, keyin reja, keyin natija. AI buni tezlashtiradi, lekin raqamlarni biz o‘zimiz kabinetdan olamiz.
 

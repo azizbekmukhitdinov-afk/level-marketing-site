@@ -46,7 +46,7 @@ Omon qolish 70 foizga tushsa, hosil 1 680 kg bo‘ladi va tushum 50,4 million �
 
 ## Level Marketing tajribasi: baliqni ko‘tarishdan oldin sotish
 
-Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentligi, 50 dan ortiq loyiha qilganmiz. Baliqchilik bo‘yicha alohida reklama statistikamiz yo‘q. Restoran va oziq-ovqat yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz, ammo ishonchli lid narxini aytadigan ma’lumotimiz yo‘q.
+Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentligi, 200 dan ortiq loyiha qilganmiz. Baliqchilik bo‘yicha alohida reklama statistikamiz yo‘q. Restoran va oziq-ovqat yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz, ammo ishonchli lid narxini aytadigan ma’lumotimiz yo‘q.
 
 Shunga qaramay, bir qoida aniq: tez buziladigan mahsulotni sotishni hosildan oldin boshlash kerak. Oshxona, to‘yxona va do‘konlarga hovuzdan ko‘tarish sanasi, taxminiy vazn va minimal buyurtmani yozing. Telegram’da oldindan buyurtma ro‘yxati oching. Videoda to‘r tortish va tarozini ko‘rsating — bu ishonch beradi. Oilalar uchun e’lon berishda hududni hovuzdan yetkazish mumkin bo‘lgan radius bilan cheklang. Har bir murojaatga 30 daqiqa ichida javob bering. Kampaniyani rejalashtirish uchun [bepul auditga yoziling](/ariza/).
 

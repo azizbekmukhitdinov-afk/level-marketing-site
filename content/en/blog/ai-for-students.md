@@ -79,7 +79,7 @@ A practical rule: if the teacher asks "how did you write this", can you explain 
 
 ## From Level Marketing's experience: what a portfolio with numbers looks like
 
-Level Marketing is a marketing agency in Tashkent: 3 years of work, more than 25 specialists (targeting, SMM, video, analytics) and more than 50 projects. For a student it is useful to know that education is one of our most frequent niches.
+Level Marketing is a marketing agency in Tashkent: 3 years of work, more than 25 specialists (targeting, SMM, video, analytics) and more than 200 projects. For a student it is useful to know that education is one of our most frequent niches.
 
 We have more than 25 education projects. Across our ad accounts, the averages (Meta lead-form ads, up to November 2026) are:
 

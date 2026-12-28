@@ -70,7 +70,7 @@ Model ID’sini ishlatishdan oldin modellar sahifasidan tekshiring.
 
 ## Level Marketing tajribasi: tezlik kimga kerak
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri 50 dan ortiq loyiha qildik. Ishimizda tezlik talabi bor: lidga 30 daqiqa ichida javob beriladi, Reels 48 soatda tayyorlanadi. Groq bo‘yicha xizmat ko‘rsatmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri 200 dan ortiq loyiha qildik. Ishimizda tezlik talabi bor: lidga 30 daqiqa ichida javob beriladi, Reels 48 soatda tayyorlanadi. Groq bo‘yicha xizmat ko‘rsatmaymiz.
 
 Maslahatimiz: AI tezligi faqat odamning javobi bilan birga foyda beradi. Bot bir soniyada javob bersa-yu, menejer bir kundan keyin qo‘ng‘iroq qilsa, lid yo‘qoladi. Reklama kabinetlarimiz bo‘yicha Meta lid formasida ta’limda o‘rtacha lid narxi $1,59, klinikalarda $0,49 — bular reklama raqamlari, sotuv emas. Arizaning har biri pul, shuning uchun avval javob tartibini quring, keyin modelni tezlashtiring. Bir haftalik arizalarni olib, har biri necha daqiqada javob olganini yozing — qayerda vaqt yo‘qolayotgani darrov ko‘rinadi. Voronkangizni birga ko‘rish uchun [bepul auditga yoziling](/ariza/). Buni bir hafta kuzating.
 

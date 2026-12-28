@@ -71,7 +71,7 @@ Below are three tasks with ready prompts. The prompts are for a general AI assis
 
 ## From Level Marketing's experience: what transcribing speech taught us
 
-Level Marketing is a marketing agency in Tashkent: three years in business, more than 25 specialists, more than 50 projects and over $700,000 of ad budgets managed.
+Level Marketing is a marketing agency in Tashkent: three years in business, more than 25 specialists, more than 200 projects and over $700,000 of ad budgets managed.
 
 Transcription is not theory for us. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The main thing it showed: without text you cannot compare videos, because the question "what were the first 8 words" is answered only by written text.
 

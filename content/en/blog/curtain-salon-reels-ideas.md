@@ -56,7 +56,7 @@ More on hooks in [10 Reels hooks: how to hold attention in the first 3 seconds](
 
 ## From Level Marketing's experience: ads for curtains and home goods
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old and have run more than 50 projects and over $700,000 of ad budgets. In furniture and home goods we have done 20+ projects. For curtains we have little data: our ad accounts hold about 500 leads, so treat the figure as a guide, not a firm benchmark.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old and have run more than 200 projects and over $700,000 of ad budgets. In furniture and home goods we have done 20+ projects. For curtains we have little data: our ad accounts hold about 500 leads, so treat the figure as a guide, not a firm benchmark.
 
 | Metric | Value |
 |---|---|

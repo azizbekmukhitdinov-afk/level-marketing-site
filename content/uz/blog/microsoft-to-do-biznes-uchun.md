@@ -72,7 +72,7 @@ Haftada bir marta (juma, 10 daqiqa) «keyin» ro‘yxatini ko‘ring: 4 haftadan
 
 ## Level Marketing tajribasi: vazifa ro‘yxati va jarayon intizomi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bilan. 50 dan ortiq loyihada ishlaganmiz, 30 dan ortiq brend bizga ishonadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bilan. 200 dan ortiq loyihada ishlaganmiz, 30 dan ortiq brend bizga ishonadi.
 
 Vazifa ro‘yxatining kuchi ilovada emas, ish jarayonida. Bizda 6 bosqich bor: brif va A nuqtasi, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqtasi. Tadbirkor sifatida o‘z ishingizni ham shunday bosqichlarga bo‘lsangiz, ro‘yxat o‘zi tuzilib qoladi: har bir bosqichda 3–5 ta aniq vazifa.
 

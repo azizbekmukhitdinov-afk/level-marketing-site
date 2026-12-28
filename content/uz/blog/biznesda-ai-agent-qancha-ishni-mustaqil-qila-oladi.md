@@ -71,7 +71,7 @@ Har kuni oxirida: nechta ariza, qaysi toifaga, nechtasi aniqlanmadi.
 
 ## Level Marketing tajribasi: tekshiradi, lekin qaror qilmaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyiha bajarilgan. O‘z CRM tizimimizda AI yordamchi bor: u savdo qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatadi. Ya’ni AI bizda nazorat va eslatma vazifasida turadi, mijoz bilan munosabat esa odamlarda.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyiha bajarilgan. O‘z CRM tizimimizda AI yordamchi bor: u savdo qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatadi. Ya’ni AI bizda nazorat va eslatma vazifasida turadi, mijoz bilan munosabat esa odamlarda.
 
 Maslahatimiz: agentdan «menejer o‘rniga»ni emas, «menejer unutmasin»ni kuting. Arizaga 30 daqiqa ichida javob berish biz uchun muhim mezon, va bunda eslatma katta yordam beradi, lekin qo‘ng‘iroqni odam qiladi. Jarayonni agentga berishdan oldin uni qog‘ozda chizib chiqishni ham tavsiya qilamiz: odam tushuntira olmaydigan ishni dastur ham to‘g‘ri bajarmaydi. Strategiyada rejani natija bilan solishtirish bizning ish tartibimizda bor, agent sinovida ham shu savolni bering: nima kutgandik va nima chiqdi.
 

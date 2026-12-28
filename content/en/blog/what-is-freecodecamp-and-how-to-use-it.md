@@ -43,7 +43,7 @@ Going faster or slower is normal. The point is to build something working each w
 
 ## From Level Marketing's experience: sites, landing pages and leads
 
-Level Marketing is a marketing agency in Tashkent with 3 years of work, more than 30 brands that trust us and over 50 projects. Across our Meta ad accounts the average lead cost depends heavily on the niche: 1.59 dollars in education and 4.39 in furniture and interior. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent with 3 years of work, more than 30 brands that trust us and over 200 projects. Across our Meta ad accounts the average lead cost depends heavily on the niche: 1.59 dollars in education and 4.39 in furniture and interior. These are advertising figures, not sales.
 
 Our advice to an owner learning to build sites: before adding effects, fix one goal, a form or a call. The page should open fast, read well on a phone and have no extra fields. In B2B a call button often works better than a form, while a short form is enough for consumer services. Before connecting ads, [request a free audit](/en/request/) and we will look at your page. Decide in advance where enquiries land and who answers them.
 

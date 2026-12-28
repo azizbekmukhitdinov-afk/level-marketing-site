@@ -62,7 +62,7 @@ Two options work better than "when is convenient?": it is easier for a person to
 
 ## From Level Marketing's experience: where auto repair SMM loses customers
 
-We are a marketing agency in Tashkent: three years on the market, more than 25 specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. The weakest spot between advertising and a customer is the first reply after an enquiry, and a workshop is fully exposed to it.
+We are a marketing agency in Tashkent: three years on the market, more than 25 specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. The weakest spot between advertising and a customer is the first reply after an enquiry, and a workshop is fully exposed to it.
 
 That is why our standard is to reply to a lead within 30 minutes, and the AI assistant in our own CRM reminds the team about leads with no call. For a workshop the lesson is simple: treat a person who wrote in DM as a hot lead, not "the queue", and assign the reply to the administrator as a task.
 

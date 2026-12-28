@@ -65,7 +65,7 @@ Ma’lumotlarni (foiz, so‘m, kun) AI to‘qimasligi uchun matnga o‘zingiz yo
 
 ## Level Marketing tajribasi: vizual hisobot va o‘quv materiali
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha. Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 200 dan ortiq loyiha. Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz.
 
 Bizda har oy hisobot mijozning ofisida shaxsan o‘tkaziladi, shuning uchun murakkab raqamni bir qarashda tushuntiradigan vizual bizga doim kerak. Napkin kabi vosita sxema va jarayon uchun qulay; hisobotdagi raqamni esa baribir reklama kabinetidan olamiz.
 

@@ -51,7 +51,7 @@ Variantlarni ko‘paytirish bosqichi [slogan yaratish](/blog/slogan-yaratish/) q
 
 ## Level Marketing tajribasi: shiorni reklamada sinash
 
-Toshkentdagi Level Marketing agentligi 3 yildan beri ishlaydi, 50 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjeti bilan shug‘ullangan. Biz o‘z reklama videolarimizdan 3 000 tachasini matnga o‘girib, birinchi soniyalarda ushlab qolish, oxirigacha ko‘rish va lid narxini solishtirganmiz. Undan kelib chiqqan amaliy xulosa shunday: chiroyli jumla stolda yaxshi ko‘rinishi mumkin, lekin reklamada u o‘zini raqamda isbotlashi kerak.
+Toshkentdagi Level Marketing agentligi 3 yildan beri ishlaydi, 200 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjeti bilan shug‘ullangan. Biz o‘z reklama videolarimizdan 3 000 tachasini matnga o‘girib, birinchi soniyalarda ushlab qolish, oxirigacha ko‘rish va lid narxini solishtirganmiz. Undan kelib chiqqan amaliy xulosa shunday: chiroyli jumla stolda yaxshi ko‘rinishi mumkin, lekin reklamada u o‘zini raqamda isbotlashi kerak.
 
 Shu sababli shior tanlashda ovoz berish bilan cheklanmaslikni maslahat beramiz. Ikki–uch variantni bir xil vizual va bir xil auditoriyaga qo‘ying, faqat matnni o‘zgartiring va ariza sonini solishtiring. Slogan hamma narsani hal qilmaydi: taklif va video boshidagi ilgak ko‘pincha kattaroq ta’sir qiladi. Shior va taklifingizni birga ko‘rib chiqishni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

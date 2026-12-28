@@ -54,7 +54,7 @@ Fill a board with 8–10 Pins before showing it, since an empty board does not b
 
 ## From Level Marketing's experience: board structure is a content plan too
 
-Level Marketing is a marketing agency in Tashkent: three years, over 25 specialists, more than 30 brands and over 50 projects. We present our monthly report in person at the client’s office.
+Level Marketing is a marketing agency in Tashkent: three years, over 25 specialists, more than 30 brands and over 200 projects. We present our monthly report in person at the client’s office.
 
 Just as a report is organised, boards should be clear: each answers one customer question. For a furniture seller that might be “Small kitchens”, “Children’s room” and “Materials and colours”. Archive muddled and empty boards and do not rush to delete, since Pins disappear. Once a month see which boards are saved most and choose your next topics accordingly. Before naming boards, look at the words customers use in messages and use them. If they ask in both Uzbek and Russian, give both versions in the description. When each board has an owner, none stays empty. To check how your visual content connects with sales, [book a free audit](/en/request/).
 

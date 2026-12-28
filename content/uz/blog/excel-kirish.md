@@ -66,7 +66,7 @@ Veb-versiyada o‘zgarishlar o‘zi saqlanadi, o‘rnatilgan dasturda esa fayl O
 
 ## Level Marketing tajribasi: jadval qachon yetadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Reklama ariza olib kelgach, birinchi savol oddiy bo‘ladi: arizalar qayerga yoziladi?
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Reklama ariza olib kelgach, birinchi savol oddiy bo‘ladi: arizalar qayerga yoziladi?
 
 Boshlanishiga jadval yetadi. Maslahatimiz — beshta ustun: sana, ism va telefon, qayerdan keldi, holati, keyingi qo‘ng‘iroq sanasi. Excel’da ham, Google Sheets’da ham ishlaydi. Faylni xodimning shaxsiy akkauntida emas, kompaniya akkauntida saqlang.
 

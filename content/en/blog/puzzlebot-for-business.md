@@ -73,7 +73,7 @@ How to pass data to a CRM: [Telegram CRM integration](/en/blog/telegram-crm-inte
 
 ## From Level Marketing's experience: a learning-centre bot fixes reply speed, not lead price
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and more than $700,000 of Meta ad budgets managed. When we talk about bots we look at speed first: our rule is to reply to a lead within 30 minutes.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 200 projects and more than $700,000 of Meta ad budgets managed. When we talk about bots we look at speed first: our rule is to reply to a lead within 30 minutes.
 
 Across our ad accounts (lead-form ads, all periods to November 2026) education has 25+ projects, about $146,000 of spend and about 92,000 leads. These are ad numbers, not sales.
 

@@ -41,7 +41,7 @@ Illustrative example: "A ceramic bowl on a wooden table, soft morning light, 45-
 
 ## From Level Marketing's experience: judge the result, not the picture
 
-Level Marketing is a Tashkent marketing agency with more than 25 specialists and over 50 projects. We compared about 3,000 of our own ad videos and studied which openings hold attention. The lesson is simple: looking good is not enough, the audience and the lead cost must confirm it.
+Level Marketing is a Tashkent marketing agency with more than 25 specialists and over 200 projects. We compared about 3,000 of our own ad videos and studied which openings hold attention. The lesson is simple: looking good is not enough, the audience and the lead cost must confirm it.
 
 A practical tip: test AI backgrounds against real product shots. Across our ad accounts a lead averages $4.39 in furniture and interiors and $1.17 for curtains and home textiles, so even visual niches differ widely. Measure in your own account and do not copy another brand's style.
 

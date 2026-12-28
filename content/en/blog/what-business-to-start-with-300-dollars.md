@@ -49,7 +49,7 @@ An order costs the client 350,000 so‘m, supplies and travel are 70,000, leavin
 
 ## From Level Marketing's experience: starting on a small budget
 
-Level Marketing is a marketing agency in Tashkent: 3 years, over 25 specialists and over 50 projects. Some of our figures help a beginner: across our Meta ad accounts a lead-form lead averages $1.59 in education, $0.49 for clinics and $4.39 in furniture. These are averages and not sales. With 3.66 million so‘m of capital, spending more than 40–50 dollars on ads at once is risky.
+Level Marketing is a marketing agency in Tashkent: 3 years, over 25 specialists and over 200 projects. Some of our figures help a beginner: across our Meta ad accounts a lead-form lead averages $1.59 in education, $0.49 for clinics and $4.39 in furniture. These are averages and not sales. With 3.66 million so‘m of capital, spending more than 40–50 dollars on ads at once is risky.
 
 We advise getting the first five orders from friends, the mahalla chat and notices, collecting photos and reviews, then switching on a small test ad and answering every enquiry within 30 minutes. An unanswered lead is money thrown away. To check your plan, [request a free audit](/en/request/).
 

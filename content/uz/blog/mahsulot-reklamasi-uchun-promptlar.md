@@ -104,7 +104,7 @@ Har kombinatsiya o‘rtacha 10 ta lid beradi. Bu kam, shuning uchun lid narxiga 
 
 ## Level Marketing tajribasi: kategoriya bo‘yicha lid narxi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Quyidagi raqamlar kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalari uchun (sotuv emas):
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 200 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Quyidagi raqamlar kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalari uchun (sotuv emas):
 
 | Toifa | O‘rtacha lid narxi |
 |---|---|

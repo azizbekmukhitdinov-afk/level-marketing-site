@@ -40,7 +40,7 @@ Avtomobil transporti eshikdan eshikgacha yetkazadi va moslashuvchan. Temiryo‘l
 
 ## Level Marketing tajribasi: reklama yetkazishdan oldin turadi
 
-Level Marketing Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyihada ishlaganmiz. Reklama arizani tez ko‘paytirishi mumkin, ammo ombor va yetkazish tayyor bo‘lmasa, mijoz bir marta keladi. Kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda o‘rtacha lid narxi taxminan 1,89 dollar: viloyatlarda 1,33, Toshkentda 2,18. Maslahatimiz: kampaniya hududini yetkazib bera oladigan joylar bilan cheklang va muddatni reklamada ochiq yozing. Tarkibni mijozga tushuntirish uchun sahifani ham tayyorlang. Sotuv jarayonini [bepul auditga ariza berib](/ariza/) ko‘rib chiqing.
+Level Marketing Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyihada ishlaganmiz. Reklama arizani tez ko‘paytirishi mumkin, ammo ombor va yetkazish tayyor bo‘lmasa, mijoz bir marta keladi. Kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda o‘rtacha lid narxi taxminan 1,89 dollar: viloyatlarda 1,33, Toshkentda 2,18. Maslahatimiz: kampaniya hududini yetkazib bera oladigan joylar bilan cheklang va muddatni reklamada ochiq yozing. Tarkibni mijozga tushuntirish uchun sahifani ham tayyorlang. Sotuv jarayonini [bepul auditga ariza berib](/ariza/) ko‘rib chiqing.
 
 Ikkinchi maslahat: reklama boshlanishidan oldin menejer, omborchi va kuryer qaysi muddatni va’da qilishini kelishib olsin. Bir xil javob eshitgan mijoz kutishga rozi bo‘ladi, turlicha javob esa ishonchni buzadi.
 

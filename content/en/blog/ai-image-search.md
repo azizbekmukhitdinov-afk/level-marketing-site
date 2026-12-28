@@ -67,7 +67,7 @@ Identifying a stranger from their face is an invasion of privacy and a safety ri
 
 ## From Level Marketing's experience: keeping creatives and product photos under control
 
-Ad creatives are our daily material: Level Marketing is an agency in Tashkent trusted by 30+ brands, with 50+ projects and over $700,000 of ad budgets behind us. One of the most useful business uses of image search is checking your own creatives.
+Ad creatives are our daily material: Level Marketing is an agency in Tashkent trusted by 30+ brands, with 200+ projects and over $700,000 of ad budgets behind us. One of the most useful business uses of image search is checking your own creatives.
 
 First rule: before launching an ad, upload the picture to visual search yourself. If the same frame turns up on stock sites or in other shops, your creative does not set you apart, and a buyer who sees one photo at two sellers trusts both less.
 

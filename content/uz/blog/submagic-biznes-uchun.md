@@ -75,7 +75,7 @@ Subtitrni AI yordamchiga tekshirtirish uchun tayyor ko‘rsatma:
 
 ## Level Marketing tajribasi: subtitr va montaj nimani hal qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 30 dan ortiq brend va 50 dan ortiq loyiha bilan Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Reels’ni 48 soat ichida tayyorlaymiz, shuning uchun montaj vositasi tezligi biz uchun kundalik masala.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 30 dan ortiq brend va 200 dan ortiq loyiha bilan Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Reels’ni 48 soat ichida tayyorlaymiz, shuning uchun montaj vositasi tezligi biz uchun kundalik masala.
 
 Qoidalarimizning asosi o‘lchov: o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Shundan biz ko‘rganimiz: subtitr videoning ko‘rilishini qo‘llab-quvvatlaydi, ammo uni sotuvga aylantiradigan narsa birinchi soniyalardagi va’da va oxiridagi so‘rov. Shuning uchun subtitr vositasini tanlashdan oldin reklama g‘oyasini sinaymiz.
 

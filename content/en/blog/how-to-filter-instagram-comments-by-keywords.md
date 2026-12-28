@@ -46,7 +46,7 @@ Price, how much, expensive, address and delivery are the language of buyers. Hid
 
 ## From Level Marketing's experience: a comment is an enquiry
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects. One of our working standards is to answer a lead within 30 minutes, so we advise treating a question under an ad as a lead as well. A broad filter makes the person asking about price invisible.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects. One of our working standards is to answer a lead within 30 minutes, so we advise treating a question under an ad as a lead as well. A broad filter makes the person asking about price invisible.
 
 Think of it in money: across our ad accounts the average lead-form lead costs $0.39 for electronics and tool stores and $1.89 in B2B and production. A comment question comes on top of attention you have already paid for. After switching the filter on, look through hidden comments every week and answer any question caught by mistake. If you want to check together where enquiries get lost, [request a free audit](/en/request/).
 

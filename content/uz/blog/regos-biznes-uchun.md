@@ -109,7 +109,7 @@ AI’ni eksport bilan ishlatish mumkin. Mijoz telefon raqamlarini o‘chirib, sa
 
 ## Level Marketing tajribasi: reklamadan oldin kassa raqamlari
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 50 dan ortiq loyiha, Meta reklama byudjetlarida $700 000 dan ko‘p boshqarilgan. Elektronika va asbob-uskuna do‘konlari bo‘yicha 5 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 200 dan ortiq loyiha, Meta reklama byudjetlarida $700 000 dan ko‘p boshqarilgan. Elektronika va asbob-uskuna do‘konlari bo‘yicha 5 dan ortiq loyihamiz bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamasi) shu nishada $0,39. Bo‘lib to‘lash taklif qilinganda u $0,16–0,47 oralig‘ida bo‘ladi. Mebel va interer nishasida esa o‘rtacha $4,39, ya’ni o‘n baravardan ko‘p. Bular reklama raqamlari, sotuv emas.
 

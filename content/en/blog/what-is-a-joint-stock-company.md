@@ -55,7 +55,7 @@ The main difference is that LLC members own percentage interests while a joint-s
 
 ## From Level Marketing's experience: where a manufacturer's leads come from
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects behind us. Joint-stock companies often work in manufacturing and B2B, so figures from our own Meta ad accounts are relevant: the average cost of a lead-form lead in manufacturing and B2B is about $1.89. In the regions it was $1.33 and in Tashkent $2.18. That is the price of an ad lead, not of a sale.
+We are a marketing agency in Tashkent, three years old, with more than 200 projects behind us. Joint-stock companies often work in manufacturing and B2B, so figures from our own Meta ad accounts are relevant: the average cost of a lead-form lead in manufacturing and B2B is about $1.89. In the regions it was $1.33 and in Tashkent $2.18. That is the price of an ad lead, not of a sale.
 
 The practical rule we suggest: if you sell wholesale, do not limit the audience to the capital. Put the regions into a separate ad set and compare the results. A corporate buyer may prefer to phone rather than fill in a form, so test a call button too. For a wholesale example, see the [TEH case: a power tools wholesaler goes online — 18,661 enquiries at $0.51 each](/en/blog/case-teh-power-tools/). If you would like your channels checked, [request a free audit](/en/request/).
 

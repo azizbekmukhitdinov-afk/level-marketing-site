@@ -67,7 +67,7 @@ A statement of the expected annual tax is also due by 20 January. The base unit 
 
 ## From Level Marketing's experience: water cost and price
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects. We have worked with over 10 brands in restaurants, food and hotels. Our advice: put water, the tax and other utilities on one sheet when pricing a dish or service, and only then set an ad budget. Otherwise customers grow while profit shrinks. Our process has six steps: measure the starting point, write strategy, produce content, launch, optimise and report. We can go through costs and price in a [free audit](/en/request/).
+We are a marketing agency in Tashkent, three years old, with more than 200 projects. We have worked with over 10 brands in restaurants, food and hotels. Our advice: put water, the tax and other utilities on one sheet when pricing a dish or service, and only then set an ad budget. Otherwise customers grow while profit shrinks. Our process has six steps: measure the starting point, write strategy, produce content, launch, optimise and report. We can go through costs and price in a [free audit](/en/request/).
 
 A practical habit for a restaurant: photograph the meter at month end, note the portions sold and work out water cost per portion. The figure may be small, but a sudden jump shows a leak or a recording error early. Then promote the items that keep a margin.
 

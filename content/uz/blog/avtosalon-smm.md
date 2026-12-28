@@ -77,7 +77,7 @@ Bu shartli raqamlar, bozor narxi emas: o‘z shahringizdagi takliflarni solishti
 
 ## Level Marketing tajribasi: SMM sotuvga olib borishi uchun jarayon
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, tahlil) va 50 dan ortiq loyiha tajribasi bor. Avtosalon uchun alohida reklama narxlari raqamini keltirmaymiz — bu soha bo‘yicha ishonchli o‘rtacha ma’lumotimiz yo‘q. Shuning uchun faqat jarayon haqida gapiramiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, tahlil) va 200 dan ortiq loyiha tajribasi bor. Avtosalon uchun alohida reklama narxlari raqamini keltirmaymiz — bu soha bo‘yicha ishonchli o‘rtacha ma’lumotimiz yo‘q. Shuning uchun faqat jarayon haqida gapiramiz.
 
 Ishimiz olti qadamda boradi: brif va “A nuqta”, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va “B nuqta”. SMM’da eng ko‘p xato birinchi qadamda: “A nuqta” yo‘q — salon hozir oyiga nechta test-drayv va nechta ariza olishini hech kim bilmaydi. Shundan keyin “yaxshi chiqdi” degan baho faqat his-tuyg‘u bo‘ladi.
 

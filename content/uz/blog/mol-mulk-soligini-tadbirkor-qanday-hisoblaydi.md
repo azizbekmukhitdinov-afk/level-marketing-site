@@ -78,7 +78,7 @@ Minimal qiymatni unutish, balans qiymatini amortizatsiyasiz olish, avansni yanva
 
 ## Level Marketing tajribasi: joy xarajatini marketingga bog‘lash
 
-Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyihada qatnashganmiz. Maslahatimiz: bino va yer soliqlarini oylik doimiy xarajatga kiritib, keyin bir mijozdan kerakli foydani hisoblang — reklama byudjetini shundan so‘ng belgilang. Meta lid-formalari bo‘yicha mebel yo‘nalishida o‘rtacha lid narxi 4,39 dollar, ta’limda 1,59 dollar bo‘lgan: ko‘rsatkich sohaga qarab keskin farq qiladi, shuning uchun o‘z hisobingizni tuzing. Ko‘chmas mulk yo‘nalishida 10 dan ortiq brend bilan ham ishlaganmiz. Doimiy xarajat va reklama rejasini birga ko‘rish uchun [bepul auditga](/ariza/) yozing.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 200 dan ortiq loyihada qatnashganmiz. Maslahatimiz: bino va yer soliqlarini oylik doimiy xarajatga kiritib, keyin bir mijozdan kerakli foydani hisoblang — reklama byudjetini shundan so‘ng belgilang. Meta lid-formalari bo‘yicha mebel yo‘nalishida o‘rtacha lid narxi 4,39 dollar, ta’limda 1,59 dollar bo‘lgan: ko‘rsatkich sohaga qarab keskin farq qiladi, shuning uchun o‘z hisobingizni tuzing. Ko‘chmas mulk yo‘nalishida 10 dan ortiq brend bilan ham ishlaganmiz. Doimiy xarajat va reklama rejasini birga ko‘rish uchun [bepul auditga](/ariza/) yozing.
 
 Ishni olti bosqichda olib boramiz: boshlang‘ich nuqtani o‘lchaymiz, strategiya yozamiz, kontent tayyorlaymiz, ishga tushiramiz, optimallashtiramiz va hisobot beramiz. Har oylik hisobotni mijoz ofisida shaxsan taqdim etamiz, shunda qaysi xarajat mijoz keltirayotgani raqamda ko‘rinadi va doimiy to‘lovlar bilan birga muhokama qilinadi.
 

@@ -54,7 +54,7 @@ Checklist:
 
 ## From Level Marketing's experience: restaurants and cafes
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have more than 25 specialists (targeting, SMM, video, analytics), more than 30 brands trust us, we have run more than 50 projects and managed over $700 000 of Meta ad budgets.
+Level Marketing is a marketing agency in Tashkent, three years old. We have more than 25 specialists (targeting, SMM, video, analytics), more than 30 brands trust us, we have run more than 200 projects and managed over $700 000 of Meta ad budgets.
 
 We have worked with more than 10 restaurant, food and hotel businesses. We have no reliable average lead cost for this segment, so we will not quote an invented figure. Our working principles are clear, though.
 

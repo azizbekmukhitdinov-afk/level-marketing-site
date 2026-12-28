@@ -107,7 +107,7 @@ Keep one row template and do not change it, so weeks stay comparable. Add a "wha
 
 ## From Level Marketing's experience: from a view to a lead
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (media buying, SMM, video, analytics), 30+ brands that trust us and more than 50 projects. We studied about 3,000 of our own ad videos: transcribed them and compared hook rate, hold rate and lead cost. Our rules for hooks and video length come from that. More on the metrics: [Meta video ad metrics](/en/blog/meta-video-ad-metrics/).
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (media buying, SMM, video, analytics), 30+ brands that trust us and more than 200 projects. We studied about 3,000 of our own ad videos: transcribed them and compared hook rate, hold rate and lead cost. Our rules for hooks and video length come from that. More on the metrics: [Meta video ad metrics](/en/blog/meta-video-ad-metrics/).
 
 In YouTube Studio the analogue is simple: CTR is the "hook" of the thumbnail, the retention graph is the "hold". Rule: look at impressions and CTR first, then retention. Low CTR with good retention means the problem is the thumbnail; the reverse means the problem is the video.
 

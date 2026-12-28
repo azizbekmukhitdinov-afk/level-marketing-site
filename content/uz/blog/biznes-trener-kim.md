@@ -51,7 +51,7 @@ Trener ko‘nikma o‘rgatadi, kouch savollar bilan insonning o‘z yechimini to
 
 ## Level Marketing tajribasi: o‘rgatish faqat zalda qolmaydi
 
-Level Marketing Toshkentda ishlaydi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Ta’lim nishasida (maktablar, o‘quv markazlari, kurslar va trenerlar) portfelimizda 25 dan ortiq loyiha bor, reklama kabinetlarimizda o‘rtacha lid narxi 1,59 dollar; Toshkentda 1,27, viloyatlarda 2,13 dollar.
+Level Marketing Toshkentda ishlaydi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Ta’lim nishasida (maktablar, o‘quv markazlari, kurslar va trenerlar) portfelimizda 25 dan ortiq loyiha bor, reklama kabinetlarimizda o‘rtacha lid narxi 1,59 dollar; Toshkentda 1,27, viloyatlarda 2,13 dollar.
 
 Trenerlar uchun amaliy xulosa: bepul birinchi qadam — ochiq master-klass yoki sinov darsi — lidni bir necha barobar arzonlashtiradi, shuning uchun pullik dasturni birinchi e’londayoq sotishga urinmang. Master-klassda qatnashchi 20 daqiqada bitta aniq natija olsin, keyin dasturni taklif qiling. Sinov darsiga yozilganlarga tez qo‘ng‘iroq qiling va darsdan keyin keyingi qadamni aniq ayting. Reklama va sinov dars voronkasini birga ko‘rib chiqish uchun [bepul audit](/ariza/) so‘rang.
 

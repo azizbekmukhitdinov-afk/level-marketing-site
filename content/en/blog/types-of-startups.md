@@ -50,7 +50,7 @@ Test an unproven idea first with an [MVP](/en/blog/what-is-an-mvp/).
 
 ## From Level Marketing's experience: first traffic for a startup
 
-Level Marketing is a marketing agency in Tashkent, three years old with more than 50 projects behind it. We advise founders to test demand with a small ad campaign before building.
+Level Marketing is a marketing agency in Tashkent, three years old with more than 200 projects behind it. We advise founders to test demand with a small ad campaign before building.
 
 Across our ad accounts lead cost varies sharply by niche: on average $1.59 in education, $1.89 in B2B and production and $4.39 in furniture. For B2B a call button often works better than a lead form. These are advertising averages rather than sales, and only your own test shows the real price. In education a free first step, such as a trial lesson, makes leads several times cheaper. Before testing, write down three things: whom you sell to, what you promise and how much you are ready to spend. Name the person who answers every lead within 30 minutes, or the result will measure slow replies instead of demand. To draft a test plan together, [book a free audit](/en/request/).
 

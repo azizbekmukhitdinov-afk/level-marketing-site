@@ -60,7 +60,7 @@ Numbers, phone numbers and amounts go wrong most often; always confirm them by e
 
 ## From Level Marketing's experience: how recording conversations affects sales
 
-Level Marketing has worked in Tashkent as a marketing agency for three years: 30+ brands trust us, with more than 50 projects and over $700 000 of ad budgets managed in Meta ad accounts.
+Level Marketing has worked in Tashkent as a marketing agency for three years: 30+ brands trust us, with more than 200 projects and over $700 000 of ad budgets managed in Meta ad accounts.
 
 What we know about sales conversations:
 

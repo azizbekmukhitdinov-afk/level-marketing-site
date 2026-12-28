@@ -63,7 +63,7 @@ Soxta manbani tanish belgilari: do‘konda dasturchi nomi boshqa, «Trello Pro b
 
 ## Level Marketing tajribasi: doska kimning telefonida ochiladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Ishimizda muhim narsa: reklamadan kelgan arizaga 30 daqiqa ichida javob beriladi, Reels esa 48 soatda tayyorlanadi.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Ishimizda muhim narsa: reklamadan kelgan arizaga 30 daqiqa ichida javob beriladi, Reels esa 48 soatda tayyorlanadi.
 
 Shundan kelib chiqqan maslahat: Trello’ni jamoaga o‘rnatganda har bir ijrochi telefonida bildirishnomani yoqib bering, aks holda kartochkadagi muddatni hech kim ko‘rmaydi. Birinchi kuni har bir kishiga bitta sinov kartochkasi yuboring va bildirishnoma kelganini tekshiring.
 

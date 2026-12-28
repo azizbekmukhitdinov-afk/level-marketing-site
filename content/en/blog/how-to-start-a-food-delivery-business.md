@@ -62,7 +62,7 @@ With fixed costs of 30,000,000 soums a month (rent, cook, utilities), you need a
 
 ## From Level Marketing's experience: what we check in food businesses
 
-We are a marketing agency in Tashkent, 3 years old, trusted by more than 30 brands, with over 50 projects behind us. We have worked with 10+ restaurant, food and hotel businesses. We do not have a reliable average lead cost for this niche, so we will not tell you that one order costs a particular amount.
+We are a marketing agency in Tashkent, 3 years old, trusted by more than 30 brands, with over 200 projects behind us. We have worked with 10+ restaurant, food and hotel businesses. We do not have a reliable average lead cost for this niche, so we will not tell you that one order costs a particular amount.
 
 Our process has six steps: brief and starting point, strategy, content, launch, optimisation and a report on the new point. For delivery this means recording current order count, average value and repeat purchases before switching on ads. Our rule of answering a lead within 30 minutes matters even more with food: a hungry person does not wait, so put someone on duty for direct messages and calls. We present the monthly report in person at the client's office, and a specialist's bonus depends on the client renewing. To have your menu, content and ads reviewed, [request a free audit](/en/request/).
 

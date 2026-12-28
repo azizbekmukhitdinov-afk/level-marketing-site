@@ -80,7 +80,7 @@ Another trick: paste the edited text into a new chat and ask what is still unnec
 
 ## From Level Marketing's experience: specifics can be checked
 
-Level Marketing is a marketing agency in Tashkent, three years old, with over 25 specialists and more than 50 projects. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules for hooks and video length come from that review. When the first line is empty, viewers do not wait for the rest.
+Level Marketing is a marketing agency in Tashkent, three years old, with over 25 specialists and more than 200 projects. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules for hooks and video length come from that review. When the first line is empty, viewers do not wait for the rest.
 
 Our advice is to edit the first sentence on its own: it should carry the reader's problem or a concrete offer. A free audit can show why your ad copy draws no response: [send a request](/en/request/).
 

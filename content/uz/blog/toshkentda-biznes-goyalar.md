@@ -51,7 +51,7 @@ Formula: doimiy xarajat ÷ bitta buyurtmadan qoladigan pul. Kuniga 12 ta buyurtm
 
 ## Level Marketing tajribasi: poytaxtda reklama qimmatroq
 
-Level Marketing — Toshkent agentligi; 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Meta kabinetlarimizdagi lid-formalar bo‘yicha ko‘p sohalarda faqat Toshkent auditoriyasi butun mamlakatdan qimmatroq chiqadi. Masalan, mebel va interyerda Toshkentda bir lid taxminan $2, viloyatlarda $0,4; parda va uy to‘qimachiligida esa Toshkentda $0,81. Tibbiyot istisno: hududlar o‘rtasida farq deyarli yo‘q. Bu reklama ko‘rsatkichlari, sotuv hisoboti emas.
+Level Marketing — Toshkent agentligi; 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Meta kabinetlarimizdagi lid-formalar bo‘yicha ko‘p sohalarda faqat Toshkent auditoriyasi butun mamlakatdan qimmatroq chiqadi. Masalan, mebel va interyerda Toshkentda bir lid taxminan $2, viloyatlarda $0,4; parda va uy to‘qimachiligida esa Toshkentda $0,81. Tibbiyot istisno: hududlar o‘rtasida farq deyarli yo‘q. Bu reklama ko‘rsatkichlari, sotuv hisoboti emas.
 
 Toshkentda ochayotgan tadbirkorga maslahat: hisobga viloyat emas, aynan poytaxt narxini qo‘ying, reklama radiusini mijoz haqiqatan yetib keladigan hudud bilan cheklang va murojaatga 30 daqiqada javob bering. Javob sekin bo‘lsa, raqib tezroq qo‘ng‘iroq qiladi. Reklama oldidan hisobingizni [bepul auditda](/ariza/) tekshirtirishingiz mumkin.
 

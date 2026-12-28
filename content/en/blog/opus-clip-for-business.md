@@ -61,7 +61,7 @@ Alternatives: manual editing, the phone app [Instagram's Edits app](/en/blog/ins
 
 ## From Level Marketing's experience: short clips from long video
 
-Level Marketing is a marketing agency in Tashkent, 3 years old. 30+ brands trust us, we have delivered more than 50 projects and managed over $700,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, 3 years old. 30+ brands trust us, we have delivered more than 200 projects and managed over $700,000 of ad budgets in Meta accounts.
 
 Our short-video rules came from transcribing about 3,000 of our own ad videos and comparing hook rate and hold rate. One conclusion applies to AI clippers too: the viewer stays or leaves in the first seconds. An auto-cut clip often starts mid-sentence, so the hook must be fixed by hand. We produce Reels in 48 hours. So before a clip goes out, we ask one person to read only the numbers: price, date and phone. It takes 3 minutes and costs less than explanations after a wrong price in an ad.
 

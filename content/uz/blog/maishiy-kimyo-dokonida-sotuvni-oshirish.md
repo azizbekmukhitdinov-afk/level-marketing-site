@@ -34,7 +34,7 @@ Tovarni brend bo‘yicha emas, vazifa bo‘yicha guruhlang: kir yuvish, idish, h
 
 ## Level Marketing tajribasi: hududingizdagi xaridorga yetish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz. Maishiy kimyo uchun alohida lid narxi statistikamiz yo‘q, shuning uchun raqam keltirmaymiz. Umumiy kuzatuv esa bor: reklama kabinetlarimizda ko‘pchilik nishalarda faqat Toshkent auditoriyasi butun mamlakatga nisbatan qimmatroq tushadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qilganmiz. Maishiy kimyo uchun alohida lid narxi statistikamiz yo‘q, shuning uchun raqam keltirmaymiz. Umumiy kuzatuv esa bor: reklama kabinetlarimizda ko‘pchilik nishalarda faqat Toshkent auditoriyasi butun mamlakatga nisbatan qimmatroq tushadi.
 
 Do‘konga bundan chiqadigan maslahat: reklamani do‘kon atrofidagi hududga qarating, yetkazib bera olmaydigan joyga pul sarflamang va e’londa manzil, ish vaqti hamda haqiqiy narxni yozing. Yozib qolganlarga 30 daqiqa ichida javob bering. Natijani kassada so‘rab tekshiring: «Bizni qayerdan bildingiz?» Reklama va do‘kon o‘rtasidagi bo‘shliqni ko‘rish uchun [bepul auditga yozing](/ariza/).
 

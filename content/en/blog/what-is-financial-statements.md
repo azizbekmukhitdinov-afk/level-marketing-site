@@ -64,7 +64,7 @@ Healthy levels depend on the industry and there is no single good value, so comp
 
 ## From Level Marketing's experience: plan against actual
 
-Level Marketing is a three-year-old Tashkent agency with more than 50 projects. Our process has six steps: brief and point A, strategy (plan versus actual), content, launch, optimisation and a point B report. As with finance, without a recorded starting point you cannot measure growth.
+Level Marketing is a three-year-old Tashkent agency with more than 200 projects. Our process has six steps: brief and point A, strategy (plan versus actual), content, launch, optimisation and a point B report. As with finance, without a recorded starting point you cannot measure growth.
 
 Across our ad accounts, the average lead-form cost in education is $1.59: $1.27 in Tashkent and $2.13 in the regions. It is advertising spend, not income. So view ad money as a separate line within expenses in your results statement and compare enquiries with sales. We present a monthly report in the client's office and suggest the same discipline inside your company. To review your figures from the advertising side, [request a free audit](/en/request/).
 

@@ -61,7 +61,7 @@ We do not quote outdoor prices: request them in writing and check the rules ([St
 
 ## From Level Marketing's experience: furniture, tools and courses
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and more than $700,000 of Meta ad budgets managed. We do not break our figures down by city; the figures below are averages for the "regions" and the whole country, not this city.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 200 projects and more than $700,000 of Meta ad budgets managed. We do not break our figures down by city; the figures below are averages for the "regions" and the whole country, not this city.
 
 Across our ad accounts there is a clear gap in cost per lead between Tashkent-only and country-wide targeting. For tool stores a Tashkent-only campaign costs $0.68 per lead and a country-wide one $0.45; for courses $1.58 and $0.55; for furniture about $2 in Tashkent and about $0.4 in the regions.
 

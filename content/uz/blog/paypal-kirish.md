@@ -70,7 +70,7 @@ Kompaniya pulini shaxsiy akkauntda yuritmang: xodim ketganda kirish huquqi ham u
 
 ## Level Marketing tajribasi: to‘lov savoli lidni yo‘qotmasin
 
-Level Marketing — Toshkentdagi 3 yillik agentlik, 50 dan ortiq loyihada qatnashganmiz. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda bitta lid o‘rtacha $1,89 turadi: hududlarda $1,33, Toshkentda $2,18. Bu reklama raqami, sotuv emas.
+Level Marketing — Toshkentdagi 3 yillik agentlik, 200 dan ortiq loyihada qatnashganmiz. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda bitta lid o‘rtacha $1,89 turadi: hududlarda $1,33, Toshkentda $2,18. Bu reklama raqami, sotuv emas.
 
 Chet ellik mijoz ariza qoldirib, «qanday to‘layman?» deb so‘rasa va javob ertaga kelsa, shu pul behuda ketadi. Maslahat: to‘lov usulini taklifning o‘zida yozing («bank o‘tkazmasi, invoys shu kuni») va PayPal’ni sinovdan o‘tkazmasdan reklama matniga qo‘shmang. Ulgurji savdoning onlayn kanali qanday qurilgani [TEH keysida](/blog/keys-teh-elektr-asboblar/). Reklamadan to‘lovgacha yo‘lingizni [bepul auditda](/ariza/) ko‘ramiz.
 

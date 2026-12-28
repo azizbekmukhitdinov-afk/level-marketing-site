@@ -114,7 +114,7 @@ Two more habits: arrows run only left to right or top to bottom, and every diamo
 
 ## From Level Marketing's experience: drawing the lead's path
 
-Level Marketing is a marketing agency in Tashkent. We have worked for 3 years, have more than 50 projects and 25+ specialists, and have managed more than $700,000 in ad budgets in Meta accounts. The path after the ad, the place where a lead gets lost, is the most useful subject for a diagram.
+Level Marketing is a marketing agency in Tashkent. We have worked for 3 years, have more than 200 projects and 25+ specialists, and have managed more than $700,000 in ad budgets in Meta accounts. The path after the ad, the place where a lead gets lost, is the most useful subject for a diagram.
 
 Our rules: we reply to a lead within 30 minutes, and in our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call. These steps belong in your diagram as separate blocks: "deadline passed, reminder sent".
 

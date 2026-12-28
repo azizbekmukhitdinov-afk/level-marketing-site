@@ -53,7 +53,7 @@ Begin by describing the work with [what is a business process](/en/blog/what-is-
 
 ## From Level Marketing's experience: a diagram shows the customer path
 
-Level Marketing is a marketing agency in Tashkent, working for 3 years on more than 50 projects. Our process has 6 steps: brief and point A, strategy, content, launch, optimisation, then report and point B. Drawn as one chart, it lets client and team see the next step.
+Level Marketing is a marketing agency in Tashkent, working for 3 years on more than 200 projects. Our process has 6 steps: brief and point A, strategy, content, launch, optimisation, then report and point B. Drawn as one chart, it lets client and team see the next step.
 
 We advise drawing the ad path separately: ad, enquiry, reply within 30 minutes, meeting, payment, with an owner and deadline on each arrow. Across our ad accounts a clinic lead averages $0.49, and with many enquiries it is easy to miss some. To analyse your process together, [book a free audit](/en/request/). Put the chart in a shared folder and after a week ask the team which step really goes differently; the best fixes usually come from that question.
 

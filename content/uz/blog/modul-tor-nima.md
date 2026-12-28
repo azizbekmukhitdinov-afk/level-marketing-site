@@ -68,7 +68,7 @@ Shartli misol. Do‘kon har hafta 5 slaydli karusel chiqaradi: mahsulot nomi yuq
 
 ## Level Marketing tajribasi: shablon tezlik beradi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Reelsni 48 soatda tayyorlaydigan tartibda takrorlanadigan narsani har safar yangidan o‘ylab o‘tirmaslik kerak, deb hisoblaymiz — muqova va postlar uchun to‘r ham shunday.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Reelsni 48 soatda tayyorlaydigan tartibda takrorlanadigan narsani har safar yangidan o‘ylab o‘tirmaslik kerak, deb hisoblaymiz — muqova va postlar uchun to‘r ham shunday.
 
 Maslahat: brend boshida bir varaqlik shablon tayyorlang: hoshiya, ustun, sarlavha joyi, logotip joyi va narx bloki. Keyin har bir material shu varaqdan boshlanadi. Bu dizaynerga ham, tasdiqlovchiga ham vaqt tejaydi: bahs joylashuv haqida emas, taklif haqida bo‘ladi. Mebel va uy tovarlari bo‘yicha reklama kabinetlarimizda lead-forma arizasi o‘rtacha $4.39 bo‘lgan; bunday qimmatroq nishada kreativ tartibli va tez o‘qiladigan bo‘lishi muhim. To‘r arizani o‘zi kafolatlamaydi, natijani sinov ko‘rsatadi. Shablonni jamoaning umumiy papkasida saqlashni ham unutmang.
 

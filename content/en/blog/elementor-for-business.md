@@ -101,7 +101,7 @@ For the market price of finished sites see [website cost in Uzbekistan](/en/blog
 
 ## From Level Marketing's experience: a form that brings leads, not noise
 
-We are Level Marketing, a marketing agency in Tashkent: 3 years, more than 50 projects, more than $700,000 of ad budgets managed in Meta ad accounts. A landing page on Elementor is only a container. What decides the result is what you put in it.
+We are Level Marketing, a marketing agency in Tashkent: 3 years, more than 200 projects, more than $700,000 of ad budgets managed in Meta ad accounts. A landing page on Elementor is only a container. What decides the result is what you put in it.
 
 From our ad accounts (averages across lead-form ads; these are ad numbers, not sales): in education a lead costs $1.59 on average, and a free first step such as a trial lesson or a master class makes leads several times cheaper. In furniture and interior the average is $4.39, the most expensive niche in our portfolio. For B2B and production a call button often works better than a form. The practical rules that follow:
 

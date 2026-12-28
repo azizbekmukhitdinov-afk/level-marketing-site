@@ -50,7 +50,7 @@ The fastest improvement here was not a raise but a stable schedule, which costs 
 
 ## From Level Marketing's experience: recognition built into the system
 
-Level Marketing is a 3-year-old agency in Tashkent with more than 25 specialists and over 50 projects. A specialist's bonus depends on the client renewing, so money (a base level) and recognition for results (esteem) meet in one place. The monthly report is presented in person at the client's office, which means results are spoken about rather than left in a file.
+Level Marketing is a 3-year-old agency in Tashkent with more than 25 specialists and over 200 projects. A specialist's bonus depends on the client renewing, so money (a base level) and recognition for results (esteem) meet in one place. The monthly report is presented in person at the client's office, which means results are spoken about rather than left in a file.
 
 This is our routine, not a ready recipe for every business. We advise explaining in writing, in advance, what a bonus is paid for, and counting returning clients as well as sales numbers. To put your team and marketing in order together, [request a free audit](/en/request/).
 

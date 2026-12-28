@@ -90,7 +90,7 @@ Eng zaif joy — vebinarga kelish va sotib olish. Bepul birinchi qadam (vebinar,
 
 ## Level Marketing tajribasi: kurs va o‘quv markazi lidlari
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Raqamlar reklama bo‘yicha, sotuv bo‘yicha emas.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Raqamlar reklama bo‘yicha, sotuv bo‘yicha emas.
 
 Ta’lim sohasida (maktablar, o‘quv markazlari, kurslar, trenerlar) portfelimizda 25+ loyiha bor. Meta lid-forma reklamasi bo‘yicha reklama kabinetlarimizdan o‘rtacha: taxminan $146 000 sarf, taxminan 92 000 lid, o‘rtacha lid narxi $1,59 (Toshkentda $1,27, viloyatlarda $2,13). Kurslar uchun Toshkent-only auditoriya butun mamlakatdan qimmatroq: $1,58 va $0,55.
 

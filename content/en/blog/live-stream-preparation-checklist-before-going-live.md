@@ -52,7 +52,7 @@ On YouTube, enabling live streaming for the first time can take up to 24 hours, 
 
 ## From Level Marketing's experience: plan for the leads afterwards
 
-Level Marketing has worked in Tashkent for three years, with more than 25 specialists and over 50 projects. Our working rule is to reply to a lead within 30 minutes. Questions arrive in a burst after a broadcast, so we advise naming the person who answers comments and messages during preparation. That person should log each name, phone number and question in one sheet, so nobody is forgotten the next day.
+Level Marketing has worked in Tashkent for three years, with more than 25 specialists and over 200 projects. Our working rule is to reply to a lead within 30 minutes. Questions arrive in a burst after a broadcast, so we advise naming the person who answers comments and messages during preparation. That person should log each name, phone number and question in one sheet, so nobody is forgotten the next day.
 
 Give that assistant a list of common questions and prices, and end the stream with one clear action such as filling in a form or calling. If you want ads to support the broadcast, [request a free audit](/en/request/). Selling during a broadcast is covered in [Live selling: selling via live streams on Instagram and TikTok](/en/blog/live-selling/).
 

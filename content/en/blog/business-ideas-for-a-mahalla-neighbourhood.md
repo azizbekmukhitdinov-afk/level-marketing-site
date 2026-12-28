@@ -60,7 +60,7 @@ Each order leaves 35,833 so‘m. If an order takes 2 hours, you earn about 17,90
 
 ## From Level Marketing's experience: advertising to people nearby
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects over 3 years and over 25 specialists. A neighbourhood outlet needs no big budget, but two points from our Meta accounts help. In most niches a Tashkent-only audience costs more than a country-wide one. And in education a free first step, such as a trial lesson or master class, makes a lead several times cheaper.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects over 3 years and over 25 specialists. A neighbourhood outlet needs no big budget, but two points from our Meta accounts help. In most niches a Tashkent-only audience costs more than a country-wide one. And in education a free first step, such as a trial lesson or master class, makes a lead several times cheaper.
 
 Our advice: a tutor or club can offer the first lesson free, while a baker or repairer should show samples and before-and-after photos. Start with the mahalla chat and business cards, switch on paid ads once order taking works, and reply within 30 minutes. To check your plan, [request a free audit](/en/request/).
 

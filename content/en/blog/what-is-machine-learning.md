@@ -48,7 +48,7 @@ Demand forecasting in retail, fraud detection in banking, product recommendation
 
 ## From Level Marketing's experience: give the ad algorithm a good signal
 
-Level Marketing is a Tashkent agency with more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. The platform's models learn from the signals we give them: who filled in a form, which video was watched to the end. We advise against setting a "cheap" goal without quality control; let the sales team rate the leads.
+Level Marketing is a Tashkent agency with more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. The platform's models learn from the signals we give them: who filled in a form, which video was watched to the end. We advise against setting a "cheap" goal without quality control; let the sales team rate the leads.
 
 The numbers show why. Across our accounts, an education lead targeted at Tashkent costs $1.27 and in the regions $2.13. The algorithm will find cheap leads, but only your own data says whether they suit you. We have also compared about 3,000 of our own ad videos by retention and lead cost.
 

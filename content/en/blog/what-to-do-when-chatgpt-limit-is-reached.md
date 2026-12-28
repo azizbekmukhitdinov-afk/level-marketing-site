@@ -47,7 +47,7 @@ If the chat no longer answers, copy the last good result by hand and add two or 
 
 ## From Level Marketing's experience: a limit should not stop the process
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects in three years. We turn a Reel around in 48 hours and answer a lead within half an hour. At that pace one service limit can stall the whole chain, so write down a no-AI route for every recurring task.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects in three years. We turn a Reel around in 48 hours and answer a lead within half an hour. At that pace one service limit can stall the whole chain, so write down a no-AI route for every recurring task.
 
 For example, never tie your reply to a customer enquiry to a chatbot limit. Keep ready answers on the phone and use the assistant in advance to improve them. The numbers explain why: across our ad accounts, the average cost of a lead-form lead for education businesses is $1.59. An enquiry you paid for should not wait until a limit resets.
 

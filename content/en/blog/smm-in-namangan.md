@@ -80,7 +80,7 @@ The shares are a starting point. After two months change them by your own saves 
 
 ## From Level Marketing's experience: education and retail numbers
 
-Level Marketing is a marketing agency in Tashkent, working for 3 years. We have 25+ specialists, 30+ brands trust us and we have done more than 50 projects. We do not break our figures down by city, so the numbers below are not for the city but averages for the «regions» as a whole.
+Level Marketing is a marketing agency in Tashkent, working for 3 years. We have 25+ specialists, 30+ brands trust us and we have done more than 200 projects. We do not break our figures down by city, so the numbers below are not for the city but averages for the «regions» as a whole.
 
 Meta lead-form numbers across our ad accounts (data up to November 2026):
 

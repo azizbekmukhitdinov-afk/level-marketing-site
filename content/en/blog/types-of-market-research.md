@@ -48,7 +48,7 @@ Exploratory work produces hypotheses when the problem is unclear. Descriptive wo
 
 ## From Level Marketing's experience: ads as measurement
 
-Level Marketing is a marketing agency in Tashkent that has worked on more than 50 projects and analysed about 3,000 of its own ad videos, transcribing them and comparing early retention with lead cost. Our video rules come from that analysis, which is quantitative research too.
+Level Marketing is a marketing agency in Tashkent that has worked on more than 200 projects and analysed about 3,000 of its own ad videos, transcribing them and comparing early retention with lead cost. Our video rules come from that analysis, which is quantitative research too.
 
 We suggest a business owner test two different offers on a small budget and then read lead cost together with call results. Across our ad accounts the average lead cost was $0.39 in electronics and tools stores, $2.02 in real estate and $4.39 in furniture. These are averages and do not mean sales. To agree on a test plan for your niche, [book a free audit](/en/request/). Write the figures down each week so the next round starts from facts, not memory.
 

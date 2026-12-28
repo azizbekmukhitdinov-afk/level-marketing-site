@@ -101,7 +101,7 @@ A separate plan for the New Year period is in [New Year content plan: 8 weeks fr
 
 ## From Level Marketing's experience: content for clothes and kids' goods
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. We have worked with more than 5 clothing, kids' goods and jewellery businesses, so we know the typical clothing-store problem well: the goods are beautiful but the content is monotonous.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta ad accounts. We have worked with more than 5 clothing, kids' goods and jewellery businesses, so we know the typical clothing-store problem well: the goods are beautiful but the content is monotonous.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. For a content plan the takeaway is simple: the first seconds of a video should show the buyer's problem, not the item ("size did not fit?", "what do I wear this dress with?"), otherwise people do not watch to the end. That is why almost every Reels in the table above starts with a question or a problem.
 

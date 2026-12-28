@@ -88,7 +88,7 @@ Eng yaxshi tartib: avval chat yordamchida reja va matnni tayyorlang, so‘ng sla
 
 ## Level Marketing tajribasi: taqdimot sotuvda
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Mijoz oldida taqdimot qilish bizning kundalik ishimiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Mijoz oldida taqdimot qilish bizning kundalik ishimiz.
 
 Eng muhim amaliyotimiz: oylik hisobotni mijozning ofisida shaxsan taqdim etamiz. Shuning uchun hisobot slaydi «nima qildik» emas, «nima o‘zgardi va keyingi oy nima qilamiz» degan savolga javob berishi kerak. Yuqoridagi 20-prompt aynan shu mantiqda yozilgan.
 

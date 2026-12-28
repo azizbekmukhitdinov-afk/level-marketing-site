@@ -61,7 +61,7 @@ One offer and one action per message. Split lists by interest.
 
 ## From Level Marketing's experience: quality over size
 
-Level Marketing is a Tashkent agency with three years of work, more than 50 projects and over 30 brands that trust us. We work to a 30-minute reply rule, and the AI assistant in our CRM reminds the team about leads with no call.
+Level Marketing is a Tashkent agency with three years of work, more than 200 projects and over 30 brands that trust us. We work to a 30-minute reply rule, and the AI assistant in our CRM reminds the team about leads with no call.
 
 Schedule sends for hours when a salesperson is at work and can answer; if the reply arrives a day later, interest cools and the preparation is wasted. Fewer messages with a fast answer beat frequent ones left unattended.
 

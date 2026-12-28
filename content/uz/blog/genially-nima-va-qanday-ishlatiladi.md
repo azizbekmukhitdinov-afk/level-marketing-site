@@ -46,7 +46,7 @@ Katalogni e’lon qilishdan oldin havola orqali kelgan savollarga kim va qaysi s
 
 ## Level Marketing tajribasi: chiroyli emas, so‘rov keltiradigan
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi mebel va interyerda 4,39 dollar, interyer dizayni eng qimmat yo‘nalish bo‘lsa, tayyor mebel va matraslar 0,2–3 dollar atrofida. Direktga xabar taxminan 1,2 dollar. Bu reklama raqamlari, sotuv emas.
+Level Marketing Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi mebel va interyerda 4,39 dollar, interyer dizayni eng qimmat yo‘nalish bo‘lsa, tayyor mebel va matraslar 0,2–3 dollar atrofida. Direktga xabar taxminan 1,2 dollar. Bu reklama raqamlari, sotuv emas.
 
 Shuning uchun maslahatimiz: interaktiv materialni yaratishdan oldin ko‘ruvchi nima qilishi kerakligini belgilang — qo‘ng‘iroq, forma yoki xabar. Animatsiya ko‘p bo‘lsa, odam shu tugmani topolmaydi. Reklamadan bosilganda sahifa telefonda tez ochilsin. Katalog yoki landingingizni [bepul auditda](/ariza/) birga ko‘rib chiqamiz. Qaysi manbadan kelgan ko‘ruvchi shu tugmani ko‘proq bosishini ham yozib boring, shunda nimani takrorlashni bilasiz.
 

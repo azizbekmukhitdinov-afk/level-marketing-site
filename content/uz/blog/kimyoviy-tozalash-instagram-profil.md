@@ -92,7 +92,7 @@ Yangi profil bo‘sh ko‘rinmasligi uchun avval 9 ta post joylang:
 
 ## Level Marketing tajribasi: profil — reklamadan keyingi birinchi sahifa
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Kimyoviy tozalash bo‘yicha o‘rtacha lid narxi ko‘rsatkichimiz yo‘q, shuning uchun boshqa soha raqamini bu yerga qo‘shmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Kimyoviy tozalash bo‘yicha o‘rtacha lid narxi ko‘rsatkichimiz yo‘q, shuning uchun boshqa soha raqamini bu yerga qo‘shmaymiz.
 
 Profil haqida bizning amaliy tajribamiz shunday: reklamani ko‘rgan odam ko‘pincha avval profilga kiradi, shuning uchun reklama bilan profil bir xil gapirishi kerak. Reklamada «surat bo‘yicha narx» va’dasi bo‘lsa, biosda ham shu bo‘lsin, havola esa shu harakatga olib borsin. O‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib solishtirganimizda, birinchi soniyalarda aniq ko‘ringan taklif ko‘proq natija berganini ko‘rdik; profilda ham xuddi shu mantiq: birinchi ekranda nima, qayerda, qanday buyurtma berish ko‘rinsin.
 

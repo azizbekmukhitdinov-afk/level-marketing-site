@@ -55,7 +55,7 @@ Pronunciation matters: clusters of consonants lead children to mangle a name. Sh
 
 ## From Level Marketing's experience: education and trust
 
-Level Marketing is a three-year-old Tashkent agency with more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We have more than 25 education projects, with an average lead cost of about $1.59 in our accounts; we have no separate kindergarten figure, so we will not promise one. In education we have noticed that a free first step, such as an open day or trial session, makes enquiring easier. We suggest the same to kindergartens: make an open day the first event where the new name is heard, and reply to requests the same day. For ads and profiles, [request a free audit](/en/request/). One more tip: include the kindergarten's name, address and open-day date in every reply to an enquiry.
+Level Marketing is a three-year-old Tashkent agency with more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. We have more than 25 education projects, with an average lead cost of about $1.59 in our accounts; we have no separate kindergarten figure, so we will not promise one. In education we have noticed that a free first step, such as an open day or trial session, makes enquiring easier. We suggest the same to kindergartens: make an open day the first event where the new name is heard, and reply to requests the same day. For ads and profiles, [request a free audit](/en/request/). One more tip: include the kindergarten's name, address and open-day date in every reply to an enquiry.
 
 ## Official requirements
 

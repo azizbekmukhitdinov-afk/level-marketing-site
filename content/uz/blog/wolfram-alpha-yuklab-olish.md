@@ -59,7 +59,7 @@ Ilovada xatolar ko‘pincha yozuvdan chiqadi. Daraja uchun `^`, bo‘lish uchun 
 
 ## Level Marketing tajribasi: telefondagi hisob qayerda foydali
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, portfelida 50 dan ortiq loyiha. Tadbirkorga maslahatimiz: kalkulyator ilovasi telefonda turishining foydasi u uchrashuvda, do‘konda yoki ombor oldida ishlatilsa seziladi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, portfelida 200 dan ortiq loyiha. Tadbirkorga maslahatimiz: kalkulyator ilovasi telefonda turishining foydasi u uchrashuvda, do‘konda yoki ombor oldida ishlatilsa seziladi.
 
 Bitta tayyor qoida yozib oling: ariza narxining yuqori chegarasi = bir sotuvdan marja × arizaning sotuvga aylanish ulushi. Shartli misol: marja 150 000 so‘m, har 8 arizadan bittasi xaridor bo‘lsa, `150000/8` = 18 750 so‘m. Reklamadagi ariza bundan qimmatlashsa, taklif, sotuv suhbati yoki auditoriyani qayta ko‘rish kerak. Kursni esa bank yoki Markaziy bankdan oling va dollar hisobini o‘sha kurs bilan qiling. Raqamlaringizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

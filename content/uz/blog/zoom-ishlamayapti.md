@@ -69,7 +69,7 @@ Shoshilinch holatda faylni chatga yoki messenjerga yuboring va har kim o‘zida 
 
 ## Level Marketing tajribasi: mijoz uchrashuvi bitta dasturga bog‘lanmasin
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyihada ishlaganmiz. Oylik hisobotni mijoz ofisiga borib topshiramiz, lekin masofadagi uchrashuvlar uchun har qanday jamoaga bitta qoidani maslahat beramiz: zaxira yo‘li oldindan yozilgan bo‘lsin.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyihada ishlaganmiz. Oylik hisobotni mijoz ofisiga borib topshiramiz, lekin masofadagi uchrashuvlar uchun har qanday jamoaga bitta qoidani maslahat beramiz: zaxira yo‘li oldindan yozilgan bo‘lsin.
 
 Taklif xabariga uchta narsa qo‘shing: havola, sizning telefon raqamingiz va «ulanolmasangiz, 5 daqiqadan keyin o‘zim qo‘ng‘iroq qilaman» degan jumla. Sotuv suhbatida bu ayniqsa muhim: reklamadan kelgan odam dastur bilan kurashib o‘tirmaydi, shunchaki ketadi. Bizda arizaga javob berish me’yori 30 daqiqa. Taqdimot faylini ham oldindan yuboring, shunda ekran ulashish ishlamasa ham suhbat davom etadi. Arizadan suhbatgacha bo‘lgan yo‘lingizni tekshirishni istasangiz, [bepul auditga yoziling](/ariza/).
 

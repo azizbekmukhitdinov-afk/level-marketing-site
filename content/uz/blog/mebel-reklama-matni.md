@@ -119,7 +119,7 @@ Formaga “qaysi xona?” va “byudjet oralig‘i” savollarini qo‘shsangiz,
 
 ## Level Marketing tajribasi: mebel reklamasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Mebel va interyer yo‘nalishida 20 dan ortiq loyihamiz bor (uy buyumlari bilan). Quyidagilar reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma reklamasi raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend, 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Mebel va interyer yo‘nalishida 20 dan ortiq loyihamiz bor (uy buyumlari bilan). Quyidagilar reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma reklamasi raqamlari, sotuv emas.
 
 | Yo‘nalish | Xarajat | Lidlar | O‘rtacha lid narxi |
 |---|---|---|---|

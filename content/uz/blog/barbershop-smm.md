@@ -70,7 +70,7 @@ Saytmi, tayyor yozilish xizmatmi — bu alohida savol, uni [barbershop uchun say
 
 ## Level Marketing tajribasi: xizmat biznesida SMM nimani o‘lchaydi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Barbershop uchun alohida raqamlar keltirmaymiz: bu soha bo‘yicha o‘rtacha lid narxi yo‘q va soxta raqam yozmaymiz. Lekin yaqin xizmat sohalari bilan ishlash tajribamizdan bir necha qoidamiz bor.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend ishonadi, 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Barbershop uchun alohida raqamlar keltirmaymiz: bu soha bo‘yicha o‘rtacha lid narxi yo‘q va soxta raqam yozmaymiz. Lekin yaqin xizmat sohalari bilan ishlash tajribamizdan bir necha qoidamiz bor.
 
 Birinchisi: o‘z reklama videolarimizdan taxminan 3 000 tasini ochib, ularning hook va ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirganmiz. Shundan chiqqan qoida barbershopga ham mos: video birinchi soniyalarda natijani ko‘rsatsin, keyin jarayonni. Shuning uchun yuqoridagi jadvalda hook har doim natija kadridan boshlanadi.
 

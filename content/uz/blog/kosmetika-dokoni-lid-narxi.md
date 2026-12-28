@@ -94,7 +94,7 @@ Bu faqat tartib haqida tasavvur: arzon takroriy xaridli tovar odatda yuqori chek
 
 ## Level Marketing tajribasi: lid narxini qanday o‘qiymiz
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Kosmetika do‘konlari uchun alohida lid narxi raqamini e’lon qilmaymiz, shuning uchun bu yerda raqam yo‘q; faqat usul va qoidalar.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Kosmetika do‘konlari uchun alohida lid narxi raqamini e’lon qilmaymiz, shuning uchun bu yerda raqam yo‘q; faqat usul va qoidalar.
 
 - **Arzon lid hali yaxshi lid emas.** CPL bilan birga murojaatga javob berilganmi, nechta lid sifatli bo‘lgani va sotuv qaysi bosqichda turganini ham ko‘ring. Biz hisobotni har oy mijozning ofisida shaxsan taqdim etamiz.
 - **Javob 30 daqiqada.** Lid narxi qanchalik past bo‘lmasin, kech javob uni isrofga aylantiradi. Shu sababli lidga 30 daqiqa ichida javob beramiz.

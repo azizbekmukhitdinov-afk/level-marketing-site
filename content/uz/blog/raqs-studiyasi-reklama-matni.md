@@ -65,7 +65,7 @@ Videoli reklama bo‘lsa, matn video bilan takrorlanmasin: videoda ko‘rinadiga
 
 ## Level Marketing tajribasi: matndan oldin taklif
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet tajribasi bor. Raqs studiyalari bo‘yicha alohida o‘rtacha raqamimiz yo‘q, shuning uchun u haqda raqam aytmaymiz. Qo‘shni soha — ta’lim; quyidagi raqamlar ta’lim bo‘yicha **qo‘shni benchmark**, raqs studiyasi natijasi emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet tajribasi bor. Raqs studiyalari bo‘yicha alohida o‘rtacha raqamimiz yo‘q, shuning uchun u haqda raqam aytmaymiz. Qo‘shni soha — ta’lim; quyidagi raqamlar ta’lim bo‘yicha **qo‘shni benchmark**, raqs studiyasi natijasi emas.
 
 Ta’limda 25 dan ortiq loyiha bo‘lib, lid-formali reklamada o‘rtacha lid narxi reklama kabinetlarimiz bo‘yicha $1,59 ga teng. Eng muhim kuzatuvimiz: bepul birinchi qadam (sinov dars, master-klass) lidni bir necha barobar arzonlashtiradi. Matn yozuvchi uchun bu shuni anglatadi: matn qanchalik chiroyli bo‘lmasin, agar taklif “abonement sotib oling” bo‘lsa, birinchi dars taklif qilingan matn undan yutadi. Shuning uchun quyidagi 10 matnning yettitasi birinchi darsga qaratilgan.
 

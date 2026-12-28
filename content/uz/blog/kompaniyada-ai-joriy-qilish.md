@@ -54,7 +54,7 @@ Ikkita bo‘limni bir vaqtda olmang. Ma’lumoti tartibli va rahbari qiziqayotga
 
 ## Level Marketing tajribasi: AI mavjud jarayonga ulanadi
 
-Level Marketing 3 yildan beri Toshkentda ishlaydi va 50 dan ortiq loyiha qilgan. Bizda ish 6 bosqichli tartibda boradi: brif, strategiya, kontent, ishga tushirish, optimizatsiya va hisobot. O‘z CRM’imizda esa sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan lidlarni eslatadigan AI yordamchi ishlaydi. Ya’ni AI alohida loyiha sifatida emas, allaqachon yuritiladigan jarayon ichida ishlaydi.
+Level Marketing 3 yildan beri Toshkentda ishlaydi va 200 dan ortiq loyiha qilgan. Bizda ish 6 bosqichli tartibda boradi: brif, strategiya, kontent, ishga tushirish, optimizatsiya va hisobot. O‘z CRM’imizda esa sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan lidlarni eslatadigan AI yordamchi ishlaydi. Ya’ni AI alohida loyiha sifatida emas, allaqachon yuritiladigan jarayon ichida ishlaydi.
 
 Shu nuqtai nazardan maslahatimiz: avval jarayonni qog‘ozda tartibga soling, keyin unga AI qo‘shing. Lidlar turli telefon va chatlarda sochilib yotsa, eng aqlli model ham ularni topa olmaydi. Qaysi joydan boshlashni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

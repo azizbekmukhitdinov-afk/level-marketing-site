@@ -62,7 +62,7 @@ Manbalar: [Claude akkauntiga kirish](https://support.claude.com/en/articles/1318
 
 ## Level Marketing tajribasi: akkaunt kimning qo‘lida
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil ishlaydi, 50 dan ortiq loyiha qilganmiz. Jamoa bilan ishlashdan chiqqan bitta amaliy qoida: ish akkauntlari xodimning shaxsiy pochtasiga emas, kompaniya nazoratidagi manzilga ochiladi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil ishlaydi, 200 dan ortiq loyiha qilganmiz. Jamoa bilan ishlashdan chiqqan bitta amaliy qoida: ish akkauntlari xodimning shaxsiy pochtasiga emas, kompaniya nazoratidagi manzilga ochiladi.
 
 Claude’da parol yo‘q, kirish kaliti — pochta yoki Google akkaunti. Demak, pochta kimniki bo‘lsa, suhbatlar va yuklangan fayllar ham o‘shaniki. Xodim ketganda bo‘sh qolmaslik uchun uchta narsani yozib qo‘ying: akkaunt qaysi manzilda, qaysi usulda ochilgan va tasdiqlash raqami kimniki. Raqamni keyin almashtirib bo‘lmaydi, shuning uchun uzoq ishlatiladigan raqam tanlang.
 

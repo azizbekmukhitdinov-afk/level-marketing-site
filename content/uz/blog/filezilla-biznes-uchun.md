@@ -83,7 +83,7 @@ Shartli misol: sayt 1,2 GB ≈ 9 830 Mbit. Tezlik 40 Mbit/s bo‘lsa, ko‘chiri
 
 ## Level Marketing tajribasi: sayt topshirishda tartib
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 30+ brend bizga ishonadi va 50+ loyiha olib borganmiz. Saytga fayl yuklash texnik ish, lekin biznes natijasi uning ortida: reklama kelgan odam shu sahifaga tushadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 30+ brend bizga ishonadi va 200+ loyiha olib borganmiz. Saytga fayl yuklash texnik ish, lekin biznes natijasi uning ortida: reklama kelgan odam shu sahifaga tushadi.
 
 Faktlarimizdan tadbirkor uchun amaliy qoidalar:
 

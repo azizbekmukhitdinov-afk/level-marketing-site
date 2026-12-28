@@ -58,7 +58,7 @@ Higher volume cuts unit cost only if everything sells. See [how to calculate cos
 
 ## From Level Marketing's experience: customers for a manufacturer
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects. Our portfolio has more than 10 in B2B and production. Across our ad accounts the average Meta lead-form cost in this field is $1.89, $1.33 in the regions and $2.18 in Tashkent. These are ad figures, not sales.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects. Our portfolio has more than 10 in B2B and production. Across our ad accounts the average Meta lead-form cost in this field is $1.89, $1.33 in the regions and $2.18 in Tashkent. These are ad figures, not sales.
 
 Practical advice: in B2B, test a call button instead of a form; it often works better. In job production show the portfolio and lead times; in batch and mass, the minimum order and delivery. For wholesale see the [TEH case](/en/blog/case-teh-power-tools/). We can review your workshop's channel in a [free audit](/en/request/), and make replying within 30 minutes a habit.
 

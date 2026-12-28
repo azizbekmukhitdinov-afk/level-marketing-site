@@ -60,7 +60,7 @@ More on request structure in [ready ChatGPT prompts](/en/blog/chatgpt-prompts/).
 
 ## From Level Marketing's experience: a clear requirement is easy to check
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects. We studied about 3,000 of our own ad videos, transcribed them and compared hook rate, hold rate and lead cost, and our rules for openings and video length come from that. The lesson is simple: when a requirement is stated precisely, results can be compared.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects. We studied about 3,000 of our own ad videos, transcribed them and compared hook rate, hold rate and lead cost, and our rules for openings and video length come from that. The lesson is simple: when a requirement is stated precisely, results can be compared.
 
 Do the same with instructions: instead of "write well", give measurable conditions, such as the first sentence answering the question, three versions and a word limit. If you would like your ad copy and scripts reviewed, [request a free audit](/en/request/). For instance, with the rule "each variant opens with one concrete offer", you can lay three ad texts side by side, see which answers the reader's question fastest and then sharpen the requirement.
 

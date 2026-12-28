@@ -61,7 +61,7 @@ Rekvizitlar maxfiy parol emas, lekin ular asosida soxta to‘lov xati yoki hisob
 
 ## Level Marketing tajribasi: rekvizit xatosi ishni to‘xtatadi
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Huquqiy, buxgalteriya va biznes xizmatlari sohasidagi 5 dan ortiq biznes bilan ishlaganmiz. Bizda har bir loyiha brifdan boshlanadi; mijoz ma’lumotlarini boshida to‘liq yig‘ish keyingi hujjat va hisobot ishini tezlashtiradi.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Huquqiy, buxgalteriya va biznes xizmatlari sohasidagi 5 dan ortiq biznes bilan ishlaganmiz. Bizda har bir loyiha brifdan boshlanadi; mijoz ma’lumotlarini boshida to‘liq yig‘ish keyingi hujjat va hisobot ishini tezlashtiradi.
 
 Maslahatimiz: rekvizit kartochkasini brifga ilova qiling. Shunda shartnoma, hisob-faktura va reklama kabineti sozlamalaridagi nom va STIR mos tushadi. Reklama hisobotingiz va ma’lumotlar tartibini birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

@@ -76,7 +76,7 @@ Illustrative example: a small learning centre makes 10 FAQ videos. If the Pro pl
 
 ## From Level Marketing's experience: short video and AI characters
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. We judge video not by beauty but by whether it holds the viewer.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and more than $700,000 of ad budgets managed in Meta accounts. We judge video not by beauty but by whether it holds the viewer.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate (does the opening stop the scroll), hold rate (do people watch on) and lead cost; our rules on hooks and video length came from that analysis. So our rule for a talking character is this: it can catch attention in the first seconds, but if it does not state the offer clearly and briefly, it will not hold.
 

@@ -52,7 +52,7 @@ Narx segmenti «qancha to‘laydi» degan savolga javob beradi, mijoz segmenti e
 
 ## Level Marketing tajribasi: narx darajasi va ariza narxi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha mebel va interyer sohasida lid narxi 4,39 dollar. Ichida farq katta: interyer dizayni eng qimmat, tayyor mebel va matraslar 0,2–3 dollar, shaxsiy xabar esa taxminan 1,2 dollar. Ko‘pchilik nishalarda faqat Toshkent auditoriyasi butun mamlakatdan qimmatroq tushadi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassis bilan 200 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha mebel va interyer sohasida lid narxi 4,39 dollar. Ichida farq katta: interyer dizayni eng qimmat, tayyor mebel va matraslar 0,2–3 dollar, shaxsiy xabar esa taxminan 1,2 dollar. Ko‘pchilik nishalarda faqat Toshkent auditoriyasi butun mamlakatdan qimmatroq tushadi.
 
 Bu raqamlar sotuv emas, reklama ko‘rsatkichi. Lekin amaliy xulosa bor: qimmat va buyurtmali taklif uchun arizaning o‘zi ham qimmatroq bo‘lishi mumkin, shuni byudjetga qo‘shing. Segmentingizni reklamada qanday ko‘rsatishni bilmoqchi bo‘lsangiz, [bepul audit so‘rang](/ariza/). Arizaga javob bergan xodim ham narx darajasiga mos gapirsin: premium mijozga shoshilinch chegirma taklif qilish ishonchni tushiradi.
 

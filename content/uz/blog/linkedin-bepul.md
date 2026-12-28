@@ -66,7 +66,7 @@ LinkedIn Learning sertifikati kursni tugatganingizni ko‘rsatadi, lekin u diplo
 
 ## Level Marketing tajribasi: avval bepul imkoniyatni to‘liq ishlating
 
-Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentligi: 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Obuna sotib olishdan oldin bir oy bepul akkaunt bilan ishlashni maslahat beramiz va oddiy hisob yuritishni taklif qilamiz.
+Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentligi: 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Obuna sotib olishdan oldin bir oy bepul akkaunt bilan ishlashni maslahat beramiz va oddiy hisob yuritishni taklif qilamiz.
 
 Har hafta uch raqamni yozing: nechta kerakli odamga so‘rov yubordingiz, nechtasi javob berdi, nechta uchrashuv chiqdi. Agar muammo javob yo‘qligida bo‘lsa, Premium uni hal qilmaydi, sarlavha va birinchi xabarni o‘zgartirish kerak. Agar aynan kerakli odamga yozolmayotgan bo‘lsangiz, pullik imkoniyatni sinab ko‘rish mantiqli. Arizalarni boshqa kanallardan ham olayotgan bo‘lsangiz, ularni bitta jadvalda solishtiring: qaysi biri haqiqiy suhbatga aylanyapti. Marketingingizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

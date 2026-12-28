@@ -44,7 +44,7 @@ Instagram is not the main channel, but a 3–5 km radius ad before the season he
 
 ## From Level Marketing's experience: advertising a local service
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects. We have no separate average lead cost for tyre shops, so measure your own results: calls from maps, cars that arrive, seasonal bookings. Across our accounts a Tashkent audience costs more than country-wide in many niches, but a tyre shop only benefits from a small radius, so a cheap broad audience is misleading. We produce Reels within 48 hours, which helps launch an ad before the season. We suggest replying to enquiries within 30 minutes, and for this service even faster. Prepare one video and one text before the season, then count arriving cars by channel every week. For a free consultation, [send a request](/en/request/).
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects. We have no separate average lead cost for tyre shops, so measure your own results: calls from maps, cars that arrive, seasonal bookings. Across our accounts a Tashkent audience costs more than country-wide in many niches, but a tyre shop only benefits from a small radius, so a cheap broad audience is misleading. We produce Reels within 48 hours, which helps launch an ad before the season. We suggest replying to enquiries within 30 minutes, and for this service even faster. Prepare one video and one text before the season, then count arriving cars by channel every week. For a free consultation, [send a request](/en/request/).
 
 ## Messages to copy
 

@@ -54,7 +54,7 @@ Formula: **cost per lead = ad spend ÷ people who left contacts after the quiz**
 
 ## From Level Marketing's experience: good questions, fast reply
 
-We are a three-year-old Tashkent marketing agency with more than 50 projects and over $700,000 of Meta ad budgets managed. Across our accounts the average cost per lead in furniture and interiors is $4.39, with interior design the most expensive. In pricier niches, filtering people with good questions saves sales time.
+We are a three-year-old Tashkent marketing agency with more than 200 projects and over $700,000 of Meta ad budgets managed. Across our accounts the average cost per lead in furniture and interiors is $4.39, with interior design the most expensive. In pricier niches, filtering people with good questions saves sales time.
 
 Our advice: before launch write down where answers go and who calls back and how fast; we try to reply to a lead within 30 minutes. Do not ask again on the call what the person already told you. We can draft quiz questions for your niche in a [free audit](/en/request/). Start with a small budget, review lead quality weekly and change the questions accordingly.
 

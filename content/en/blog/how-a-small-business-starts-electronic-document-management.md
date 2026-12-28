@@ -52,7 +52,7 @@ Suppose 120 documents a month, each taking 8 minutes to print, sign and send: 96
 
 ## From Level Marketing's experience: order before software
 
-Level Marketing is a three-year-old Tashkent marketing agency with more than 25 specialists and over 50 projects. We run our own CRM, where an AI assistant checks the quality of sales calls and reminds about leads with no call. We present the monthly report in person at the client's office.
+Level Marketing is a three-year-old Tashkent marketing agency with more than 25 specialists and over 200 projects. We run our own CRM, where an AI assistant checks the quality of sales calls and reminds about leads with no call. We present the monthly report in person at the client's office.
 
 Our advice: a digital system does not remove disorder. First write down who drafts, who checks, who signs and where it is stored, then pick the tool. To review your digital channels and ad reporting, [request a free audit](/en/request/).
 

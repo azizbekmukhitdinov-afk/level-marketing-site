@@ -70,7 +70,7 @@ The table is illustrative. A low price with a vague answer often costs more.
 
 ## From Level Marketing's experience: what product advertising rests on
 
-Level Marketing is a Tashkent agency with three years and more than 50 projects. Across our Meta accounts an electronics and tool store lead averaged $0.39, and $0.16–0.47 with instalments. A separate example: a tool store paid $0.68 in Tashkent against $0.45 country-wide. A public example is the [iComfort case](/en/blog/case-icomfort/). These are ad enquiries, not a sales promise.
+Level Marketing is a Tashkent agency with three years and more than 200 projects. Across our Meta accounts an electronics and tool store lead averaged $0.39, and $0.16–0.47 with instalments. A separate example: a tool store paid $0.68 in Tashkent against $0.45 country-wide. A public example is the [iComfort case](/en/blog/case-icomfort/). These are ad enquiries, not a sales promise.
 
 Our advice for imported goods: prepare the creative before the batch arrives, film the product in real use and reply within 30 minutes. Do not advertise more than you have in stock. To check the math together, request a [free audit](/en/request/).
 

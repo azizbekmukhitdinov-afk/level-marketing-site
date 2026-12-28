@@ -68,7 +68,7 @@ Google’ning [foydalanuvchi kontenti qoidalariga](https://support.google.com/co
 
 ## Level Marketing tajribasi: ishonch tizim bilan yig‘iladi
 
-Level Marketing — Toshkentdagi marketing agentligi, bizga 30 dan ortiq brend ishonadi va 50 dan ortiq loyihada ishlaganmiz. Ishimizning bir qoidasi — oylik hisobotni mijoz ofisida yuzma-yuz taqdim etish: shunday uchrashuvda nima yoqqani va nima yoqmagani tez aytiladi.
+Level Marketing — Toshkentdagi marketing agentligi, bizga 30 dan ortiq brend ishonadi va 200 dan ortiq loyihada ishlaganmiz. Ishimizning bir qoidasi — oylik hisobotni mijoz ofisida yuzma-yuz taqdim etish: shunday uchrashuvda nima yoqqani va nima yoqmagani tez aytiladi.
 
 Reklama kabinetlarimiz bo‘yicha klinika va tibbiyot yo‘nalishida taxminan 132 000 ta lid-forma arizasi o‘rtacha 0,49 dollardan tushgan. Bu reklama natijasi, sotuv emas, ammo arizalar ko‘p bo‘lganda ularning bir qismi tanlashdan oldin fikr qidiradi. Maslahatimiz: sharh so‘rovini jarayonning bir bosqichi qiling, CRMda «sharh so‘raldi» belgisini qo‘ying va javobni bir kun ichida yozing. Ochiq maydonlardagi obro‘ va reklama yo‘lini [bepul audit](/ariza/)da birga ko‘ramiz. Qaysi filial yoki xizmatda sharh kam yig‘ilayotganini ham shu belgi orqali ko‘rasiz va o‘sha joyda so‘rov paytini o‘zgartirasiz.
 

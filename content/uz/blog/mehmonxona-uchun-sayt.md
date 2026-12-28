@@ -80,7 +80,7 @@ Ko‘p tilli saytni texnik jihatdan to‘g‘ri sozlash — [ko‘p tilli sayt v
 
 ## Level Marketing tajribasi: mehmonxona va turizm sayti
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend ishonadi va 50 dan ortiq loyiha qilingan. Restoran, oziq-ovqat va mehmonxona sohasidagi 10 dan ortiq biznes bilan ishlaganmiz. Bu soha bo‘yicha ishonchli lid narxini aytmaymiz: ma’lumot yetarli emas, shuning uchun faqat tajribani aytamiz.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend ishonadi va 200 dan ortiq loyiha qilingan. Restoran, oziq-ovqat va mehmonxona sohasidagi 10 dan ortiq biznes bilan ishlaganmiz. Bu soha bo‘yicha ishonchli lid narxini aytmaymiz: ma’lumot yetarli emas, shuning uchun faqat tajribani aytamiz.
 
 Bu tajribadan uchta amaliy qoida.
 

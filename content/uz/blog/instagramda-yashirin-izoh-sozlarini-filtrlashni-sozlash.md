@@ -46,7 +46,7 @@ Ro‘yxatga o‘zbekcha so‘zlarning kirill yozuvidagi variantini ham qo‘shin
 
 ## Level Marketing tajribasi: izoh ham ariza manbai
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Ish standartimizdan biri — arizaga 30 daqiqa ichida javob berish, shuning uchun reklama ostidagi savolni ham ariza deb qarashni maslahat beramiz. Keng filtr qo‘yilsa, narx so‘ragan odam ko‘rinmay qoladi.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Ish standartimizdan biri — arizaga 30 daqiqa ichida javob berish, shuning uchun reklama ostidagi savolni ham ariza deb qarashni maslahat beramiz. Keng filtr qo‘yilsa, narx so‘ragan odam ko‘rinmay qoladi.
 
 Buni raqam bilan o‘ylab ko‘ring: reklama kabinetlarimiz bo‘yicha o‘rtacha bitta lid elektronika va asbob do‘konlarida 0,39 dollar, B2B va ishlab chiqarishda 1,89 dollar turadi (lid-forma reklamasi). Izohdagi savol esa to‘lab olingan e’tibor ustiga keladi. Filtrni yoqqaningizdan keyin yashirilgan izohlarni har hafta ko‘zdan kechiring va adashib tushgan savollarga javob yozing. Bu besh daqiqalik ish, lekin uni aniq bir xodimga biriktirmasangiz, hech kim qilmaydi. Arizalar yo‘lini birga tekshirishni istasangiz, [bepul auditga yoziling](/ariza/).
 

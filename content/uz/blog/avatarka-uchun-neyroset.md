@@ -69,7 +69,7 @@ Yana uchta tipik xato: barmoq va quloq shakli, begona odamning «o‘xshash» yu
 
 ## Level Marketing tajribasi: shaxsiy brend avatari va birinchi taassurot
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi. Jamoamizda 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi. Jamoamizda 25 dan ortiq mutaxassis bor, 200 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjetni boshqarganmiz.
 
 Shaxsiy brend loyihalarimiz (yuristlar, shifokorlar, ekspertlar) 5 tadan oshadi. Bu yo‘nalishda biz bir narsani aniq ko‘ramiz: odam sizni avval kichik doirada ko‘radi — lentada, chatlar ro‘yxatida, izohlarda. Shu paytda u «bu mutaxassis ishonchlimi» degan bahoni beradi.
 

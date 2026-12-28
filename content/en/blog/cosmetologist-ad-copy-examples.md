@@ -108,7 +108,7 @@ Instead of reviews and before-and-after: the procedure in progress (hands and to
 
 ## From Level Marketing's experience: what we know about advertising medical services
 
-Level Marketing is a marketing agency in Tashkent. We are 3 years old, with 50+ projects and 30+ brands behind us, and we have managed more than $700,000 in ad budgets. For cosmetology on its own we do not publish a separate lead cost, but we do have numbers for medicine in general.
+Level Marketing is a marketing agency in Tashkent. We are 3 years old, with 200+ projects and 30+ brands behind us, and we have managed more than $700,000 in ad budgets. For cosmetology on its own we do not publish a separate lead cost, but we do have numbers for medicine in general.
 
 Across our Meta ad accounts (lead-form ads), the clinics and medicine niche covers 15+ projects, about $65,000 of spend and roughly 132,000 leads, at an average cost per lead of $0.49. By service the range is $0.15-3. Tashkent and the regions differ very little, so a cosmetologist can take leads from the provinces too.
 

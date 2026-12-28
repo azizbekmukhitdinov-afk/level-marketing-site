@@ -56,7 +56,7 @@ Telegram Business — ish vaqti, salomlashuv, tezkor javoblar, chatbot ulash va 
 
 ## Level Marketing tajribasi: mijoz yozgan joyda tez javob berish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Telegram bu bozorda ko‘p kompaniya uchun asosiy mijoz kanali bo‘lib qolgan, shuning uchun menejerning kompyuterdagi ish joyi sotuvga to‘g‘ridan-to‘g‘ri ta’sir qiladi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 200 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Telegram bu bozorda ko‘p kompaniya uchun asosiy mijoz kanali bo‘lib qolgan, shuning uchun menejerning kompyuterdagi ish joyi sotuvga to‘g‘ridan-to‘g‘ri ta’sir qiladi.
 
 Amaliy qoidalar:
 

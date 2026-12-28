@@ -45,7 +45,7 @@ Marketpleysda sotsangiz, maydonchaning o‘z qoidalarini ham o‘qing: shtrix ko
 
 ## Level Marketing tajribasi: qadoq va reklama bir xil gapirsin
 
-Level Marketing — Toshkentdagi agentlik, 50 dan ortiq loyihada ishlagan, 3 yillik tajriba. Reklama kabinetlarimiz bo‘yicha ishlab chiqarish va B2B yo‘nalishida 10 dan ortiq loyihamiz bor, o‘rtacha lid narxi taxminan 1,89 dollar; bu reklama ko‘rsatkichi, sotuv natijasi emas.
+Level Marketing — Toshkentdagi agentlik, 200 dan ortiq loyihada ishlagan, 3 yillik tajriba. Reklama kabinetlarimiz bo‘yicha ishlab chiqarish va B2B yo‘nalishida 10 dan ortiq loyihamiz bor, o‘rtacha lid narxi taxminan 1,89 dollar; bu reklama ko‘rsatkichi, sotuv natijasi emas.
 
 Kuzatuvga asoslangan maslahatimiz: qadoqdagi asosiy va’da reklamadagi va’da bilan bir xil bo‘lsin. Video "qo‘shimchasiz" deb gapirsa, xaridor buni yorliqda ham topishi va ishlab chiqaruvchi uni hujjat bilan isbotlay olishi kerak. Bosishdan oldin ikki variant matnni mijozlarga ko‘rsating va qaysi birini tezroq tushunishlarini yozing. Sotuv bo‘limi mahsulot haqida tez-tez beriladigan savollarni yig‘sin: ularning javobini orqa tomonga chiqarish foydali. Qadoq va reklama matnini birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

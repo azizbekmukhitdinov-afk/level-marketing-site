@@ -58,7 +58,7 @@ Ma’lumot [tariflar sahifasidan](https://github.com/features/copilot/plans), 20
 
 ## Level Marketing tajribasi: kirish kimning akkauntida
 
-Toshkentdagi agentligimiz 3 yildan beri ishlaydi va 50 dan ortiq loyiha qilgan. Sayt yoki bot buyurtma qilgan tadbirkorlarga amaliy maslahat: kod saqlanadigan akkaunt va Copilot o‘rni kimning nomida ekanini yozib qo‘ying. Dasturchi shaxsiy akkauntidan ishlasa, u ketganda kirishni qaytarish qiyinlashadi. Kompaniya tashkiloti (organization) oching, o‘rinni undan bering va ish tugagach huquqni olib qo‘ying. Ikki bosqichli himoyani yoqing. O‘z tajribamizdan boshqa bir qoida ham shu yerda ishlaydi: CRM’imizdagi AI yordamchi qo‘ng‘iroqlarni tekshiradi, ammo qaror odamda qoladi. Copilot yozgan kodni ham odam ko‘rib chiqsin. Saytingiz ariza keltirmayotgan bo‘lsa, [bepul audit so‘rang](/ariza/).
+Toshkentdagi agentligimiz 3 yildan beri ishlaydi va 200 dan ortiq loyiha qilgan. Sayt yoki bot buyurtma qilgan tadbirkorlarga amaliy maslahat: kod saqlanadigan akkaunt va Copilot o‘rni kimning nomida ekanini yozib qo‘ying. Dasturchi shaxsiy akkauntidan ishlasa, u ketganda kirishni qaytarish qiyinlashadi. Kompaniya tashkiloti (organization) oching, o‘rinni undan bering va ish tugagach huquqni olib qo‘ying. Ikki bosqichli himoyani yoqing. O‘z tajribamizdan boshqa bir qoida ham shu yerda ishlaydi: CRM’imizdagi AI yordamchi qo‘ng‘iroqlarni tekshiradi, ammo qaror odamda qoladi. Copilot yozgan kodni ham odam ko‘rib chiqsin. Saytingiz ariza keltirmayotgan bo‘lsa, [bepul audit so‘rang](/ariza/).
 
 ## GitHub Copilot’ga kira olmasangiz
 

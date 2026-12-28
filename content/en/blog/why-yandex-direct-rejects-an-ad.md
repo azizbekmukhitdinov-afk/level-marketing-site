@@ -54,7 +54,7 @@ Moderation usually takes a few hours and may take longer for more than 100 ads, 
 
 ## From Level Marketing's experience: check the page too
 
-Level Marketing is a 3-year-old Tashkent agency with more than 50 projects behind it. When fixing a rejected ad, we advise reviewing the whole path: ad, page, form and call.
+Level Marketing is a 3-year-old Tashkent agency with more than 200 projects behind it. When fixing a rejected ad, we advise reviewing the whole path: ad, page, form and call.
 
 If the page promises something different from the ad, people feel misled even when moderation passes. In our process strategy and content come before launch, so it is convenient to collect price, timing and proof before writing. In topics that need permits, such as clinics, have a copy of the licence ready before opening the campaign. Our portfolio includes more than 15 medical projects, so we suggest settling documents before launch.
 

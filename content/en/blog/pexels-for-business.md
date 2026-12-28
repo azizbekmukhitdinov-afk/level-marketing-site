@@ -66,7 +66,7 @@ The table is not legal advice; in doubtful cases read the licence text and consu
 
 ## From Level Marketing's experience: stock versus your own shot
 
-Level Marketing is a marketing agency in Tashkent with 25+ specialists (targeting, SMM, video, analytics), 30+ brands and 50+ projects. We produce Reels in 48 hours, so the choice between stock and your own footage comes up constantly.
+Level Marketing is a marketing agency in Tashkent with 25+ specialists (targeting, SMM, video, analytics), 30+ brands and 200+ projects. We produce Reels in 48 hours, so the choice between stock and your own footage comes up constantly.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on hooks and video length come from that. Our advice on stock: put your own real person and your own real place in the first seconds of a video, and keep stock for supporting shots.
 

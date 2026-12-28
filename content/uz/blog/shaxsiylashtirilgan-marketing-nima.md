@@ -56,7 +56,7 @@ Farq 5 foiz punkt. Bunday natija mos kelsa ham, guruhlar tasodifiy bo‘linganin
 
 ## Level Marketing tajribasi: javob tezligi ham shaxsiy e’tibor
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va 50 dan ortiq loyiha qildik. Ish tartibimizda arizaga 30 daqiqada javob berish bor. O‘z CRM tizimimizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va 200 dan ortiq loyiha qildik. Ish tartibimizda arizaga 30 daqiqada javob berish bor. O‘z CRM tizimimizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
 
 Maslahatimiz: murakkab algoritmdan oldin oddiy narsani tartibga soling — kim yozdi, nima so‘radi va kim qachon javob beradi. Mijoz bir savolni ikki marta tushuntirishga majbur bo‘lmasa, bu allaqachon shaxsiy xizmat. Reklama va javob berish jarayoningizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/). Har suhbat natijasini bir joyga yozib boring: keyingi safar boshqa xodim ham mijozning nima so‘raganini ko‘radi va xabarni shunga moslaydi. Haftada bir marta javobsiz qolgan savollarni ko‘rib chiqing. Avval bitta kanaldan boshlang: undagi arizalar to‘liq qayd etilmaguncha xabarlarni murakkablashtirishdan foyda yo‘q.
 

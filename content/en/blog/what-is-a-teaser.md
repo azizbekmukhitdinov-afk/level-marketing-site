@@ -52,7 +52,7 @@ Each post should add a piece to the last, or viewers lose interest. In Telegram 
 
 ## From Level Marketing's experience: the opening decides
 
-We are a three-year-old marketing agency in Tashkent and have taken part in more than 50 projects. We transcribed about 3,000 of our own ad videos and compared hook rate and hold rate; our rules about the first seconds and video length come from that. We produce Reels in 48 hours, so a week of teasers can be shot without rushing.
+We are a three-year-old marketing agency in Tashkent and have taken part in more than 200 projects. We transcribed about 3,000 of our own ad videos and compared hook rate and hold rate; our rules about the first seconds and video length come from that. We produce Reels in 48 hours, so a week of teasers can be shot without rushing.
 
 Advice for teasers: show the puzzle in the very first second and begin revealing in the middle, not only at the end. If a viewer asks “what is it?” but sees nothing, they scroll on. Each video should make sense on its own, as not everyone sees the whole series. We can look at your opening or product plan during a [free audit](/en/request/).
 

@@ -70,7 +70,7 @@ Qaysi birini tanlash kerak? Ikkinchi, ettinchi va to‘qqizinchi variantlar uy e
 
 ## Level Marketing tajribasi: ko‘chmas mulk profilida nima ishlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 25 dan ortiq mutaxassis (target, SMM, video, tahlil) ishlaydi, 50 dan ortiq loyihani yuritganmiz. Ko‘chmas mulk va qurilish bo‘yicha portfelimizda 10 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi taxminan 2,02 dollar turadi (bu reklama raqami, sotuv emas); butun respublika auditoriyasida 1,29 dollar, viloyatlarda 2,75 dollar.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 25 dan ortiq mutaxassis (target, SMM, video, tahlil) ishlaydi, 200 dan ortiq loyihani yuritganmiz. Ko‘chmas mulk va qurilish bo‘yicha portfelimizda 10 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi taxminan 2,02 dollar turadi (bu reklama raqami, sotuv emas); butun respublika auditoriyasida 1,29 dollar, viloyatlarda 2,75 dollar.
 
 Bundan profil uchun amaliy qoida chiqadi: reklama odam olib keladi, lekin profil ochilganda 5 soniya ichida «bular kim, qayerda ishlaydi, qanday boshlash mumkin» degan savolga javob topilmasa, to‘langan bosish yo‘qoladi. Reklamani ishga tushirishdan oldin profilingizni quyidagi jadval bo‘yicha tekshiring: nom, bio, havola va uchta qadalgan post.
 

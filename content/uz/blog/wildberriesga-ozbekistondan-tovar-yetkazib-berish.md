@@ -35,7 +35,7 @@ O‘zbekiston YEOII a’zosi emas, shuning uchun chegaradan o‘tishda eksport v
 
 ## Level Marketing tajribasi: marketpleysga chiqish — alohida kanal
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qilganmiz. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarish lidi o‘rtacha $1,89, Toshkentda $2,18, viloyatlarda $1,33. Ishlab chiqaruvchi uchun marketpleys o‘z ulgurji sotuvidan alohida kanal: unga zaxira, qadoq va logistika xarajati alohida hisoblanadi.
+Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz va 200 dan ortiq loyiha qilganmiz. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarish lidi o‘rtacha $1,89, Toshkentda $2,18, viloyatlarda $1,33. Ishlab chiqaruvchi uchun marketpleys o‘z ulgurji sotuvidan alohida kanal: unga zaxira, qadoq va logistika xarajati alohida hisoblanadi.
 
 Maslahatimiz: birinchi yuk kichik bo‘lsin, sotuv tezligini ko‘rgach, hajmni oshiring. Marketpleys hisobini o‘z savdongiz hisobidan ajratib yuriting: tushum, xarajat va qaytarishlar alohida ko‘rinsa, qaysi kanal foyda berayotgani aniq bo‘ladi. Onlayn kanalda reklama bilan qanday natija ko‘rinishini [TEH keysi](/blog/keys-teh-elektr-asboblar/)da ko‘ring. Ichki bozorda o‘z mijozlaringizni ham yo‘qotmang. Marketpleys bilan birga reklamangizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

@@ -40,7 +40,7 @@ Chet tilidagi xalqaro tashish hujjatlari ham qabul qilinadi.
 
 ## Level Marketing tajribasi: yuk kelguncha sotuvni tayyorlash
 
-Level Marketing — Toshkentdagi agentlik, portfelimizda 50 dan ortiq loyiha bor. Uy-ro‘zg‘or va mebel yo‘nalishida 20 dan ortiq loyiha bo‘yicha lid formalariga taxminan $20 000 sarflanib, 4 600 ga yaqin murojaat olingan; o‘rtacha lid narxi $4,39. Tayyor mebel va matraslarda narx $0,2–3 oralig‘ida, shaxsiy yozishma (DM) xabari esa taxminan $1,2.
+Level Marketing — Toshkentdagi agentlik, portfelimizda 200 dan ortiq loyiha bor. Uy-ro‘zg‘or va mebel yo‘nalishida 20 dan ortiq loyiha bo‘yicha lid formalariga taxminan $20 000 sarflanib, 4 600 ga yaqin murojaat olingan; o‘rtacha lid narxi $4,39. Tayyor mebel va matraslarda narx $0,2–3 oralig‘ida, shaxsiy yozishma (DM) xabari esa taxminan $1,2.
 
 Raqamlardan xulosa: bir toifa ichida ham narx bir necha barobar farq qiladi, shuning uchun import qilinadigan har bir guruh uchun alohida sinov byudjeti qo‘ying. Bojxonadan o‘tayotgan yukni «ertaga bor» deb reklama qilmang: sana surilsa, ishonch yo‘qoladi. Buning o‘rniga oldindan buyurtma ro‘yxatini yig‘ing va murojaatga 30 daqiqada javob bering — bu bizning ichki qoidamiz. Kampaniyani yuk omborga kirganda to‘liq kuchga qo‘ying.
 

@@ -72,7 +72,7 @@ If the CTR rises to 3% after these changes, 120 impressions give 3.6 clicks. Tha
 
 ## From Level Marketing's experience: measuring SEO by lead cost
 
-Level Marketing is a marketing agency in Tashkent: three years on the market, 25+ specialists, 30+ brands trust us, more than 50 projects, and more than $700 000 of ad budgets managed. These numbers come from our Meta ad accounts; below we take from advertising what helps to judge SEO.
+Level Marketing is a marketing agency in Tashkent: three years on the market, 25+ specialists, 30+ brands trust us, more than 200 projects, and more than $700 000 of ad budgets managed. These numbers come from our Meta ad accounts; below we take from advertising what helps to judge SEO.
 
 From advertising we can borrow one useful rule: judge SEO by lead cost, not by "traffic". Across our ad accounts the average cost of a lead-form lead depends on the niche:
 

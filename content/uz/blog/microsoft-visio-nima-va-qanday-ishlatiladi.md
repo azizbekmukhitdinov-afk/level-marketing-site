@@ -53,7 +53,7 @@ Jarayonni tavsiflashni [biznes jarayon shabloni](/blog/biznes-jarayon-nima/) bil
 
 ## Level Marketing tajribasi: sxema mijoz yo‘lini ko‘rsatadi
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz. Ishimiz 6 bosqichdan iborat: brif va «nuqta A» → strategiya → kontent → ishga tushirish → optimallashtirish → hisobot va «nuqta B». Shu tartibni bitta sxemaga chizib qo‘ysa, mijoz va jamoa keyingi qadamni aniq ko‘radi.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz va 200 dan ortiq loyihada qatnashganmiz. Ishimiz 6 bosqichdan iborat: brif va «nuqta A» → strategiya → kontent → ishga tushirish → optimallashtirish → hisobot va «nuqta B». Shu tartibni bitta sxemaga chizib qo‘ysa, mijoz va jamoa keyingi qadamni aniq ko‘radi.
 
 Maslahatimiz: reklama yo‘lini ham alohida chizing: e’lon → ariza → 30 daqiqa ichida javob → uchrashuv → to‘lov. Har o‘qqa mas’ul va muddat yozing. Kabinetlarimiz bo‘yicha klinikalarda o‘rtacha lid 0,49 dollar: arizalar ko‘p bo‘lganda javobsiz qolish oson. Jarayoningizni birga tahlil qilish uchun [bepul auditga yoziling](/ariza/). Sxemani devorga osib yoki umumiy papkaga qo‘yib, bir haftadan keyin jamoadan qaysi qadam amalda boshqacha ketayotganini so‘rang: eng foydali tuzatishlar odatda shu savoldan chiqadi.
 

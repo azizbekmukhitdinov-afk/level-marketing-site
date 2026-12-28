@@ -55,7 +55,7 @@ Bot orqali yuborilgan xabarda ko‘rinish link_preview_options orqali boshqarila
 
 ## Level Marketing tajribasi: rasm va sarlavha birinchi bo‘lib sotadi
 
-Biz Toshkentdagi marketing agentlikmiz, 50 dan ortiq loyiha ustida ishlaganmiz. Reklama videolarimizni o‘rganganda (3 000 ga yaqin o‘z videomizni transkripsiya qilib, hook va ushlab qolish ko‘rsatkichlarini solishtirdik) birinchi soniya hal qilishini ko‘rdik. Kanal postida bu vazifani havola kartochkasi va birinchi jumla bajaradi.
+Biz Toshkentdagi marketing agentlikmiz, 200 dan ortiq loyiha ustida ishlaganmiz. Reklama videolarimizni o‘rganganda (3 000 ga yaqin o‘z videomizni transkripsiya qilib, hook va ushlab qolish ko‘rsatkichlarini solishtirdik) birinchi soniya hal qilishini ko‘rdik. Kanal postida bu vazifani havola kartochkasi va birinchi jumla bajaradi.
 
 Maslahatimiz: rasmda bitta fikr, sarlavhada aniq foyda, tavsifda bitta dalil bo‘lsin. Postdagi havolani kuzatib borish uchun har kampaniyaga alohida manzil yoki belgi qo‘ying, so‘ng lidlarni CRM yoki jadvalda hisoblang.
 

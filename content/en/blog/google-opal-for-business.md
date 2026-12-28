@@ -57,7 +57,7 @@ One rule for all: AI writes the draft, a person sends the message to the custome
 
 ## From Level Marketing's experience: a small AI job needs a rule and a check
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), 30+ brands, 50+ projects and more than $700,000 of ad budgets managed in Meta accounts. The closing of tools like Opal teaches a familiar lesson: do not tie a process to a single experimental product.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), 30+ brands, 200+ projects and more than $700,000 of ad budgets managed in Meta accounts. The closing of tools like Opal teaches a familiar lesson: do not tie a process to a single experimental product.
 
 Three thoughts from our practice:
 

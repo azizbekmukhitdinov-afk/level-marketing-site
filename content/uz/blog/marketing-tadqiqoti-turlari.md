@@ -48,7 +48,7 @@ Qidiruv tadqiqoti muammo noaniq bo‘lganda gipoteza beradi. Tavsifiy tadqiqot a
 
 ## Level Marketing tajribasi: reklama ham o‘lchov
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyihada ishlaganmiz va o‘zimizning 3 000 ga yaqin reklama videomizni o‘rganganmiz: matnini yozib, birinchi soniyalarda ushlab qolish darajasi va lid narxini solishtirganmiz. Video qoidalarimiz shu tahlildan chiqqan. Bu ham tadqiqotning miqdoriy turi.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyihada ishlaganmiz va o‘zimizning 3 000 ga yaqin reklama videomizni o‘rganganmiz: matnini yozib, birinchi soniyalarda ushlab qolish darajasi va lid narxini solishtirganmiz. Video qoidalarimiz shu tahlildan chiqqan. Bu ham tadqiqotning miqdoriy turi.
 
 Tadbirkorga maslahatimiz: kichik byudjet bilan ikki xil taklifni sinab ko‘ring, keyin lid narxi va qo‘ng‘iroq natijasini birga o‘qing. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi elektronika va asbob do‘konlarida $0,39, ko‘chmas mulkda $2,02, mebelda $4,39. Bu raqamlar o‘rtacha va sotuvni bildirmaydi. Sinovni boshlashdan oldin «qaysi natija bo‘lsa, taklifni qabul qilamiz» degan mezonni yozib qo‘ying, aks holda har qanday raqamni o‘z foydangizga talqin qilish mumkin. Ariza kelganda unga tez javob bering va suhbatda eshitilgan e’tirozlarni alohida ro‘yxatga oling: ular keyingi anketa uchun tayyor savollar. O‘z sohangiz uchun sinov rejasini kelishish uchun [bepul auditga yozing](/ariza/).
 

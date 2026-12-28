@@ -52,7 +52,7 @@ List extra work as a separate line, otherwise it becomes free. Agree before acce
 
 ## From Level Marketing's experience: atelier ads and enquiries
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind it. Our portfolio has 5+ businesses in clothing and children’s goods; we have no reliable average lead cost for this niche, so we quote none. A practical tip instead: in ads and on your profile show a “from” price, for example “dresses from 400,000 so‘m”, and list what it includes. You get fewer empty questions and more serious clients.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind it. Our portfolio has 5+ businesses in clothing and children’s goods; we have no reliable average lead cost for this niche, so we quote none. A practical tip instead: in ads and on your profile show a “from” price, for example “dresses from 400,000 so‘m”, and list what it includes. You get fewer empty questions and more serious clients.
 
 Content that works best is a before-and-after of a finished order and the adjustment at a fitting. Decide in advance who replies to enquiries; we hold ourselves to 30 minutes. A [free audit](/en/request/) looks at your atelier profile and enquiry path.
 

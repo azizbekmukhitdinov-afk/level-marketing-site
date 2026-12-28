@@ -50,7 +50,7 @@ Qo‘shni ustunning birinchi katagiga kerakli natijani qo‘lda yozing, ikkinchi
 
 ## Level Marketing tajribasi: arizalarni tartibli ko‘rinishga keltirish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz. Reklama formasidan kelgan arizalarda ism, telefon, shahar alohida ustunlarda turadi, menejerga esa bitta aniq qator kerak bo‘ladi: kim, qayerdan, nima so‘ragan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 200 dan ortiq loyihada qatnashganmiz. Reklama formasidan kelgan arizalarda ism, telefon, shahar alohida ustunlarda turadi, menejerga esa bitta aniq qator kerak bo‘ladi: kim, qayerdan, nima so‘ragan.
 
 `=A2&", "&B2&", "&C2` kabi yig‘ma ustunni chatga yuborish uchun tayyorlab qo‘ysangiz, qo‘ng‘iroq tezlashadi. Biz lidga 30 daqiqa ichida javob berishni me’yor qilamiz. Mebel nishasida reklama kabinetlarimiz bo‘yicha lid formasidagi bitta lid o‘rtacha 4,39 dollar turadi, shuning uchun yo‘qolgan yoki chalkash yozilgan ariza sezilarli zarar.
 

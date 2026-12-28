@@ -72,7 +72,7 @@ Mintaqaga qarab real byudjet farq qiladi: umumiy ko‘rsatkichlar uchun [target 
 
 ## Level Marketing tajribasi: barber brendi birinchi soniyada
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilganmiz, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha qilganmiz, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz.
 
 Barbershop kabi «ko‘rinadigan» biznes uchun bizning qoidalar:
 

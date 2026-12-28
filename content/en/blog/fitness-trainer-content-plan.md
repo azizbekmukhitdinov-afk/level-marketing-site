@@ -107,7 +107,7 @@ For advertising see [Facebook ads for fitness clubs](/en/blog/facebook-ads-for-f
 
 ## From Level Marketing's experience: how the plan and the video work
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (target, SMM, video, analytics), 30+ brands and more than 50 projects. Our work with personal brands and experts is described openly: [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/).
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (target, SMM, video, analytics), 30+ brands and more than 200 projects. Our work with personal brands and experts is described openly: [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/).
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on length and hooks come from that work. Advice for a trainer: in the first second every video in the plan should answer one specific question, such as "how to protect your back in a squat", not "an average workout".
 

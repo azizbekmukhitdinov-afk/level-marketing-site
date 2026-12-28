@@ -69,7 +69,7 @@ Ba’zi sozlamalarda argumentlar nuqtali vergul bilan emas, vergul bilan ajratil
 
 ## Level Marketing tajribasi: reklama byudjetini lid narxi bilan hisoblash
 
-Biz reklama byudjetlari bilan ishlaymiz: Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq byudjet. Bu bizga byudjetni “sezgi” bilan emas, formula bilan yozishni o‘rgatgan.
+Biz reklama byudjetlari bilan ishlaymiz: Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq byudjet. Bu bizga byudjetni “sezgi” bilan emas, formula bilan yozishni o‘rgatgan.
 
 Kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamalari, 2026-yil noyabrgacha, bu reklama raqamlari, sotuv emas):
 

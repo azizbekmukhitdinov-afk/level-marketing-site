@@ -81,7 +81,7 @@ General AI tasks are in [AI for clothing stores](/en/blog/ai-for-clothing-stores
 
 ## From Level Marketing's experience: clothing and ads
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 25 specialists (target, SMM, video, analytics), more than 50 projects and 30+ brands. We have managed over $700,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 25 specialists (target, SMM, video, analytics), more than 200 projects and 30+ brands. We have managed over $700,000 of ad budgets in Meta accounts.
 
 We have worked with more than 5 businesses in clothing, kids goods and jewellery. We do not give a separate cost per lead for them: there is no reliable average. But there are rules from practice:
 

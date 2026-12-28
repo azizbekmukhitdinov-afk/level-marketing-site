@@ -123,7 +123,7 @@ These numbers are illustrative: put in the salon's real prices. Hours and the da
 
 ## From Level Marketing's experience: why the profile is part of the ads
 
-Level Marketing is a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $700 000 of Meta ad budgets managed. We do not give a lead cost for grooming salons because we have no reliable statistics for this niche.
+Level Marketing is a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and more than $700 000 of Meta ad budgets managed. We do not give a lead cost for grooming salons because we have no reliable statistics for this niche.
 
 What we can confirm from practice:
 

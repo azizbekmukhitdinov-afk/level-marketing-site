@@ -66,7 +66,7 @@ At 12 orders revenue is 8,400,000 while the same fixed pay keeps costs at 10,300
 
 ## From Level Marketing's experience: the demand a new home creates
 
-Level Marketing is a marketing agency in Tashkent with 3 years of work, over 25 specialists and more than 50 projects. Across our Meta ad accounts a lead-form lead in furniture and interiors costs $4.39 on average; interior design is the dearest, ready furniture and mattresses run $0.2–3, and a Direct message about $1.2. In curtains and home textiles the average is $1.17 and $0.81 in Tashkent, on a small data set.
+Level Marketing is a marketing agency in Tashkent with 3 years of work, over 25 specialists and more than 200 projects. Across our Meta ad accounts a lead-form lead in furniture and interiors costs $4.39 on average; interior design is the dearest, ready furniture and mattresses run $0.2–3, and a Direct message about $1.2. In curtains and home textiles the average is $1.17 and $0.81 in Tashkent, on a small data set.
 
 So the dearer the service for a new flat, the dearer the enquiry, and each lead should be handled quickly. We suggest naming the complex and the specific service in the ad, such as post-renovation cleaning in a named complex, and showing before-and-after photos the client has agreed to. Answer within 30 minutes. To check your plan, [request a free audit](/en/request/).
 

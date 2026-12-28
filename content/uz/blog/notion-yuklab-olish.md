@@ -72,7 +72,7 @@ Kompyuter ilovasi o‘zi yangilanadi. Qo‘lda tekshirish uchun Windows’da **F
 
 ## Level Marketing tajribasi: ilova emas, tartib muhim
 
-Toshkentdagi agentligimiz 3 yildan beri ishlaydi, 50 dan ortiq loyiha qilgan. Bizda eng muhim vaqt qoidasi: arizaga 30 daqiqada javob berish. Bunday qoida ilova o‘rnatilganidan emas, kim javobgar ekani yozilganidan ishlaydi. Notion o‘rnatsangiz, birinchi kuni bitta sahifa yarating: vazifa, mas’ul, muddat, holat. Kontent reja uchun ham shu to‘rt ustun yetadi. Telefonda bildirishnomani yoqing, aks holda jadval o‘qilmay qoladi. Mijozlar bazasini esa alohida tizimda yuriting va unda parol saqlamang. Reklamadan arizalar kelayotgan, lekin yo‘qolayotgan bo‘lsa, [bepul audit so‘rang](/ariza/). AI imkoniyatlari alohida: [Notion AI nima](/blog/notion-ai-biznes-uchun/).
+Toshkentdagi agentligimiz 3 yildan beri ishlaydi, 200 dan ortiq loyiha qilgan. Bizda eng muhim vaqt qoidasi: arizaga 30 daqiqada javob berish. Bunday qoida ilova o‘rnatilganidan emas, kim javobgar ekani yozilganidan ishlaydi. Notion o‘rnatsangiz, birinchi kuni bitta sahifa yarating: vazifa, mas’ul, muddat, holat. Kontent reja uchun ham shu to‘rt ustun yetadi. Telefonda bildirishnomani yoqing, aks holda jadval o‘qilmay qoladi. Mijozlar bazasini esa alohida tizimda yuriting va unda parol saqlamang. Reklamadan arizalar kelayotgan, lekin yo‘qolayotgan bo‘lsa, [bepul audit so‘rang](/ariza/). AI imkoniyatlari alohida: [Notion AI nima](/blog/notion-ai-biznes-uchun/).
 
 ## Muammo, sabab va yechim
 

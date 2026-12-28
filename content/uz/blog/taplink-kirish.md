@@ -47,7 +47,7 @@ Taplink yordam sahifasi Instagram orqali kirish endi mavjud emasligini yozadi. E
 
 ## Level Marketing tajribasi: parolni bitta odamda qoldirmang
 
-Level Marketing Toshkentdagi marketing agentligi: jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Instagram bio sahifasi bo‘yicha bizning maslahatimiz: sahifa egaligi biznes rahbarida qolsin, SMM yoki agentlikka alohida ruxsat bering.
+Level Marketing Toshkentdagi marketing agentligi: jamoada 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Instagram bio sahifasi bo‘yicha bizning maslahatimiz: sahifa egaligi biznes rahbarida qolsin, SMM yoki agentlikka alohida ruxsat bering.
 
 Taplink’da buning uchun «Sovmestniy dostup» (umumiy ruxsat) bor: hamkorning emailiga to‘liq yoki cheklangan huquq berasiz va keyin bir bosishda bekor qilasiz. Parolingizni chatda yubormaysiz. Xodim almashsa, faqat uning ruxsatini o‘chirasiz.
 

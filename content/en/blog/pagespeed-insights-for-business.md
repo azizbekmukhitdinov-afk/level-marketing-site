@@ -84,7 +84,7 @@ For a page to count as passing, all three metrics must be good at the 75th perce
 
 ## From Level Marketing's experience: why a speed check protects your ad budget
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. From an advertiser's seat the rule is simple: an ad buys the click, and the page produces the lead. So before raising a budget, checking the page is the cheapest step you can take.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta ad accounts. From an advertiser's seat the rule is simple: an ad buys the click, and the page produces the lead. So before raising a budget, checking the page is the cheapest step you can take.
 
 Across our ad accounts, the average cost per lead (Meta lead-form ads, up to November 2026) depends on the niche:
 

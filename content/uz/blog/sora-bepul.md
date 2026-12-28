@@ -59,7 +59,7 @@ Sora yopilgan, demak uning suv belgisi uchun “remover” taklif qiluvchi saytl
 
 ## Level Marketing tajribasi: vosita yopilsa ham natija qoladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 25+ mutaxassis, 50 dan ortiq loyiha. Sora voqeasi oddiy saboq beradi: kontent jarayonini bitta xizmatga bog‘lamang, prompt, boshlang‘ich surat va tayyor klipni o‘z diskingizda saqlang.
+Level Marketing — Toshkentdagi marketing agentligi, 25+ mutaxassis, 200 dan ortiq loyiha. Sora voqeasi oddiy saboq beradi: kontent jarayonini bitta xizmatga bog‘lamang, prompt, boshlang‘ich surat va tayyor klipni o‘z diskingizda saqlang.
 
 Ikkinchi saboq o‘lchov haqida. Biz o‘z reklama videolarimizdan taxminan 3 000 tasini hook rate, hold rate va lid narxi bo‘yicha solishtirganmiz. Bu o‘lchov video qaysi dasturda yasalganiga bog‘liq emas. Elektronika va asbob do‘konlarida kabinetlarimiz bo‘yicha o‘rtacha lid narxi $0,39: arzon nishada ko‘p variantni tez sinash mumkin, qimmat nishada esa har klipni puxtaroq tayyorlash kerak. Kontent rejangizni ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

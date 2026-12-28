@@ -83,7 +83,7 @@ Invoys 500 dollar, qo‘lingizda esa 481 dollar. Farq 19 dollar yoki 3,8%. Uni k
 
 ## Level Marketing tajribasi: to‘lovni ish boshlanishidan oldin kelishish
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Xorijiy mijozga xizmat sotayotgan tadbirkor yoki frilanserga maslahatimiz: to‘lov shartlari loyiha tugagach emas, taklif bosqichida yozilsin.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Xorijiy mijozga xizmat sotayotgan tadbirkor yoki frilanserga maslahatimiz: to‘lov shartlari loyiha tugagach emas, taklif bosqichida yozilsin.
 
 Taklifga beshta qator qo‘shing:
 

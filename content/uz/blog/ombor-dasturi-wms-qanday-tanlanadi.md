@@ -59,7 +59,7 @@ Joriy etish 20 000 000 so‘m bo‘lsa, o‘zini oqlash muddati 20 000 000 / 4 3
 
 ## Level Marketing tajribasi: avval jarayon, keyin dastur
 
-Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis ishlaydi, 50 dan ortiq loyihada qatnashganmiz. O‘z CRM tizimimizda savdo qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan arizalarni eslatadigan AI yordamchi bor. Bu tajribadan maslahatimiz: dastur aniq takrorlanadigan muammoni hal qilsagina foyda beradi.
+Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis ishlaydi, 200 dan ortiq loyihada qatnashganmiz. O‘z CRM tizimimizda savdo qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan arizalarni eslatadigan AI yordamchi bor. Bu tajribadan maslahatimiz: dastur aniq takrorlanadigan muammoni hal qilsagina foyda beradi.
 
 Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida o‘rtacha lid narxi 0,39 dollar, B2B va ishlab chiqarishda 1,89 dollar. Arizalar ko‘paysa, buyurtma xatosi ham ko‘payadi, shuning uchun reklama hajmini oshirishdan oldin ombor tayyorligini tekshiring. Elektronika do‘koniga oid [iComfort keysi](/blog/keys-icomfort/) bilan ham tanishing. Sotuv jarayonini birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/). Arizada qaysi tovar so‘ralganini kod bilan yozib borsangiz, dasturga qaysi ma’lumot kerakligi ham aniqlashadi.
 

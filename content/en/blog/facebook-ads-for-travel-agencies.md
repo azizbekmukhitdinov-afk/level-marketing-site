@@ -99,7 +99,7 @@ The lead is twice as expensive, but the customer is cheaper. So count cost per c
 
 ## From Level Marketing's experience: tourism ads and call speed
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $700 000 of ad budgets managed in Meta ad accounts. We have worked on 5 tourism projects; we do not publish a reliable average lead cost for this niche, and ad numbers are not sales anyway.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), 200+ projects and more than $700 000 of ad budgets managed in Meta ad accounts. We have worked on 5 tourism projects; we do not publish a reliable average lead cost for this niche, and ad numbers are not sales anyway.
 
 Three rules from our general practice fit tourism:
 

@@ -67,7 +67,7 @@ If you launch such a product for the first time, start with one small offer: a p
 
 ## From Level Marketing's experience: selling a digital product and advertising it
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We have worked with online courses and experts, including a public case on building a Telegram audience from zero: [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/).
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. We have worked with online courses and experts, including a public case on building a Telegram audience from zero: [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/).
 
 In education the average lead cost across our ad accounts is $1.59 (25+ projects, about $146,000 of spend, about 92,000 leads). These are ad numbers, not sales. Two rules follow from them:
 

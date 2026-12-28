@@ -54,7 +54,7 @@ Zararsizlik: doimiy xarajat oyiga 9 000 000 so‘m, marja 30 foiz bo‘lsa (shar
 
 ## Level Marketing tajribasi: maktab mavsumidan oldin nima qilish kerak
 
-Level Marketing — Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Kanselyariya do‘koni bo‘yicha alohida lid narxi ma’lumotimiz yo‘q. Ta’lim sohasida 25 dan ortiq loyihada reklama kabinetlarimiz bo‘yicha o‘rtacha lid 1,59 dollar (Toshkentda 1,27, viloyatlarda 2,13); bu do‘kon savdosi emas, ammo ota-ona auditoriyasi reklamaga javob berishini ko‘rsatadi.
+Level Marketing — Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Kanselyariya do‘koni bo‘yicha alohida lid narxi ma’lumotimiz yo‘q. Ta’lim sohasida 25 dan ortiq loyihada reklama kabinetlarimiz bo‘yicha o‘rtacha lid 1,59 dollar (Toshkentda 1,27, viloyatlarda 2,13); bu do‘kon savdosi emas, ammo ota-ona auditoriyasi reklamaga javob berishini ko‘rsatadi.
 
 Bizda hisobot nuqta A dan nuqta B gacha yuritiladi: avval hozirgi savdoni yozasiz, keyin reja va fakt solishtirasiz. Kanselyariyada maslahatimiz — iyulda «maktab to‘plami»ni narxi bilan e’lon qiling, buyurtmani Telegramda qabul qiling va 1–2 km radiusga reklama qiling. Mavsum rejasini [bepul audit](/ariza/)da ko‘rib chiqamiz.
 

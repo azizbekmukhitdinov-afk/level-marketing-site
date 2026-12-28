@@ -76,7 +76,7 @@ The technical setup of a multilingual site is in [multilingual website and hrefl
 
 ## From Level Marketing's experience: a site for a hotel and tourism
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (target, SMM, video, analytics), 30+ brands trust us and we have delivered more than 50 projects. We have worked with 10+ businesses in restaurants, food and hotels. We do not quote a reliable lead cost for this niche: there is too little data, so we speak only about experience.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (target, SMM, video, analytics), 30+ brands trust us and we have delivered more than 200 projects. We have worked with 10+ businesses in restaurants, food and hotels. We do not quote a reliable lead cost for this niche: there is too little data, so we speak only about experience.
 
 Three practical rules from it.
 

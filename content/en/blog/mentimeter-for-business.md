@@ -88,7 +88,7 @@ The point of the example: poll data sharpens the offer. Instead of "Look at our 
 
 ## From Level Marketing's experience: speed from poll to client
 
-We are an agency in Tashkent: 25+ specialists (target, SMM, video, analytics), more than 50 projects. We reply to every lead within 30 minutes and present the monthly report in person at the client's office. Three rules for webinars and events follow from this practice.
+We are an agency in Tashkent: 25+ specialists (target, SMM, video, analytics), more than 200 projects. We reply to every lead within 30 minutes and present the monthly report in person at the client's office. Three rules for webinars and events follow from this practice.
 
 The first is reply speed. A person who left a request after a webinar cools off within hours. So decide in advance who calls, and when, after the offer slide.
 

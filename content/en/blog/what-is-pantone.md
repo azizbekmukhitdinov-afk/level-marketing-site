@@ -58,7 +58,7 @@ An extra spot ink needs preparation, so small runs can cost more; ask your print
 
 ## From Level Marketing's experience: screen and print
 
-Level Marketing is a three-year-old marketing agency in Tashkent trusted by more than 30 brands, with over 50 projects. We work in six steps: brief, strategy, content, launch, optimisation and report.
+Level Marketing is a three-year-old marketing agency in Tashkent trusted by more than 30 brands, with over 200 projects. We work in six steps: brief, strategy, content, launch, optimisation and report.
 
 Our advice is to ask for brand colours at the brief and write them down. If a client has only a logo image without codes, every contractor picks shades by eye and differences pile up over months. Ads and social media live on screens in RGB or HEX, while packaging and shop windows are printed. Both sets of values belong in one document. When a new supplier joins, send that document along with the logo, and questions about colour and reprints will fall noticeably.
 

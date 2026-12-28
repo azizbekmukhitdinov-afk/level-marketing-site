@@ -127,7 +127,7 @@ These are ad numbers, not sales. Three conclusions follow for the copy. First: l
 
 The same logic holds for video: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, which is where our rule of naming the problem in the first seconds comes from, and we apply it to learning centres as well.
 
-We have 25+ specialists, 50+ projects, a 30-minute reply to every lead and a monthly report in person at the client's office. Want us to look at your centre's ads for free? [Request a free audit](/en/request/).
+We have 25+ specialists, 200+ projects, a 30-minute reply to every lead and a monthly report in person at the client's office. Want us to look at your centre's ads for free? [Request a free audit](/en/request/).
 
 ## Ads in two languages: Uzbek and Russian
 

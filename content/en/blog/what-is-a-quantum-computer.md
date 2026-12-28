@@ -40,7 +40,7 @@ A powerful enough quantum computer could break some current public-key encryptio
 
 ## From Level Marketing's experience: judging new technology without the noise
 
-Level Marketing is a Tashkent marketing agency with three years of work, more than 25 specialists and over 50 projects. We do not work on quantum computing, but with any novelty we ask a business the same question: which problem of yours does it solve today? Our advertising routine is similar: we present the monthly report in person at the client's office and compare plan with fact.
+Level Marketing is a Tashkent marketing agency with three years of work, more than 25 specialists and over 200 projects. We do not work on quantum computing, but with any novelty we ask a business the same question: which problem of yours does it solve today? Our advertising routine is similar: we present the monthly report in person at the client's office and compare plan with fact.
 
 Our advice is to check whether customers understand a fashionable word before putting it in a headline. "Quantum" promises unrelated to the product lower trust. State the concrete benefit, the price and how the result is measured. To have your ads and content reviewed, [request a free audit](/en/request/).
 

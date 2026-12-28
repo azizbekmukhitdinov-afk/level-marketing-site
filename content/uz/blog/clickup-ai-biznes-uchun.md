@@ -56,7 +56,7 @@ Agent nima ekani va u qayerda xavfli bo‘lishi haqida: [AI-agent nima](/blog/ai
 
 ## Level Marketing tajribasi: vazifa tizimi nimani hal qiladi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend, 50 dan ortiq loyiha.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend, 200 dan ortiq loyiha.
 
 Vazifa menejeriga AI qo‘shish foydali bo‘ladimi — bu bizda kuniga o‘nlab narsani kuzatadigan jamoa uchun muhim savol. Tajribamizdan: AI tartibsiz jarayonni tuzatmaydi, faqat tezlashtiradi. Avval jarayon bo‘lishi kerak: biz mijoz bilan 6 qadamda ishlaymiz — brif va «A nuqta», strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va «B nuqta». Har qadam uchun vazifa va mas’ul bor.
 

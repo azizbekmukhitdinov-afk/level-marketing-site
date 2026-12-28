@@ -56,7 +56,7 @@ Kompaniya akkauntini xodimning shaxsiy raqamiga emas, ishga biriktirilgan raqamg
 
 ## Level Marketing tajribasi: avval bozorni sinang, keyin partiya
 
-Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyiha qilganmiz. Import qilib sotadigan tadbirkorga maslahatimiz: akkaunt ochgach, darhol katta buyurtma bermang.
+Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyiha qilganmiz. Import qilib sotadigan tadbirkorga maslahatimiz: akkaunt ochgach, darhol katta buyurtma bermang.
 
 Avval bitta tovar tanlang, namuna oling va uning haqiqiy suratini hamda qisqa videosini tayyorlang. Keyin kichik reklama sinovini o‘tkazib, necha kishi ariza qoldirishini ko‘ring. Bizning reklama kabinetlarimizda elektronika va asbob-uskuna do‘konlarida lid o‘rtacha $0,39 turadi. Bu sotuv emas, reklama ko‘rsatkichi, lekin u sinov byudjetini rejalashga yordam beradi.
 

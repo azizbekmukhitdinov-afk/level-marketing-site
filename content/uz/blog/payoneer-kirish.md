@@ -74,7 +74,7 @@ Yangi raqam olishdan oldin eski raqam ishlab turganida kabinetdagi kod raqamini 
 
 ## Level Marketing tajribasi: kirishni bitta odamga bog‘lamang
 
-Level Marketing — Toshkentdagi marketing agentligi: 50 dan ortiq loyihada ishlaganmiz. Xalqaro to‘lov olayotgan kichik jamoalarga maslahatimiz oddiy: Payoneer kirishi egasining o‘z emaili va raqamida bo‘lsin. Pudratchi yoki frilanserga parol berilmasin.
+Level Marketing — Toshkentdagi marketing agentligi: 200 dan ortiq loyihada ishlaganmiz. Xalqaro to‘lov olayotgan kichik jamoalarga maslahatimiz oddiy: Payoneer kirishi egasining o‘z emaili va raqamida bo‘lsin. Pudratchi yoki frilanserga parol berilmasin.
 
 Shartli misol: buyurtma to‘lovi juma kuni kelsa-yu, parol yordamchida bo‘lsa, u ta’tilda bo‘lsa, pul dushanbagacha kutib qoladi. Shuning uchun recovery kodini yozib qo‘ying va yiliga ikki marta kirishni sinab ko‘ring. Buxgalter yoki sherikka kirish kerak bo‘lsa ham, parolni chatga yozmang, qaysi ma’lumot kerakligini aniqlab, o‘zingiz eksport qilib bering. Kim qachon kirganini ham kuzating: notanish kirishni ko‘rsangiz, parolni darrov almashtiring. To‘lov hisobi esa mijoz olib kelmaydi: ariza oqimini alohida quring. Buni birga ko‘rib chiqish uchun [bepul auditga ariza](/ariza/) qoldiring.
 

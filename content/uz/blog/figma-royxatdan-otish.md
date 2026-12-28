@@ -71,7 +71,7 @@ Talaba va o‘qituvchilar [ta’lim tarifi](https://help.figma.com/hc/en-us/arti
 
 ## Level Marketing tajribasi: akkaunt kimning nomida
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, jamoada 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Ro‘yxatdan o‘tishda qaysi email tanlanishi keyin kimda fayl qolishini belgilaydi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, jamoada 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Ro‘yxatdan o‘tishda qaysi email tanlanishi keyin kimda fayl qolishini belgilaydi.
 
 Maslahatimiz: brend fayllari uchun kompaniya pochtasida asosiy akkaunt oching, dizaynerlarni o‘z akkauntidan taklif qiling va parolni bo‘lishmang. Har bir reklama bannerining asl faylini shu yerda saqlang: banner sinovida narx yoki matnni tez o‘zgartirish kerak bo‘ladi, biz Reels’ni 48 soatda tayyorlaymiz va reklama materialida tezlik muhim. Uch narsani yozib qo‘ysangiz, keyin vaqt tejaladi: asosiy akkaunt emaili, unga kira oladigan ikkinchi odam va loyiha fayllari turgan jamoa nomi. Xodim almashganda shu yozuv bo‘yicha ruxsatlarni tekshirasiz. Kichik biznesda bitta qatorli jadval ham yetadi. Mijozga maketni ko‘rsatish kerak bo‘lsa, faylni tahrirlash huquqi bilan emas, ko‘rish huquqi bilan ulashing: tasodifiy o‘zgarish bo‘lmaydi. Kreativ va reklama jarayoningizni tekshirish uchun [bepul auditga ariza qoldiring](/ariza/).
 

@@ -90,7 +90,7 @@ Image prompt formula: subject + action + camera + light + style. For example: «
 
 ## From Level Marketing's experience: the menu as the next step after the ad
 
-We are a marketing agency in Tashkent: three years in business, more than 50 projects, 30+ brands and 25+ specialists across targeting, SMM, video and analytics. We have worked with more than 10 restaurant, food and hotel businesses. Below are three rules for a venue owner; check your menu against them before it goes to print.
+We are a marketing agency in Tashkent: three years in business, more than 200 projects, 30+ brands and 25+ specialists across targeting, SMM, video and analytics. We have worked with more than 10 restaurant, food and hotel businesses. Below are three rules for a venue owner; check your menu against them before it goes to print.
 
 Rule one: the menu continues the ad. A Reel or an ad brings the guest in, but the decision happens at the table, with the menu in hand. If a dish from the ad is missing from the menu or looks different, trust drops. We advise giving the dishes you show in content a visible place on the menu as well.
 

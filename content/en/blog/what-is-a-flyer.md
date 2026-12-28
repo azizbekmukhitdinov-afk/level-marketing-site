@@ -50,7 +50,7 @@ For 3,000 flyers: printing 900,000 so‘m, design 300,000 and a distributor 600,
 
 ## From Level Marketing's experience: one offer, one action
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind it. Our most useful rule for advertising material is to ask the viewer for a single action. We reply to a lead within 30 minutes: if a flyer makes someone call and nobody answers, the printing and distribution money is wasted.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind it. Our most useful rule for advertising material is to ask the viewer for a single action. We reply to a lead within 30 minutes: if a flyer makes someone call and nobody answers, the printing and distribution money is wasted.
 
 Our advice: before the run, show the layout to a passer-by for three seconds and ask what they understood. To plan offline and online offers together, [request a free audit](/en/request/). Try several headlines and record which one brings more calls. If you record which street brought more responses, the next location is chosen by numbers, not guesswork.
 

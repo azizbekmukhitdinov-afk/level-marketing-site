@@ -92,7 +92,7 @@ Shartli misol (hisob): 150 ta mahsulotli do‘kon, har biriga 1 ta AI tahrir va 
 
 ## Level Marketing tajribasi: kartochka va banner reklamada qanday ishlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis va 30 dan ortiq brend bilan 50 dan ortiq loyihada ishlaganmiz, Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis va 30 dan ortiq brend bilan 200 dan ortiq loyihada ishlaganmiz, Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz.
 
 Savdo kartochkasi va narx banneri uchun tavsiyamiz: avval taklif, keyin dizayn. Reklama kabinetlarimiz bo‘yicha elektronika va asbob-uskuna do‘konlarida lid-forma lidining o‘rtacha narxi taxminan $0,39, bo‘lib-bo‘lib to‘lov (rassrochka) bo‘lsa $0,16–0,47 oralig‘ida bo‘ladi (bu reklama raqami, savdo emas). Ya’ni xaridorni to‘xtatadigan narsa chiroyli fon emas, banner ustidagi aniq narx va to‘lov sharti.
 

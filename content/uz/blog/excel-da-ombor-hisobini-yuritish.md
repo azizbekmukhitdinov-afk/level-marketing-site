@@ -50,7 +50,7 @@ Bir qopning kirim narxi shartli 55 000 so‘m bo‘lsa, oy o‘rtasidagi qoldiq 
 
 ## Level Marketing tajribasi: reklama ombordagi tovarga qarab rejalansin
 
-Level Marketing — Toshkentdagi 3 yillik agentlik; jamoada 25 dan ortiq mutaxassis, 50 dan ko‘p loyiha, boshqarilgan reklama byudjeti 700 000 dollardan oshadi. Do‘kon egalariga maslahatimiz: e’lon yoqishdan oldin ombor varag‘ini oching. Tugab qolgan tovarga reklama berish — lidga pul to‘lab, mijozga “yo‘q” deyish degani.
+Level Marketing — Toshkentdagi 3 yillik agentlik; jamoada 25 dan ortiq mutaxassis, 200 dan ko‘p loyiha, boshqarilgan reklama byudjeti 700 000 dollardan oshadi. Do‘kon egalariga maslahatimiz: e’lon yoqishdan oldin ombor varag‘ini oching. Tugab qolgan tovarga reklama berish — lidga pul to‘lab, mijozga “yo‘q” deyish degani.
 
 Talab hajmini oldindan taxmin qilish uchun reklama kabinetlarimizdagi o‘rtachalar yordam beradi: elektronika va asbob-uskuna do‘konlarida lid-forma lidi o‘rtacha 0,39 dollar, mebel va uy tovarlarida 4,39 dollar. Arzon lid tez oqim beradi, demak, zaxira ham tez kamayadi; qimmat lidli mebelda esa asosiy tekshiruv — ishlab chiqarish muddati. Bu raqamlar reklamaga oid, sotuv hajmi emas.
 

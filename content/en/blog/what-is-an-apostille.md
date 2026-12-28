@@ -60,7 +60,7 @@ If the destination country requires a translation, the order is: a translator re
 
 ## From Level Marketing's experience: for document service providers
 
-Level Marketing is a marketing agency in Tashkent: three years on the market and more than 50 projects. Across our ad accounts the average lead cost in education is $1.59, $1.27 in Tashkent and $2.13 in the regions, and we have also worked with more than five legal and business service companies. If you advise on study abroad, run a translation bureau or help with notarised papers, we suggest skipping "fast and cheap apostille" and naming the person's situation instead: "Sending your diploma to Korea?"
+Level Marketing is a marketing agency in Tashkent: three years on the market and more than 200 projects. Across our ad accounts the average lead cost in education is $1.59, $1.27 in Tashkent and $2.13 in the regions, and we have also worked with more than five legal and business service companies. If you advise on study abroad, run a translation bureau or help with notarised papers, we suggest skipping "fast and cheap apostille" and naming the person's situation instead: "Sending your diploma to Korea?"
 
 Separate the state fee from your service charge in the price. Do not promise timelines you do not control. A free first step, such as checking the list of documents, makes it easier to get in touch, and replies should arrive within 30 minutes. We can review your ads in a [free audit](/en/request/).
 

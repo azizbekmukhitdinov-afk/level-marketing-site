@@ -115,7 +115,7 @@ Faqat birinchi tashrifdan salon reklamani qoplaydi, qaytganlar esa foyda keltira
 
 ## Level Marketing tajribasi: salon reklamasida arizadan keyingi 30 daqiqa
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet. Go‘zallik sohasi uchun ishonchli lid narxi raqamimiz yo‘q, shuning uchun uni to‘qib chiqarmaymiz — quyida faqat hamma sohada tekshirilgan qoidalar.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis, 200 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet. Go‘zallik sohasi uchun ishonchli lid narxi raqamimiz yo‘q, shuning uchun uni to‘qib chiqarmaymiz — quyida faqat hamma sohada tekshirilgan qoidalar.
 
 Bizning qoidalarimiz:
 

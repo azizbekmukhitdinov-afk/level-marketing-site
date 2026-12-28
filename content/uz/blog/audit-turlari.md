@@ -50,7 +50,7 @@ Obyektga qarab audit moliyaviy, soliq, operatsion va boshqa yo‘nalishlarga bo�
 
 ## Level Marketing tajribasi: marketing auditida nimadan boshlaymiz
 
-Level Marketing — Toshkentdagi marketing agentligi, jamoamizda 25 dan ortiq mutaxassis bor, 50 dan ortiq loyihada ishlaganmiz. Ishimizning olti bosqichli tartibi aynan nuqta A ni yozib olishdan boshlanadi, keyin strategiya, kontent, ishga tushirish, optimizatsiya va nuqta B hisoboti keladi. Audit fikri shu yerda: boshlang‘ich holat yozilmasa, keyin natijani solishtirib bo‘lmaydi.
+Level Marketing — Toshkentdagi marketing agentligi, jamoamizda 25 dan ortiq mutaxassis bor, 200 dan ortiq loyihada ishlaganmiz. Ishimizning olti bosqichli tartibi aynan nuqta A ni yozib olishdan boshlanadi, keyin strategiya, kontent, ishga tushirish, optimizatsiya va nuqta B hisoboti keladi. Audit fikri shu yerda: boshlang‘ich holat yozilmasa, keyin natijani solishtirib bo‘lmaydi.
 
 Reklama xarajatini tekshirayotgan egaga maslahatimiz: avval bir lid necha pul turayotganini hisoblang. Reklama kabinetlarimiz bo‘yicha Meta lid formalarida o‘rtacha lid narxi ta’limda $1,59, mebel va interyerda $4,39, ko‘chmas mulkda $2,02. Bu sotuv emas, reklama raqamlari, shuning uchun lidlardan nechtasi mijozga aylanganini alohida sanang. Sizning narxingiz shu darajadan ancha farq qilsa, taklif va auditoriyani tekshiring. [Bepul auditga yozilsangiz](/ariza/), kabinet va sotuv yo‘lini birga ko‘rib chiqamiz. Raqamlarni oyma-oy yozib borsangiz, keyingi tekshiruv ancha tez o‘tadi.
 

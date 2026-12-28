@@ -129,7 +129,7 @@ Teskari hisob ham foydali: har buyurtmadan 35 000 so‘m qoldirmoqchi bo‘lsang
 
 ## Level Marketing tajribasi: servis buyurtmasi va o‘z mijozingiz
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha bajarganmiz va Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Bu sohada ishonchli umumiy lid narximiz yo‘q, shuning uchun raqam va’da qilmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha bajarganmiz va Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Bu sohada ishonchli umumiy lid narximiz yo‘q, shuning uchun raqam va’da qilmaymiz.
 
 Bizning maslahatimiz — ikki daftar yuriting. Birinchisida servisdan kelgan buyurtmalar: soni, o‘rtacha chek, bekor qilinganlar, ushlanmalar. Ikkinchisida o‘z kanallaringizdan kelganlar: qo‘ng‘iroq, Instagram, Telegram. Oyda bir marta ikkalasining qoldig‘ini yonma-yon qo‘ying. Shunda reklamaga pulni qayerga sarflash kerakligi taxminsiz ko‘rinadi.
 

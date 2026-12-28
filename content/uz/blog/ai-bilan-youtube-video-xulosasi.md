@@ -48,7 +48,7 @@ Yaxshi prompt maqsad, format va taqiqni aytadi.
 
 ## Level Marketing tajribasi: videodan xulosa emas, qoida chiqarish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha bo‘lgan. Bizda video bilan ishlashning o‘z tajribasi bor: o‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, birinchi soniyalarda ushlab qolish, tomosha davomiyligi va lid narxini solishtirdik. Hook va video uzunligi bo‘yicha qoidalarimiz shu ishdan kelib chiqqan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha bo‘lgan. Bizda video bilan ishlashning o‘z tajribasi bor: o‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, birinchi soniyalarda ushlab qolish, tomosha davomiyligi va lid narxini solishtirdik. Hook va video uzunligi bo‘yicha qoidalarimiz shu ishdan kelib chiqqan.
 
 Bundan sizga amaliy maslahat: begona videoning xulosasi g‘oya beradi, qarorni esa o‘z raqamingiz beradi. Xulosadan chiqqan har bir g‘oyani kichik test sifatida yozing: nima o‘zgaradi, qaysi ko‘rsatkich bilan o‘lchanadi, necha kun sinaladi. Masalan, «video boshida mijoz muammosini aytish» g‘oyasini ikkita rolik bilan sinab, ariza narxini solishtiring. Reklama videolaringiz bo‘yicha qayerda yo‘qotish borligini bilmasangiz, [bepul audit uchun ariza qoldiring](/ariza/) — kabinetdagi ko‘rsatkichlarni birga ko‘rib chiqamiz.
 

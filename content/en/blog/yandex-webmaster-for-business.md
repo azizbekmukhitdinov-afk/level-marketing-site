@@ -69,7 +69,7 @@ The Recommendations section lists concrete issues. The official list includes: s
 
 ## From Level Marketing's experience: a practitioner's view of search tools
 
-Level Marketing is a marketing agency in Tashkent. We are three years old, with 25+ specialists across targeting, SMM, video and analytics, and more than 50 projects behind us.
+Level Marketing is a marketing agency in Tashkent. We are three years old, with 25+ specialists across targeting, SMM, video and analytics, and more than 200 projects behind us.
 
 Our process has six steps: brief and point A, strategy with plan versus actual, content, launch, optimisation, and a report with point B. A tool like Yandex Webmaster is most useful at the first and the last step. At the start it gives a baseline: how many pages are indexed, which queries already bring impressions. At the end it gives a comparison that does not depend on anyone's opinion.
 

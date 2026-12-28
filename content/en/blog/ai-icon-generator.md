@@ -72,7 +72,7 @@ Write the list in advance, otherwise the chat fills with variants that look diff
 
 ## From Level Marketing's experience: one style is a rule for icons and for a brand
 
-Level Marketing is a marketing agency in Tashkent: more than 30 brands trust us, the team has 25+ specialists (target, SMM, video, analytics) and over 50 projects are done. A brand works through its overall look at every touchpoint, not through one icon: if Highlight circles, post covers and site symbols look unrelated, the profile seems assembled by accident.
+Level Marketing is a marketing agency in Tashkent: more than 30 brands trust us, the team has 25+ specialists (target, SMM, video, analytics) and over 200 projects are done. A brand works through its overall look at every touchpoint, not through one icon: if Highlight circles, post covers and site symbols look unrelated, the profile seems assembled by accident.
 
 Our work runs in 6 steps: brief (point A), strategy, content, launch, optimisation, report (point B). The rule that follows for you: write down your brand colours and style first (the style rule block above is the icon version of that), and only then give it to the AI.
 

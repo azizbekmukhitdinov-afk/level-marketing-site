@@ -80,7 +80,7 @@ We found no clear promise about Uzbek on the official pages. So do not assume Le
 
 ## From Level Marketing's experience: we choose a tool by testing
 
-Level Marketing is a marketing agency in Tashkent, three years old. More than 30 brands trust us, we have run more than 50 projects and managed more than $700,000 in ad budgets (Meta ad accounts).
+Level Marketing is a marketing agency in Tashkent, three years old. More than 30 brands trust us, we have run more than 200 projects and managed more than $700,000 in ad budgets (Meta ad accounts).
 
 For choosing an AI service we apply the same rule as in advertising: a small test first, scale later. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, and before drawing conclusions we checked the numbers against the source account. We treat a chat the same way: the same five tasks, the same scoring, then a decision.
 

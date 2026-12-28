@@ -55,7 +55,7 @@ Bolalar talaffuzi muhim: ketma-ket kelgan qiyin tovushlar («shch», uch undosh 
 
 ## Level Marketing tajribasi: ta’lim va ishonch
 
-Level Marketing — Toshkentdagi 3 yillik agentlik; 50 dan ortiq loyiha va 700 000 dollardan ortiq Meta reklama byudjetini boshqarganmiz. Ta’lim sohasida 25 dan ko‘p loyihamiz bor va kabinetlarimizda o‘rtacha lid narxi 1,59 dollar atrofida bo‘lgan; bog‘cha uchun alohida raqamimiz yo‘q, shuning uchun uni sizga va’da qilmaymiz. Ta’limda kuzatganimiz — bepul birinchi qadam (ochiq eshik kuni, sinov darsi) arizani yengillashtiradi. Bog‘chaga ham maslahatimiz shu: nomni e’lon qiladigan birinchi tadbirni ochiq kun qilib tashkil eting va arizalarga shu kuniyoq javob bering. Reklama va profil rejasi bo‘yicha [bepul auditga yozing](/ariza/). Yana bir maslahat: arizaga javob matnida bog‘cha nomi, manzili va ochiq kun sanasi birga bo‘lsin.
+Level Marketing — Toshkentdagi 3 yillik agentlik; 200 dan ortiq loyiha va 700 000 dollardan ortiq Meta reklama byudjetini boshqarganmiz. Ta’lim sohasida 25 dan ko‘p loyihamiz bor va kabinetlarimizda o‘rtacha lid narxi 1,59 dollar atrofida bo‘lgan; bog‘cha uchun alohida raqamimiz yo‘q, shuning uchun uni sizga va’da qilmaymiz. Ta’limda kuzatganimiz — bepul birinchi qadam (ochiq eshik kuni, sinov darsi) arizani yengillashtiradi. Bog‘chaga ham maslahatimiz shu: nomni e’lon qiladigan birinchi tadbirni ochiq kun qilib tashkil eting va arizalarga shu kuniyoq javob bering. Reklama va profil rejasi bo‘yicha [bepul auditga yozing](/ariza/). Yana bir maslahat: arizaga javob matnida bog‘cha nomi, manzili va ochiq kun sanasi birga bo‘lsin.
 
 ## Rasmiy talablar
 

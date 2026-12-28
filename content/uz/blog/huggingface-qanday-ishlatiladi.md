@@ -130,7 +130,7 @@ Suhbat yozuvlarida shaxsiy ma’lumot bo‘ladi. Mijozni yozib olish haqida ogoh
 
 ## Level Marketing tajribasi: avval savol, keyin model
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yoshdamiz, jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Nutqni matnga o‘girish va matn tahlili bilan ish ustida tanishmiz: o‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, e’tiborni ushlab turish va lid narxini solishtirganmiz. CRM tizimimizdagi AI-yordamchi sotuvchilar qo‘ng‘irog‘i sifatini tekshiradi va qo‘ng‘iroqsiz qolgan arizalarni eslatadi.
+Level Marketing Toshkentdagi marketing agentligi: 3 yoshdamiz, jamoada 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Nutqni matnga o‘girish va matn tahlili bilan ish ustida tanishmiz: o‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, e’tiborni ushlab turish va lid narxini solishtirganmiz. CRM tizimimizdagi AI-yordamchi sotuvchilar qo‘ng‘irog‘i sifatini tekshiradi va qo‘ng‘iroqsiz qolgan arizalarni eslatadi.
 
 Shundan kelib chiqib, oddiy maslahat beramiz. Model tanlashdan boshlamang. Avval natijaga qarab qanday qaror qabul qilishingizni yozing: «yetkazib berishdan shikoyat 100 tadan 15 tadan oshsa, xizmatni almashtiramiz». Qaror bo‘lmasa, sharhlar tahlili chiroyli jadval bo‘lib qoladi.
 

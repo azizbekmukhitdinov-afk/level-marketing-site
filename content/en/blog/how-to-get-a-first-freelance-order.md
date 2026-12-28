@@ -43,7 +43,7 @@ This is a method, not a market rate. Compare with [freelancer rates](/en/blog/fr
 
 ## From Level Marketing's experience: clients want outcomes
 
-Level Marketing is a Tashkent agency trusted by more than 30 brands, with over 50 projects behind it. We start every project at point A: what exists now, what the goal is, then strategy and a plan. The same order helps a freelancer from the very first order.
+Level Marketing is a Tashkent agency trusted by more than 30 brands, with over 200 projects behind it. We start every project at point A: what exists now, what the goal is, then strategy and a plan. The same order helps a freelancer from the very first order.
 
 Ask not "what should I draw?" but "what is it for?". With an answer your offer becomes sharper and worth more. We also advise not to promise results: guarantee scope and dates, because sales and advertising depend on many factors. If you are an owner who needs help briefing a contractor, write to us for a [free audit](/en/request/).
 

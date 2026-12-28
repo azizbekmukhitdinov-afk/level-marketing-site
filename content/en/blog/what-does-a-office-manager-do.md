@@ -65,7 +65,7 @@ Add columns for stock on hand and the reorder point. Paper might be reordered wh
 
 ## From Level Marketing's experience: clients notice office order
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 50 projects behind it. With that much work moving at once, one rule keeps proving itself: a small question left unanswered turns into a large delay. Our rule is to reply to a lead within 30 minutes, and we advise applying the same habit to internal requests, so that no call, email or visitor waits without a reaction.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 200 projects behind it. With that much work moving at once, one rule keeps proving itself: a small question left unanswered turns into a large delay. Our rule is to reply to a lead within 30 minutes, and we advise applying the same habit to internal requests, so that no call, email or visitor waits without a reaction.
 
 If your office manager is the first person a client meets, their greeting is part of the brand. We suggest a short script: how to welcome someone, where they can wait and whom to notify. If enquiries are growing faster than your team can process them, we can look at your advertising and lead handling together in a [free audit](/en/request/).
 

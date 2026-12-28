@@ -70,7 +70,7 @@ Quyidagilarni ro‘yxatdan o‘tmasdan tekshiring:
 
 ## Level Marketing tajribasi: CRM’dan oldin lid oqimi va javob tezligi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. HubSpot kabi kuchli CRM’ni tanlashdan oldin oddiy savolga javob bering: kuniga nechta ariza keladi va kim ularga qo‘ng‘iroq qiladi?
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. HubSpot kabi kuchli CRM’ni tanlashdan oldin oddiy savolga javob bering: kuniga nechta ariza keladi va kim ularga qo‘ng‘iroq qiladi?
 
 Kabinetlarimizdagi o‘rtacha lid narxi (Meta lid-formalari, 2026-yil noyabrgacha; bu sotuv emas, reklama raqamlari):
 

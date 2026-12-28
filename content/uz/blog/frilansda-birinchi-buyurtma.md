@@ -45,7 +45,7 @@ Bu raqamlar bozor narxi emas, hisob usuli. Bozor bilan solishtirish uchun [frila
 
 ## Level Marketing tajribasi: mijoz natijani so‘raydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyihada ishlaganmiz. Biz ham har loyihani A nuqtani aniqlashdan boshlaymiz: hozir nima bor, maqsad nima, keyin strategiya va reja. Frilanser uchun ham shu tartib birinchi buyurtmadayoq ishlaydi.
+Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyihada ishlaganmiz. Biz ham har loyihani A nuqtani aniqlashdan boshlaymiz: hozir nima bor, maqsad nima, keyin strategiya va reja. Frilanser uchun ham shu tartib birinchi buyurtmadayoq ishlaydi.
 
 Mijozga «nima yasay?» emas, «bu ish nima uchun kerak?» deb so‘rang. Javob bo‘lsa, taklifingiz aniq va qimmatroq bo‘ladi. O‘zingizga shuni ham eslatma qiling: natijani va’da qilmang, faqat ish hajmi va muddatni kafolatlang, chunki reklama yoki sotuv natijasi ko‘p omilga bog‘liq. Biznesingiz uchun pudratchiga vazifa qo‘yishda yordam kerak bo‘lsa, [bepul auditga](/ariza/) yozing.
 

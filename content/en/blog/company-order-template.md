@@ -62,7 +62,7 @@ The register can be a simple table: number, date, summary, owner and file link. 
 
 ## From Level Marketing's experience: name the owner
 
-Level Marketing is a marketing agency in Tashkent with three years of work, 25+ specialists and more than 50 projects. We do not draft orders for clients, but their logic shows in every project. We run work in six steps: brief and starting point, strategy with plan versus actual, content, launch, optimisation, then report and result. At each step it is written down in advance who does what. We advise businesses to do the same: on one page, name the owners of the ad budget, lead replies and reporting, and do not leave important decisions spoken only. During a promotion nobody then has to dig through chats to find who was responsible. To spot gaps in your marketing, [request a free audit](/en/request/).
+Level Marketing is a marketing agency in Tashkent with three years of work, 25+ specialists and more than 200 projects. We do not draft orders for clients, but their logic shows in every project. We run work in six steps: brief and starting point, strategy with plan versus actual, content, launch, optimisation, then report and result. At each step it is written down in advance who does what. We advise businesses to do the same: on one page, name the owners of the ad budget, lead replies and reporting, and do not leave important decisions spoken only. During a promotion nobody then has to dig through chats to find who was responsible. To spot gaps in your marketing, [request a free audit](/en/request/).
 
 Before launching a promotion, a short internal instruction also helps: the dates, the discount terms and the person answering enquiries on one page.
 

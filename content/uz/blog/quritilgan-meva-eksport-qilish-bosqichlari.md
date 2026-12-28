@@ -62,7 +62,7 @@ Natija: zarar 2 400 000 so‘m. Xulosa: sotuv narxini kilogrammiga 2,61 dollarda
 
 ## Level Marketing tajribasi: xaridorga o‘zingizni ko‘rsating
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Ishlab chiqarish va B2B yo‘nalishida 10 dan ortiq loyihamiz bor. Meta kabinetlarimizda bu yo‘nalishda o‘rtacha lid narxi 1,89 dollar, viloyatlarda 1,33, Toshkentda 2,18 dollar.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Ishlab chiqarish va B2B yo‘nalishida 10 dan ortiq loyihamiz bor. Meta kabinetlarimizda bu yo‘nalishda o‘rtacha lid narxi 1,89 dollar, viloyatlarda 1,33, Toshkentda 2,18 dollar.
 
 Bu ichki bozor raqami, xorijga tatbiq etilmaydi. Eksportchiga maslahatimiz: xorijlik xaridor avvalo ishonch dalilini izlaydi — inglizcha sahifa, partiya fotosi, laboratoriya natijasi va aniq minimal hajm. So‘rovlarga tez javob bering; o‘zimiz lidga 30 daqiqada javob berishni me’yor qilganmiz. Har so‘rov qaysi davlatdan kelganini yozib boring, keyingi qadamni shunga qarab tanlaysiz. Reklama boshlashdan oldin sotuv yo‘lini [bepul auditda](/ariza/) ko‘rib chiqamiz. Marketing yo‘llari: [Meva-sabzavot eksporti marketingi: xorijiy xaridorni topish](/blog/meva-sabzavot-eksporti-marketing/).
 

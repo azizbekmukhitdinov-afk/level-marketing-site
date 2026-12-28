@@ -52,7 +52,7 @@ Chiqqan ishtirokchining ulushi jamiyatga o‘tadi, unga esa ulushning haqiqiy qi
 
 ## Level Marketing tajribasi: sheriklar marketingni qanday kelishsin
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi; 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada qatnashganmiz. Har oy hisobotni mijozning ofisida shaxsan taqdim etamiz, unda reja bilan fakt solishtiriladi. Sherikli biznes uchun bu ayniqsa muhim: ikki kishi bir xil raqamga qarab gaplashadi.
+Level Marketing Toshkentda 3 yildan beri ishlaydi; 25 dan ortiq mutaxassis bilan 200 dan ortiq loyihada qatnashganmiz. Har oy hisobotni mijozning ofisida shaxsan taqdim etamiz, unda reja bilan fakt solishtiriladi. Sherikli biznes uchun bu ayniqsa muhim: ikki kishi bir xil raqamga qarab gaplashadi.
 
 Maslahatimiz: ulush foizlari bilan birga reklama byudjetini kim tasdiqlashini ham yozib qo‘ying. Ishlab chiqarish va B2B sohasidagi Meta lid-forma reklamalarimizda o‘rtacha bitta ariza $1,89 bo‘lgan, hududlarda $1,33, Toshkentda $2,18. Bu sotuv emas, reklama raqami; ammo sheriklar qaysi bozorga pul sarflashni muhokama qilganda foydali boshlang‘ich nuqta. B2Bda ariza formasidan ko‘ra qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Bepul tekshiruv uchun [ariza qoldiring](/ariza/).
 

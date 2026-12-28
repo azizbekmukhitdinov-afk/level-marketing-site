@@ -69,7 +69,7 @@ In some locale settings arguments are separated by a comma instead of a semicolo
 
 ## From Level Marketing's experience: an ad budget is calculated from the cost per lead
 
-We work with advertising budgets every day: Level Marketing is a marketing agency in Tashkent with more than 50 projects and more than $700,000 of budgets managed in Meta accounts. That taught us to write a budget with a formula, not by feel.
+We work with advertising budgets every day: Level Marketing is a marketing agency in Tashkent with more than 200 projects and more than $700,000 of budgets managed in Meta accounts. That taught us to write a budget with a formula, not by feel.
 
 Average lead cost across our ad accounts (lead-form ads, period up to November 2026; these are ad numbers, not sales):
 

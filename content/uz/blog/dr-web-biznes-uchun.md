@@ -99,7 +99,7 @@ Boshqa mahsulotlarni shu mezonlar bo‘yicha ko‘ring: [Kaspersky nima: kichik 
 
 ## Level Marketing tajribasi: virus kuni reklama va lidlar to‘xtamasligi uchun
 
-Level Marketing — Toshkentda 3 yildan beri ishlaydigan agentlik, 25 dan ortiq mutaxassisi (targetolog, SMM, video, tahlilchi) bor. Biz 30 dan ortiq brend bilan hamkorlik qilganmiz, 50 dan ortiq loyihani bajarganmiz va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Asoschimiz Aziz Muxitdinov, marketingda 6 yildan beri.
+Level Marketing — Toshkentda 3 yildan beri ishlaydigan agentlik, 25 dan ortiq mutaxassisi (targetolog, SMM, video, tahlilchi) bor. Biz 30 dan ortiq brend bilan hamkorlik qilganmiz, 200 dan ortiq loyihani bajarganmiz va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Asoschimiz Aziz Muxitdinov, marketingda 6 yildan beri.
 
 Zararlangan kompyuterning asosiy narxi — to‘xtab qolgan vaqt. Reklama bilan ishlaydigan jamoaga quyidagi qoidalarni oldindan yozib qo‘yishni maslahat beramiz:
 

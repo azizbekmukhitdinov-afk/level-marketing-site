@@ -56,7 +56,7 @@ With equal totals, set a test task. Scores do not replace judgement; they make c
 
 ## From Level Marketing's experience: from form to onboarding
 
-Level Marketing is a Tashkent marketing agency with three years of work, 25+ specialists and more than 50 projects. For a team to work it matters not only whom you hire but also what you expect of them. Our specialists’ bonus depends on whether the client renews, so results have an owner. We suggest owners add one or two practical tasks to the form, for example “write a three-line reply to a customer enquiry”. The answer shows how the person will respond when a lead should be answered within 30 minutes. To look at your sales and marketing team together, [ask for a free audit](/en/request/).
+Level Marketing is a Tashkent marketing agency with three years of work, 25+ specialists and more than 200 projects. For a team to work it matters not only whom you hire but also what you expect of them. Our specialists’ bonus depends on whether the client renews, so results have an owner. We suggest owners add one or two practical tasks to the form, for example “write a three-line reply to a customer enquiry”. The answer shows how the person will respond when a lead should be answered within 30 minutes. To look at your sales and marketing team together, [ask for a free audit](/en/request/).
 
 Collect the answers in one table: for the next vacancy you can return to strong candidates, provided they have agreed.
 

@@ -61,7 +61,7 @@ Treat the table as a template and replace the dates with your own enquiry dates.
 
 ## From Level Marketing's experience: lead cost outside Tashkent
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and over $700,000 of ad budgets managed. We do not break our figures down by city, and the numbers below are averages for the regions as a whole, not for Navoi itself.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects and over $700,000 of ad budgets managed. We do not break our figures down by city, and the numbers below are averages for the regions as a whole, not for Navoi itself.
 
 Across our ad accounts (Meta lead-form ads, all periods to November 2026), the average lead cost in education is $1.27 in Tashkent and $2.13 in the regions, so a regional lead is about 1.7 times more expensive. Language schools usually land at $2–4, and a free first step (a trial lesson or a master class) makes a lead several times cheaper. For a small salaried audience like Navoi's, this is the main rule for a learning centre: do not try to make the lead cheaper, change the offer.
 

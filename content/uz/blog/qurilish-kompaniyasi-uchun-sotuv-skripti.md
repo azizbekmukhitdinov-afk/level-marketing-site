@@ -61,7 +61,7 @@ Boshqa javoblar [e’tirozlar bilan ishlash](/blog/etirozlar-bilan-ishlash/) sah
 
 ## Level Marketing tajribasi: qurilishdagi arizalar
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz. Portfelimizda ko‘chmas mulk va qurilish yo‘nalishida 10 dan ortiq biznes bor. Reklama kabinetlarimiz bo‘yicha bu nishada lid-forma orqali o‘rtacha lid narxi $2,02 atrofida: butun mamlakat bo‘yicha $1,29, viloyatlarda $2,75. Bu reklama raqami, sotuv natijasi emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qilganmiz. Portfelimizda ko‘chmas mulk va qurilish yo‘nalishida 10 dan ortiq biznes bor. Reklama kabinetlarimiz bo‘yicha bu nishada lid-forma orqali o‘rtacha lid narxi $2,02 atrofida: butun mamlakat bo‘yicha $1,29, viloyatlarda $2,75. Bu reklama raqami, sotuv natijasi emas.
 
 Qurilish kompaniyasiga maslahatimiz: ariza arzon bo‘lsa ham, skript byudjet va muddatni aniqlamasa, o‘lchovga bormaydigan suhbatlar ko‘payadi. Arizaga 30 daqiqa ichida javob bering va natijani CRM’ga yozing. Muvaffaqiyatli misol sifatida [Global Avenue keysi](/blog/keys-global-avenue/)ni ko‘rishingiz mumkin. Reklama va skriptni birga tekshirish uchun [bepul auditga yozing](/ariza/).
 

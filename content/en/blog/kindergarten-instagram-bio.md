@@ -88,7 +88,7 @@ A child's face, name and video are personal data. Under Uzbekistan's law "On per
 
 ## From Level Marketing's experience: parents' trust and the first step
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects. Our portfolio has 25+ education projects: schools, learning centres, courses and trainers. The numbers below are for education projects overall.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 200 projects. Our portfolio has 25+ education projects: schools, learning centres, courses and trainers. The numbers below are for education projects overall.
 
 | Metric (education) | Value |
 |---|---|

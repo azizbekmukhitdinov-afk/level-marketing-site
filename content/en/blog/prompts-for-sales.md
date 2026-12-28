@@ -135,7 +135,7 @@ On prompt structure: [How to write prompts: role, context, task and format](/en/
 
 ## From Level Marketing's experience: 30 minutes and call control
 
-We are a marketing agency in Tashkent: 3 years, more than 25 specialists, more than 50 projects and over $700,000 of ad budgets managed. Ads bring enquiries, but the manager makes the sale, so we tie the prompts to rules from our own practice.
+We are a marketing agency in Tashkent: 3 years, more than 25 specialists, more than 200 projects and over $700,000 of ad budgets managed. Ads bring enquiries, but the manager makes the sale, so we tie the prompts to rules from our own practice.
 
 First rule: speed. We reply to a lead within 30 minutes. Prompts 6 and 9 exist for exactly this: when the reply text is ready, the manager does not postpone it. On how speed affects results, see [Lead response time: how it affects sales](/en/blog/lead-response-time/).
 

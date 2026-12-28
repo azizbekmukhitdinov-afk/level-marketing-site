@@ -40,7 +40,7 @@ Interface names change over time, so trust the current help text if yours differ
 
 ## From Level Marketing's experience: who owns the assets
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists. We present the monthly report in person at the client's office and have taken part in more than 50 projects.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists. We present the monthly report in person at the client's office and have taken part in more than 200 projects.
 
 Our advice on this: before connecting, write down whose email and phone registered the Instagram profile, who the portfolio belongs to and whose card pays. The profile, Page and ad account should belong to the business, and a contractor should get access as a partner. Never send passwords in chat. When contractors change, your ad history and audiences stay with you. We can check your account structure in a [free audit](/en/request/).
 

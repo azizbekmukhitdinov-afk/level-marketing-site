@@ -54,7 +54,7 @@ Do‘koningiz kiyim sotsa, kiyib ko‘rish xonasiga nechta buyum olib kirilganin
 
 ## Level Marketing tajribasi: do‘konda mehmon ko‘p bo‘lsa
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimizda elektronika va asbob do‘konlari bo‘yicha lid-formadagi o‘rtacha lid narxi taxminan 0,39 dollar.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimizda elektronika va asbob do‘konlari bo‘yicha lid-formadagi o‘rtacha lid narxi taxminan 0,39 dollar.
 
 Bu raqam reklama natijasi, sotuv emas. Lekin savdo zaliga odam ko‘p kelsa, nazorat ham kuchayishi kerak: aksiya oldidan qo‘shimcha xodim qo‘ying, qimmat modellarni namunada ko‘rsating, qoldiqni aksiyadan oldin va keyin sanang. Shunda savdo va kamomadni aralashtirmaysiz. Aksiya rejasini marketing va ombor mas’uli birga tuzsin.
 

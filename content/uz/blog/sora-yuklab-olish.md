@@ -61,7 +61,7 @@ Android’da ham Google Play’dan ilova nomini yozib, ishlab chiqaruvchini shu 
 
 ## Level Marketing tajribasi: vosita o‘zgaradi, sinov tartibi qoladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyihada qatnashganmiz va Reels’ni 48 soatda tayyorlaymiz. Sora voqeasi oddiy qoidani eslatadi: kontent rejangiz bitta ilovaga tayanmasin.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 200 dan ortiq loyihada qatnashganmiz va Reels’ni 48 soatda tayyorlaymiz. Sora voqeasi oddiy qoidani eslatadi: kontent rejangiz bitta ilovaga tayanmasin.
 
 Reklama roliklarimizdan 3 000 ga yaqinini tahlil qilganimizda birinchi soniyalar, tomosha davomiyligi va lid narxi birga ko‘rilgan. Shundan kelib chiqib maslahat: yangi vositani sinaganda avval bitta mahsulot uchun bir necha xil boshlanishli qisqa rolik qiling va faqat ko‘rinishiga emas, ariza narxiga qarang. Ssenariy, mahsulot surati va tayyor faylni kompaniya papkasida saqlang. Shunda xizmat yopilsa, ishni boshqa vositaga bir kunda ko‘chirasiz. Videolaringiz ariza keltirayotganini tekshirishni istasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

@@ -51,7 +51,7 @@ Count the "yes" answers.
 
 ## From Level Marketing's experience: forms, Direct and follow-up
 
-We are a marketing agency in Tashkent: 3 years old, more than 25 specialists, over 50 projects. In our Meta accounts a lead-form lead in furniture and interiors averages $4.39 and in education $1.59; in furniture a Direct message costs about $1.2. These are ad figures, not sales, and they say nothing about how your page converts, so measure that yourself.
+We are a marketing agency in Tashkent: 3 years old, more than 25 specialists, over 200 projects. In our Meta accounts a lead-form lead in furniture and interiors averages $4.39 and in education $1.59; in furniture a Direct message costs about $1.2. These are ad figures, not sales, and they say nothing about how your page converts, so measure that yourself.
 
 Our advice: compare the share of people who reach a purchase, not only the price of an enquiry. Record the source of every enquiry and reply within 30 minutes. An interiors example: [Interior design studio case: nearly 11,000 enquiries at $4 over three years](/en/blog/case-interior-design-studio/). If you want your funnel reviewed, [request a free audit](/en/request/). Bring your current enquiry numbers with you.
 

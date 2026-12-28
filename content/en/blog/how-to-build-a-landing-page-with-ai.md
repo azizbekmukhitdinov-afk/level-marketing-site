@@ -50,7 +50,7 @@ Once the copy is approved, send a second request: “Without changing the text, 
 
 ## From Level Marketing's experience: plan the lead route first
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and more than $700,000 of ad budgets managed in Meta ad accounts. Our advice is to treat a landing page as the link between advertising and your sales team, not as a separate design exercise.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects and more than $700,000 of ad budgets managed in Meta ad accounts. Our advice is to treat a landing page as the link between advertising and your sales team, not as a separate design exercise.
 
 Before publishing, write down three answers. Who receives the request? How many minutes until that person calls back? Where is the result of the call recorded? We work to a standard of replying to a lead within 30 minutes. A page assembled by AI in one evening cannot rescue an enquiry that nobody noticed until the next day.
 

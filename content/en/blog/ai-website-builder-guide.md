@@ -59,7 +59,7 @@ The most expensive mistake is to think AI settles everything. What stays with yo
 
 ## From Level Marketing's experience: a site works together with ads
 
-We are a marketing agency in Tashkent: three years, 25+ specialists, 50+ projects and more than $700,000 of Meta ad budgets managed. For us a site is always the last step of an ad path: a form or a call button.
+We are a marketing agency in Tashkent: three years, 25+ specialists, 200+ projects and more than $700,000 of Meta ad budgets managed. For us a site is always the last step of an ad path: a form or a call button.
 
 Across our ad accounts, the average lead-form lead cost varies widely by niche, so the site and the offer must fit the niche:
 

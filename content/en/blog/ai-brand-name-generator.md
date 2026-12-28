@@ -107,7 +107,7 @@ When the name is ready, work on the tagline separately using [How to create a sl
 
 ## From Level Marketing's experience: a name is the start of a brand, not its end
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists; 30+ brands trust us, we have run more than 50 projects and managed over $700,000 in ad budgets (across our Meta ad accounts).
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists; 30+ brands trust us, we have run more than 200 projects and managed over $700,000 in ad budgets (across our Meta ad accounts).
 
 One rule follows from that: the name is the most repeated element of an ad. A brand has to be said many times, so it must be understood the first time it is heard. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; since then we pay particular attention to how the brand sounds in the first seconds of a clip. A hard-to-say name eats those seconds.
 

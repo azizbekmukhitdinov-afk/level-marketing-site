@@ -79,7 +79,7 @@ Amaliy qoida: agar o‘qituvchi «bu ishni qanday yozdingiz» deb so‘rasa, har
 
 ## Level Marketing tajribasi: raqamli portfolio nimadan iborat bo‘ladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha. Talabalar uchun foydali tomoni: bizning soha — o‘quv markazlari — eng ko‘p mijoz bergan yo‘nalishlardan biri.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha. Talabalar uchun foydali tomoni: bizning soha — o‘quv markazlari — eng ko‘p mijoz bergan yo‘nalishlardan biri.
 
 Ta’lim sohasida 25 dan ortiq loyihamiz bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lid-forma, 2026-yil noyabrgacha) quyidagicha:
 

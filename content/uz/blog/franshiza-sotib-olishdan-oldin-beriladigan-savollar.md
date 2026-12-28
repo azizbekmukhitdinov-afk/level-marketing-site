@@ -49,7 +49,7 @@ Fuqarolik kodeksiga ko‘ra, franshizing (kompleks tadbirkorlik litsenziyasi) sh
 
 ## Level Marketing tajribasi: reklama shartini oldindan so‘rang
 
-Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz. Ta’lim yo‘nalishida (maktab, o‘quv markazi, kurslar) 25 dan ortiq loyiha bor: reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 1,59 dollar, Toshkentda 1,27, hududlarda 2,13. Restoran va oziq-ovqat sohasida esa 10 dan ortiq biznes bilan ishlaganmiz, lekin ishonchli lid narximiz yo‘q.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 200 dan ortiq loyihada qatnashganmiz. Ta’lim yo‘nalishida (maktab, o‘quv markazi, kurslar) 25 dan ortiq loyiha bor: reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 1,59 dollar, Toshkentda 1,27, hududlarda 2,13. Restoran va oziq-ovqat sohasida esa 10 dan ortiq biznes bilan ishlaganmiz, lekin ishonchli lid narximiz yo‘q.
 
 Franchayzerdan so‘rang: murojaat narxi qoplanish hisobiga kiritilganmi va u qaysi hududdan olingan? Reklama kabineti, mijozlar bazasi va sahifalar kimniki bo‘ladi, shartnoma tugasa nima bo‘ladi? Javob yo‘q bo‘lsa, hisobni qo‘shimcha xarajat bilan qayta tuzing. Buni birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

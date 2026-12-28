@@ -55,7 +55,7 @@ The practical route: get a background without text and add the lettering in Canv
 
 ## From Level Marketing's experience: creatives and ad results
 
-We are a marketing agency in Tashkent: 3 years in business, more than 50 projects, over $700,000 of ad budgets managed in Meta accounts, 25+ specialists and 30+ brands that trust us. We have specific experience with creatives: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The lesson: the creative that works is not the prettier one but the one that stops the scroll in the first second.
+We are a marketing agency in Tashkent: 3 years in business, more than 200 projects, over $700,000 of ad budgets managed in Meta accounts, 25+ specialists and 30+ brands that trust us. We have specific experience with creatives: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The lesson: the creative that works is not the prettier one but the one that stops the scroll in the first second.
 
 That is why we see Ideogram not as a designer's replacement but as a fast variant generator: see one idea in ten compositions and send the best ones to a test. An ad test, not the picture, decides which variant works. Averages across our ad accounts (lead-form ads, all periods to November 2026; ad numbers, not sales):
 

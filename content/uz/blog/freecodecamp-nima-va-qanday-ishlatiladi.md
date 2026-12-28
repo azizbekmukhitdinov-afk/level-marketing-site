@@ -43,7 +43,7 @@ Bu rejadan tez yoki sekin yurish tabiiy. Muhimi, har hafta ishlaydigan biror nar
 
 ## Level Marketing tajribasi: sayt va landing lidga qanday ta’sir qiladi
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yil, 30 dan ortiq ishonchli brend va 50 dan ortiq loyiha. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi yo‘nalishga qarab juda farq qiladi: ta’lim sohasida 1,59 dollar, mebel va interyerda 4,39 dollar. Bu reklama raqamlari, sotuv emas.
+Level Marketing Toshkentdagi marketing agentligi: 3 yil, 30 dan ortiq ishonchli brend va 200 dan ortiq loyiha. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi yo‘nalishga qarab juda farq qiladi: ta’lim sohasida 1,59 dollar, mebel va interyerda 4,39 dollar. Bu reklama raqamlari, sotuv emas.
 
 Sayt yasashni o‘rganayotgan tadbirkorga maslahatimiz: chiroyli effektdan oldin bitta aniq maqsadni belgilang — forma to‘ldirish yoki qo‘ng‘iroq. Sahifa tez ochilsin, telefonda o‘qilsin va formada ortiqcha maydon bo‘lmasin. B2B’da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi, chakana xizmatda esa qisqa forma yetadi. Qurgan sahifangizni reklamaga ulashdan oldin [bepul auditga yoziling](/ariza/), tekshirib chiqamiz. Ishlaringiz foydasiz bo‘lib qolmasin, deb so‘rovlar qayerga tushishini va kim javob berishini oldindan belgilang.
 

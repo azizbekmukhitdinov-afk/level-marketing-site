@@ -108,7 +108,7 @@ YouTube hamjamiyat sahifasida Studio’ga «Ask Studio» nomli AI yordamchi qo�
 
 ## Level Marketing tajribasi: ko‘rishdan lidgacha
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha bajarilgan. Biz o‘zimizning 3 000 ga yaqin reklama videomizni matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Hook va video uzunligi haqidagi qoidalarimiz shu tahlildan chiqqan. Ko‘rsatkichlar ta’rifi [Meta video reklama metrikalari](/blog/meta-video-metrikalari/) maqolasida.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, 30 dan ortiq brend ishonadi, 200 dan ortiq loyiha bajarilgan. Biz o‘zimizning 3 000 ga yaqin reklama videomizni matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Hook va video uzunligi haqidagi qoidalarimiz shu tahlildan chiqqan. Ko‘rsatkichlar ta’rifi [Meta video reklama metrikalari](/blog/meta-video-metrikalari/) maqolasida.
 
 YouTube Studio’da mantiq o‘xshash: CTR — prevyu «ilmog‘i», retention grafigi — ushlab turish. Amaliy maslahatimiz: bitta videoda ikkalasini birga o‘qing. CTR past, retention yaxshi bo‘lsa, videoni emas, prevyuni almashtiring. Aksi bo‘lsa, montajni qisqartiring va kirishni qayta yozing.
 

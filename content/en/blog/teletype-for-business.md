@@ -89,7 +89,7 @@ Put your own numbers in. If clicks are below 3%, the opening of the post is weak
 
 ## From Level Marketing's experience: making a long read bring enquiries, not just views
 
-We are a marketing agency in Tashkent, 3 years old, with more than 25 specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. A platform like Teletype is only a container: the result is set by the structure of the text and how fast you answer the enquiry.
+We are a marketing agency in Tashkent, 3 years old, with more than 25 specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. A platform like Teletype is only a container: the result is set by the structure of the text and how fast you answer the enquiry.
 
 What from our practice is useful to you. First, speed: our rule is to reply to a lead within 30 minutes, because a reader who came from an article cools down quickly. Second, a free first step. Across our ad accounts the average lead cost in education is about $1.59 (Meta lead-form ads, all periods to November 2026), and a free first step such as a trial lesson or a master class makes leads several times cheaper. So your Teletype lead magnet should lead to exactly that kind of step, not to "buy now".
 

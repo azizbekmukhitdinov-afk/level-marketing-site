@@ -66,7 +66,7 @@ Prompt: "Write a Python Telegram bot using the official Bot API library. Flow: /
 
 ## From Level Marketing's experience: what a landing page must do, whoever writes the code
 
-We are a marketing agency in Tashkent, 3 years old, with 25+ specialists in targeting, SMM, video and analytics, more than 50 projects and over $700 000 of ad budgets managed in Meta accounts. We do not sell an AI editor; we see what happens after the code is written, when a page meets paid traffic. Practitioner advice follows.
+We are a marketing agency in Tashkent, 3 years old, with 25+ specialists in targeting, SMM, video and analytics, more than 200 projects and over $700 000 of ad budgets managed in Meta accounts. We do not sell an AI editor; we see what happens after the code is written, when a page meets paid traffic. Practitioner advice follows.
 
 First, a form that does not deliver leads is the most expensive bug. In our accounts the average lead-form cost is $1.89 in B2B and production, $2.02 in real estate and construction, $0.39 in electronics stores (averages across our ad accounts; these are ad numbers, not sales). With such prices a broken field or a form that fails on one phone model burns the budget invisibly. Test the form on Android and iPhone before you spend a so‘m on ads.
 

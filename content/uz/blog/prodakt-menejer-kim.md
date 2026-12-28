@@ -51,7 +51,7 @@ Suhbatda g‘oyangizni maqtatishga urinmang, o‘tgan tajribani so‘rang. Foyda
 
 ## Level Marketing tajribasi: talabni reklama bilan sinash
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; asoschimiz Aziz Mukhitdinov marketingda 6 yil ishlagan, portfelimizda 50 dan ortiq loyiha bor. Meta reklama kabinetlarimizda biz mahsulot va xizmatlarning lid narxi nisha bo‘yicha qanchalik farq qilishini ko‘ramiz: masalan, o‘rtacha lid narxi ta’limda 1,59 dollar, mebel va interyerda 4,39 dollar. Ta’limda bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha barobar arzonlashtiradi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; asoschimiz Aziz Mukhitdinov marketingda 6 yil ishlagan, portfelimizda 200 dan ortiq loyiha bor. Meta reklama kabinetlarimizda biz mahsulot va xizmatlarning lid narxi nisha bo‘yicha qanchalik farq qilishini ko‘ramiz: masalan, o‘rtacha lid narxi ta’limda 1,59 dollar, mebel va interyerda 4,39 dollar. Ta’limda bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha barobar arzonlashtiradi.
 
 Prodakt-menejer uchun bundan amaliy xulosa: taklifni to‘liq qurishdan oldin kichik reklama bilan qiziqishni tekshirish mumkin. Bir xil auditoriyaga ikki xil va’dani ko‘rsating, ariza narxini solishtiring, keyin kelgan odamlarga qo‘ng‘iroq qilib nimani kutganini so‘rang. Ariza hali sotuv emas, shuning uchun faqat arzon lidga qarab qaror qilmang. Sinovni qanday tuzishni [bepul auditda](/ariza/) muhokama qilamiz.
 

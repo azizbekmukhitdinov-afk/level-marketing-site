@@ -71,7 +71,7 @@ The key check in this prompt is that the expert confirms the claims, because a t
 
 ## From Level Marketing's experience: working with interviews and video text
 
-We are Level Marketing, a marketing agency in Tashkent for three years now, with more than 25 specialists (targeting, SMM, video, analytics), more than 30 brands that trust us and more than 50 projects delivered.
+We are Level Marketing, a marketing agency in Tashkent for three years now, with more than 25 specialists (targeting, SMM, video, analytics), more than 30 brands that trust us and more than 200 projects delivered.
 
 In content, text decides a lot: our Reels are produced in 48 hours, and at that pace the script and subtitles need ready text. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, so when we say which opening lines work, we speak from experience and not guesses.
 

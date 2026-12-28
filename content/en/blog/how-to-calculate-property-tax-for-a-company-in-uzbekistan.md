@@ -78,7 +78,7 @@ Forgetting the minimum value, using book value without depreciation, calculating
 
 ## From Level Marketing's experience: premises costs and ads
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects. Our advice: put building and land tax into fixed costs, work out the profit needed per customer and only then set an ad budget. For Meta lead forms our average lead cost was $4.39 in furniture and $1.59 in education; the spread is wide, so use your own numbers. We have also worked with over 10 real estate brands. We can review fixed costs and an ad plan in a [free audit](/en/request/).
+We are a marketing agency in Tashkent, three years old, with more than 200 projects. Our advice: put building and land tax into fixed costs, work out the profit needed per customer and only then set an ad budget. For Meta lead forms our average lead cost was $4.39 in furniture and $1.59 in education; the spread is wide, so use your own numbers. We have also worked with over 10 real estate brands. We can review fixed costs and an ad plan in a [free audit](/en/request/).
 
 We work in six stages: measure the starting point, write strategy, produce content, launch, optimise and report. We present the monthly report in person at the client's office, so it shows in numbers which spend brings customers and can be discussed alongside fixed payments.
 

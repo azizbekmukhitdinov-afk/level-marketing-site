@@ -84,7 +84,7 @@ Free models are fine for tests, but we would not use them for a customer-facing 
 
 ## From Level Marketing's experience: how we connect AI to a process
 
-Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, more than 50 projects, over $700,000 of ad budgets managed in Meta accounts. We work with ad numbers every day, so we test "model and price" the way we test ads: a small experiment, a measurement, then scale.
+Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, more than 200 projects, over $700,000 of ad budgets managed in Meta accounts. We work with ad numbers every day, so we test "model and price" the way we test ads: a small experiment, a measurement, then scale.
 
 A practical conclusion about what works. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead. Our advice: simple, repeated tasks (cleaning and grouping text, answering typical questions) usually suit a cheaper model, while the strong one is for the final analysis. Test this on your own questions.
 

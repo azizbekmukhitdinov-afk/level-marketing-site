@@ -44,7 +44,7 @@ Set a folder, an owner and a backup for electronic files too.
 
 ## From Level Marketing's experience: keep your ad materials
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, founded by Aziz Mukhitdinov, who has 6 years in marketing, with over 50 projects. We have studied about 3,000 of our own ad videos, transcribing them and comparing their metrics. So we advise storing each ad with its date, text and result.
+Level Marketing is a marketing agency in Tashkent: 3 years old, founded by Aziz Mukhitdinov, who has 6 years in marketing, with over 200 projects. We have studied about 3,000 of our own ad videos, transcribing them and comparing their metrics. So we advise storing each ad with its date, text and result.
 
 It is not only for the legal period: you remember which ad worked. We can look at your ad archive and results in a free audit: [send a request](/en/request/). Confirm legal periods with an accountant or lawyer. See also [advertising law](/en/blog/advertising-law-uzbekistan/) and [business SOPs](/en/blog/business-sops/).
 

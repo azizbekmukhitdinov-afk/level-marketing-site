@@ -68,7 +68,7 @@ Saytda **Account → Your subscription → Manage → Cancel subscription**. [Qa
 
 ## Level Marketing tajribasi: obunani ish bilan o‘lchang
 
-Level Marketing Toshkentda ishlaydigan marketing agentligi, 50 dan ortiq loyiha va 25 dan ortiq mutaxassis. Obuna bo‘yicha maslahatimiz: narxni emas, bitta javob uchun qancha vaqt tejalganini hisoblang.
+Level Marketing Toshkentda ishlaydigan marketing agentligi, 200 dan ortiq loyiha va 25 dan ortiq mutaxassis. Obuna bo‘yicha maslahatimiz: narxni emas, bitta javob uchun qancha vaqt tejalganini hisoblang.
 
 Shartli misol: marketolog raqobatchilar va narxlar bo‘yicha haftasiga 4 soat qidiradi, Pro bilan 2 soatga tushadi. Soati 40 000 so‘m bo‘lsa, oyiga 8 soat = 320 000 so‘m, obuna 241 000 so‘m. Farq kichik, shuning uchun manbalarni tekshirishga ketgan vaqtni ham qo‘shing. Reklama byudjetiga tegadigan raqamni esa AI javobidan emas, o‘z kabinetingizdan oling. Qaysi kanalga qancha ajratishni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

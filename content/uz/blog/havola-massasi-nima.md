@@ -65,7 +65,7 @@ Shartli misol: Toshkentdagi mebel do‘konining 40 ta havola manbasi bor. 12 tas
 
 ## Level Marketing tajribasi: havola reklamaning o‘rnini bosmaydi
 
-Biz Toshkentdagi marketing agentlikmiz va asosan reklama, SMM va video bilan ishlaymiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. SEO havolalari haqida o‘z natijamiz sifatida raqam keltirmaymiz. Amaliy maslahat boshqacha: saytga odam kelishi uchun havolani kutib o‘tirmang, chunki u oylar davomida yig‘iladi.
+Biz Toshkentdagi marketing agentlikmiz va asosan reklama, SMM va video bilan ishlaymiz: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. SEO havolalari haqida o‘z natijamiz sifatida raqam keltirmaymiz. Amaliy maslahat boshqacha: saytga odam kelishi uchun havolani kutib o‘tirmang, chunki u oylar davomida yig‘iladi.
 
 Tezkor ariza kerak bo‘lsa, reklama va lid formasi alohida ishlaydi; uzoq muddatda esa foydali material va tanilgan brend havolani tabiiy olib keladi. Brend tanilishi o‘sganda odamlar kompaniya nomini o‘zlari tilga olishni boshlaydi. Saytingiz va reklama rejangizni [bepul audit](/ariza/)da birga ko‘rib, qayerdan boshlash kerakligini aniqlaymiz. Ariza kelsa, 30 daqiqada javob berishni maslahat beramiz.
 

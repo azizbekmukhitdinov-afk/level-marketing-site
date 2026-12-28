@@ -47,7 +47,7 @@ In Edge, per [Microsoft Support](https://support.microsoft.com/en-us/edge/view-a
 
 ## From Level Marketing's experience: cache when checking a site
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects in its portfolio.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects in its portfolio.
 
 In marketing you keep checking page changes: a price, a promo deadline, an enquiry form. Our advice is to open the page in Incognito or on another phone after an edit, so a stale cache does not mislead you. Then fill in the form yourself and confirm the enquiry reaches your CRM or Telegram. We reply to leads within 30 minutes, so the enquiry path has to work.
 

@@ -98,7 +98,7 @@ Rasmiy [hujjat tarjimasi sahifasi](https://www.deepl.com/en/features/document-tr
 
 ## Level Marketing tajribasi: tarjima — qoralama, e’lon qilishdan oldin tekshiruv
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 50 dan ortiq loyiha. Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 200 dan ortiq loyiha. Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz.
 
 Tarjima haqidagi maslahatimiz reklama amaliyotidan kelib chiqadi. Biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz: hook va video uzunligi haqidagi qoidalarimiz shundan. Xulosa: birinchi jumla nima va’da qilishi natijaga kuchli ta’sir qiladi. Tarjimon esa aynan birinchi jumlani ko‘pincha tekis va rasmiy qiladi. Shuning uchun reklama sarlavhasini tarjima qilmang, ikkinchi tilda qaytadan yozing, tarjimonni esa faqat qoralama uchun ishlating.
 

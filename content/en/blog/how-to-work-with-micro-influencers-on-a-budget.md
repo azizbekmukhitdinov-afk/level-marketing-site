@@ -36,7 +36,7 @@ The creator sends people to you; the rest depends on your page. Before the first
 
 ## From Level Marketing's experience: start small
 
-Level Marketing has worked in Tashkent for three years, with more than 25 specialists and over 50 projects. Our work follows six steps from brief to report, comparing the plan with results along the way.
+Level Marketing has worked in Tashkent for three years, with more than 25 specialists and over 200 projects. Our work follows six steps from brief to report, comparing the plan with results along the way.
 
 With creators too, do not spend a large sum at once. Begin with three to five, give each their own promo code and compare after ten days. Repeat what works and change what does not. After each test write down one conclusion about why that post worked or did not. For a sense of other channels: in our ad accounts the average lead cost in education was $1.59. That is not the cost of an influencer lead, just a reminder to calculate every channel separately. To plan channels together, [request a free audit](/en/request/).
 

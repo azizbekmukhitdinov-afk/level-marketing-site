@@ -54,7 +54,7 @@ Sxema bo‘lmasa, har sotuvchi tovarni o‘z xohishicha joylaydi: bir smenada sh
 
 ## Level Marketing tajribasi: javon va reklama bir narsani va’da qilsin
 
-Level Marketing Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyihada qatnashganmiz, savdo sohalari ham bor. Reklama kabinetlarimiz bo‘yicha elektron va asbob do‘konlarida lid-forma lidi o‘rtacha $0,39 turgan, mebel va uy tovarlarida $4,39. Merchandayzing bizning alohida xizmatimiz sifatida e’lon qilinmagan, shuning uchun quyidagi maslahat amaliy fikr, tajriba natijasi emas.
+Level Marketing Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyihada qatnashganmiz, savdo sohalari ham bor. Reklama kabinetlarimiz bo‘yicha elektron va asbob do‘konlarida lid-forma lidi o‘rtacha $0,39 turgan, mebel va uy tovarlarida $4,39. Merchandayzing bizning alohida xizmatimiz sifatida e’lon qilinmagan, shuning uchun quyidagi maslahat amaliy fikr, tajriba natijasi emas.
 
 Reklamada ko‘rsatilgan tovar do‘konda darhol topiladigan joyda tursin: kirishga yaqin va narx yorlig‘i bilan. Mijoz reklamaga ishonib kelib, qidirib yursa, lid puli behuda ketadi. Reklama va do‘kon moslashuvini [bepul auditda](/ariza/) ko‘rib chiqishimiz mumkin.
 

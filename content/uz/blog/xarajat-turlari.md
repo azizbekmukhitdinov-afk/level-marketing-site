@@ -49,7 +49,7 @@ Oyiga 1 500 stakandan kam sotilsa zarar. 2 000 stakan sotilsa: 2 000 × 16 000 �
 
 ## Level Marketing tajribasi: reklama xarajati qaysi turga kiradi
 
-Level Marketing — Toshkentdagi marketing agentligi; reklama kabinetlarimiz orqali 700 000 dollardan ortiq byudjet boshqarilgan va 50 dan ortiq loyihada ishlaganmiz. Reklama xarajati aralash xarakterga ega: oylik xizmat haqi doimiyga yaqin, reklama byudjeti esa siz oshirsangiz o‘sadi. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi elektronika va asbob do‘konlarida taxminan 0,39 dollar, mebel va interyerda 4,39 dollar. Maslahatimiz: byudjet va xizmat haqini hisobda alohida qatorlarga yozing, keyin har bir sotuvga to‘g‘ri keladigan narxni hisoblang. Bu ariza narxi, sotuv emas. Reklama xarajatini tahlil qilish uchun [bepul auditga ariza bering](/ariza/).
+Level Marketing — Toshkentdagi marketing agentligi; reklama kabinetlarimiz orqali 700 000 dollardan ortiq byudjet boshqarilgan va 200 dan ortiq loyihada ishlaganmiz. Reklama xarajati aralash xarakterga ega: oylik xizmat haqi doimiyga yaqin, reklama byudjeti esa siz oshirsangiz o‘sadi. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi elektronika va asbob do‘konlarida taxminan 0,39 dollar, mebel va interyerda 4,39 dollar. Maslahatimiz: byudjet va xizmat haqini hisobda alohida qatorlarga yozing, keyin har bir sotuvga to‘g‘ri keladigan narxni hisoblang. Bu ariza narxi, sotuv emas. Reklama xarajatini tahlil qilish uchun [bepul auditga ariza bering](/ariza/).
 
 Ikkinchi maslahat: reklama sarfini hisobda faqat «reklama» deb bir qatorga yozmang. Kanal bo‘yicha ajratsangiz, qaysi biri ariza va qaysi biri xarid keltirayotganini ko‘rasiz, samarasiz qismni esa o‘chirib, pulni ishlayotgan joyga ko‘chirasiz.
 

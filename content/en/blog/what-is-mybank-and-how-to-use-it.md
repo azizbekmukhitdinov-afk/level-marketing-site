@@ -50,7 +50,7 @@ Illustrative example: with 120 transfers a month at 3,000 soums each you pay 360
 
 ## From Level Marketing's experience: link payments to leads
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects. A banking app shows when money arrived, but not which advertisement brought the customer. Our work follows a six-step process: brief, strategy with plan and actual, content, launch, optimisation and report, and we present the monthly report in person at the client's office.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects. A banking app shows when money arrived, but not which advertisement brought the customer. Our work follows a six-step process: brief, strategy with plan and actual, content, launch, optimisation and report, and we present the monthly report in person at the client's office.
 
 This keeps results measurable. A practical tip: ask staff to note an order number with each payment and compare the bank statement with your lead sheet at month end. Also mark leads that waited more than 30 minutes for a reply, which is the window we keep for our own. To review your advertising and sales together, ask for a [free audit](/en/request/).
 

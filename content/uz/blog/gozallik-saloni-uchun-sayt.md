@@ -91,7 +91,7 @@ Aniq xizmat tanlayotganda uchta narsani tekshiring: O‘zbekistonda ishlashi va 
 
 ## Level Marketing tajribasi: salon saytiga reklama yo‘naltirish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25+ mutaxassis, 30+ brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan. Go‘zallik salonlari bo‘yicha ishonchli CPL (bitta lid narxi) statistikamiz yo‘q, shuning uchun salon uchun raqam uydirmaymiz. Umumiy xulosalarimiz esa saytga ham tegishli.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25+ mutaxassis, 30+ brend, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan. Go‘zallik salonlari bo‘yicha ishonchli CPL (bitta lid narxi) statistikamiz yo‘q, shuning uchun salon uchun raqam uydirmaymiz. Umumiy xulosalarimiz esa saytga ham tegishli.
 
 Bizning yondashuvimiz oddiy: reklama bosilgan sahifa reklamadagi va’da bilan bir xil bo‘lsin. Reklamada «birinchi tashrifga sovg‘a» desangiz, sahifaning birinchi ekranida ham shu taklif turishi kerak. Yana bir qoida — arizaga 30 daqiqa ichida javob berish. Shuning uchun yozilish formasidan keyin kim va qaysi kanalda javob berishini sayt ishga tushishidan oldin belgilab qo‘ying.
 

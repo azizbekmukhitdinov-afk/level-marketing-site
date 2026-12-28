@@ -45,7 +45,7 @@ In Uzbekistan you can work as an individual entrepreneur, a self-employed person
 
 ## From Level Marketing's experience: finding first customers
 
-Level Marketing is a Tashkent agency that has worked on more than 50 projects. To anyone leaving a job we advise against dropping the salary at once; run a small test in the evenings first.
+Level Marketing is a Tashkent agency that has worked on more than 200 projects. To anyone leaving a job we advise against dropping the salary at once; run a small test in the evenings first.
 
 For experts and service providers a personal brand can work; see the [personal brand case](/en/blog/case-personal-brand/). In education, a lead-form lead in our ad accounts averaged $1.59, and a free first step such as a trial lesson or master class made leads several times cheaper. That is the cost of an enquiry, not of a sale. When an enquiry arrives, reply within 30 minutes; that is our own rule. If you are unsure where to begin, [request a free audit](/en/request/).
 

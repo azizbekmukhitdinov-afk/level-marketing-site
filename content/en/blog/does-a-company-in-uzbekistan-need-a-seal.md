@@ -45,7 +45,7 @@ A seal does not prove authority by itself. Check who signs: the charter, the dec
 
 ## From Level Marketing's experience: paperwork with clients
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, with over 30 brands trusting us and more than 50 projects. Our work runs in written steps: brief, strategy, report. We advise the same for documents: agree in advance who signs, whether a seal is needed and what the act looks like.
+Level Marketing is a marketing agency in Tashkent: 3 years old, with over 30 brands trusting us and more than 200 projects. Our work runs in written steps: brief, strategy, report. We advise the same for documents: agree in advance who signs, whether a seal is needed and what the act looks like.
 
 An act for advertising services is signed at month end; if the signer's authority is unclear, payment can drag. We can review your client processes in a free audit: [send a request](/en/request/). Ask a lawyer about the law. See also [how to open an LLC](/en/blog/open-llc-uzbekistan/) and the [handover act template](/en/blog/handover-act-template/).
 

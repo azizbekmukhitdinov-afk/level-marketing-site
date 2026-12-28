@@ -65,7 +65,7 @@ Yangi rekvizitli xat kelsa, pul o‘tkazishdan oldin uchta narsani ko‘ring: xa
 
 ## Level Marketing tajribasi: manzil reklamada ham yangilanishi kerak
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 30 dan ortiq brend. Bizning jarayonimizda ishga tushirishdan keyin optimallashtirish va oylik hisobot keladi; hisobot mijoz ofisida shaxsan topshiriladi, shuning uchun manzilning aniqligi biz uchun ham amaliy masala.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va 30 dan ortiq brend. Bizning jarayonimizda ishga tushirishdan keyin optimallashtirish va oylik hisobot keladi; hisobot mijoz ofisida shaxsan topshiriladi, shuning uchun manzilning aniqligi biz uchun ham amaliy masala.
 
 Mijozlarga maslahatimiz: ko‘chishdan oldin ro‘yxat tuzing — Google va Yandex xaritalari, Instagram profili, sayt, lid-forma matni, chop etilgan materiallar, avtojavoblar. Eski manzil reklamada qolsa, to‘langan murojaat noto‘g‘ri eshikka keladi. Reklama kanallaringizni birga tekshirish uchun [bepul auditga ariza qoldiring](/ariza/).
 

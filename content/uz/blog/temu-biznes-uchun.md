@@ -63,7 +63,7 @@ Farq 135 000 so‘m, ya’ni xaridor bu summaga kafolat, tezlik va ishonchni sot
 
 ## Level Marketing tajribasi: arzon raqobatchiga qarshi reklamada nimani ko‘rsatish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, 50+ loyiha va $700 000 dan ortiq reklama byudjetlari. Marketpleys narxi bilan raqobat savdo emas, reklama muammosi hamdir: xaridor sizning taklifingizni uch soniyada tushunishi kerak.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, 200+ loyiha va $700 000 dan ortiq reklama byudjetlari. Marketpleys narxi bilan raqobat savdo emas, reklama muammosi hamdir: xaridor sizning taklifingizni uch soniyada tushunishi kerak.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha, elektronika va asboblar do‘konlarida lid-forma orqali bitta murojaat narxi taxminan $0,39; bo‘lib to‘lash taklif qilinganda u $0,16–0,47 oralig‘ida. Bu reklama raqamlari, sotuv emas. Kabinetlarimizda bo‘lib to‘lash taklifi murojaat narxini pasaytirdi, shuning uchun reklama matnining birinchi qatoriga "oyiga ... so‘mdan" deb oylik to‘lovni qo‘ying, "arzon" so‘zini emas. Kafolatni alohida maslahat sifatida qo‘shing: "kafolat ... oy".
 

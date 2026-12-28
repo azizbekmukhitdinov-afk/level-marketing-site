@@ -53,7 +53,7 @@ Enter D in B1, S in B2, H in B3 and in B4 type `=SQRT(2*B1*B2/B3)`. Orders per y
 
 ## From Level Marketing's experience: advertising shifts demand
 
-Level Marketing has worked in Tashkent for 3 years, with more than 25 specialists, over 50 projects and more than $700,000 of ad budgets managed. EOQ assumes steady demand, while an ad campaign can change it within weeks. We advise sharing the promotion plan with your buyer early and calculating D separately for campaign months.
+Level Marketing has worked in Tashkent for 3 years, with more than 25 specialists, over 200 projects and more than $700,000 of ad budgets managed. EOQ assumes steady demand, while an ad campaign can change it within weeks. We advise sharing the promotion plan with your buyer early and calculating D separately for campaign months.
 
 In electronics and tool stores, the average lead-form lead in our ad accounts costs $0.39, and with instalment offers it ranges from $0.16 to $0.47. When cheap leads flow in, raise the reorder point for a while. A lead is not a sale, so take the conversion share from your own records.
 

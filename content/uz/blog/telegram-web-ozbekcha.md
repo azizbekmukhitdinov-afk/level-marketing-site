@@ -76,7 +76,7 @@ Brauzerning «Sahifani tarjima qilish» tugmasini Telegram Web’da ishlatmang: 
 
 ## Level Marketing tajribasi: menyu tili va javob tili
 
-Biz Level Marketing’da, Toshkentdagi agentlikda, uch yil ichida 50 dan ko‘p loyiha yuritdik. Menejerning Telegram Web menyusi o‘zbekcha bo‘lishi uning ishini osonlashtiradi, lekin mijozga ketadigan matnni o‘zgartirmaydi. Salomlashuv va tezkor javoblarni ikki tilda alohida yozish kerak.
+Biz Level Marketing’da, Toshkentdagi agentlikda, uch yil ichida 200 dan ko‘p loyiha yuritdik. Menejerning Telegram Web menyusi o‘zbekcha bo‘lishi uning ishini osonlashtiradi, lekin mijozga ketadigan matnni o‘zgartirmaydi. Salomlashuv va tezkor javoblarni ikki tilda alohida yozish kerak.
 
 Amaliy maslahatimiz: sotuv kompyuterida bitta tanlov qiling va yangi xodim uchun qisqa yo‘riqnoma shu tildagi nomlar bilan yozilsin. Aks holda bir xodim «Settings» deydi, boshqasi «Sozlamalar» deb qidiradi. Ish oxirida umumiy kompyuterdagi seansni yopishni ham qoidaga qo‘shing. Arizaga 30 daqiqada javob berish o‘zimizning mo‘ljalimiz; jamoangiz uchun ham aniq muddat belgilang. Javob tezligi va reklamani birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

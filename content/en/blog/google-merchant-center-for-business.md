@@ -88,7 +88,7 @@ Illustrative example. A store has 120 products and 18 are disapproved on the fir
 
 ## From Level Marketing's experience: catalogue discipline lowers the cost of an enquiry
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. The numbers below are averages across our ad accounts for lead-form ads; they are ad metrics, not sales.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. The numbers below are averages across our ad accounts for lead-form ads; they are ad metrics, not sales.
 
 | Niche | Average cost per lead |
 |---|---|

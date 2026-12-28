@@ -49,7 +49,7 @@ The most important row is the date the old way stops. While two systems run side
 
 ## From Level Marketing's experience: start with a number
 
-Level Marketing is an agency in Tashkent: 3 years, more than 25 specialists and over 50 projects. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. A new tool does not change a habit by itself, so agree in advance who acts on reminders and when.
+Level Marketing is an agency in Tashkent: 3 years, more than 25 specialists and over 200 projects. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. A new tool does not change a habit by itself, so agree in advance who acts on reminders and when.
 
 A change needs an argument. Across our ad accounts, a lead-form lead costs on average $2.02 in real estate and $4.39 in furniture and interior. Every unanswered enquiry is money already paid. When the team sees that sum, urgency stops being abstract. These are advertising figures, not sales.
 

@@ -83,7 +83,7 @@ More: [Duolingo Max: price, Super vs Max and what it means for schools](/en/blog
 
 ## From Level Marketing's experience: a fast reply from the salesperson makes leads cheaper
 
-Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, 50+ projects, more than $700,000 of ad budgets in Meta accounts. We track the average lead cost in lead-form ads (ad numbers, not sales): education $1.59, furniture and interior $4.39, B2B and production $1.89.
+Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, 200+ projects, more than $700,000 of ad budgets in Meta accounts. We track the average lead cost in lead-form ads (ad numbers, not sales): education $1.59, furniture and interior $4.39, B2B and production $1.89.
 
 A practical conclusion for training salespeople follows. In niches where a lead is expensive (furniture and interior, for example) a salesperson cannot afford to waste a single enquiry. That is why our own process has a rule: reply to a lead within 30 minutes. For your team, make the first card set "the first reply": the first message to an enquiry, the 5 most frequent customer questions and their answers.
 

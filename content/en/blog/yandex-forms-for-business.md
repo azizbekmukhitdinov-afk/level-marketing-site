@@ -104,7 +104,7 @@ Check the result and enter it into the form by hand; never paste candidates' per
 
 ## From Level Marketing's experience: a form must not lose a lead
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. After an ad, the form is the first meeting with a lead: the shorter it is, the more people complete it. Keep the questions in a lead form to a minimum: name, phone and one filter question are enough.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. After an ad, the form is the first meeting with a lead: the shorter it is, the more people complete it. Keep the questions in a lead form to a minimum: name, phone and one filter question are enough.
 
 Average cost per lead across our ad accounts (Meta lead-form ads, periods up to November 2026):
 

@@ -76,7 +76,7 @@ Terminlar uchun [Instagram Insights metrikalari](/blog/instagram-insights-metrik
 
 ## Level Marketing tajribasi: hisobotdagi raqam qarorga olib borishi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz (targetolog, SMM, video, analitika) bor, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz (targetolog, SMM, video, analitika) bor, 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti boshqarilgan.
 
 Hisobot bilan bog‘liq amaliy qoidalar:
 

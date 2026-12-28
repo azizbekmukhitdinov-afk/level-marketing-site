@@ -54,7 +54,7 @@ ChatGPT often turns into a soft customer and praises the seller. Prevent that wi
 
 ## From Level Marketing's experience: practice after the lead arrives
 
-We are Level Marketing, a Tashkent agency with over 50 projects completed and more than 30 brands on our side. Our CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. Our advice: start drills from objections heard in real conversations, not invented scripts.
+We are Level Marketing, a Tashkent agency with over 200 projects completed and more than 30 brands on our side. Our CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. Our advice: start drills from objections heard in real conversations, not invented scripts.
 
 In education our ad accounts show an average lead cost of $1.59, and a free first step such as a trial lesson makes leads several times cheaper. When cheap leads are plentiful, the first minute of the call decides, so end the prompt with "book a trial class". We can trace your lead path in a [free audit](/en/request/). Without measuring the call itself it is hard to judge the advertising.
 

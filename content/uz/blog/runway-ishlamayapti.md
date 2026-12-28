@@ -53,7 +53,7 @@ Video muharriridan eksport to‘xtasa, kamida bir soat kuting. Rasmiy [eksport q
 
 ## Level Marketing tajribasi: texnik nosozlikka zaxira reja
 
-Level Marketing — Toshkentdagi agentlik: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Bizda Reels 48 soatda tayyorlanadi, shu sababli tashqi AI xizmatiga bog‘liq ish uchun zaxira yo‘lni oldindan rejalashtirishni maslahat beramiz.
+Level Marketing — Toshkentdagi agentlik: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Bizda Reels 48 soatda tayyorlanadi, shu sababli tashqi AI xizmatiga bog‘liq ish uchun zaxira yo‘lni oldindan rejalashtirishni maslahat beramiz.
 
 Amaliy qoida: reklama muddati bor bo‘lsa, AI kadrini rolikning yagona tayanchi qilmang. Mahsulotning oddiy telefon suratini va 3–4 soniyalik haqiqiy videosini ham oling. Runway kechiksa, shu material bilan rolik chiqadi. Qaysi prompt va fayl ishlaganini yozib boring: keyingi safar muammo so‘rovdami yoki xizmatdami, tezroq bilasiz. Ochiq video keysimiz: [iTOPS: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/).
 

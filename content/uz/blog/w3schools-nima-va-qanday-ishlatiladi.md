@@ -44,7 +44,7 @@ Shartli misol: sayt tugmasi matnini o‘zgartirish uchun dasturchi 2 soat navbat
 
 ## Level Marketing tajribasi: kichik kod bilimi katta foyda
 
-Level Marketing Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Bizning 6 bosqichli jarayonimiz brif va boshlang‘ich nuqtadan strategiya, kontent, ishga tushirish, optimallashtirish va hisobotgacha boradi. Har bosqichda sayt yoki landing bilan bog‘liq savollar chiqadi: forma ishlayaptimi, tugma ko‘rinyaptimi, telefonda qanday ochilyapti.
+Level Marketing Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Bizning 6 bosqichli jarayonimiz brif va boshlang‘ich nuqtadan strategiya, kontent, ishga tushirish, optimallashtirish va hisobotgacha boradi. Har bosqichda sayt yoki landing bilan bog‘liq savollar chiqadi: forma ishlayaptimi, tugma ko‘rinyaptimi, telefonda qanday ochilyapti.
 
 Shuning uchun marketolog va biznes egasiga maslahatimiz: HTML va CSS asoslarini o‘rganing, shunda dasturchi bilan bir tilda gaplashasiz. Reklamadan oldin sahifani telefonda o‘zingiz to‘ldirib ko‘ring, lid CRM yoki Telegram’ga kelganini tekshiring. Lidlarga biz 30 daqiqada javob beramiz — siz ham javob vaqtini nazorat qiling, chunki yaxshi sahifa sekin javob bilan yutqazadi. Landingingizni birga tekshirish uchun [bepul auditga yoziling](/ariza/). Har bir arizaning qayerdan kelgani va keyin nima bo‘lganini yozib boring: shunda sahifani nimaga qarab yaxshilashni bilasiz.
 

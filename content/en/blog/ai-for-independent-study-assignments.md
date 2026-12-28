@@ -80,7 +80,7 @@ Many assignments are defended with slides. The order: the text is done first, th
 
 ## From Level Marketing's experience: how ads for a learning centre add up
 
-Level Marketing is a Tashkent agency, 3 years old; our founder Aziz Mukhitdinov has 6 years in marketing. We have 25+ specialists and more than 50 projects, over 25 of them in education. The figures below are averages across our ad accounts (Meta lead-form ads, periods to November 2026). They are ad numbers, not sales.
+Level Marketing is a Tashkent agency, 3 years old; our founder Aziz Mukhitdinov has 6 years in marketing. We have 25+ specialists and more than 200 projects, over 25 of them in education. The figures below are averages across our ad accounts (Meta lead-form ads, periods to November 2026). They are ad numbers, not sales.
 
 | Segment | Average cost per lead |
 |---|---|

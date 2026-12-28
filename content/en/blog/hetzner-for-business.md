@@ -101,7 +101,7 @@ The Hetzner Cloud pages list no confirmed AI features: it is an infrastructure s
 
 ## From Level Marketing's experience: server speed and the reply to a lead
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects, over $700,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 200 projects, over $700,000 of ad budgets in Meta accounts.
 
 A server is often the last link of the ad funnel: a person clicks an ad, a page opens, a form is sent. Average lead cost across our ad accounts (ad numbers, not sales): electronics and tools stores $0.39, B2B and production $1.89, education $1.59. Every lead was bought for that money, so a slow or crashed server burns exactly that sum.
 

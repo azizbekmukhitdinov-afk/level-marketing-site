@@ -52,7 +52,7 @@ Tashqi portaldagi «OneID orqali kirish» tugmasi id.egov.uz oynasini ochadi. Ki
 
 ## Level Marketing tajribasi: kirish kimning qo‘lida
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha bajarganmiz. Tadbirkorga beradigan maslahatimiz reklama kabinetiga ham, davlat portaliga ham bir xil: akkaunt biznes egasining o‘zida tursin, yordamchi o‘z kirishi bilan ishlasin.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 200 dan ortiq loyiha bajarganmiz. Tadbirkorga beradigan maslahatimiz reklama kabinetiga ham, davlat portaliga ham bir xil: akkaunt biznes egasining o‘zida tursin, yordamchi o‘z kirishi bilan ishlasin.
 
 Rahbar profiliga yuridik shaxsni STIR orqali bog‘lashi mumkin, va OneID yordam bo‘limiga ko‘ra bu imkoniyat faqat rahbarlar uchun. Shuning uchun uni buxgalterning parolingiz bilan ochib ishlatishiga aylantirmang. Faol sessiyalar tarixini oyda bir marta ko‘rib chiqing. Tadbirkor uchun to‘liq xavfsizlik ro‘yxati [OneID nima maqolasida](/blog/oneid-biznes-uchun/). Biznesingizning onlayn arizalari qayerda yo‘qolayotganini birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

@@ -52,7 +52,7 @@ Choose by outcome, not by title. Illustrative example: a small shop owner in Tas
 
 ## From Level Marketing's experience: turn learning into action
 
-Level Marketing is a marketing agency in Tashkent with 3 years of work, more than 25 specialists and over 50 projects. Across our Meta ad accounts, a lead in education (schools, learning centres, courses and trainers) cost about 1.59 dollars on average: 1.27 in Tashkent and 2.13 in the regions. A free first step such as a trial lesson or master class makes leads several times cheaper. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent with 3 years of work, more than 25 specialists and over 200 projects. Across our Meta ad accounts, a lead in education (schools, learning centres, courses and trainers) cost about 1.59 dollars on average: 1.27 in Tashkent and 2.13 in the regions. A free first step such as a trial lesson or master class makes leads several times cheaper. These are advertising figures, not sales.
 
 If you want to launch your own online course, the audit and certificate model is a useful idea: a free entry collects interest, and the paid part delivers results and proof. Test with a group of 20 to 30 people first and only then raise the budget. See the case [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/), and for your course ads [request a free audit](/en/request/).
 

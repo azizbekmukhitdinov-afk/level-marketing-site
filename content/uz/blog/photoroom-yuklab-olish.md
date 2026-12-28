@@ -68,7 +68,7 @@ App Store’dagi tillar ro‘yxatida ingliz, rus, turk va boshqa tillar bor, o�
 
 ## Level Marketing tajribasi: rasm tayyor bo‘lgach
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyihada ishlaganmiz. Maslahatimiz: ilovani o‘rnatgan kuni hamma katalogni emas, 5 ta eng ko‘p sotiladigan mahsulotni ishlang. Bir xil fon, bir xil burchak va bir xil kesim tanlang, keyin shu qoidani qolganlariga ko‘chiring.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyihada ishlaganmiz. Maslahatimiz: ilovani o‘rnatgan kuni hamma katalogni emas, 5 ta eng ko‘p sotiladigan mahsulotni ishlang. Bir xil fon, bir xil burchak va bir xil kesim tanlang, keyin shu qoidani qolganlariga ko‘chiring.
 
 Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida o‘rtacha lid narxi taxminan $0,39 (Meta lid-forma reklamalari, 2026-yil noyabrgacha; bu sotuv emas, ariza narxi). Arzon lid ko‘p savol degani: mijoz rasmdagi narsani so‘raydi, shuning uchun AI fon mahsulot rangi va shaklini o‘zgartirmaganini tekshiring. Katalog va reklamangizni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

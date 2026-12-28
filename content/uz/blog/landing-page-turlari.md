@@ -48,7 +48,7 @@ Vebinar sahifasida sana, vaqt, ma’ruzachi, dastur va ro‘yxat formasi asosiy.
 
 ## Level Marketing tajribasi: sahifa va reklama birga
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Lid sahifasi yaxshi bo‘lsa ham, arizaga kech javob berilsa, natija yo‘qoladi; biz 30 daqiqa ichida javob berishni maqsad qilamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Lid sahifasi yaxshi bo‘lsa ham, arizaga kech javob berilsa, natija yo‘qoladi; biz 30 daqiqa ichida javob berishni maqsad qilamiz.
 
 Meta lid formalari — sahifasiz variant: reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda $1,59, mebel va interyerda $4,39, ko‘chmas mulkda $2,02. Sahifali va sahifasiz variantni bir xil byudjet bilan sinab, sotuvgacha bo‘lgan natijani solishtiring. Yo‘naltirilgan sahifa odatda ko‘proq ma’lumot beradi va mijozni saralaydi, lekin buni raqamingiz bilan tekshiring. B2B takliflarda qo‘ng‘iroq tugmasi forma o‘rniga yaxshiroq ishlashi mumkin. Sinovni boshlashdan oldin har ikki variantdagi arizalarni bir xil savollar bilan saralang: shahar, byudjet va qachon kerakligi. Shunda nafaqat soni, sifati ham ko‘rinadi. Sahifa va reklama rejasi uchun [bepul auditga yozing](/ariza/).
 

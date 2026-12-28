@@ -104,7 +104,7 @@ O‘ng ustundan uchtadan kam belgi chiqsa, avval mayda ulgurjidan boshlang: bir-
 
 ## Level Marketing tajribasi: ulgurji va B2B reklamasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Meta reklama kabinetlarimizda B2B va ishlab chiqarish yo‘nalishida 10 dan ortiq loyiha bor: lid-forma reklamasiga taxminan $37 000 sarflanib, taxminan 20 000 ariza olingan. O‘rtacha bir ariza narxi (CPL) $1,89.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Meta reklama kabinetlarimizda B2B va ishlab chiqarish yo‘nalishida 10 dan ortiq loyiha bor: lid-forma reklamasiga taxminan $37 000 sarflanib, taxminan 20 000 ariza olingan. O‘rtacha bir ariza narxi (CPL) $1,89.
 
 | Auditoriya | O‘rtacha ariza narxi |
 |---|---|

@@ -41,7 +41,7 @@ What we did not find: confirmation of a Russian or Uzbek interface, or official 
 
 ## From Level Marketing's experience: the app is ready, the leads are not
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. We are not a development studio; we look at such apps from the advertising side. Here is our advice from that angle.
+Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta ad accounts. We are not a development studio; we look at such apps from the advertising side. Here is our advice from that angle.
 
 - An app does not bring traffic. However good the calculator or client portal, people need ads or content to arrive. Across our ad accounts the average lead cost is $4.39 in furniture and interior, $1.59 in education, $1.89 in B2B and $0.39 in electronics stores. Work these out for your niche before you send traffic to a page with a calculator.
 - We reply to a lead within 30 minutes. If the form in the app says "request received" and nobody calls, the app is useless. Write the rule next to the form: who answers and when.

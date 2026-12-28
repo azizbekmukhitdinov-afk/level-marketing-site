@@ -64,7 +64,7 @@ Akkauntni o‘chirishga shoshilmang: hujjatga ko‘ra barcha loyiha va ma’lumo
 
 ## Level Marketing tajribasi: kirish huquqini kompaniyada saqlang
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyihada ishlaganmiz. O‘z CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va javobsiz qolgan lidni eslatadi, shuning uchun serverdagi xizmat to‘xtasa, ariza ishlov ham to‘xtashini yaxshi tushunamiz.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyihada ishlaganmiz. O‘z CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va javobsiz qolgan lidni eslatadi, shuning uchun serverdagi xizmat to‘xtasa, ariza ishlov ham to‘xtashini yaxshi tushunamiz.
 
 Biznesga maslahatimiz: bot yoki CRM Railway’da ishlasa, akkauntni ketib qolishi mumkin bo‘lgan bitta dasturchining shaxsiy pochtasiga ochmang. Kompaniya pochtasi yoki GitHub tashkiloti bilan ishlang, ikki bosqichli tekshiruvni yoqing va tiklash kodlarini rahbar ham biladigan xavfsiz joyda saqlang. Kim kira olishi va to‘lov kimning kartasidan ketishini bir varaqqa yozib qo‘ying.
 

@@ -123,7 +123,7 @@ A practical channel-growth example: [30,000 subscribers for a psychologist in 15
 
 ## From Level Marketing's experience: trust and the first step
 
-We are a marketing agency in Tashkent, 3 years old: 25+ specialists, 50+ projects, more than $700,000 of ad budgets in Meta accounts. We have worked on 5+ projects for experts and personal brands. We have no separate lead-cost table for psychologists, so we give no numbers here.
+We are a marketing agency in Tashkent, 3 years old: 25+ specialists, 200+ projects, more than $700,000 of ad budgets in Meta accounts. We have worked on 5+ projects for experts and personal brands. We have no separate lead-cost table for psychologists, so we give no numbers here.
 
 What we apply when writing copy:
 

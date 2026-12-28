@@ -63,7 +63,7 @@ Qaytarilgan tovarni ayirishni unutmang: hisobga B2 o‘rniga «sotuv − qaytari
 
 ## Level Marketing tajribasi: rag‘bat va natija
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyiha qilganmiz. O‘zimizda ham rag‘bat natijaga bog‘langan: mutaxassislarning bonusi mijoz hamkorlikni davom ettirishiga bog‘liq. CRM’imizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan lidlarni eslatadigan AI yordamchi bor.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyiha qilganmiz. O‘zimizda ham rag‘bat natijaga bog‘langan: mutaxassislarning bonusi mijoz hamkorlikni davom ettirishiga bog‘liq. CRM’imizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan lidlarni eslatadigan AI yordamchi bor.
 
 Har oy bir nechta suhbatni tinglab, bonus shartlari mijozga bosim o‘tkazishga undamayaptimi, tekshiring: faqat summaga bog‘langan rag‘bat shoshirishga olib kelishi mumkin.
 

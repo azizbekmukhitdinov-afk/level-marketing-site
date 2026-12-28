@@ -89,7 +89,7 @@ AI bergan javoblarni yuborishdan oldin tekshiring: modellar ishonchli ohangda xa
 
 ## Level Marketing tajribasi: lid bazasi ham shaxsga doir ma’lumot
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti boshqaruvi. Lid-forma reklamasi bilan ishlaganda har bir ariza — aniq odamning ismi va telefoni. Meta reklama kabinetlarimiz bo‘yicha jamlanma raqamlar: tibbiyotda taxminan 132 000 ta, ta’limda taxminan 92 000 ta lid. Bular sotuv emas, reklama arizalari soni.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti boshqaruvi. Lid-forma reklamasi bilan ishlaganda har bir ariza — aniq odamning ismi va telefoni. Meta reklama kabinetlarimiz bo‘yicha jamlanma raqamlar: tibbiyotda taxminan 132 000 ta, ta’limda taxminan 92 000 ta lid. Bular sotuv emas, reklama arizalari soni.
 
 Bundan amaliy xulosa chiqadi: kichik klinika yoki o‘quv markazida ham bir necha oyda minglab odamning ma’lumoti yig‘iladi. Uni «oddiy Excel» deb emas, qonun himoya qiladigan baza deb ko‘rish kerak. O‘zimizning CRM’da AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatadi. Shunga o‘xshash tizim quradigan tadbirkorga maslahatimiz:
 

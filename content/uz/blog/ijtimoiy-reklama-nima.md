@@ -49,7 +49,7 @@ Dalil bo‘lmagan raqamlarni yozmang. Qo‘rqitish usuli tezda e’tiborni torta
 
 ## Level Marketing tajribasi: xabarni sinab ko‘rish
 
-Ijtimoiy mavzudagi videoda ham, sotuv videosida ham eng qiyin joy birinchi soniyalar. Biz Toshkentdagi marketing agentlikmiz: 50 dan ortiq loyihada qatnashganmiz va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. O‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, ushlab qolish va ariza narxini solishtirganmiz.
+Ijtimoiy mavzudagi videoda ham, sotuv videosida ham eng qiyin joy birinchi soniyalar. Biz Toshkentdagi marketing agentlikmiz: 200 dan ortiq loyihada qatnashganmiz va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. O‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, ushlab qolish va ariza narxini solishtirganmiz.
 
 Shundan kelib chiqib maslahat: xabarni bitta jumlaga siqing va ikki-uch xil boshlanishni kichik byudjetda sinang. O‘lchov sifatida ko‘rishlar sonini emas, kerakli harakatni tanlang: ro‘yxatdan o‘tish, murojaat yoki kitob topshirish. 6 bosqichli jarayonimizda avval vazifa va boshlang‘ich nuqta yoziladi, oxirida natija reja bilan solishtiriladi; ijtimoiy kampaniyada ham shu tartib yordam beradi. Loyihangiz uchun kanal tanlashni [bepul audit](/ariza/)da muhokama qilish mumkin.
 

@@ -77,7 +77,7 @@ Before the first big payment, send a small test transfer and ask the bank what d
 
 ## From Level Marketing's experience: payments are part of selling
 
-Level Marketing is a marketing agency in Tashkent, three years in the market. We have worked on more than 50 projects, 30+ brands trust us, and we have managed over $700,000 of ad budgets in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent, three years in the market. We have worked on more than 200 projects, 30+ brands trust us, and we have managed over $700,000 of ad budgets in Meta ad accounts.
 
 Payment questions look like a back-office topic, but they decide whether an advertising lead turns into money. A few rules follow from our ad accounts and sales routine, where we reply to a lead within 30 minutes. Across our ad accounts, B2B and production businesses pay on average $1.89 per lead-form lead, with regions around $1.33 and Tashkent around $2.18. These are ad numbers, not sales. If a lead from abroad asks "how do I pay", and the answer takes two days, the cheap lead is wasted.
 

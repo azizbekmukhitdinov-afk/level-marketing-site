@@ -58,7 +58,7 @@ Key errors repeat, and once you know their types the check takes about 10 minute
 
 ## From Level Marketing's experience: a test as a free first step in education
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, more than 50 projects and more than $700 000 of ad budgets run in Meta accounts. We have 25+ education projects, so we look at tests through the eyes of a learning centre.
+Level Marketing is a marketing agency in Tashkent: 3 years old, more than 200 projects and more than $700 000 of ad budgets run in Meta accounts. We have 25+ education projects, so we look at tests through the eyes of a learning centre.
 
 Across our ad accounts, lead-form ads in education spent about $146 000 and brought about 92 000 leads: an average cost per lead of $1.59.
 

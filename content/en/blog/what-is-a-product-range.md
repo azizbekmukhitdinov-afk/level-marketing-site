@@ -75,7 +75,7 @@ To avoid running out of fast sellers, calculate the reorder point as described i
 
 ## From Level Marketing's experience: advertising a wide range
 
-We are a Tashkent marketing agency, three years old, with more than 50 projects behind us. A wide choice can get in the way of advertising, since one ad cannot show everything. Across our ad accounts the average cost per lead differs sharply by niche:
+We are a Tashkent marketing agency, three years old, with more than 200 projects behind us. A wide choice can get in the way of advertising, since one ad cannot show everything. Across our ad accounts the average cost per lead differs sharply by niche:
 
 | Niche | Average cost per lead |
 |---|---|

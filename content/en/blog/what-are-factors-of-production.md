@@ -64,7 +64,7 @@ They can partly substitute. Buying a packing machine instead of packing by hand 
 
 ## From Level Marketing's experience: balancing people and technology
 
-The same factors operate in marketing services: people, tools and management. We are a three-year-old Tashkent agency with more than 25 specialists, over 50 projects and more than $700,000 of ad budgets managed. We use our own CRM, where an AI assistant checks the quality of sales calls and reminds the team about leads with no call. It shows capital (software) complementing labour rather than replacing it.
+The same factors operate in marketing services: people, tools and management. We are a three-year-old Tashkent agency with more than 25 specialists, over 200 projects and more than $700,000 of ad budgets managed. We use our own CRM, where an AI assistant checks the quality of sales calls and reminds the team about leads with no call. It shows capital (software) complementing labour rather than replacing it.
 
 Our advice: before buying equipment or software, write down which working hours it will save. We can look at your advertising and sales system in a [free audit](/en/request/).
 

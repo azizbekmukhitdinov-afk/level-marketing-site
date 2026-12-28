@@ -44,7 +44,7 @@ Understanding light, composition and colour, getting on with people, order and m
 
 ## From Level Marketing's experience: photos should work in ads
 
-Level Marketing is a Tashkent agency trusted by more than 30 brands, with over 50 projects. Across our accounts the average lead-form cost in furniture and interior is $4.39; ready furniture and mattresses run $0.2–3, and interior design is the most expensive.
+Level Marketing is a Tashkent agency trusted by more than 30 brands, with over 200 projects. Across our accounts the average lead-form cost in furniture and interior is $4.39; ready furniture and mattresses run $0.2–3, and interior design is the most expensive.
 
 In such a niche the choice of photo or video can shift lead cost, so our advice is to tell the photographer before the shoot where and in what format the advert will run, and to order several angles of one product. Then test the versions and let the figures show which worked. A [free audit](/en/request/) can review your materials together.
 

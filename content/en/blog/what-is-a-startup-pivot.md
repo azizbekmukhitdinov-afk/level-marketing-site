@@ -46,7 +46,7 @@ Write the pass criterion before the test, not after it. A simple [marketing expe
 
 ## From Level Marketing's experience: testing a direction with numbers
 
-Level Marketing is a marketing agency in Tashkent, with more than 50 projects behind us. The question asked before a pivot is familiar from advertising: do people care about this new segment or offer? Across our Meta ad accounts, the same product can produce leads at very different prices depending on the audience. For courses the average was about $1.58 for a Tashkent audience and $0.55 country-wide, and in B2B and production it was $1.33 in the regions against $2.18 in the capital.
+Level Marketing is a marketing agency in Tashkent, with more than 200 projects behind us. The question asked before a pivot is familiar from advertising: do people care about this new segment or offer? Across our Meta ad accounts, the same product can produce leads at very different prices depending on the audience. For courses the average was about $1.58 for a Tashkent audience and $0.55 country-wide, and in B2B and production it was $1.33 in the regions against $2.18 in the capital.
 
 Our advice is therefore to test the audience and the entry offer separately before rebuilding the product. In education we see that a free first step, such as a trial lesson or a master class, makes leads several times cheaper, so sometimes the problem is the first offer and not the product. Our process has six steps: starting point, strategy, content, launch, optimisation and report, and a change of direction is best decided on the numbers that come after optimisation. Before testing a new direction you can [request a free audit](/en/request/).
 

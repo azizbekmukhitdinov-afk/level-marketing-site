@@ -89,7 +89,7 @@ Litsenziya skani (agar unda shaxsiy ma’lumot bo‘lsa) onlayn xizmatga yuklanm
 
 ## Level Marketing tajribasi: hujjat marketing natijasining bir qismi
 
-Level Marketing — Toshkentdagi marketing agentligi: 50 dan ortiq loyiha, 30 dan ortiq brend bizga ishonadi. Pudratchi bilan har qanday ish hujjatlarga tayanadi: brif, reja, taklif, hisobot. Ular telefonda o‘qilmasa, qaror kechikadi.
+Level Marketing — Toshkentdagi marketing agentligi: 200 dan ortiq loyiha, 30 dan ortiq brend bizga ishonadi. Pudratchi bilan har qanday ish hujjatlarga tayanadi: brif, reja, taklif, hisobot. Ular telefonda o‘qilmasa, qaror kechikadi.
 
 Amaliy qoidalar, tashqi xizmatlar bilan ishlaydigan har bir biznes uchun:
 

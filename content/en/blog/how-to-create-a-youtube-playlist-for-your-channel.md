@@ -59,7 +59,7 @@ Names such as "Videos 2" or "Other" tell viewers nothing. For topics, see [YouTu
 
 ## From Level Marketing's experience: start from the customer's question
 
-Level Marketing is a marketing agency in Tashkent with three years of work, more than 50 projects and over 30 brands that trust us. We begin with a brief and the starting point, then move to strategy, content and launch.
+Level Marketing is a marketing agency in Tashkent with three years of work, more than 200 projects and over 30 brands that trust us. We begin with a brief and the starting point, then move to strategy, content and launch.
 
 Our advice on playlists follows that order: create them in the content plan, not after videos pile up. Let each list serve one stage of the customer's path: interest, comparison, decision. Gaps then show up in the plan, and the next filming day has a clear list.
 

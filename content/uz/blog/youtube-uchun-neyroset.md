@@ -102,7 +102,7 @@ Amaliy qoida: haqiqiy odam, joy yoki voqeaga o‘xshash sintetik tasvir yoki ovo
 
 ## Level Marketing tajribasi: YouTube va qisqa video bo‘yicha nimani bilamiz
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi. Jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha bajarilgan va 700 000 dollardan ortiq reklama byudjeti boshqarilgan (Meta reklama kabinetlarimiz bo‘yicha).
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi. Jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha bajarilgan va 700 000 dollardan ortiq reklama byudjeti boshqarilgan (Meta reklama kabinetlarimiz bo‘yicha).
 
 Video bo‘yicha asosiy tajribamiz: taxminan 3 000 ta o‘z reklama videomizni transkripsiya qilib, hook rate, ushlab turish (hold rate) va lid narxini solishtirdik. Undan chiqqan qoida AI uchun ham o‘rinli: birinchi gap hal qiladi. Shu sababli ssenariy promptida «15 soniyalik kirish» va «birinchi gap»ni alohida so‘rang va AI matnini aynan shu joyda eng ko‘p tahrir qiling.
 

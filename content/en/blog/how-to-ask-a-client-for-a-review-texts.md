@@ -68,7 +68,7 @@ Under [Google's user-generated content policy](https://support.google.com/contri
 
 ## From Level Marketing's experience: trust is built by a system
 
-Level Marketing is a marketing agency in Tashkent: more than 30 brands trust us and we have worked on over 50 projects. One of our rules is a monthly report presented in person at the client's office, and such a meeting quickly shows what they like and what they do not.
+Level Marketing is a marketing agency in Tashkent: more than 30 brands trust us and we have worked on over 200 projects. One of our rules is a monthly report presented in person at the client's office, and such a meeting quickly shows what they like and what they do not.
 
 Across our ad accounts, medicine brought about 132,000 lead-form leads at an average of $0.49. That is an advertising result, not sales, but when enquiries are plentiful, some people look for other opinions before choosing. We advise making the review request a step in your process, marking "review requested" in the CRM and replying to new reviews within a day. We can look at how your public profiles and ads connect in a [free audit](/en/request/). The same flag shows which branch or service collects few reviews, so you know where to change the timing.
 

@@ -51,7 +51,7 @@ Har bir buyurtmadan 1 foizli soliqni ham ayirsak, 35 000 − 4 000 − 350 = 30 
 
 ## Level Marketing tajribasi: kichik xizmat joyiga mijoz olib kelish
 
-Level Marketing — Toshkentdagi marketing agentlik, 3 yillik ish davomida 50 dan ortiq loyiha yuritganmiz. Reklama kabinetlarimizda ko‘p yo‘nalishlarda faqat Toshkentga qaratilgan auditoriya butun respublikaga nisbatan qimmatroq tushadi. Ta’mirlash ustaxonasiga buni to‘g‘ridan-to‘g‘ri ko‘chirib bo‘lmaydi: odam shimini shahar bo‘ylab olib bormaydi. Shuning uchun maslahatimiz — auditoriyani mahalla radiusi bilan cheklang va narxni reklamaning o‘zida ko‘rsating.
+Level Marketing — Toshkentdagi marketing agentlik, 3 yillik ish davomida 200 dan ortiq loyiha yuritganmiz. Reklama kabinetlarimizda ko‘p yo‘nalishlarda faqat Toshkentga qaratilgan auditoriya butun respublikaga nisbatan qimmatroq tushadi. Ta’mirlash ustaxonasiga buni to‘g‘ridan-to‘g‘ri ko‘chirib bo‘lmaydi: odam shimini shahar bo‘ylab olib bormaydi. Shuning uchun maslahatimiz — auditoriyani mahalla radiusi bilan cheklang va narxni reklamaning o‘zida ko‘rsating.
 
 Yana bir amaliy qoida: murojaatga 30 daqiqa ichida javob bering — o‘zimizda shu me’yorni ushlaymiz. Kiyim tashlab ketmoqchi odam uzoq kutmaydi, qo‘shni ustaxonaga o‘tadi. Ish oldidan va keyin suratga olish ham foydali: natija ko‘zga ko‘rinadigan xizmatda suratlar matndan kuchliroq ishonch beradi. Reklama byudjetini hisoblashni istasangiz, [bepul auditga yoziling](/ariza/).
 

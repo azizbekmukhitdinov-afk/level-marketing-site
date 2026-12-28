@@ -91,7 +91,7 @@ You can create captions, fix them and export them into the video or as a separat
 
 ## From Level Marketing's experience: a complex editor or rhythm
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 50 projects and over $700,000 of ad budgets in Meta accounts. We have 25+ specialists, including video and social media.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 200 projects and over $700,000 of ad budgets in Meta accounts. We have 25+ specialists, including video and social media.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The conclusion: the viewer sees the opening seconds and the rhythm, not the name of the software. Moving to a powerful tool like Resolve will not improve results on its own.
 

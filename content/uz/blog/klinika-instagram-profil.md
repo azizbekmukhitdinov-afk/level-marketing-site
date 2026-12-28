@@ -76,7 +76,7 @@ Litsenziya haqida gapirsangiz, faqat haqiqiy raqamni yozing va uni vaqti-vaqti b
 
 ## Level Marketing tajribasi: klinika profili va yozilish yo‘li
 
-Tibbiyot — biz ko‘p ishlagan sohalardan biri. Level Marketing — Toshkentdagi 3 yoshli agentlik: 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Shundan 15 dan ortiq loyiha klinika va tibbiyot markazlari, ularning lid-forma reklamalariga taxminan $65 000 sarflangan va 132 000 ga yaqin lid olingan, reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi $0,49.
+Tibbiyot — biz ko‘p ishlagan sohalardan biri. Level Marketing — Toshkentdagi 3 yoshli agentlik: 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Shundan 15 dan ortiq loyiha klinika va tibbiyot markazlari, ularning lid-forma reklamalariga taxminan $65 000 sarflangan va 132 000 ga yaqin lid olingan, reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi $0,49.
 
 | Soha | Loyihalar | Lid-forma xarajati | Lidlar | O‘rtacha lid narxi |
 |---|---|---|---|---|

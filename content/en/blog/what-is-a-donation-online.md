@@ -43,7 +43,7 @@ With a small audience, donations cannot be the only income, so creators combine 
 
 ## From Level Marketing's experience: attention comes first
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects behind us. Our team transcribed about 3,000 of our own ad videos and compared how well the opening held viewers, how far people watched and what a lead cost. That work keeps reminding us that a person has to want to keep watching before they give anything.
+We are a marketing agency in Tashkent, three years old, with more than 200 projects behind us. Our team transcribed about 3,000 of our own ad videos and compared how well the opening held viewers, how far people watched and what a lead cost. That work keeps reminding us that a person has to want to keep watching before they give anything.
 
 We advise creators who hope for donations to state in the first minute what the viewer will get, and to ask for support only after the useful part. A business owner is usually better off offering a streamer a sponsorship with clear terms than sending a one-off donation, because the result can then be measured. If you are building a personal brand, look at our [personal brand cases](/en/blog/case-personal-brand/) or [book a free audit](/en/request/).
 

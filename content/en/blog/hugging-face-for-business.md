@@ -72,7 +72,7 @@ The rule is simple: if a task repeats, the volume is large or the data must not 
 
 ## From Level Marketing's experience: speech and text in our own work
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, more than 50 projects and over $700,000 of ad budgets in Meta accounts. Open models and speech technology are close to us because we like to analyse advertising with numbers.
+Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, more than 200 projects and over $700,000 of ad budgets in Meta accounts. Open models and speech technology are close to us because we like to analyse advertising with numbers.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The point is that once speech becomes text you can put it in a table and compare it with the numbers. The rules that came out of it are written up in our articles. The takeaway for an owner: what matters is not the word "AI" but a specific task and a way to measure it.
 

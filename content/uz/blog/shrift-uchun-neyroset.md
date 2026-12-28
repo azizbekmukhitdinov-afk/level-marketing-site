@@ -95,7 +95,7 @@ Qoida: shriftning litsenziyasini va olingan sanani papkaga saqlang; dizaynerdan 
 
 ## Level Marketing tajribasi: brend shrifti — brifdan boshlanadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyiha qilganmiz. Shrift savoli ko‘pincha brend savolining bir qismi: brend ovozi aniq bo‘lmasa, eng chiroyli shrift ham yordam bermaydi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyiha qilganmiz. Shrift savoli ko‘pincha brend savolining bir qismi: brend ovozi aniq bo‘lmasa, eng chiroyli shrift ham yordam bermaydi.
 
 Ishimizning 6 qadamli tartibi — brif va A nuqtasi, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqtasi — shrift tanlashga ham tegishli: shrift birinchi bosqichda, brend ovozi aniqlangandan keyin belgilanadi, ishning o‘rtasida emas. Bundan o‘quvchiga uchta amaliy qoida kelib chiqadi:
 

@@ -55,7 +55,7 @@ Sabab yozilmagan yoki asossiz bo‘lsa, shartnoma nomuayyan muddatga tuzilgan de
 
 ## Level Marketing tajribasi: avval ishni tariflang, keyin muddatni
 
-Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Loyiha ko‘paysa yoki mavsum boshlansa, biznesga qo‘shimcha qo‘l kerak bo‘ladi, lekin har safar doimiy xodim shart emas.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Loyiha ko‘paysa yoki mavsum boshlansa, biznesga qo‘shimcha qo‘l kerak bo‘ladi, lekin har safar doimiy xodim shart emas.
 
 Quyidagisi huquqiy qoida emas, amaliy maslahat. Yollashdan oldin ishni bir varaqqa yozing: qanday natija kerak, qachongacha, tugaganini nima ko‘rsatadi. Javobda aniq oxirgi nuqta bo‘lsa, muddatli shartnoma asosini tekshirish mantiqan to‘g‘ri; «doim kerak» bo‘lsa, doimiy lavozim haqida o‘ylang. Biz o‘z ishimizni 6 bosqichga ajratamiz va strategiyada rejani fakt bilan solishtiramiz — shu odat qaysi ish vaqtinchalik, qaysi biri muntazam ekanini ko‘rsatib beradi. Marketing bo‘yicha esa hamma vazifaga shtat ochish o‘rniga [agentlik, frilanser yoki shtatdagi mutaxassis](/blog/agentlik-frilanser-yoki-shtat/) variantlarini solishtiring.
 

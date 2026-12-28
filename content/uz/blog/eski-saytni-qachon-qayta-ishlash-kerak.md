@@ -57,7 +57,7 @@ Tartib:
 
 ## Level Marketing tajribasi: avval nuqta A, keyin dizayn
 
-Level Marketing — 3 yillik marketing agentligi, 50 dan ortiq loyihada ishtirok etganmiz.
+Level Marketing — 3 yillik marketing agentligi, 200 dan ortiq loyihada ishtirok etganmiz.
 
 Har bir ishimiz brif va boshlang‘ich nuqtani aniqlashdan boshlanadi, keyin reja va fakt solishtiriladi. Redizaynga ham shuni maslahat beramiz: ishdan oldin oyiga nechta tashrif va ariza borligini yozib oling, aks holda yangi sayt yaxshilaganini isbotlab bo‘lmaydi. Reklama uchun maslahatimiz: trafik yuborishdan oldin ariza shaklini o‘zingiz to‘liq sinab chiqing va lidga 30 daqiqada javob beradigan mas’ulni belgilang.
 

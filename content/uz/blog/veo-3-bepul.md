@@ -42,7 +42,7 @@ Kunlik kredit bir sutkalik va qoldiq ertaga o‘tmaydi, shuning uchun promptni F
 
 ## Level Marketing tajribasi: klip hali reklama emas
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq byudjet tajribasiga ega. Reels’ni 48 soatda tayyorlaymiz va o‘z reklama videolarimizning 3 000 ga yaqinini matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Shundan maslahat: bepul Veo klipi chiroyli bo‘lishi mumkin, lekin reklamada birinchi soniyadagi taklif hal qiladi.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq byudjet tajribasiga ega. Reels’ni 48 soatda tayyorlaymiz va o‘z reklama videolarimizning 3 000 ga yaqinini matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Shundan maslahat: bepul Veo klipi chiroyli bo‘lishi mumkin, lekin reklamada birinchi soniyadagi taklif hal qiladi.
 
 Amaliy tartib: AI klipni fon yoki kirish kadri sifatida ishlating, mahsulotning o‘zini haqiqiy suratga oling, ovozli taklifni odam yozsin. Ikki variantni kichik byudjetda solishtiring va ariza narxiga qarab tanlang. Organik video nima berishi mumkinligini [iTOPS keysida](/blog/keys-itops/) ko‘ring. Reklama videongizni birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

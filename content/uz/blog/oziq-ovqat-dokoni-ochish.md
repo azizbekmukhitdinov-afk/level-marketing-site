@@ -51,7 +51,7 @@ Birinchi xaridni tor qiling: non, sut, tuxum, yog‘, un, guruch, choy, ichimlik
 
 ## Level Marketing tajribasi: mahalla do‘koniga qancha reklama kerak
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis va 50 dan ko‘p loyiha. Restoran va oziq-ovqat sohasida 10 dan ortiq biznes bilan ishlaganmiz, ammo bu yo‘nalishda ishonchli o‘rtacha lid narxi yo‘q, shuning uchun raqam aytmaymiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis va 200 dan ko‘p loyiha. Restoran va oziq-ovqat sohasida 10 dan ortiq biznes bilan ishlaganmiz, ammo bu yo‘nalishda ishonchli o‘rtacha lid narxi yo‘q, shuning uchun raqam aytmaymiz.
 
 Umumiy qoidamiz bor: mijozga javob 30 daqiqa ichida berilsin, jarayon esa nuqta A dan boshlansin, ya’ni avval hozirgi savdo yozib olinsin, keyin reja tuzilsin. Do‘kon uchun maslahatimiz: xaritadagi kartochka, Telegram-kanal va 1–2 km radiusdagi e’londan boshlang, natijani esa kunlik chek sonida o‘lchang. Katta byudjetni faqat ikkinchi xaridni ushlab qolishni o‘rgangandan keyin ajrating. Ochilish rejangizni [bepul audit](/ariza/)da birga ko‘rib chiqamiz.
 

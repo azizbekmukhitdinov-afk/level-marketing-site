@@ -57,7 +57,7 @@ Standardise portions with measures, use first-in, first-out stock rotation, weig
 
 ## From Level Marketing's experience: selling food and ads
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects. We have worked with 10+ restaurant, food and hotel businesses. We have no reliable average lead cost for this niche, so we give no figure.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects. We have worked with 10+ restaurant, food and hotel businesses. We have no reliable average lead cost for this niche, so we give no figure.
 
 Our advice: advertise a dish with a comfortable cost and quick preparation, and keep a cost card for every item before changing the menu. We aim to deliver a short video in 48 hours so seasonal offers are not late. A [free audit](/en/request/) looks at your advertising and menu together.
 

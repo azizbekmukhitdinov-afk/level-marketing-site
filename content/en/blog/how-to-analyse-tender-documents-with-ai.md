@@ -52,7 +52,7 @@ The values are illustrative. "Partly" needs a decision: is the document enough o
 
 ## From Level Marketing's experience: turn the document into a process
 
-Level Marketing is a Tashkent agency, three years old, with more than 25 specialists and over 50 projects. Our work runs in six steps: brief and starting point, strategy with plan against actual, content, launch, optimisation and report. We advise splitting a bid similarly: gather requirements, assign owners, then set an internal review day. Give the final check to someone who did not write the bid, since authors often miss their own gaps. If you are looking for B2B customers through advertising, [request a free audit](/en/request/).
+Level Marketing is a Tashkent agency, three years old, with more than 25 specialists and over 200 projects. Our work runs in six steps: brief and starting point, strategy with plan against actual, content, launch, optimisation and report. We advise splitting a bid similarly: gather requirements, assign owners, then set an internal review day. Give the final check to someone who did not write the bid, since authors often miss their own gaps. If you are looking for B2B customers through advertising, [request a free audit](/en/request/).
 
 One more practical rule: give each stage an owner and a date, and set the internal review at least two days before the deadline so there is time to fix what is found.
 

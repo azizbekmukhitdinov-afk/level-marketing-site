@@ -79,7 +79,7 @@ Agar bu ro‘yxatdan ikkitasi ham mos kelmasa, Zendesk AI sizga ortiqcha.
 
 ## Level Marketing tajribasi: murojaatni hal qilishdan oldin uni tez ushlash
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p reklama byudjeti boshqarilgan. Biz Zendesk sotmaymiz va uning bilan ishlaganimiz haqida da’vo qilmaymiz; quyida faqat reklama orqali kelgan murojaatlar haqidagi o‘z kuzatuvimiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p reklama byudjeti boshqarilgan. Biz Zendesk sotmaymiz va uning bilan ishlaganimiz haqida da’vo qilmaymiz; quyida faqat reklama orqali kelgan murojaatlar haqidagi o‘z kuzatuvimiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha raqamlar (lid-forma reklamasi, 2026-yil noyabrgacha):
 

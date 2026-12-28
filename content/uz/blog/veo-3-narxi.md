@@ -52,7 +52,7 @@ Gemini ilovasida videoni endi Veo emas, [Gemini Omni](https://gemini.google/over
 
 ## Level Marketing tajribasi: narx klip uchun emas, lid uchun sanaladi
 
-Level Marketing Toshkentdagi marketing agentligi: 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Biz o‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz.
+Level Marketing Toshkentdagi marketing agentligi: 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Biz o‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz.
 
 Shundan kelib chiqib maslahatimiz: Veo klipi arzonligiga qaramang, u reklamada qancha lid olib kelishini ko‘ring. Klipni fon yoki kirish kadri qilib ishlating, narx va taklifni montajda qo‘shing, ikki variantni kichik byudjetda sinang. Reels’ni 48 soatda tayyorlash va natijani oylik hisobotda ko‘rsatish bizning tartibimiz. Organik videoning imkoniyati [iTOPS keysida](/blog/keys-itops/) ko‘rinadi. Rolikingizni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

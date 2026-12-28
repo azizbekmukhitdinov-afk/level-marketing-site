@@ -82,7 +82,7 @@ Boshqa servislarni nom bilan tanqid qilmang: faqat o‘z ishingizni ko‘rsating
 
 Avto mavzusida biz reklamasiz ham natija berishini o‘zimiz ko‘rganmiz: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/) avtomobil detayling studiyasining organik videolari haqida. Detayling ham xizmat, avtoservisga yaqin soha, tamoyil esa bitta: mutaxassis ko‘rsatib tushuntirgan video ishonch yaratadi.
 
-Biz Level Marketing — Toshkentdagi 3 yillik agentlik: 25+ mutaxassis (target, SMM, video, analitika), 30+ brend, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq byudjet. Servis egasi uchun amaliy qoidalar:
+Biz Level Marketing — Toshkentdagi 3 yillik agentlik: 25+ mutaxassis (target, SMM, video, analitika), 30+ brend, 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq byudjet. Servis egasi uchun amaliy qoidalar:
 
 - Bir video — bitta savol. Biz 3 000 ga yaqin o‘z reklama videomizni yozib olib, hook va ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirganmiz. Shu tajribadan chiqadigan tavsiya: har bir g‘oyani haydovchining bitta savoliga bog‘lang va birinchi soniyalarni shu savolga bering.
 - Mavsum tez harakatni talab qiladi. Reels’ni biz 48 soatda tayyorlaymiz; akkumulyator g‘oyasi qish oldidan, konditsioner g‘oyasi bahorda chiqsa ishlaydi, kech chiqsa — yo‘q.

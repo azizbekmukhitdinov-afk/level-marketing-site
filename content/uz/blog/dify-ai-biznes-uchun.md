@@ -91,7 +91,7 @@ Vazifa: haftalik raqamlarni (reklama xarajati, lidlar, sotuvlar) odam o‘qiydig
 
 ## Level Marketing tajribasi: AI’ni jarayonga ulash
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) 50 dan ortiq loyihada ishlagan va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqargan. Shu tajribadan bitta aniq xulosa: AI vositasi o‘zi natija bermaydi, uni mavjud jarayonga qo‘yish natija beradi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) 200 dan ortiq loyihada ishlagan va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqargan. Shu tajribadan bitta aniq xulosa: AI vositasi o‘zi natija bermaydi, uni mavjud jarayonga qo‘yish natija beradi.
 
 Biz o‘zimizning taxminan 3 000 ta reklama videosini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Bunday tahlilni qo‘lda qilish imkonsiz edi; uni hajm va tizim hal qildi. Dify’ga ham shu mantiq tegishli: avval qaysi savol yoki vazifa har kuni takrorlanishini aniqlang, keyin platforma tanlang.
 

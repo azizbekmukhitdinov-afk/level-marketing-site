@@ -71,7 +71,7 @@ Zararsizlik = doimiy xarajat ÷ (o‘rtacha chek − buyurtmadagi o‘zgaruvchan
 
 ## Level Marketing tajribasi: kanalni taxmin emas, sinov aniqlaydi
 
-Biz — Toshkentdagi marketing agentlikmiz va 50 dan ortiq loyiha qilganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi nishaga qarab keskin farq qiladi: tibbiyotda taxminan $0,49, ta’limda $1,59, mebel va interyerda $4,39. Bu sotuv emas, faqat ariza narxi, shuning uchun rejadagi reklama byudjetini o‘z sinovingiz bilan aniqlang.
+Biz — Toshkentdagi marketing agentlikmiz va 200 dan ortiq loyiha qilganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi nishaga qarab keskin farq qiladi: tibbiyotda taxminan $0,49, ta’limda $1,59, mebel va interyerda $4,39. Bu sotuv emas, faqat ariza narxi, shuning uchun rejadagi reklama byudjetini o‘z sinovingiz bilan aniqlang.
 
 Maslahatimiz: bir betlik rejaning «kanal» qatoriga bitta asosiy manba va sinov byudjetini yozing, ikki haftadan keyin lid sonini va ulardan qanchasi to‘laganini solishtiring. Javob tezligi ham muhim: bizda lidga 30 daqiqa ichida javob berish belgilangan.
 

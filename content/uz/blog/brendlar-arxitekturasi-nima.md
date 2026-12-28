@@ -55,7 +55,7 @@ Birinchi ikkitasiga «ha» bo‘lsa, yagona brend yoki subbrend ko‘pincha yeta
 
 ## Level Marketing tajribasi: nom ortida o‘lchov bo‘lishi kerak
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyiha qildik. Reklama kabinetlarimiz bo‘yicha mebel va interyer sohasida o‘rtacha lead-forma lidi $4.39; interyer dizayni eng qimmat yo‘nalish, tayyor mebel va matraslar esa $0.2–3 oralig‘ida, shaxsiy xabarlarga yozish taxminan $1.2 turadi.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyiha qildik. Reklama kabinetlarimiz bo‘yicha mebel va interyer sohasida o‘rtacha lead-forma lidi $4.39; interyer dizayni eng qimmat yo‘nalish, tayyor mebel va matraslar esa $0.2–3 oralig‘ida, shaxsiy xabarlarga yozish taxminan $1.2 turadi.
 
 Bitta sohaning ichida ham narx shunchalik farq qilsa, yo‘nalishlarni bitta umumiy reklamaga qo‘shib yuborish xato xulosa beradi. Maslahatimiz: har bir brend yoki liniyaga alohida reklama to‘plami va alohida manba belgisi qo‘ying, shunda qaysi nom o‘zini oqlayotgani ko‘rinadi. Bular reklama arizalari raqamlari, sotuv natijasi emas. Portfelingizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

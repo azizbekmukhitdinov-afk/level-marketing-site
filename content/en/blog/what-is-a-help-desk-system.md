@@ -44,7 +44,7 @@ Review them weekly with the team, choose one cause and write down the fix. Do no
 
 ## From Level Marketing's experience: a request is a paid customer too
 
-Level Marketing is a Tashkent agency with more than 25 specialists and over 50 projects. In our CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call. Apply the same idea to support: a ticket with no reply should be as visible as a lead with no call.
+Level Marketing is a Tashkent agency with more than 25 specialists and over 200 projects. In our CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call. Apply the same idea to support: a ticket with no reply should be as visible as a lead with no call.
 
 Across our ad accounts an average furniture and interior lead costs $4.39, and a direct message about $1.20. If that customer's question after the order goes unanswered, you lose the repeat purchase and the referral. We advise keeping after-sale requests where you keep customers and giving each an owner. In a [free audit](/en/request/) we can see where leads drop out after the ad.
 

@@ -44,7 +44,7 @@ Shartli: biznes-lanch narxi 45 000 so‘m, mahsulot tannarxi 17 000, qoladi 28 0
 
 ## Level Marketing tajribasi: aniq vaqtga reklama
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Restoran, ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz, lekin bu nisha bo‘yicha ishonchli lid narximiz yo‘q, shuning uchun raqam bermaymiz. Umuman olganda, kabinetlarimizda ko‘p nishalarda faqat Toshkent auditoriyasi butun mamlakatga nisbatan qimmatroq chiqadi.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Restoran, ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz, lekin bu nisha bo‘yicha ishonchli lid narximiz yo‘q, shuning uchun raqam bermaymiz. Umuman olganda, kabinetlarimizda ko‘p nishalarda faqat Toshkent auditoriyasi butun mamlakatga nisbatan qimmatroq chiqadi.
 
 Restoran uchun maslahatimiz: e’lonni «bizda mazali» emas, «seshanba 12–15, lanch [narx], [manzil]» ko‘rinishida yozing va faqat yaqin radiusdagi odamlarga ko‘rsating. Javobni 30 daqiqadan kechiktirmang, chunki tushlik qarori tez qabul qilinadi. Video uchun Reels’ni 48 soatda tayyorlaymiz — yangi taklifni kutib turmaslik uchun. Har bir mehmondan taklifni qayerdan eshitganini so‘rab yozib boring. Bu savol arzon, lekin qaysi kanal stol to‘ldirayotganini ko‘rsatadi. Rejani tekshirishga [bepul auditga yoziling](/ariza/).
 

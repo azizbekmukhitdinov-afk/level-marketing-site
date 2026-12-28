@@ -67,7 +67,7 @@ Jadvaldan xulosa: faqat Tabnine rasmiy e’lonlarda on-prem va air-gapped o‘rn
 
 ## Level Marketing tajribasi: dasturchi bilan ishlashdan oldin nimani o‘lchash kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Ushbu maqolada dasturlash vositasi haqida yozyapmiz, lekin buyurtmachi sifatida sizga marketing nuqtai nazaridan bitta amaliy maslahat bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 200 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Ushbu maqolada dasturlash vositasi haqida yozyapmiz, lekin buyurtmachi sifatida sizga marketing nuqtai nazaridan bitta amaliy maslahat bor.
 
 Sayt yoki bot topshirishdan oldin **o‘lchov rejasini** yozing: arizaning qaysi tugmadan kelishi, qaysi reklamadan kelganini qanday ko‘rish, ariza CRM’ga tushishi. Dasturchi AI yordamchi bilan tez yozadi, lekin u «qaysi raqam muhim» degan savolga javob bermaydi. Bu sizning ishingiz. Biz ish jarayonini brif va A nuqtadan boshlaymiz, ya’ni boshlang‘ich raqamlarni yozib olamiz va oxirida B nuqta bilan solishtiramiz; xuddi shu mantiq texnik topshiriqqa ham mos.
 

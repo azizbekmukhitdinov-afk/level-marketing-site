@@ -78,7 +78,7 @@ Shartli misol: do‘kon ilova serveri xohlaydi. Oyiga $5 lik Lightsail yiliga $6
 
 ## Level Marketing tajribasi: infratuzilma lidlarga ergashishi kerak
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25+ mutaxassis va 30+ brend bilan. 50 dan ortiq loyihada 700 000 dollardan ko‘p reklama byudjetini boshqarganmiz va ularning har birida pul reklama suhbatga aylanadigan joyda ishlanadi, server turgan joyda emas. Bulut haqida qaror qilganda aynan shu nuqtai nazardan qarang.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25+ mutaxassis va 30+ brend bilan. 200 dan ortiq loyihada 700 000 dollardan ko‘p reklama byudjetini boshqarganmiz va ularning har birida pul reklama suhbatga aylanadigan joyda ishlanadi, server turgan joyda emas. Bulut haqida qaror qilganda aynan shu nuqtai nazardan qarang.
 
 - Avval lid hajmini baholang. Kuniga bir necha o‘nlab lid oladigan sayt oddiy hostingda bemalol ishlaydi; bulut trafik keskin o‘zgarganda yoki ilova maxsus bo‘lganda mantiqli.
 - Server o‘sishidan oldin lid yo‘lini mustahkamlang: forma, bildirishnoma, CRM. Lidga 30 daqiqa ichida javob berish — biz tutadigan standart, forma buzilgan ishlaydigan server esa hech narsani tejamaydi.

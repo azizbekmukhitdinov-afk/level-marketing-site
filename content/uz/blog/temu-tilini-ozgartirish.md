@@ -47,7 +47,7 @@ Faqat til uchun mamlakatni o‘zgartirishdan ehtiyot bo‘ling: narx valyutasi, 
 
 ## Level Marketing tajribasi: til ham sotuvga ta’sir qiladi
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yil, 30 dan ortiq brend ishonchi, 50 dan ortiq loyiha. Do‘kon egasiga Temu misolidan oddiy maslahat beramiz: xaridor o‘zi tushunadigan tilda tovar o‘lchami, kafolati va qaytarish shartini topa olsin.
+Level Marketing Toshkentdagi marketing agentligi: 3 yil, 30 dan ortiq brend ishonchi, 200 dan ortiq loyiha. Do‘kon egasiga Temu misolidan oddiy maslahat beramiz: xaridor o‘zi tushunadigan tilda tovar o‘lchami, kafolati va qaytarish shartini topa olsin.
 
 Kartochka va reklamani o‘zbek va rus tilida alohida tayyorlang, bitta matnni avtomatik tarjima qilib qo‘ymang. Har ikki variantni kichik byudjetda sinab, ariza narxini solishtiring. Xabarlarga mijoz yozgan tilda va 30 daqiqa ichida javob bering. Operator qaysi tilda javob berishini ham oldindan belgilang. Sotuvchiga tayyor javoblarni ikki tilda yozib bering. Reklamangiz tilini tekshirish uchun [bepul auditga ariza qoldiring](/ariza/).
 

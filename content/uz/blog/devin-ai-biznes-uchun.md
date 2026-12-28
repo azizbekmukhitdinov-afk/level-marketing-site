@@ -87,7 +87,7 @@ Shartli misol (haqiqiy narx emas). Kompaniyada ichki dasturchi bor, oyiga 20 ta 
 
 ## Level Marketing tajribasi: vosita emas, brif va o‘lchov hal qiladi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 30+ brend, 50+ loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Biz dasturchi agentlik emasmiz, shuning uchun Devin haqida marketing nuqtasidan gapiramiz: u reklamadan keyingi bosqichga, ya’ni sayt va ichki vositalarga tegishli.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 30+ brend, 200+ loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Biz dasturchi agentlik emasmiz, shuning uchun Devin haqida marketing nuqtasidan gapiramiz: u reklamadan keyingi bosqichga, ya’ni sayt va ichki vositalarga tegishli.
 
 Bizning amaliyotimizdan 3 xulosa:
 

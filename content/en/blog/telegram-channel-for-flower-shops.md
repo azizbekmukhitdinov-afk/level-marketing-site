@@ -60,7 +60,7 @@ For flowers the speed of the reply decides. Our working rule is to answer a lead
 
 One more rule from the video study: whoever does not stop in the first 2–3 seconds will not watch the rest. Open a short channel video (assembling a bouquet, 15 seconds) with the finished bouquet and show the process after. On peak days, begin every reply with one short template: "Hello! Which date, address and budget?" That puts three questions in one message, and the customer has no time to compare you with another shop.
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands and more than 50 projects. We produce Reels in 48 hours and present the monthly report in person at the client's office. Our process has six steps: brief and point A, strategy, content, launch, optimisation, report and point B. If you want to plan a flower shop's channel and ads together, [leave a request for a free audit](/en/request/).
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands and more than 200 projects. We produce Reels in 48 hours and present the monthly report in person at the client's office. Our process has six steps: brief and point A, strategy, content, launch, optimisation, report and point B. If you want to plan a flower shop's channel and ads together, [leave a request for a free audit](/en/request/).
 
 ## Where subscribers come from
 

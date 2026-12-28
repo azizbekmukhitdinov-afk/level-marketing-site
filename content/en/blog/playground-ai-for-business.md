@@ -67,7 +67,7 @@ Save the template and in later posts change only the text and photo. That keeps 
 
 ## From Level Marketing's experience: turning a design creative into an ad test
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands and 50+ projects. We have managed more than $700,000 of ad budgets in Meta accounts. We have worked with 5+ businesses in clothing, kids goods and jewellery, which is close to merch and posters.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands and 200+ projects. We have managed more than $700,000 of ad budgets in Meta accounts. We have worked with 5+ businesses in clothing, kids goods and jewellery, which is close to merch and posters.
 
 A design tool gives you dozens of variants, but the customer decides which one sells. We studied this question on our own ad videos: we transcribed about 3,000 of them and compared hook rate, hold rate and lead cost. The lesson applies to creatives as well: what is shown in the first seconds decides whether people keep looking.
 

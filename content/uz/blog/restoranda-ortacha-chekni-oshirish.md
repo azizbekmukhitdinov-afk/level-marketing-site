@@ -38,7 +38,7 @@ Biznes-lanch, oilaviy to‘plam va «ikki kishilik kechki ovqat» tanlashni tezl
 
 ## Level Marketing tajribasi: mehmonni olib kelish va qaytarish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz. Portfelimizda restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bor. Bu nisha bo‘yicha ishonchli o‘rtacha lid narximiz yo‘q, shuning uchun uni aytmaymiz; chek hajmi haqida ham va’da bermaymiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qilganmiz. Portfelimizda restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bor. Bu nisha bo‘yicha ishonchli o‘rtacha lid narximiz yo‘q, shuning uchun uni aytmaymiz; chek hajmi haqida ham va’da bermaymiz.
 
 Maslahatimiz: reklamada faqat interyerni emas, taomning o‘zini va narxini ko‘rsating, videoning birinchi soniyasi ishtaha ochsin. Bizda Reels 48 soatda tayyorlanadi, mavsumiy taom eskirmasdan chiqadi. Zal to‘la bo‘lmagan soatlar uchun alohida taklif qiling va Direct’ga yozganlarga 30 daqiqa ichida javob bering: bron so‘ragan mehmon kutmaydi. Reklama va zal o‘rtasidagi bo‘shliqni birga tahlil qilish uchun [bepul auditga yozing](/ariza/).
 

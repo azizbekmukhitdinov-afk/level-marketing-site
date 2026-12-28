@@ -41,7 +41,7 @@ The real difference is a trade-off between trust and speed. A filmed video has a
 
 ## From Level Marketing's experience: what to test before an avatar
 
-Level Marketing is a marketing agency in Tashkent. We have been working for 3 years, with more than 25 specialists and over 50 projects. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our practical advice from that work is simple: a video depends first on the opening line and the idea, not on the presenter's looks. A good-looking avatar will not rescue a weak script.
+Level Marketing is a marketing agency in Tashkent. We have been working for 3 years, with more than 25 specialists and over 200 projects. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our practical advice from that work is simple: a video depends first on the opening line and the idea, not on the presenter's looks. A good-looking avatar will not rescue a weak script.
 
 So film one script on a phone with a team member, then produce the same text with an avatar and run both on a small budget. Scale whichever brings cheaper and better-quality leads. We produce Reels in 48 hours, so filming a real person is often not a slow option either.
 

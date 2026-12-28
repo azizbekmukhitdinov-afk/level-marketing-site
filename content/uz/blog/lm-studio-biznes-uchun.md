@@ -65,7 +65,7 @@ Bionic bepulmi, deb so‘rasangiz: 2026-yil dekabr holatiga bu sahifada aytilmag
 
 ## Level Marketing tajribasi: oflayn AI va mijoz ma’lumotlari
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti. AI’ni vazifaga qarab tanlashni maslahat beramiz: matn yozish uchun bulutdagi kuchli model, maxfiy hujjatlar uchun lokal model.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti. AI’ni vazifaga qarab tanlashni maslahat beramiz: matn yozish uchun bulutdagi kuchli model, maxfiy hujjatlar uchun lokal model.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha: ishlab chiqarish va B2B’da lid narxi taxminan 1,89 dollar, elektronika va asbob-uskuna do‘konlarida 0,39 dollar. B2B’da ariza kam, lekin har birining narxi baland, shuning uchun narx ro‘yxati, shartnoma va mijoz yozishmasini tashqi servisga yuklash xavfi sezilarli.
 

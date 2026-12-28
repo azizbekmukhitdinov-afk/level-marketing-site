@@ -51,7 +51,7 @@ Check that the name is free on Instagram and Telegram too.
 
 ## From Level Marketing's experience: rename everything at once
 
-Level Marketing is a marketing agency in Tashkent with three years of work and more than 50 projects. We start from a brief and the current position.
+Level Marketing is a marketing agency in Tashkent with three years of work and more than 200 projects. We start from a brief and the current position.
 
 When rebranding, do not change the Page alone. Plan one day for the Page name, username, cover, Instagram bio, Telegram, business profile and ad texts, and publish a post announcing the new name beforehand. Otherwise customers do not recognise their old chat.
 

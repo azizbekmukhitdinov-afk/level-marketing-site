@@ -77,7 +77,7 @@ Do not invent prices or deadlines: leave a [price] marker.
 
 ## From Level Marketing's experience: one inbox pays off when it measures reply speed
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; we have managed more than 50 projects and more than $700,000 in ad budgets. We reply to a lead within 30 minutes, and we know that such a rule cannot be policed without a shared inbox. When enquiries scatter across several messengers, you cannot see who replied and who was late.
+Level Marketing is a marketing agency in Tashkent, 3 years old; we have managed more than 200 projects and more than $700,000 in ad budgets. We reply to a lead within 30 minutes, and we know that such a rule cannot be policed without a shared inbox. When enquiries scatter across several messengers, you cannot see who replied and who was late.
 
 Across our ad accounts the average lead-form lead costs $0.39 for electronics and tool shops, $1.59 in education, $1.89 in B2B and $2.02 in real estate and construction. These are ad numbers, not sales. The cheaper the lead, the bigger the flow, and WhatsApp on one manager's phone cannot carry it. So the order is: first gather all channels into one inbox, then once a week look at first-reply time per employee, and only then tie that figure to manager incentives. We present the monthly report to the client in person at their office, and a concrete figure like this makes that conversation easier.
 

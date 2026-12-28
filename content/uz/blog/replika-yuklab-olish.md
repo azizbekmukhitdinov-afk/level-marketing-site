@@ -59,7 +59,7 @@ Bolaning telefonida Replika ko‘rsangiz, shartlardagi 18+ qoidasini tushuntirin
 
 ## Level Marketing tajribasi: shaxsiy suhbatdoshga biznes ma’lumoti bermang
 
-Level Marketing — Toshkentdagi 3 yillik agentlik, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Ishda AI bizga aniq vazifa uchun kerak: masalan, CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi. Suhbatdosh ilova boshqa narsa: u shaxsiy muloqot uchun.
+Level Marketing — Toshkentdagi 3 yillik agentlik, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Ishda AI bizga aniq vazifa uchun kerak: masalan, CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi. Suhbatdosh ilova boshqa narsa: u shaxsiy muloqot uchun.
 
 Shuning uchun bizning maslahatimiz — ishchi telefonda bunday ilovaga mijoz raqami, narx jadvali, shartnoma yoki parol yozmang. Jamoada AI’dan foydalanish qoidasini bir sahifaga yozib qo‘ying: qaysi ma’lumot kiritiladi, qaysi biri yo‘q. Batafsil — [AI va maxfiy ma’lumotlar](/blog/ai-va-maxfiy-malumotlar/).
 

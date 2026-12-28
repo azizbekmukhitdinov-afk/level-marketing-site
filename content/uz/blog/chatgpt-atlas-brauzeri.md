@@ -71,7 +71,7 @@ Amaliy xulosa: agentga faqat o‘qishni topshiring, harakatni o‘zingiz tasdiql
 
 ## Level Marketing tajribasi: kabinetlar bilan ishlashda akkaunt tartibi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini Meta kabinetlarida boshqarganmiz. Shu tajribadan amaliy qoida: reklama kabineti, bank va CRM kabi akkauntlar kompaniyaning asosiy aktivi, ularni avtomat agentga «kirgan holda» topshirib qo‘yish ortiqcha xavf.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini Meta kabinetlarida boshqarganmiz. Shu tajribadan amaliy qoida: reklama kabineti, bank va CRM kabi akkauntlar kompaniyaning asosiy aktivi, ularni avtomat agentga «kirgan holda» topshirib qo‘yish ortiqcha xavf.
 
 Shuning uchun vazifani bo‘lib berishni tavsiya qilamiz: tahlil va tayyorgarlik uchun AI vositasi, qaror va harakat esa mutaxassisda. Oyiga bir marta hisobotni mijoz ofisida shaxsan taqdim etamiz. O‘z CRM’imizdagi AI yordamchi ham qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi.
 

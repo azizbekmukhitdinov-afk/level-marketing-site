@@ -49,7 +49,7 @@ These situations are illustrative. State exact deadlines, days or prices in soâ€
 
 ## From Level Marketing's experience: carry the benefit from the ad to the call
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects behind it. Across our ad accounts the cost of a lead varies widely by niche: furniture and interior average $4.39, electronics and tool stores $0.39. An expensive lead makes each conversation precious, and reading out a list of features is a fast way to lose it.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects behind it. Across our ad accounts the cost of a lead varies widely by niche: furniture and interior average $4.39, electronics and tool stores $0.39. An expensive lead makes each conversation precious, and reading out a list of features is a fast way to lose it.
 
 Our advice is to repeat the benefit promised in the ad in the seller's first FAB sentence. If the ad says "a sofa that fits a small room", the call should begin with the size of the room and only then move to the folding mechanism. To see what such work looks like for a wholesaler, read the [TEH power tools case](/en/blog/case-teh-power-tools/). Our CRM has an AI assistant that checks the quality of sales calls; if you have nothing similar, listen to five recordings a week and mark how many contain a benefit. We can compare your ads with what your team says in a [free audit](/en/request/).
 

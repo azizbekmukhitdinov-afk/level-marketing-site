@@ -61,7 +61,7 @@ Rule: before buying a plan, look for Uzbek and Russian in Studio's voice menu an
 
 ## From Level Marketing's experience: a face and a voice are a question of trust
 
-Level Marketing is a marketing agency in Tashkent, working for 3 years. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us and we have done more than 50 projects. With experts and personal brands we have 5+ projects, so we know the "face on camera" question from the inside.
+Level Marketing is a marketing agency in Tashkent, working for 3 years. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us and we have done more than 200 projects. With experts and personal brands we have 5+ projects, so we know the "face on camera" question from the inside.
 
 Our practical position on avatars: an avatar will not bring a new person in, and trust is created by the person. The real face and voice of a doctor, lawyer or owner raise trust; an avatar suits repeated answers where trust is not at stake: delivery times, opening hours, an address.
 

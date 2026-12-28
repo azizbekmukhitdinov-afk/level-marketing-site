@@ -92,7 +92,7 @@ Illustrative example: a store has 30 product photos. Uploading each to image sea
 
 ## From Level Marketing's experience: photos and reply speed
 
-We are a marketing agency in Tashkent: 3 years, 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta accounts. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. That is where our rules for hooks and video length come from. For a product seller the advice is simple: show the product clearly from the first frame. A clean, readable shot helps both an ad and a Lens search.
+We are a marketing agency in Tashkent: 3 years, 25+ specialists, more than 200 projects and over $700,000 of ad budgets in Meta accounts. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. That is where our rules for hooks and video length come from. For a product seller the advice is simple: show the product clearly from the first frame. A clean, readable shot helps both an ad and a Lens search.
 
 The numbers below are averages across our ad accounts for lead-form ads; they are ad metrics, not sales.
 

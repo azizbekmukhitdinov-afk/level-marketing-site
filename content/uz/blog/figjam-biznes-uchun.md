@@ -117,7 +117,7 @@ Natijani doskaga qaytarishdan oldin o‘qing: AI "kuchli"ni hook uzunligi bo‘y
 
 ## Level Marketing tajribasi: seans qarorga aylanishi uchun
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 25 dan ortiq mutaxassis ishlaydi, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha bajarilgan. Birgalikda fikr yig‘ish ishning faqat boshlanishi: biz 6 bosqichli jarayon bilan ishlaymiz — brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Oy oxirida "rejadagi va amaldagi" solishtirish aynan retro doskasiga to‘g‘ri keladi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 25 dan ortiq mutaxassis ishlaydi, 30 dan ortiq brend ishonadi, 200 dan ortiq loyiha bajarilgan. Birgalikda fikr yig‘ish ishning faqat boshlanishi: biz 6 bosqichli jarayon bilan ishlaymiz — brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Oy oxirida "rejadagi va amaldagi" solishtirish aynan retro doskasiga to‘g‘ri keladi.
 
 Amaliy maslahat: brainstormdagi hooklarni bahsga qoldirmang, ularni reklamada sinang. Biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga aylantirib, hook rate, hold rate va lead narxini solishtirdik; shundan hook va video uzunligi qoidalari chiqqan. Shuning uchun doskadan chiqqan 3 ta hookni bir vaqtda sinab, natijani raqam bilan tanlang. Ko‘rsatkichlar: [Meta video reklama metrikalari](/blog/meta-video-metrikalari/).
 

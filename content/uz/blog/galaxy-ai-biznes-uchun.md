@@ -72,7 +72,7 @@ O‘zbekistonda rus tili kundalik biznes tili bo‘lgani uchun bu jadvalda Samsu
 
 ## Level Marketing tajribasi: xorijiy hamkor va ulgurji savdo
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Portfelimizda 10 dan ortiq B2B va ishlab chiqarish loyihasi bor; bunday biznes ko‘pincha xorijlik yetkazib beruvchi bilan gaplashadi, shuning uchun tarjima vositalari unga yaqin mavzu.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Portfelimizda 10 dan ortiq B2B va ishlab chiqarish loyihasi bor; bunday biznes ko‘pincha xorijlik yetkazib beruvchi bilan gaplashadi, shuning uchun tarjima vositalari unga yaqin mavzu.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha, B2B va ishlab chiqarish uchun lid narxi taxminan $1,89. Viloyatlarda $1,33, Toshkentda $2,18. Bu sotuv emas, lid-forma orqali kelgan murojaat narxi. B2B’da ko‘pincha forma emas, qo‘ng‘iroq tugmasi yaxshiroq ishlaydi. Xulosa: xaridor sizga qo‘ng‘iroq qilsa, javob berish tezligi muhim, tarjima vositasi esa xorijiy hamkor bilan muzokarada yordam beradi.
 

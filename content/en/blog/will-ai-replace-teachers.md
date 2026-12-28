@@ -71,7 +71,7 @@ The saving is 7 hours a week. Those hours should not simply become "savings": if
 
 ## From Level Marketing's experience: the education niche
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed. In education (schools, learning centres, courses, trainers) we have more than 25 projects.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed. In education (schools, learning centres, courses, trainers) we have more than 25 projects.
 
 Averages across our Meta ad accounts (lead-form ads; these are advertising numbers, not sales):
 

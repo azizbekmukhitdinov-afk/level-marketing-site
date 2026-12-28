@@ -94,7 +94,7 @@ This only gives a sense of scale: a cheap product with repeat purchases usually 
 
 ## From Level Marketing's experience: how we read lead cost
 
-Level Marketing is a marketing agency in Tashkent: more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects, more than $700 000 of ad budgets in Meta accounts. We do not publish a separate lead cost for cosmetics stores, so there is no number here, only method and rules.
+Level Marketing is a marketing agency in Tashkent: more than 25 specialists (targeting, SMM, video, analytics), more than 200 projects, more than $700 000 of ad budgets in Meta accounts. We do not publish a separate lead cost for cosmetics stores, so there is no number here, only method and rules.
 
 - **A cheap lead is not yet a good lead.** Next to CPL, look at whether the enquiry was answered, how many leads were qualified and at what stage the sale stands. We present the report in person at the client's office every month, comparing plan with actual.
 - **A reply in 30 minutes.** However low the lead price, a late reply turns it into a loss. That is why we reply to a lead within 30 minutes.

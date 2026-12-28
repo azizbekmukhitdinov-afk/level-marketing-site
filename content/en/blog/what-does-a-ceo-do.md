@@ -54,7 +54,7 @@ Write a major decision on one page: the problem, the options, the cost and risk 
 
 ## From Level Marketing's experience: marketing numbers for a chief executive
 
-Level Marketing has worked in Tashkent for three years, more than 30 brands trust us and we have delivered over 50 projects. Our founder Aziz Mukhitdinov has six years in marketing. We present the monthly report in person at the client’s office.
+Level Marketing has worked in Tashkent for three years, more than 30 brands trust us and we have delivered over 200 projects. Our founder Aziz Mukhitdinov has six years in marketing. We present the monthly report in person at the client’s office.
 
 Our advice to executives is to ask three questions of any marketing report: how many leads arrived, how many were called and how many became sales. Reach and likes do not answer them. Make answering a lead within 30 minutes a team rule; we aim for that ourselves. Compare lead cost with your own industry: in B2B and production it averages 1.89 dollars in our accounts. We can go through your current position in a [free audit](/en/request/).
 

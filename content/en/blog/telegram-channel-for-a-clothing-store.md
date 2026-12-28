@@ -100,7 +100,7 @@ An illustrative rhythm; test it on your own data ([how often to post](/en/blog/h
 
 ## From Level Marketing's experience: what we know about Telegram and clothing
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 50+ projects. We have worked with clothing, kids' goods and jewellery in 5+ projects, so we don't give numbers for this niche and share practical rules instead.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 200+ projects. We have worked with clothing, kids' goods and jewellery in 5+ projects, so we don't give numbers for this niche and share practical rules instead.
 
 The first rule: people reach Telegram from ads and from Instagram, so make a separate invite link for every ad to see the source ([Telegram invite links](/en/blog/telegram-invite-links/)). The second: reply to an enquiry within 30 minutes; in clothing the buyer writes to several shops.
 

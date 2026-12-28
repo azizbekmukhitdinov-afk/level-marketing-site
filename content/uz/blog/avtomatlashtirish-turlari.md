@@ -41,7 +41,7 @@ Uch yondashuv bor. Integratsiya servislari tizimlarni API orqali bog‘laydi. RP
 
 ## Level Marketing tajribasi: avval javob tezligi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 50 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjeti boshqaruvimizdan o‘tgan (Meta kabinetlari). Bizda arizaga 30 daqiqa ichida javob berish qoidasi bor, o‘z CRM’imizdagi AI yordamchi esa qo‘ng‘iroq qilinmagan lidlarni eslatadi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 200 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjeti boshqaruvimizdan o‘tgan (Meta kabinetlari). Bizda arizaga 30 daqiqa ichida javob berish qoidasi bor, o‘z CRM’imizdagi AI yordamchi esa qo‘ng‘iroq qilinmagan lidlarni eslatadi.
 
 Reklama beradigan biznesga maslahatimiz: avtomatlashtirishni hisobot yoki chiroyli bot bilan emas, arizaning birinchi 30 daqiqasi bilan boshlang. Lid-forma to‘ldirgan odam tez orada boshqa ishga chalg‘iydi; ariza jadvalda kutib yotsa, unga sarflangan reklama puli behuda ketadi. Avval: ariza CRM’ga tushsin, mas’ul xabar olsin, 30 daqiqada holat o‘zgarmasa rahbarga eslatma borsin.
 

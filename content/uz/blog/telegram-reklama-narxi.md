@@ -43,7 +43,7 @@ Ko‘rishga qarab B arzon, arizaga qarab esa C: bitta ariza 40 000 so‘m, A’d
 
 ## Level Marketing tajribasi: Telegram auditoriyasini yig‘ish
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyihada qatnashgan va 25 dan ortiq mutaxassis bilan ishlaydi. Onlayn kurslar yo‘nalishidagi Telegram auditoriyasi bilan ishlash tajribamiz [ochiq keysda](/blog/keys-onlayn-kurs-telegram-auditoriya/) yozilgan — raqamlarni o‘sha yerda o‘qing.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyihada qatnashgan va 25 dan ortiq mutaxassis bilan ishlaydi. Onlayn kurslar yo‘nalishidagi Telegram auditoriyasi bilan ishlash tajribamiz [ochiq keysda](/blog/keys-onlayn-kurs-telegram-auditoriya/) yozilgan — raqamlarni o‘sha yerda o‘qing.
 
 Telegram reklamasi uchun amaliy maslahatimiz: postni bosgan odam qayerga tushishini oldindan hal qiling. Kanalga tushsa — tanishtiruvchi qadalgan post, botga tushsa — birinchi xabar tayyor bo‘lsin. Aks holda arzon o‘tish ham behuda ketadi. Har kanal uchun alohida havola ishlating va sotuvni yozib boring, chunki «ko‘rildi» sotuv degani emas. Kelgan savolga 30 daqiqa ichida javob bering.
 

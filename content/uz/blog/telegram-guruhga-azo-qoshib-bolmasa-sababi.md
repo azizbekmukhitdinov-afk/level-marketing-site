@@ -46,7 +46,7 @@ Telegram guruhi (supergroup) 200 000 a’zogacha sig‘adi ([rasmiy hujjat](http
 
 ## Level Marketing tajribasi: a’zoni majburlab emas, sabab bilan yig‘ish
 
-Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Telegram guruhini odam qo‘shib to‘ldirish biznesga deyarli hech narsa bermaydi: odam nima uchun kirganini bilmasa, chiqib ketadi yoki shikoyat qiladi. Shuning uchun maslahatimiz — havolani aniq foyda bilan bering: chegirma, dars yozuvi, navbatsiz javob.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Telegram guruhini odam qo‘shib to‘ldirish biznesga deyarli hech narsa bermaydi: odam nima uchun kirganini bilmasa, chiqib ketadi yoki shikoyat qiladi. Shuning uchun maslahatimiz — havolani aniq foyda bilan bering: chegirma, dars yozuvi, navbatsiz javob.
 
 Ta’lim sohasida bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha baravar arzonlashtirishini reklama kabinetlarimiz ko‘rsatadi: o‘rtacha lid $1.59, Toshkentda $1.27, viloyatlarda $2.13. Guruhga taklif qilishda ham shu mantiq: avval odamga bepul foydali narsa, keyin sotuv. Har bir manba uchun alohida havola oching, shunda qaysi kanal tirik a’zo berayotganini ko‘rasiz.
 

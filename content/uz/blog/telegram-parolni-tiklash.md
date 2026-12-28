@@ -53,7 +53,7 @@ Tiklashni so‘rashdan oldin ikki narsani tekshiring. Parol maslahati (hint) qo�
 
 ## Level Marketing tajribasi: ish akkaunti paroli
 
-Toshkentdagi Level Marketing agentligida (3 yil, 50+ loyiha) biz bunday holatga oldindan tayyorlanishni tavsiya qilamiz. Savdo yozishmalari bitta xodimning xotirasidagi parolga bog‘liq bo‘lmasin.
+Toshkentdagi Level Marketing agentligida (3 yil, 200+ loyiha) biz bunday holatga oldindan tayyorlanishni tavsiya qilamiz. Savdo yozishmalari bitta xodimning xotirasidagi parolga bog‘liq bo‘lmasin.
 
 Maslahatimiz: sotuv akkauntini kompaniya raqamiga oching, tiklash emailini kompaniya pochtasiga bog‘lang, parolni rahbar ham biladigan parol menejerida saqlang va xodim ketganda Qurilmalar ro‘yxatini tekshiring. Biz arizaga 30 daqiqa ichida javob berishga odatlanganmiz; akkaunt 7 kunga yopilsa, reklamadan kelgan hamma so‘rov javobsiz qoladi. Amaliy tekshiruv 10 daqiqa oladi: raqam kimning nomida ekanini yozing, tiklash pochtasiga kirib ko‘ring, parol saqlangan joyni ikkinchi odamga ko‘rsating va ochiq qurilmalar orasida eski xodim telefoni yo‘qligiga ishonch hosil qiling. Shu to‘rt banddan bittasi bo‘sh bo‘lsa, hozir to‘ldiring: muammo chiqqan kuni tuzatib bo‘lmaydi. Kichik do‘konda buni egasi, kattaroq jamoada savdo rahbari bajarsin va sanasini yozib qo‘ysin.
 

@@ -51,7 +51,7 @@ Byudjet taqsimoti mantig‘i: [Byudjetni kanallarga taqsimlash](/blog/byudjetni-
 
 ## Level Marketing tajribasi: B2B, mebel va «viloyat» o‘rtachasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha. Shaharlar kesimida alohida raqam ajratmaymiz, quyidagi raqamlar «viloyatlar» bo‘yicha umumiy o‘rtacha va Urganchning o‘ziga tegishli emas. Reels’ni 48 soat ichida tayyorlaymiz, mutaxassislarimiz bonusi esa mijoz hamkorlikni uzaytirishiga bog‘liq.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonadi, 200 dan ortiq loyiha. Shaharlar kesimida alohida raqam ajratmaymiz, quyidagi raqamlar «viloyatlar» bo‘yicha umumiy o‘rtacha va Urganchning o‘ziga tegishli emas. Reels’ni 48 soat ichida tayyorlaymiz, mutaxassislarimiz bonusi esa mijoz hamkorlikni uzaytirishiga bog‘liq.
 
 Reklama kabinetlarimiz bo‘yicha (Meta lid-forma reklamalari, 2026-yil noyabrigacha) B2B va ishlab chiqarishda viloyatlar Toshkentdan arzon chiqqan: viloyatlarda lid $1,33, Toshkentda $2,18. Mebel va interyerda teskari manzara: Toshkent bo‘yicha taxminan $2, viloyatlarda esa taxminan $0,4 turgan. Umumiy kuzatuv shu: ko‘p yo‘nalishda faqat Toshkentni qamrab olgan auditoriya butun mamlakatga nisbatan qimmat, tibbiyot esa istisno.
 

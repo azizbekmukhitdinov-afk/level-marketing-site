@@ -36,7 +36,7 @@ Treat it as a starting point rather than a rule. If your test says otherwise, tr
 
 ## From Level Marketing's experience: a nice picture is not a result
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects over three years and more than 30 brands trusting us. In our process content, launch and optimisation follow the strategy, so an image is not the finish line but a variant to be tested in advertising.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects over three years and more than 30 brands trusting us. In our process content, launch and optimisation follow the strategy, so an image is not the finish line but a variant to be tested in advertising.
 
 We transcribed about 3,000 of our own ad videos and compared attention in the first second, viewing and cost per lead. The practical advice: do not argue long about the prompt language; put two variants on equal budgets and read the cost of an enquiry. It depends heavily on the niche: across our ad accounts the average lead costs $0.49 in clinics and $4.39 in furniture and interiors. We can assess your creatives together in a [free audit](/en/request/).
 

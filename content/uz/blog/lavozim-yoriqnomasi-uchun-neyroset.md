@@ -81,7 +81,7 @@ Kvadrat qavsdagi joylarni o‘zingiznikiga almashtiring. Shaxsiy ma’lumot (ism
 
 ## Level Marketing tajribasi: vazifa o‘lchanganda yo‘riqnoma ishlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqargan. Jamoamizda 25 dan ortiq mutaxassis bor: targetolog, SMM, video va analitika. Bu tuzilmadan yo‘riqnoma yozuvchi uchun amaliy xulosa chiqadi: ish turlari boshqa bo‘lsa, yo‘riqnomaning o‘lchovlari ham boshqa bo‘ladi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqargan. Jamoamizda 25 dan ortiq mutaxassis bor: targetolog, SMM, video va analitika. Bu tuzilmadan yo‘riqnoma yozuvchi uchun amaliy xulosa chiqadi: ish turlari boshqa bo‘lsa, yo‘riqnomaning o‘lchovlari ham boshqa bo‘ladi.
 
 Bizda qayd etilgan, tekshirish mumkin bo‘lgan faktlar:
 

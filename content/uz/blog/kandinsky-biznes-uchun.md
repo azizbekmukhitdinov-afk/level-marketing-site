@@ -73,7 +73,7 @@ Mahsulotning o‘zi uchun ishonish mumkin emas: AI rangni, shaklni, yozuvni o‘
 
 ## Level Marketing tajribasi: vizual qaror reklama hisobotida
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan. Jamoada 25+ mutaxassis: target, SMM, video va analitika.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan. Jamoada 25+ mutaxassis: target, SMM, video va analitika.
 
 Vizual bo‘yicha asosiy saboq: chiroyli rasm sotmaydi, to‘g‘ri taklif sotadi. Biz o‘z reklama videolarimizning taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirdik. Hook va uzunlik bo‘yicha qoidalarimiz shu ishdan chiqqan. Tavsiyamiz: AI kadrni tayyor reklama deb emas, b-roll va fon deb ishlating, markazda esa haqiqiy mahsulot, haqiqiy odam va aniq taklif tursin; birinchi soniyalarda «chiroyli atmosfera» emas, aniq narsa ko‘rsating.
 

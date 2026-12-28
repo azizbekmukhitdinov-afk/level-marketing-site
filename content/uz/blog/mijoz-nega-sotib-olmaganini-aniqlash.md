@@ -38,7 +38,7 @@ Ochiq savollar ishlaydi: «Qidiruvni nimadan boshladingiz?», «Yana qaysi varia
 
 ## Level Marketing tajribasi: javob tezligi va qo‘ng‘iroq sifati
 
-Level Marketing — Toshkentdagi marketing agentligi, jamoada 25 dan ortiq mutaxassis ishlaydi va 50 dan ortiq loyiha qilganmiz. Reklama ariza olib keladi, lekin sotuv keyingi suhbatda hal bo‘ladi.
+Level Marketing — Toshkentdagi marketing agentligi, jamoada 25 dan ortiq mutaxassis ishlaydi va 200 dan ortiq loyiha qilganmiz. Reklama ariza olib keladi, lekin sotuv keyingi suhbatda hal bo‘ladi.
 
 Shuning uchun biz arizaga 30 daqiqa ichida javob berishni standart qilganmiz. O‘z CRMimizda sun’iy intellekt yordamchisi bor: u sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan arizalar haqida jamoaga eslatadi.
 

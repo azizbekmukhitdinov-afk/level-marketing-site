@@ -55,7 +55,7 @@ PRO and EX differ mainly in multi-page work and animation, so compare the table 
 
 ## From Level Marketing's experience: when a drawn character helps
 
-Level Marketing has worked in Tashkent for three years, is trusted by more than 30 brands and has completed over 50 projects. A drawn character or comic can also serve an expert with a personal brand, explaining a complex service in one frame. Our portfolio includes experts and personal brands; a public example: [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/).
+Level Marketing has worked in Tashkent for three years, is trusted by more than 30 brands and has completed over 200 projects. A drawn character or comic can also serve an expert with a personal brand, explaining a complex service in one frame. Our portfolio includes experts and personal brands; a public example: [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/).
 
 Our process has six steps: brief and point A, strategy, content, launch, optimisation and report. Our advice: before commissioning a mascot, write in the brief whom it speaks to and which problem it solves. Test it in one week of content, watch enquiries and comments, and only then order the full set.
 

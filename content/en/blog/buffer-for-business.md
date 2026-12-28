@@ -64,7 +64,7 @@ So switch your Instagram account to Business or Creator first. For mixed carouse
 
 ## From Level Marketing's experience: a scheduler saves time, it does not make decisions
 
-Level Marketing is a marketing agency in Tashkent, 3 years old. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands and more than 50 projects. Below are practical rules from our SMM work, not an ad for a tool.
+Level Marketing is a marketing agency in Tashkent, 3 years old. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands and more than 200 projects. Below are practical rules from our SMM work, not an ad for a tool.
 
 Rule one: for the calendar to be full, content must be ready in advance. We produce Reels in 48 hours, so one production day a week for the queue pays off. If your scheduler shows empty slots, the gap is in production, not in the tool.
 

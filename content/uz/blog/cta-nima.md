@@ -114,7 +114,7 @@ Sovuq auditoriyadan darrov sotib olishni so‘rash odatda ishlamaydi. Qadamni ta
 
 ## Level Marketing tajribasi: chaqiruvni ish turiga qarab tanlaymiz
 
-Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha bilan ishlagan. O‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook va hold ko‘rsatkichlarini va lid narxini solishtirganmiz; hook va video uzunligi bo‘yicha qoidalarimiz shundan chiqqan. Shu ishdan bir xulosa ham aniq: chaqiruvni videoning oxiriga qo‘yib, boshini o‘ylamaslik — xato, chunki video boshida odam ketib qolsa, chaqiruvga yetib bormaydi.
+Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha bilan ishlagan. O‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook va hold ko‘rsatkichlarini va lid narxini solishtirganmiz; hook va video uzunligi bo‘yicha qoidalarimiz shundan chiqqan. Shu ishdan bir xulosa ham aniq: chaqiruvni videoning oxiriga qo‘yib, boshini o‘ylamaslik — xato, chunki video boshida odam ketib qolsa, chaqiruvga yetib bormaydi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha kuzatuvlar CTA tanlashga ham tegadi. B2B va ishlab chiqarish loyihalarida qo‘ng‘iroq tugmasi ko‘pincha formadan yaxshiroq ishlaydi: ulgurji xaridor savolini darrov berishni xohlaydi. Ta’limda esa bepul birinchi qadam — sinov darsi yoki master-klass — lidni bir necha baravar arzonlashtiradi. Ya’ni CTA o‘zgarmasdan, so‘raladigan qadam kichrayadi.
 

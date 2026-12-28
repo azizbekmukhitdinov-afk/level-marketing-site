@@ -68,7 +68,7 @@ A new enquiry jumps the queue. Remember the limit on advertising calls: since 1 
 
 ## From Level Marketing's experience: lead quality and speed first
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects, and replying to a lead within 30 minutes is our working rule. An AI assistant in our CRM checks sales call quality and reminds the team about leads with no call.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects, and replying to a lead within 30 minutes is our working rule. An AI assistant in our CRM checks sales call quality and reminds the team about leads with no call.
 
 Our advice to sales teams: do not count dials alone. In our ad accounts an education lead averages $1.59 and a clinic lead $0.49, advertising figures. Even a cheap lead is wasted if the call comes late or goes badly, so next to the target watch "no lead left without a call". Mark the enquiry source in the CRM to see which ads lead to conversations. To review ads and sales together, book a [free audit](/en/request/).
 

@@ -68,7 +68,7 @@ A short video can also teach: [What is Edutainment: content that teaches and ent
 
 ## From Level Marketing's experience: judging small pieces
 
-We are a Tashkent agency with three years on the market, more than 50 projects and over 25 specialists. We produce Reels within 48 hours, so releasing a short version quickly and testing it is routine for us.
+We are a Tashkent agency with three years on the market, more than 200 projects and over 25 specialists. We produce Reels within 48 hours, so releasing a short version quickly and testing it is routine for us.
 
 Our rules for ad videos came from transcribing about 3,000 of our own clips and comparing hook rate, hold rate and lead cost. Our advice follows: judge every piece separately. Publish one topic with two or three different first lines and note which one people watch to the end.
 

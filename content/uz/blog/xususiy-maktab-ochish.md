@@ -63,7 +63,7 @@ Agar to‘laydiganlar 72 emas, 55 o‘quvchi yig‘ilsa, tushum 137 500 000 so�
 
 ## Level Marketing tajribasi: qabul kampaniyasi
 
-Level Marketing Toshkentdagi 3 yillik agentlik, 25 dan ortiq mutaxassis bilan 50 dan ziyod loyihada ishlagan. Ta’lim sohasida reklama kabinetlarimiz bo‘yicha lid-forma arizasi o‘rtacha $1,59: Toshkentda $1,27, viloyatlarda $2,13. Bu maktab, markaz va kurslar birgalikdagi o‘rtachasi; maktab qabuli uchun qaror uzoqroq pishadi.
+Level Marketing Toshkentdagi 3 yillik agentlik, 25 dan ortiq mutaxassis bilan 200 dan ziyod loyihada ishlagan. Ta’lim sohasida reklama kabinetlarimiz bo‘yicha lid-forma arizasi o‘rtacha $1,59: Toshkentda $1,27, viloyatlarda $2,13. Bu maktab, markaz va kurslar birgalikdagi o‘rtachasi; maktab qabuli uchun qaror uzoqroq pishadi.
 
 Amalda bu shuni anglatadi: arizaning narxi emas, ko‘rish kuniga kelgan va shartnoma tuzgan oilalar soni muhim. Reklamada bepul ochiq dars yoki ko‘rish kunini taklif qiling; tajribamizda bunday birinchi qadam arizani bir necha barobar arzonlashtiradi. Har arizaga 30 daqiqa ichida javob bering va 6 bosqichli tartibimiz kabi boshlang‘ich nuqtani yozib, natijani shu bilan solishtiring. Ota-onaning savoliga kim va qachon javob berishini ham oldindan belgilang.
 

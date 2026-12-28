@@ -51,7 +51,7 @@ Stavka bir xil bo‘lsa, baza xato hisoblanganda soliq ham xato chiqadi. Daromad
 
 ## Level Marketing tajribasi: asosni to‘g‘ri o‘lchash
 
-Biz 25 dan ortiq mutaxassisdan iborat Toshkent agentligimiz va 50 dan ortiq loyiha bilan ishlaganmiz. Bizning ishda ham “nimadan hisoblaymiz” degan savol hal qiluvchi: noto‘g‘ri asos noto‘g‘ri xulosa beradi.
+Biz 25 dan ortiq mutaxassisdan iborat Toshkent agentligimiz va 200 dan ortiq loyiha bilan ishlaganmiz. Bizning ishda ham “nimadan hisoblaymiz” degan savol hal qiluvchi: noto‘g‘ri asos noto‘g‘ri xulosa beradi.
 
 Masalan, kabinetlarimiz bo‘yicha tibbiyotda lead-forma arizasi o‘rtacha 0,49 dollar, ta’limda 1,59. Bu reklama raqamlari, sotuv emas: arizalar sonini asos qilib olsangiz, sifatsiz arizalar ham hisobga kiradi. Maslahat: reklama xarajatini tushum yoki sotilgan buyurtma soniga nisbatan ham hisoblang. Biznesingizdagi hisob asosini tekshirish uchun [bepul auditga ariza qoldiring](/ariza/). Xuddi shu tarzda hisobotda qaysi raqam asos qilib olinganini bir marta yozib qo‘ying va uni o‘zgartirmang, aks holda oylarni taqqoslab bo‘lmaydi. Buni reklama hisobotining boshiga bitta qator qilib yozib qo‘ysangiz, yangi xodim ham bir xil hisoblaydi.
 

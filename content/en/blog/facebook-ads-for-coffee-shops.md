@@ -80,7 +80,7 @@ Light: next to a window, in daytime. A phone is enough. For video ideas see the 
 
 ## From Level Marketing's experience: what food-business projects taught us
 
-Level Marketing has worked with more than 10 restaurant, food and hotel businesses. The agency has been in Tashkent for three years, with 25+ specialists (targeting, SMM, video, analytics); more than 50 projects and over $700,000 of ad budgets in Meta accounts have passed through us.
+Level Marketing has worked with more than 10 restaurant, food and hotel businesses. The agency has been in Tashkent for three years, with 25+ specialists (targeting, SMM, video, analytics); more than 200 projects and over $700,000 of ad budgets in Meta accounts have passed through us.
 
 Practical conclusions for a small-ticket business like a coffee shop:
 

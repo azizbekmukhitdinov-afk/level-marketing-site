@@ -59,7 +59,7 @@ It usually makes sense to start with the cheapest cell. [Diversification](/en/bl
 
 ## From Level Marketing's experience: separate ads for each cell
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and more than 50 projects. Education is one of the largest parts of our portfolio, with over 25 projects. Across our ad accounts the average lead in education costs $1.59: $1.27 in Tashkent and $2.13 in the regions. Language schools usually pay $2 to $4, and a free first step, such as a trial lesson or master class, makes leads several times cheaper. These are advertising figures.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and more than 200 projects. Education is one of the largest parts of our portfolio, with over 25 projects. Across our ad accounts the average lead in education costs $1.59: $1.27 in Tashkent and $2.13 in the regions. Language schools usually pay $2 to $4, and a free first step, such as a trial lesson or master class, makes leads several times cheaper. These are advertising figures.
 
 Applied to the matrix: you cannot carry a Tashkent number into a new city, and a new course is cheaper to test with a free lesson. Give each cell its own budget and report, or you will not know which strategy worked.
 

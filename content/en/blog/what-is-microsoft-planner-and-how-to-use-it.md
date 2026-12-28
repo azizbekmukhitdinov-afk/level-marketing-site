@@ -47,7 +47,7 @@ Dates are illustrative. Give each task one person; "everyone" does not work.
 
 ## From Level Marketing's experience: process and ownership
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects. Our 6-step process is brief, strategy, content, launch, optimisation and report. We produce Reels in 48 hours and answer leads within 30 minutes. Such deadlines hold only when each stage has an owner.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects. Our 6-step process is brief, strategy, content, launch, optimisation and report. We produce Reels in 48 hours and answer leads within 30 minutes. Such deadlines hold only when each stage has an owner.
 
 Our advice is to treat the plan as an agreement on deadlines and responsibility. Describe the result on each card: not "post ready" but "post approved by client". Review a late task to find the cause, not to punish. We can look at where your advertising process breaks in a [free audit](/en/request/). With a new client, introduce this order in week one: brief, plan and report date in one place. Then everyone knows who expects what and by when.
 

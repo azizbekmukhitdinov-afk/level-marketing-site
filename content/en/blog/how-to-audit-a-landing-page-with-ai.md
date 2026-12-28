@@ -39,7 +39,7 @@ Copy the text from top to bottom: headline, subheading, button label, block titl
 
 ## From Level Marketing's experience: the path before the page
 
-Level Marketing is a marketing agency in Tashkent, trusted by more than 30 brands, with over 50 projects completed. In our six-step process optimisation follows launch: a page is not written once but improved by the numbers.
+Level Marketing is a marketing agency in Tashkent, trusted by more than 30 brands, with over 200 projects completed. In our six-step process optimisation follows launch: a page is not written once but improved by the numbers.
 
 A practical note: in some niches a page is not the first tool at all. In B2B and production a call button often works better than a form. In education the average lead cost across our ad accounts is $1.59, and a free first step such as a trial lesson makes leads several times cheaper. That is a Meta lead-form figure, not landing page conversion. We can review your page together in a [free audit](/en/request/).
 

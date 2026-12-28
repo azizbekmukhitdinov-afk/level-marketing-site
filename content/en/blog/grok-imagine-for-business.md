@@ -67,7 +67,7 @@ Such a video is for broad audiences; to produce leads it needs an offer and a bu
 
 ## From Level Marketing's experience: what an AI shot must do in an ad
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects, and over $700,000 of ad budgets managed in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 25 specialists (targeting, SMM, video, analytics), more than 200 projects, and over $700,000 of ad budgets managed in Meta ad accounts.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate (stopping the viewer in the first seconds), hold rate (retention) and lead cost. The practical rule that follows: judge a video by those three numbers, not by how pretty it looks. A beautiful AI shot that does not stop the thumb in the first second is worth nothing.
 

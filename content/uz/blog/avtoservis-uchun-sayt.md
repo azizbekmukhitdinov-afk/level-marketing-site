@@ -91,7 +91,7 @@ Bu mantiq [Shaharlar uchun landing sahifalar: doorway’siz SEO](/blog/shahar-la
 
 ## Level Marketing tajribasi: reklama va sayt bir-biriga bog‘liq
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Reklama odamni faqat sahifaga olib keladi, arizani esa sahifaning o‘zi olib keladi: sayt reklama pulining oxirgi bo‘g‘ini.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Reklama odamni faqat sahifaga olib keladi, arizani esa sahifaning o‘zi olib keladi: sayt reklama pulining oxirgi bo‘g‘ini.
 
 Avtoservis uchun amaliy maslahatlar:
 

@@ -93,7 +93,7 @@ The giveaway comes out cheaper because each subscription gives 4 boosts, while a
 
 ## From Level Marketing's experience: on Telegram, speed and trust win
 
-Level Marketing is a 3-year-old agency in Tashkent with 25+ specialists, 30+ brands, 50+ projects and more than $700,000 of Meta ad budgets managed. For us and our clients Telegram is an audience and conversation channel, so treat Premium not as a subscription but as a tool for a specific job.
+Level Marketing is a 3-year-old agency in Tashkent with 25+ specialists, 30+ brands, 200+ projects and more than $700,000 of Meta ad budgets managed. For us and our clients Telegram is an audience and conversation channel, so treat Premium not as a subscription but as a tool for a specific job.
 
 Rule one: we reply to a lead within 30 minutes, because the longer a lead waits the colder it gets. The greeting and quick replies in Telegram Business help with exactly that: work out whether those features repay the cost of Premium. If enquiries do not arrive in Telegram every day, you do not need the subscription for Business features.
 

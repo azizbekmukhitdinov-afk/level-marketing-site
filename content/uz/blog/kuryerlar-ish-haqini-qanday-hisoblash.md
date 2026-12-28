@@ -43,7 +43,7 @@ Bitta buyurtmaga ish haqi xarajati: 4 800 000 : 480 = 10 000 so‘m. Bu raqamni 
 
 ## Level Marketing tajribasi: yetkazib berish va reklama
 
-Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha bajarilgan. Yetkazib beradigan biznesda reklama buyurtma olib keladi, lekin kuryer kechiksa, o‘sha mijoz qaytmaydi. Shuning uchun byudjetni oshirishdan oldin yetkazish quvvatini sanashni maslahat beramiz: bir smenada nechta buyurtma real yetkaziladi.
+Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha bajarilgan. Yetkazib beradigan biznesda reklama buyurtma olib keladi, lekin kuryer kechiksa, o‘sha mijoz qaytmaydi. Shuning uchun byudjetni oshirishdan oldin yetkazish quvvatini sanashni maslahat beramiz: bir smenada nechta buyurtma real yetkaziladi.
 
 Ichki ishimizda lidga 30 daqiqa ichida javob berish qoidasi bor. Yetkazib berishda ham mijozga buyurtma holatini o‘z vaqtida aytish foydali. Meta reklama kabinetlarimiz bo‘yicha ko‘p nishalarda faqat Toshkent auditoriyasi butun mamlakatdan qimmatroq chiqadi, shuning uchun yetkazish hududini reklama hududi bilan moslang. Reklama va yetkazish zanjirini ko‘rib chiqishimizni istasangiz, [bepul auditga yoziling](/ariza/).
 

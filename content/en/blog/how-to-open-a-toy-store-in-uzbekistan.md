@@ -49,7 +49,7 @@ Break-even (illustrative): 13,000,000 of fixed monthly costs and a 35% margin re
 
 ## From Level Marketing's experience: advertising to parents
 
-Level Marketing is a three-year-old Tashkent marketing agency with 25+ specialists and more than 50 projects. We have worked on over five projects in clothing, children's goods and jewellery, but we have no reliable average lead cost for that group, so we give no figure.
+Level Marketing is a three-year-old Tashkent marketing agency with 25+ specialists and more than 200 projects. We have worked on over five projects in clothing, children's goods and jewellery, but we have no reliable average lead cost for that group, so we give no figure.
 
 We turn around Reels in 48 hours and have studied about 3,000 of our own ad videos. For a toy shop we suggest showing the toy in use and stating the age and price. Take orders in Telegram and try to answer within 30 minutes. For a season plan, book a [free audit](/en/request/).
 

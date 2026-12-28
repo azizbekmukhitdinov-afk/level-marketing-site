@@ -53,7 +53,7 @@ Oxirgi gap muhim: firibgarlar g‘olibga soxta sahifadan yozib, karta raqami yok
 
 ## Level Marketing tajribasi: sovg‘a emas, keyingi qadam
 
-Level Marketing — Toshkentda 3 yildan beri faoliyat yuritayotgan agentlik, portfelimizda 50 dan ziyod loyiha bor. Reklama kabinetlarimiz bo‘yicha ta’lim yo‘nalishida lid formasidagi ariza o‘rtacha 1,59 dollar, klinikalarda esa 0,49 dollarga tushgan. Bular reklama ko‘rsatkichlari, sotuv emas. Ta’limda bepul birinchi qadam, masalan sinov darsi, arizani bir necha barobar arzonlashtirishini ko‘rganmiz.
+Level Marketing — Toshkentda 3 yildan beri faoliyat yuritayotgan agentlik, portfelimizda 200 dan ziyod loyiha bor. Reklama kabinetlarimiz bo‘yicha ta’lim yo‘nalishida lid formasidagi ariza o‘rtacha 1,59 dollar, klinikalarda esa 0,49 dollarga tushgan. Bular reklama ko‘rsatkichlari, sotuv emas. Ta’limda bepul birinchi qadam, masalan sinov darsi, arizani bir necha barobar arzonlashtirishini ko‘rganmiz.
 
 Shu sabab giveaway o‘rniga yoki unga qo‘shib har bir qatnashchiga kichik bepul taklif berishni maslahat beramiz: diagnostika, sinov darsi, o‘lchov. Shunda sovg‘a yutmagan odam ham sizga bog‘lanadi. Arizaga 30 daqiqa ichida javob bering. Qaysi taklif sizga mosligini [bepul auditda ko‘rib chiqamiz](/ariza/).
 

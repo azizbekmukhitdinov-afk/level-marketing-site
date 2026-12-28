@@ -77,7 +77,7 @@ Jami taxminan 2,5 soat. Yillik Personal tarif narxi: $10 × 12 = $120; shartli k
 
 ## Level Marketing tajribasi: landing, lid va javob tezligi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha. Landing yasaydiganlar uchun bizning kuzatuvlar.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 200 dan ortiq loyiha. Landing yasaydiganlar uchun bizning kuzatuvlar.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-formali reklama):
 

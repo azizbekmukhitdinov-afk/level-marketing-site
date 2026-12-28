@@ -46,7 +46,7 @@ Chegaraga yaqin bo‘lsangiz, shoshilmang: sotuv bir oy ko‘tarilib, keyingi oy
 
 ## Level Marketing tajribasi: avval talab, keyin sex
 
-Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz, 50 dan ortiq loyihada qatnashganmiz. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarish yo‘nalishidagi 10 dan ortiq loyihada o‘rtacha lid narxi 1,89 dollar, hududlarda 1,33, Toshkentda 2,18. Bu murojaat narxi, sotuv emas.
+Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz, 200 dan ortiq loyihada qatnashganmiz. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarish yo‘nalishidagi 10 dan ortiq loyihada o‘rtacha lid narxi 1,89 dollar, hududlarda 1,33, Toshkentda 2,18. Bu murojaat narxi, sotuv emas.
 
 Maslahat: o‘z sexiga pul tikishdan oldin kontrakt partiyasi bilan talabni sinang va reklamadan kelgan har bir murojaatni yozib boring. Dilerlardan qiziqish bo‘lsa, B2B uchun qo‘ng‘iroq tugmasi ko‘pincha formadan yaxshiroq ishlaydi. Sinov rejasini birga tuzish uchun [bepul auditga yoziling](/ariza/).
 

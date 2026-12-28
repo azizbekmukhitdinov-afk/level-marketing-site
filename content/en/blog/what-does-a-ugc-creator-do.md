@@ -52,7 +52,7 @@ Give the creator a few days with the product. Talking about something they never
 
 ## From Level Marketing's experience: judging customer-style video
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists in targeting, SMM, video and analytics and over 50 projects behind us. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, and our rules on openings and length come from that work.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists in targeting, SMM, video and analytics and over 200 projects behind us. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, and our rules on openings and length come from that work.
 
 Our advice to a business owner ordering UGC is to judge a clip by numbers, not by taste. Ask for three or four openings for one product, run them with the same budget to the same audience, then compare how many people stay past the first seconds and what each enquiry costs. Benchmarks depend heavily on the niche: across our ad accounts the average lead-form lead costs $1.59 in education and $4.39 in furniture and interiors. A figure borrowed from another industry should not become your target.
 

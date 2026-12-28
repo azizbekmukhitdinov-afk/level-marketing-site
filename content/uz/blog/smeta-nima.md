@@ -62,7 +62,7 @@ Narx hisobida tannarx va foyda ulushini chalkashtirmang: [tannarxni qanday hisob
 
 ## Level Marketing tajribasi: smetadan arizagacha
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qilganmiz. Qurilish va ta’mir sohasida smeta ko‘pincha sotuvning birinchi qadami bo‘ladi: odam reklamadan yozadi, o‘lchov so‘raydi, so‘ng narx kutadi.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz va 200 dan ortiq loyiha qilganmiz. Qurilish va ta’mir sohasida smeta ko‘pincha sotuvning birinchi qadami bo‘ladi: odam reklamadan yozadi, o‘lchov so‘raydi, so‘ng narx kutadi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma narxi ko‘chmas mulk va qurilishda taxminan $2,02, mebel va interyerda esa $4,39; interyer dizayni bu guruhning eng qimmati. Bu reklama raqamlari, sotuv emas. Amaliy xulosa: har bir ariza pul turadi, shuning uchun javobni cho‘zmang. Biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz. CRM’imizdagi AI yordamchi qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatadi.
 

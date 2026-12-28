@@ -73,7 +73,7 @@ Shartli hisob: 6 ta SOP, har birini qo‘lda yozish ≈ 2 soat bo‘lsa 12 soat;
 
 ## Level Marketing tajribasi: AI jamoa ishiga qanday kirishi kerak
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. AI bilan ishlash tajribamizdan uch qoidani aytamiz; ularni Notion’ga ham, boshqa har qanday vositaga ham qo‘llash mumkin.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. AI bilan ishlash tajribamizdan uch qoidani aytamiz; ularni Notion’ga ham, boshqa har qanday vositaga ham qo‘llash mumkin.
 
 Birinchi: biz o‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik. Bu ishning asosiy saboqi — AI tezlik beradi, lekin hujjatning sifati sizning tartibingizga bog‘liq: boshlang‘ich ma’lumot tartibsiz bo‘lsa, AI tartibsizlikni tezroq ko‘paytiradi. Shuning uchun avval SOP’ning skeletini (qadam, mas’ul, muddat) o‘zingiz belgilang.
 

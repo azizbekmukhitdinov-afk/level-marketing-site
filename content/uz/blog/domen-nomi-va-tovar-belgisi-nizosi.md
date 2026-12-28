@@ -67,7 +67,7 @@ Bu shartli matn: muddat va talabni yurist bilan moslang.
 
 ## Level Marketing tajribasi: domen reklama rejasining bir qismi
 
-Level Marketing — Toshkentdagi marketing agentlik, 3 yil ishlaymiz va 50 dan ortiq loyihada qatnashganmiz. Reklama kampaniyasida havola, sayt va brend nomi bir-biriga mos bo‘lishi arizaga ishonchni oshiradi.
+Level Marketing — Toshkentdagi marketing agentlik, 3 yil ishlaymiz va 200 dan ortiq loyihada qatnashganmiz. Reklama kampaniyasida havola, sayt va brend nomi bir-biriga mos bo‘lishi arizaga ishonchni oshiradi.
 
 Maslahatimiz: kampaniyani boshlashdan oldin brend nomini, .uz va .com domenlarini birga band qiling va kim nomida ro‘yxatdan o‘tganini tekshiring. Domen kompaniya nomida bo‘lsin, frilanser yoki xodim nomida emas. Agar allaqachon o‘xshash domen chiqqan bo‘lsa, reklama matnida rasmiy sayt manzilini aniq ko‘rsating va mijozlarni chalg‘itishi mumkin bo‘lgan sahifalarni kuzating.
 

@@ -55,7 +55,7 @@ Ma’lumotlar shartli. Forma ostiga sodda matn qo‘ying: «Telefon raqamim bo�
 
 ## Level Marketing tajribasi: kontakt yig‘ish — ishning yarmi
 
-Level Marketing Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz va 50 dan ortiq loyiha bajarganmiz. Arizaga 30 daqiqa ichida javob berishni ish qoidasi qilganmiz, o‘z CRM’imizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi.
+Level Marketing Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz va 200 dan ortiq loyiha bajarganmiz. Arizaga 30 daqiqa ichida javob berishni ish qoidasi qilganmiz, o‘z CRM’imizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi.
 
 Baza yig‘ayotgan biznesga maslahat: yangi manba ochishdan oldin murojaatga kim va qancha vaqtda javob berishini yozib qo‘ying. Aks holda reklama olib kelgan raqam jadvalda o‘lik qatorga aylanadi. Reklama orqali yig‘moqchi bo‘lsangiz, avval kichik byudjetda bitta taklifni sinang va sifatli arizalar ulushini sanang. B2B’da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi — buni ham solishtirib ko‘ring. Manbalaringizni birga ko‘rib chiqishni istasangiz, [bepul auditga yoziling](/ariza/).
 

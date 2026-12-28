@@ -52,7 +52,7 @@ Check that the scanner reads 2D codes and works with your software. Retail also 
 
 ## From Level Marketing's experience: stock records come before ads
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects behind it. In furniture and home goods our ad accounts show an average of $4.39 per lead-form lead; ready furniture and mattresses run from $0.2 to $3, and a direct message costs about $1.2. Every enquiry costs money, so if an item promised as "in stock" is missing, the ad spend is wasted.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects behind it. In furniture and home goods our ad accounts show an average of $4.39 per lead-form lead; ready furniture and mattresses run from $0.2 to $3, and a direct message costs about $1.2. Every enquiry costs money, so if an item promised as "in stock" is missing, the ad spend is wasted.
 
 Write the product name in the ad exactly as in the stock record, so the operator finds the item from an enquiry without confusion.
 

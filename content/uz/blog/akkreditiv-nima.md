@@ -52,7 +52,7 @@ Aniq tarifni bankingizning tariflar varaqasidan oling va narxga qo‘shing.
 
 ## Level Marketing tajribasi: B2B xaridor ishonchini nima oshiradi
 
-Level Marketing — Toshkent marketing agentligi: 3 yil bozorda, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. B2B va ishlab chiqarish yo‘nalishida 10 dan ortiq loyihamiz bor. Akkreditiv kabi vositalar ko‘pincha yirik va uzoq kelishuvli sotuvlarda kerak bo‘ladi, u yerga mijoz tushishidan oldin esa sizga murojaat kerak.
+Level Marketing — Toshkent marketing agentligi: 3 yil bozorda, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. B2B va ishlab chiqarish yo‘nalishida 10 dan ortiq loyihamiz bor. Akkreditiv kabi vositalar ko‘pincha yirik va uzoq kelishuvli sotuvlarda kerak bo‘ladi, u yerga mijoz tushishidan oldin esa sizga murojaat kerak.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma) B2B lid narxi $1.89: viloyatlarda $1.33, Toshkentda $2.18. B2B’da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Maslahatimiz: xaridorga narx bilan birga to‘lov shartlarini (bosh to‘lov, akkreditiv, kafolat) ham yuboring — tanlov tezlashadi. Ulgurji savdoda onlayn kanalni yo‘lga qo‘ygan mijozimiz misoli: [TEH keysi](/blog/keys-teh-elektr-asboblar/).
 

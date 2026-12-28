@@ -75,7 +75,7 @@ Natijani manba bilan solishtiring. Shartnoma yoki narx ro‘yxati kabi ichki huj
 
 ## Level Marketing tajribasi: reklamani qaysi brauzerda tekshirish kerak
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti bilan ishlagan, jamoada 25 dan ortiq mutaxassis bor. Bunday hajmda eng qimmat xato ko‘pincha texnik bo‘ladi: forma ishlamaydi yoki piksel ma’lumot yubormaydi, byudjet esa ketaveradi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti bilan ishlagan, jamoada 25 dan ortiq mutaxassis bor. Bunday hajmda eng qimmat xato ko‘pincha texnik bo‘ladi: forma ishlamaydi yoki piksel ma’lumot yubormaydi, byudjet esa ketaveradi.
 
 Shuning uchun amaliy qoida: reklama ishga tushishidan oldin sahifani kompyuterda va telefonda, reklama blokerli va blokersiz brauzerda ochib, formani o‘zingiz to‘ldirib ko‘ring. Ariza kelgach unga 30 daqiqa ichida javob berish bizning standartimiz; forma ishlamasa, bu 30 daqiqa hech qachon boshlanmaydi.
 

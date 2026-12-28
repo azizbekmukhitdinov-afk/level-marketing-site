@@ -87,7 +87,7 @@ If the specialist is in another city, replace trust with documents. Five steps:
 
 ## From Level Marketing's experience: working with regional businesses at a distance
 
-We are a marketing agency in Tashkent: three years old, 25+ specialists (paid ads, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. The numbers below are averages across our ad accounts (lead-form ads), not sales.
+We are a marketing agency in Tashkent: three years old, 25+ specialists (paid ads, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. The numbers below are averages across our ad accounts (lead-form ads), not sales.
 
 Our practical conclusion: a region is not a «smaller Tashkent». For education centres our average cost per lead is $1.27 in Tashkent and $2.13 for the regions taken together; in B2B and production it is the other way round: $2.18 in Tashkent, $1.33 in the regions. These are averages for the whole «regions» group, not a promise for any specific city. So a targetologist should begin not with a general idea that the regions are cheap or expensive, but with a test of your niche and your area.
 

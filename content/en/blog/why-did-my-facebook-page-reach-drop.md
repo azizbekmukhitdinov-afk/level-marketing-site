@@ -54,7 +54,7 @@ Total reach fell 39%, but average per post rose and messages barely changed: few
 
 ## From Level Marketing's experience: look past reach
 
-Level Marketing is a Tashkent agency trusted by more than 30 brands, with over 50 projects. We present reports monthly in the client's office and show what changed between point A and point B.
+Level Marketing is a Tashkent agency trusted by more than 30 brands, with over 200 projects. We present reports monthly in the client's office and show what changed between point A and point B.
 
 Our advice: do not add budget the moment reach falls. First check whether messages, calls and leads fell too. We studied about 3,000 of our own ad videos to see how the opening seconds affect results, so start by reviewing your video openings.
 

@@ -62,7 +62,7 @@ Then check capacity: 3 rooms × 4 slots a day × 2 day groups × 12 seats = 288 
 
 ## From Level Marketing's experience: test demand with ads
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects completed. Our ad accounts show clearly that the choice of geography affects lead cost. In education the average lead cost is $1.27 in Tashkent and $2.13 in the regions; in real estate it is $1.29 nationwide and $2.75 in the regions. These are Meta lead-form figures, not sales and not market size.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects completed. Our ad accounts show clearly that the choice of geography affects lead cost. In education the average lead cost is $1.27 in Tashkent and $2.13 in the regions; in real estate it is $1.29 nationwide and $2.75 in the regions. These are Meta lead-form figures, not sales and not market size.
 
 Our advice: before renting premises, measure interest with a small-radius test advert. A test result does not prove demand, but it shows interest in the offer. In education a free first step such as a trial lesson makes leads several times cheaper, so check purchase intent separately in the test. We can discuss your opening plan in a [free audit](/en/request/).
 

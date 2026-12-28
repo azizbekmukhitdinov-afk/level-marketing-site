@@ -56,7 +56,7 @@ Shartli misol: oyda 40 buyurtma, jami 96 000 000 so‘m, to‘langan 71 000 000 
 
 ## Level Marketing tajribasi: «Manba» ustuni nega shart
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz, 50 dan ortiq loyihada qatnashganmiz. Reklama kabineti faqat ariza va uning narxini ko‘rsatadi: buyurtma bo‘ldimi, buni sizning jadvalingiz aytadi. Shuning uchun «Manba» ustunini birinchi kundan to‘ldirishni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz, 200 dan ortiq loyihada qatnashganmiz. Reklama kabineti faqat ariza va uning narxini ko‘rsatadi: buyurtma bo‘ldimi, buni sizning jadvalingiz aytadi. Shuning uchun «Manba» ustunini birinchi kundan to‘ldirishni maslahat beramiz.
 
 Arzon ariza bilan foydali ariza farq qilishi mumkin. Reklama kabinetlarimiz bo‘yicha mebelda lid formasidagi bitta lid o‘rtacha 4,39 dollar, direktga yozgan xabar esa taxminan 1,2 dollar. Qaysi biri ko‘proq buyurtma berayotganini faqat jadval ko‘rsatadi. Biz arizaga 30 daqiqa ichida javob berishni ham me’yor qilamiz.
 

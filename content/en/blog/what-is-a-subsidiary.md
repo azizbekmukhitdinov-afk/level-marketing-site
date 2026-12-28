@@ -67,7 +67,7 @@ Otherwise a branch or a new sales point is cheaper. The guide [How to open an LL
 
 ## From Level Marketing's experience: a new line needs its own ads and numbers
 
-We are Level Marketing, a marketing agency in Tashkent that has worked for 3 years on more than 50 projects. Once a company sets up a subsidiary, a practical question appears: which business pays for the advertising? We advise opening a separate ad account, a separate lead source and a separate report, otherwise you cannot see which line actually earns.
+We are Level Marketing, a marketing agency in Tashkent that has worked for 3 years on more than 200 projects. Once a company sets up a subsidiary, a practical question appears: which business pays for the advertising? We advise opening a separate ad account, a separate lead source and a separate report, otherwise you cannot see which line actually earns.
 
 Across our ad accounts, average lead cost differs a lot by niche: B2B and production is about $1.89, furniture and interior $4.39. These are advertising numbers from lead forms, not sales. So retail furniture and wholesale wood materials should not share one lead-cost target. Give each line its own goal. For B2B, a call button often works better than a form. You can ask for a free audit on our [request page](/en/request/).
 

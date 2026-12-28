@@ -82,7 +82,7 @@ Before pasting a client's name, address or room photo into a public chat, read t
 
 ## From Level Marketing's experience: working with furniture and interiors
 
-We are a marketing agency in Tashkent, three years old: 25+ specialists, more than 50 projects and more than $700 000 of ad budgets managed in Meta ad accounts. In furniture and interiors we have worked on 20+ projects. The numbers below are averages across our ad accounts (lead-form ads), not sales.
+We are a marketing agency in Tashkent, three years old: 25+ specialists, more than 200 projects and more than $700 000 of ad budgets managed in Meta ad accounts. In furniture and interiors we have worked on 20+ projects. The numbers below are averages across our ad accounts (lead-form ads), not sales.
 
 | Direction | Lead-form spend | Leads | Average cost per lead |
 |---|---|---|---|

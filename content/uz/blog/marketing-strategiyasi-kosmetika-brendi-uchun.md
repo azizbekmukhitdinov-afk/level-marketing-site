@@ -77,7 +77,7 @@ Kontent ustunlari: tarkib tushuntirishi, foydalanish ko‘rsatmasi, mijoz tajrib
 
 ## Level Marketing tajribasi: isbot va birinchi soniyalar
 
-Level Marketing — Toshkentdagi marketing agentlik, 30 dan ortiq brend bizga ishongan, 50 dan ortiq loyiha bor. Reklama videolarimizning taxminan 3 000 tasini o‘rganib, birinchi soniyalarda to‘xtatib qolish va lid narxini solishtirganmiz, shuning uchun kosmetika Reels’ida avval muammoni ko‘rsatib, keyin brendni aytishni sinab ko‘rishni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentlik, 30 dan ortiq brend bizga ishongan, 200 dan ortiq loyiha bor. Reklama videolarimizning taxminan 3 000 tasini o‘rganib, birinchi soniyalarda to‘xtatib qolish va lid narxini solishtirganmiz, shuning uchun kosmetika Reels’ida avval muammoni ko‘rsatib, keyin brendni aytishni sinab ko‘rishni maslahat beramiz.
 
 Kosmetika uchun bizda alohida lid narxi statistikasi yo‘q, shu sababli raqam va’da qilmaymiz. Maslahatimiz: kichik sinov byudjeti bilan ariza va sotuv narxini o‘zingiz o‘lchang. Ishlash tartibimiz olti bosqich — boshlang‘ich holatdan hisobotgacha. Brendingiz bo‘yicha birinchi qadamni ko‘rib chiqish uchun [bepul audit so‘rang](/ariza/).
 

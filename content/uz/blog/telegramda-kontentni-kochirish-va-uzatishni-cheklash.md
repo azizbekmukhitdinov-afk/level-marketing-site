@@ -44,7 +44,7 @@ Shaxsiy chatda ham ulashishni o‘chirish mumkin, lekin bu Telegram Premium foyd
 
 ## Level Marketing tajribasi: yopiqlik va tarqalish orasidagi muvozanat
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha bajarganmiz va jamoada 25 dan ortiq mutaxassis bor. Keyslarimiz orasida noldan Telegram auditoriya yig‘ilgan [Onlayn kurslar keysi: Telegram'da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/) ham bor.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyiha bajarganmiz va jamoada 25 dan ortiq mutaxassis bor. Keyslarimiz orasida noldan Telegram auditoriya yig‘ilgan [Onlayn kurslar keysi: Telegram'da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/) ham bor.
 
 Maslahatimiz: cheklovni yoqishdan oldin kanal nima uchun kerakligini aniqlang. Ochiq targ‘ibot kanalida uzatish o‘sish manbai: uni o‘chirsangiz, obunachi postni do‘stiga yubora olmaydi. Pulli kurs yoki yopiq hamjamiyatda esa cheklov o‘rinli. Ikkalasi kerak bo‘lsa, ochiq kanal va yopiq kanalni alohida yuriting. Ochiq kanalda qaysi postlar ko‘proq ulashilayotganini oldin statistikadan qarab oling: eng ko‘p uzatilgan mavzular cheklov yoqilsa yo‘qoladigan qamrovni ko‘rsatadi. Qaror qabul qilgandan keyin ham bir oy kuzating. Qaysi tuzilma sizga mosligini tushunolmayotgan bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 

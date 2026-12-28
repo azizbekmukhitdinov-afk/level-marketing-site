@@ -64,7 +64,7 @@ Bunga transport, sug‘urta, ro‘yxatdan o‘tkazish va sertifikatlash xarajatl
 
 ## Level Marketing tajribasi: hisobni reklamadan oldin qiling
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Avtomobil importi bo‘yicha e’lon qiladigan alohida nisha raqamimiz yo‘q, shuning uchun lid narxini aytmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Avtomobil importi bo‘yicha e’lon qiladigan alohida nisha raqamimiz yo‘q, shuning uchun lid narxini aytmaymiz.
 
 Ammo har qanday qimmat tovarga to‘g‘ri keladigan ikki qoidani maslahat beramiz. Birinchi: e’londa narxga qaysi to‘lovlar kirganini ochiq yozing — xaridor kutilmagan summani ko‘rsa, ariza sotuvga aylanmaydi. Ikkinchi: kelgan arizaga tez javob bering; o‘zimiz 30 daqiqani me’yor qilganmiz. Jamoamizda target, SMM, video va analitika mutaxassislari bor, reels videoni 48 soatda tayyorlaymiz. Avtomobil buyurtma xizmati uchun reklama rejasini [bepul auditda](/ariza/) birga ko‘rib chiqamiz.
 

@@ -73,7 +73,7 @@ The "excludes" line prevents many arguments, since work between two packages is 
 
 ## From Level Marketing's experience: splitting a marketing project
 
-Level Marketing has worked in Tashkent for 3 years with more than 25 specialists, over 50 projects and more than $700,000 of ad budgets managed. The six steps of our client work resemble level two of a WBS: point A, strategy, content, launch, optimisation, report and point B. When building a WBS, we advise giving each step its own deliverable.
+Level Marketing has worked in Tashkent for 3 years with more than 25 specialists, over 200 projects and more than $700,000 of ad budgets managed. The six steps of our client work resemble level two of a WBS: point A, strategy, content, launch, optimisation, report and point B. When building a WBS, we advise giving each step its own deliverable.
 
 Our advice: do not leave the content stage as a single line called "video". We produce Reels in 48 hours, and such a deadline is easier to keep when script, filming, editing and approval are separate packages. Replying to a lead within 30 minutes should also have its own row: who does it and how.
 

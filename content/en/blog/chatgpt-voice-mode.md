@@ -84,7 +84,7 @@ While driving, use only hands-free and within traffic rules; safety matters more
 
 ## From Level Marketing's experience: practising aloud and control
 
-Level Marketing is a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 50 projects and over $700,000 of ad budgets in Meta accounts. Voice and conversation are central to our work: how fast and how well a lead is answered decides sales results.
+Level Marketing is a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 200 projects and over $700,000 of ad budgets in Meta accounts. Voice and conversation are central to our work: how fast and how well a lead is answered decides sales results.
 
 Our rule: a lead from an ad gets a reply within 30 minutes. Across our ad accounts the average cost per lead is about $1.59 in education and about $0.49 in clinics (these are averages for lead-form ads, not sales), so every cold lead costs money. A voice role-play prepares a manager for exactly that minute: the first sentence, the objection and the next step.
 

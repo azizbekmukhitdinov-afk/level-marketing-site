@@ -64,7 +64,7 @@ Bayram, aksiya yoki yangi mijozga salom: egasining yoki xodimning rasmi va qisqa
 
 ## Level Marketing tajribasi: AI video reklamani qanday tekshirish kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz (target, SMM, video, analitika) bor, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Raqamlar Meta reklama kabinetlarimiz bo‘yicha o‘rtacha va sotuv emas, reklama ko‘rsatkichi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz (target, SMM, video, analitika) bor, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Raqamlar Meta reklama kabinetlarimiz bo‘yicha o‘rtacha va sotuv emas, reklama ko‘rsatkichi.
 
 Video bo‘yicha tajribamizdan bir fikr: biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, ochilish (hook rate), ushlab turish (hold rate) va lid narxini solishtirganmiz. Amaliy maslahat: AI qancha videoni tez yasasa ham, birinchi soniyalar va to‘g‘ri taklif hal qiladi. Shuning uchun AI vositasidan «ko‘p variant» uchun foydalaning, «tayyor g‘oya» uchun emas.
 

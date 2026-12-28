@@ -44,7 +44,7 @@ Replace these numbers with yours. For subscriptions, API fees and hidden expense
 
 ## From Level Marketing's experience: price the finished job, not the token
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects behind it. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads nobody has called. Our general advice is to ask what one completed task costs, not what the model costs.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects behind it. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads nobody has called. Our general advice is to ask what one completed task costs, not what the model costs.
 
 Replying to an enquiry may cost a fraction of a cent, while getting that enquiry from advertising costs much more. Across our ad accounts, the average lead-form cost is $1.59 in education and $1.89 in B2B and production. Trimming context until answers become vague is therefore usually a bad trade: a lost lead is worth more than the tokens saved. Make the answers correct first, then shorten the instructions.
 

@@ -42,7 +42,7 @@ Illustrative example: waiting 2 hours for a developer to change a button label, 
 
 ## From Level Marketing's experience: a little code, big use
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects. Our 6-step process runs from brief and starting point through strategy, content, launch and optimisation to the report. At every step site or landing page questions come up: does the form work, is the button visible, how does the page open on a phone.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects. Our 6-step process runs from brief and starting point through strategy, content, launch and optimisation to the report. At every step site or landing page questions come up: does the form work, is the button visible, how does the page open on a phone.
 
 So we advise marketers and owners to learn HTML and CSS basics to speak the developer's language. Before advertising, fill in the form on your phone yourself and check that the lead reaches your CRM or Telegram. We answer leads within 30 minutes; watch your response time too, because a good page loses to a slow reply. To review your landing page together, [request a free audit](/en/request/).
 

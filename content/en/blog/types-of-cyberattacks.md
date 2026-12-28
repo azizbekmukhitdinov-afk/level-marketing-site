@@ -50,7 +50,7 @@ A DDoS floods a site or service from many devices until it stops responding. The
 
 ## From Level Marketing's experience: ad accounts are targets too
 
-Level Marketing is a three-year-old marketing agency in Tashkent, and we have managed more than $700,000 of budgets in Meta ad accounts. With over 50 projects behind us, our advice to owners is to put the ad account, the business page and the lead forms on the protection list, not just computers and the website. A payment card is attached there and customer phone numbers are stored there.
+Level Marketing is a three-year-old marketing agency in Tashkent, and we have managed more than $700,000 of budgets in Meta ad accounts. With over 200 projects behind us, our advice to owners is to put the ad account, the business page and the lead forms on the protection list, not just computers and the website. A payment card is attached there and customer phone numbers are stored there.
 
 The rule is short: the company itself should own the account and page, a contractor gets separate access, nobody forwards a shared password, and access is removed the day the work ends. Do not read a sign-in code to anyone, including a caller who says they work for an agency.
 

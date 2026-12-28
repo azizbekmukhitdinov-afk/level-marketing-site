@@ -48,7 +48,7 @@ To‘lov bo‘lib berilsa, shartini rasmiy hujjatdan ko‘rsating. Umid bilan «
 
 ## Level Marketing tajribasi: klinika arizalari
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz. Portfelimizda klinika va tibbiyot yo‘nalishida 15 dan ortiq biznes bor. Reklama kabinetlarimiz bo‘yicha bu nishada lid-forma orqali o‘rtacha lid narxi $0,49, xizmat turiga qarab $0,15 dan $3 gacha; Toshkent va viloyat o‘rtasida deyarli farq yo‘q. Bu reklama raqami, bemorlar soni emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qilganmiz. Portfelimizda klinika va tibbiyot yo‘nalishida 15 dan ortiq biznes bor. Reklama kabinetlarimiz bo‘yicha bu nishada lid-forma orqali o‘rtacha lid narxi $0,49, xizmat turiga qarab $0,15 dan $3 gacha; Toshkent va viloyat o‘rtasida deyarli farq yo‘q. Bu reklama raqami, bemorlar soni emas.
 
 Arzon ariza ko‘p kelganda suhbat sifati hal qiladi. Klinikaga maslahatimiz: arizaga 30 daqiqa ichida javob bering, har bir murojaatni kim olib borayotganini yozib qo‘ying va tashrifdan keyin qaror qilmagan bemorga bitta xushmuomala eslatma yuboring. Shaxsiy brend orqali ishonch haqida [shaxsiy brend keyslari](/blog/keys-shaxsiy-brend/)ni ko‘ring. Oqim qayerda uzilayotganini aniqlash uchun [bepul auditga yozing](/ariza/).
 

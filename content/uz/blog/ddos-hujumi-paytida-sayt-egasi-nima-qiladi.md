@@ -47,7 +47,7 @@ Sayt ochilmasligining sabablari ko‘p: hosting uzilishi, to‘lanmagan domen, x
 
 ## Level Marketing tajribasi: reklama to‘xtab qolmasin
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 50 dan ortiq loyihada ishlaganmiz va 700 000 dollardan ortiq reklama budjetini Meta kabinetlarida boshqarganmiz. Reklama ishlaydigan biznesda sayt ishlamasligi darhol pulga aylanadi.
+Level Marketing — Toshkentdagi marketing agentligi, biz 200 dan ortiq loyihada ishlaganmiz va 700 000 dollardan ortiq reklama budjetini Meta kabinetlarida boshqarganmiz. Reklama ishlaydigan biznesda sayt ishlamasligi darhol pulga aylanadi.
 
 Maslahatimiz: oldindan zaxira yo‘l tayyorlang. Meta’ning o‘z lid formasi yoki Telegram’dagi ariza shakli saytga bog‘liq emas, sayt yiqilganda ariza qabulini vaqtincha shunga o‘tkazish mumkin. Kim reklamani o‘chirishga haqli ekani va qaysi raqamga qo‘ng‘iroq qilinishi bir varaqda yozilgan bo‘lsin. Shunda hujum tunda yoki dam olish kuni boshlansa ham, odamlar o‘ylanib o‘tirmaydi.
 

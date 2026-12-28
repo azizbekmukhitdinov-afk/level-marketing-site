@@ -57,7 +57,7 @@ Fayl uchun cheklov: bitta fayl bepul tarifda 25 MB, Pro va Max’da 50 MB gacha.
 
 ## Level Marketing tajribasi: ish vositasi bitta bo‘lmasin
 
-Level Marketing agentligida (Toshkent, bozorda 3 yil) 25 dan ortiq mutaxassis ishlaydi, orqamizda 50 dan ortiq loyiha. Tadbirkorga maslahatimiz: hisobot yoki mijozga taklif topshiriladigan kuni bitta AI xizmatiga tayanmang.
+Level Marketing agentligida (Toshkent, bozorda 3 yil) 25 dan ortiq mutaxassis ishlaydi, orqamizda 200 dan ortiq loyiha. Tadbirkorga maslahatimiz: hisobot yoki mijozga taklif topshiriladigan kuni bitta AI xizmatiga tayanmang.
 
 Amaliy qoida uchta. Birinchisi, muhim javobni havolalari bilan birga o‘z hujjatingizga ko‘chiring. Ikkinchisi, ishlatadigan savol shablonlaringizni alohida faylda saqlang, shunda boshqa vositaga 5 daqiqada o‘tasiz. Uchinchisi, AI bergan raqamni manbasida tekshiring: reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda 1,59 dollar, mebel va interyerda 4,39 dollar, ya’ni «umumiy o‘rtacha» degan javob sizning sohangizga to‘g‘ri kelmasligi mumkin. Byudjet hisobini birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

@@ -45,7 +45,7 @@ Misol (shartli): reklama 1 000 klik beradi, 200 kishi (20 %) kontakt qoldiradi, 
 
 ## Level Marketing tajribasi: voronka javobsiz ishlamaydi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, 50 dan ortiq loyiha. Ishimiz 6 bosqichda boradi va arizaga javobda maqsadimiz 30 daqiqa. Kabinetlarimizda o‘rtacha lid narxi ta’lim yo‘nalishida 1,59 dollar, Toshkentda 1,27, viloyatlarda 2,13 dollar (Meta lid-formalari). Tajribaga ko‘ra bepul birinchi qadam, masalan sinov darsi, lidni bir necha barobar arzonlashtiradi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, 200 dan ortiq loyiha. Ishimiz 6 bosqichda boradi va arizaga javobda maqsadimiz 30 daqiqa. Kabinetlarimizda o‘rtacha lid narxi ta’lim yo‘nalishida 1,59 dollar, Toshkentda 1,27, viloyatlarda 2,13 dollar (Meta lid-formalari). Tajribaga ko‘ra bepul birinchi qadam, masalan sinov darsi, lidni bir necha barobar arzonlashtiradi.
 
 Voronka platformasi bu qadamlarni avtomatlashtiradi, ammo taklif va javob tezligini almashtirmaydi. Kurs sotuv yo‘lingizni birga ko‘rish uchun [bepul audit so‘rang](/ariza/). Misol: [shaxsiy brend keyslari](/blog/keys-shaxsiy-brend/).
 

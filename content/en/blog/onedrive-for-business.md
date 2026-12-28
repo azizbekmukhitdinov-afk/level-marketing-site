@@ -77,7 +77,7 @@ Calculation: 100 − 44 = 56 GB free. If 12 GB is added a year, 56 / 12 ≈ 4.7 
 
 ## From Level Marketing's experience: order in Excel reports and files
 
-Level Marketing is a marketing agency in Tashkent; we have been on the market for 3 years and have worked with more than 50 projects and 30+ brands. At that scale, messy files turn into money: when the lead table spreads across several copies, nobody knows who called whom.
+Level Marketing is a marketing agency in Tashkent; we have been on the market for 3 years and have worked with more than 200 projects and 30+ brands. At that scale, messy files turn into money: when the lead table spreads across several copies, nobody knows who called whom.
 
 Across our ad accounts, the average cost of a lead-form lead is about $1.59 in education, $0.49 in medicine and $1.89 in B2B and production. These are ad numbers, not sales; but if every lead at such a price gets lost in a spreadsheet, the budget is wasted. The practical rule: one shared file for leads, one owner, one place to edit, and nobody carries the table off to their own computer.
 

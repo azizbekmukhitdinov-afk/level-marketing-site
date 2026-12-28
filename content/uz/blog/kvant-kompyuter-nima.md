@@ -40,7 +40,7 @@ Yetarlicha kuchli kvant kompyuter hozirgi ba’zi ochiq kalitli shifrlash usulla
 
 ## Level Marketing tajribasi: yangi texnologiyani shovqinsiz baholash
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Biz kvant hisoblash bilan shug‘ullanmaymiz, lekin yangi texnologiya mavzusida biznesga bir xil savol beramiz: bu bugun qaysi muammongizni hal qiladi? Reklamada ham tartib shu: oyma-oy hisobotni mijoz ofisida shaxsan topshiramiz va reja bilan faktni solishtiramiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Biz kvant hisoblash bilan shug‘ullanmaymiz, lekin yangi texnologiya mavzusida biznesga bir xil savol beramiz: bu bugun qaysi muammongizni hal qiladi? Reklamada ham tartib shu: oyma-oy hisobotni mijoz ofisida shaxsan topshiramiz va reja bilan faktni solishtiramiz.
 
 Maslahatimiz: modadagi so‘zlarni sarlavhaga chiqarishdan oldin mijoz buni tushunadimi, tekshiring. Aloqasi yo‘q “kvant” va’dalari ishonchni kamaytiradi. Aniq foydani, narxni va natija o‘lchovini yozing. Kontent va reklamangizni ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

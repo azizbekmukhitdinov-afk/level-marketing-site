@@ -80,7 +80,7 @@ Bu — AI uchun eng xavfsiz ish. Alt matn ko‘rishda nuqsoni bor foydalanuvchi 
 
 ## Level Marketing tajribasi: sayt reklamadan keyin nima qilishi kerak
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Bu raqamlar reklama bo‘yicha, sotuv bo‘yicha emas.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Bu raqamlar reklama bo‘yicha, sotuv bo‘yicha emas.
 
 Sayt reklama bilan birga ishlaydi, shuning uchun uning vazifasi chiroyli bo‘lish emas, ariza yig‘ish. Reklama kabinetlarimiz bo‘yicha lid-forma o‘rtacha narxlari: B2B va ishlab chiqarishda $1,89 (Toshkentda $2,18, viloyatlarda $1,33), mebel va interyerda $4,39 — interyer dizayni eng qimmati. Mebel kabi qimmat sohada sayt 2–3 soniyada ishonch berishi kerak, aks holda qimmat lid yo‘qoladi.
 

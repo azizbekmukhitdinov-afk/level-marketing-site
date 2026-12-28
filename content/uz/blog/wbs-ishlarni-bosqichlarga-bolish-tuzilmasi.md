@@ -73,7 +73,7 @@ Ro‘yxatdagi nom yetarli emas: har bir paket uchun qisqa izoh bo‘lsa, jamoa b
 
 ## Level Marketing tajribasi: marketing loyihasini paketlarga ajratish
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi: 25 dan ortiq mutaxassis, 50 dan ko‘p loyiha, 700 000 dollardan oshiq reklama byudjeti. Mijoz bilan ishimizning olti bosqichi WBSning ikkinchi darajasiga o‘xshaydi: A nuqta, strategiya, kontent, ishga tushirish, optimizatsiya, hisobot va B nuqta. WBS tuzganda har bir bosqich ostiga alohida natija yozishni maslahat beramiz.
+Level Marketing Toshkentda 3 yildan beri ishlaydi: 25 dan ortiq mutaxassis, 200 dan ko‘p loyiha, 700 000 dollardan oshiq reklama byudjeti. Mijoz bilan ishimizning olti bosqichi WBSning ikkinchi darajasiga o‘xshaydi: A nuqta, strategiya, kontent, ishga tushirish, optimizatsiya, hisobot va B nuqta. WBS tuzganda har bir bosqich ostiga alohida natija yozishni maslahat beramiz.
 
 Maslahatimiz: kontent bosqichini “video” deb qoldirmang. Biz Reelsni 48 soatda tayyorlaymiz; shunday muddat bo‘lishi uchun ssenariy, suratga olish, montaj va tasdiqlash alohida paket bo‘lib yozilishi qulay. Arizaga 30 daqiqada javob berish ham WBSda o‘z qatoriga ega bo‘lishi kerak: kim javob beradi va qanday.
 

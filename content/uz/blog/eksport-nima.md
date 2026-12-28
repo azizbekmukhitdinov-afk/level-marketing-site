@@ -44,7 +44,7 @@ Chegaradan o‘tganlik haqidagi ma’lumot bojxonadan soliq organiga elektron ta
 
 ## Level Marketing tajribasi: xorijiy xaridor ham lid
 
-Level Marketing — Toshkentdagi agentlik, portfelimizda 50 dan ortiq loyiha bor. Eksportga chiqmoqchi korxonalar ko‘pincha ishlab chiqarish yoki ulgurji savdo bilan shug‘ullanadi. Bu yo‘nalishda 10 dan ortiq B2B va ishlab chiqarish loyihasi bilan ishlaganmiz: reklama kabinetlarimiz bo‘yicha lid formalariga taxminan $37 000 sarflanib, 20 000 ga yaqin murojaat kelgan, o‘rtacha lid narxi $1,89.
+Level Marketing — Toshkentdagi agentlik, portfelimizda 200 dan ortiq loyiha bor. Eksportga chiqmoqchi korxonalar ko‘pincha ishlab chiqarish yoki ulgurji savdo bilan shug‘ullanadi. Bu yo‘nalishda 10 dan ortiq B2B va ishlab chiqarish loyihasi bilan ishlaganmiz: reklama kabinetlarimiz bo‘yicha lid formalariga taxminan $37 000 sarflanib, 20 000 ga yaqin murojaat kelgan, o‘rtacha lid narxi $1,89.
 
 Bu raqamlar ichki bozorga tegishli, chet el auditoriyasiga ko‘chirib bo‘lmaydi. Ammo bitta saboq foydali: B2B’da ko‘pincha forma o‘rniga qo‘ng‘iroq tugmasi yaxshiroq ishlaydi, chunki xaridor darhol hajm va narxni so‘ramoqchi. Eksport uchun maslahatimiz — katalogga minimal partiya, ishlab chiqarish muddati va yetkazish shartini yozib qo‘ying, so‘rovga javob beradigan odamni oldindan belgilang.
 

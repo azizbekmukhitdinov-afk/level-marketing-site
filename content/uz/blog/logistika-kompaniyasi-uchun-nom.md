@@ -63,7 +63,7 @@ Qaror did bilan emas, mezon bilan qabul qilinadi. Shartli misol: Toshkentdan vil
 
 ## Level Marketing tajribasi: yuk egasi nomni qayerda ko‘radi
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha ustida ishlaganmiz. B2B va ishlab chiqarish yo‘nalishida portfelimizda 10 dan ziyod loyiha bor. Meta reklama kabinetlarimiz bo‘yicha bu sohada lid formasiga qariyb 37 000 dollar sarflanib, 20 000 atrofida lid olingan, o‘rtacha narxi 1,89 dollar; Toshkent auditoriyasida 2,18, viloyatlarda 1,33 dollar. Bu reklama raqamlari, sotuv emas, va faqat logistikaga tegishli emas.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyiha ustida ishlaganmiz. B2B va ishlab chiqarish yo‘nalishida portfelimizda 10 dan ziyod loyiha bor. Meta reklama kabinetlarimiz bo‘yicha bu sohada lid formasiga qariyb 37 000 dollar sarflanib, 20 000 atrofida lid olingan, o‘rtacha narxi 1,89 dollar; Toshkent auditoriyasida 2,18, viloyatlarda 1,33 dollar. Bu reklama raqamlari, sotuv emas, va faqat logistikaga tegishli emas.
 
 Kuzatuvimizdan amaliy xulosa: B2B mijoz ko‘pincha forma to‘ldirishdan ko‘ra qo‘ng‘iroq tugmasini bosishni ma’qul ko‘radi. Demak, yuk kompaniyasining nomi avval ovozda sinovdan o‘tadi: menejer go‘shakni ko‘tarib uni aytadi, mijoz esa yodida saqlashi kerak. Nom tasdiqlanmasdan oldin salomlashuv jumlasini yozib, ovoz chiqarib o‘qib ko‘rishni maslahat beramiz. Uzun nom bu jumlani cho‘zadi va suhbat boshida chalkashlik tug‘diradi.
 

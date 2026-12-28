@@ -100,7 +100,7 @@ Kanalning haqiqiy ishi — bron saytlariga komissiya to‘lamasdan qaytib keladi
 
 ## Level Marketing tajribasi: mehmon aloqasi va javob tezligi
 
-Mehmonxonalar bilan ishlash tajribamizdan boshlaymiz: restoran, oziq-ovqat va mehmonxona sohasida 10 dan ortiq biznes bilan ishlaganmiz. Level Marketing — Toshkentdagi 3 yillik agentlik, 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama byudjetlarida 700 000 dollardan ko‘p mablag‘. Quyida shu tajribadan amaliy qoidalar.
+Mehmonxonalar bilan ishlash tajribamizdan boshlaymiz: restoran, oziq-ovqat va mehmonxona sohasida 10 dan ortiq biznes bilan ishlaganmiz. Level Marketing — Toshkentdagi 3 yillik agentlik, 25+ mutaxassis, 200 dan ortiq loyiha, Meta reklama byudjetlarida 700 000 dollardan ko‘p mablag‘. Quyida shu tajribadan amaliy qoidalar.
 
 - Mijoz murojaatiga 30 daqiqa ichida javob beramiz. Bron oldidan savol bergan mehmon uchun bu me’yor yanada qattiq: u bir vaqtning o‘zida 3–4 mehmonxonaga yozadi, birinchi javob bergan o‘sha yerda qoladi.
 - Bizning CRM’imizda AI yordamchi qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi. Mehmonxonada ham xuddi shunday: javobsiz qolgan savolni kimdir ko‘rishi kerak, shuning uchun chat uchun navbatchi belgilang.

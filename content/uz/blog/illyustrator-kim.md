@@ -55,7 +55,7 @@ Katta buyurtmadan oldin kichik sinov topshirig‘i bering: uslub va muloqot mos 
 
 ## Level Marketing tajribasi: tasvir sotishga xizmat qilishi kerak
 
-Biz Toshkentdagi 3 yillik marketing agentlikmiz, 50 dan ortiq loyihada ishlaganmiz va 30 dan ortiq brend bizga ishonadi. Reklama kreativini tayyorlashda amaliy maslahatimiz shu: rasm chiroyli bo‘lishidan oldin mijoz nima olishini ko‘rsatsin. Mebel va interyer sohasida kabinetlarimiz bo‘yicha o‘rtacha ariza narxi 4,39 dollar, ta’limda 1,59 dollar — ariza qimmatroq joyda zaif kreativ ko‘proq pul yeydi.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, 200 dan ortiq loyihada ishlaganmiz va 30 dan ortiq brend bizga ishonadi. Reklama kreativini tayyorlashda amaliy maslahatimiz shu: rasm chiroyli bo‘lishidan oldin mijoz nima olishini ko‘rsatsin. Mebel va interyer sohasida kabinetlarimiz bo‘yicha o‘rtacha ariza narxi 4,39 dollar, ta’limda 1,59 dollar — ariza qimmatroq joyda zaif kreativ ko‘proq pul yeydi.
 
 Shuning uchun illyustratsiyani tarqatishdan oldin kichik byudjetda sinab ko‘ring va javobni 30 daqiqada bering. Zargarlik brendi bo‘yicha [Chorsu Gold Center keysi](/blog/keys-chorsu-gold-center/) keysini ko‘ring. Kreativlaringizni baholash uchun [bepul auditga ariza qoldiring](/ariza/).
 

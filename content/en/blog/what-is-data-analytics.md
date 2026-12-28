@@ -45,7 +45,7 @@ A good conclusion has three parts: what was seen, what might explain it and what
 
 ## From Level Marketing's experience: reading ad numbers
 
-At Level Marketing, a Tashkent marketing agency, we have delivered more than 50 projects. We advise against stopping at cost per lead, because a lead is not a sale. Across our own Meta ad accounts the average lead costs $0.49 for clinics, $1.59 in education and $4.39 in furniture and interiors. The gap does not make one niche good and another bad: order value and conversion to sale differ in each.
+At Level Marketing, a Tashkent marketing agency, we have delivered more than 200 projects. We advise against stopping at cost per lead, because a lead is not a sale. Across our own Meta ad accounts the average lead costs $0.49 for clinics, $1.59 in education and $4.39 in furniture and interiors. The gap does not make one niche good and another bad: order value and conversion to sale differ in each.
 
 Our process records the starting point, compares plan with actual and ends with a monthly report presented in person at the client's office. A practical tip for owners: fill in the same table every month, or you will not notice growth or decline. You can walk through your figures with us in a [free audit](/en/request/).
 

@@ -63,7 +63,7 @@ Loan types and a debt-load test: [Small business loan in Uzbekistan](/en/blog/sm
 
 ## From Level Marketing's experience: how banks and financial services look for customers
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We do not claim to have worked for a bank or an insurer; below is only what comes from our own practice and is useful to a bank marketer.
+Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. We do not claim to have worked for a bank or an insurer; below is only what comes from our own practice and is useful to a bank marketer.
 
 First, we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The conclusion: a clear promise in the first seconds works, a clever idea does not. Financial advertising adds restrictions: loan ads need a risk warning, so build the headline on a concrete condition, not a loud promise ([Loan advertising risk warning in Uzbekistan](/en/blog/loan-advertising-risk-warning-uzbekistan/)). On Meta, credit is a separate category ([Meta special ad categories](/en/blog/meta-special-ad-categories/)).
 

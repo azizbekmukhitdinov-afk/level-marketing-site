@@ -54,7 +54,7 @@ The fewer people know the password, the fewer ways it leaks. Sending a designer 
 
 ## From Level Marketing's experience: grant permission, not a password
 
-Level Marketing is a marketing agency in Tashkent, three years old, with over 25 specialists and involvement in more than 50 projects. For work on a client's page we advise one approach: for advertising, grant access through the business portfolio rather than handing over a password, and keep the company as the owner. The steps are in [Giving an agency access to your Meta ad account, the safe way](/en/blog/give-agency-access-meta-ad-account/).
+Level Marketing is a marketing agency in Tashkent, three years old, with over 25 specialists and involvement in more than 200 projects. For work on a client's page we advise one approach: for advertising, grant access through the business portfolio rather than handing over a password, and keep the company as the owner. The steps are in [Giving an agency access to your Meta ad account, the safe way](/en/blog/give-agency-access-meta-ad-account/).
 
 Another tip: the owner's personal account should not be the only key, so give management rights to a second trusted person. Copy enquiries from direct messages into a CRM or spreadsheet, and a temporary loss of the account will not cut you off from customers. To look at your page and ad setup together, [request a free audit](/en/request/).
 

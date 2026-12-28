@@ -56,7 +56,7 @@ Format ideas come from the [Reels formats list](/en/blog/reels-formats-list/). T
 
 ## From Level Marketing's experience: Reels, attention and a team
 
-We are Level Marketing, a marketing agency in Tashkent, working for 3 years. Our team has more than 25 specialists (target, SMM, video, analytics), more than 30 brands trust us, and we have run more than 50 projects and more than $700,000 of ad budgets in Meta accounts.
+We are Level Marketing, a marketing agency in Tashkent, working for 3 years. Our team has more than 25 specialists (target, SMM, video, analytics), more than 30 brands trust us, and we have run more than 200 projects and more than $700,000 of ad budgets in Meta accounts.
 
 Working with SMM we see that most of the time and the result goes into filming and video, not into writing texts. That is why we made a rule: Reels are produced in 48 hours. At that speed AI helps at the stage of text and idea, but it does not show the person on camera, the product and the place.
 

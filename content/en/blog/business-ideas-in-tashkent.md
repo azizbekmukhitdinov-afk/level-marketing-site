@@ -51,7 +51,7 @@ The formula: fixed costs divided by profit per order. Compare 12 orders a day wi
 
 ## From Level Marketing's experience: ads cost more in the capital
 
-Level Marketing is a Tashkent agency with three years of work, more than 25 specialists and 50+ projects. In lead forms across our Meta ad accounts, a Tashkent-only audience is dearer than a country-wide one in most niches. In furniture and interiors a capital lead was about $2 against $0.4 in the regions; in curtains and home textiles it was $0.81 in Tashkent. Medicine is the exception, with almost no gap. These are advertising figures, not sales reports.
+Level Marketing is a Tashkent agency with three years of work, more than 25 specialists and 200+ projects. In lead forms across our Meta ad accounts, a Tashkent-only audience is dearer than a country-wide one in most niches. In furniture and interiors a capital lead was about $2 against $0.4 in the regions; in curtains and home textiles it was $0.81 in Tashkent. Medicine is the exception, with almost no gap. These are advertising figures, not sales reports.
 
 We advise a Tashkent owner to budget at the capital's price, limit the ad radius to where customers can actually travel from, and answer within 30 minutes. A slow reply hands the customer to a competitor. You can check the numbers in a [free audit](/en/request/) before launch.
 

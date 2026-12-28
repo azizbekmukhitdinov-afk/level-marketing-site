@@ -109,7 +109,7 @@ You can also use AI through an export. Remove buyers' phone numbers and send the
 
 ## From Level Marketing's experience: till numbers before ads
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, more than 50 projects, over $700,000 of ad budgets managed in Meta ad accounts. Among our projects are more than 5 electronics and tools stores.
+Level Marketing is a marketing agency in Tashkent: 3 years old, more than 200 projects, over $700,000 of ad budgets managed in Meta ad accounts. Among our projects are more than 5 electronics and tools stores.
 
 Across our ad accounts the average cost per lead-form lead in this niche is $0.39. When instalments are offered it is $0.16–0.47. In furniture and interior the average is $4.39, more than ten times higher. These are ad numbers, not sales.
 

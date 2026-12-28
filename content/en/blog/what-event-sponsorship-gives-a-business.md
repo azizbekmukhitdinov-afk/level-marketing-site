@@ -63,7 +63,7 @@ Say the event brought 120 contacts, 18 meetings and 6 orders. A contact cost 100
 
 ## From Level Marketing's experience: write down the goal and the fact
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects. We go from the starting point to plan against actual and finish with a report, presented to the client monthly in their office.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects. We go from the starting point to plan against actual and finish with a report, presented to the client monthly in their office.
 
 The same order helps with sponsorship. Before the event write one goal and a number, such as contacts and meetings; afterwards record the actual figure and use it to decide about next year. Consider speaking as an expert too: our work on personal brands is shown in the [personal brand cases](/en/blog/case-personal-brand/), though that is no guarantee of sponsorship results. Aim to reply to enquiries within 30 minutes.
 

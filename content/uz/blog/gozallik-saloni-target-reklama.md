@@ -78,7 +78,7 @@ Mijozning yuzi yoki ishi kadrda bo‘lsa, suratga olishga ruxsat oling ([suratga
 
 ## Level Marketing tajribasi: salon reklamasida nimaga e’tibor beramiz
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 30 dan ortiq brend, 50+ loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Go‘zallik saloni uchun alohida lid narxi jadvalimiz yo‘q, shuning uchun soha bo‘yicha raqam keltirmaymiz. Faqat umumiy qoidalar va jarayonni aytamiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 30 dan ortiq brend, 200+ loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Go‘zallik saloni uchun alohida lid narxi jadvalimiz yo‘q, shuning uchun soha bo‘yicha raqam keltirmaymiz. Faqat umumiy qoidalar va jarayonni aytamiz.
 
 Salon bilan ishlaganda quyidagilarni tekshiramiz:
 

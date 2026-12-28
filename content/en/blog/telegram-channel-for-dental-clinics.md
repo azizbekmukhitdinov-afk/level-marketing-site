@@ -63,7 +63,7 @@ The practitioner's rule that follows: for a Tashkent dental clinic a working cei
 | Dentistry (part of medicine) | small sample | $1.71 |
 | Clinics and medicine | 15+ | $0.49 |
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands, more than 50 projects and over $700 000 of ad budgets managed in Meta accounts. You can see our work with doctors as personal brands in the public case [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/). If you want to work out together how ads and a channel fit your clinic, [leave a request for a free audit](/en/request/).
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands, more than 200 projects and over $700 000 of ad budgets managed in Meta accounts. You can see our work with doctors as personal brands in the public case [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/). If you want to work out together how ads and a channel fit your clinic, [leave a request for a free audit](/en/request/).
 
 ## Where subscribers come from
 

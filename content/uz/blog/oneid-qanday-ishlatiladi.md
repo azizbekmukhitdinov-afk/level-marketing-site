@@ -99,7 +99,7 @@ Portalda ariza yuborishdan oldin tanlangan shaxsni tekshiring: jismoniy shaxs no
 
 ## Level Marketing tajribasi: kirish kimning qo‘lida
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, portfelimizda 50 dan ortiq loyiha bor, jamoada 25 dan ortiq mutaxassis. Davlat portallarida vositachilik qilmaymiz. Ammo tadbirkor o‘ziga bitta savolni bersa foydali: kabinetlarning kaliti kimda turibdi?
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, portfelimizda 200 dan ortiq loyiha bor, jamoada 25 dan ortiq mutaxassis. Davlat portallarida vositachilik qilmaymiz. Ammo tadbirkor o‘ziga bitta savolni bersa foydali: kabinetlarning kaliti kimda turibdi?
 
 Reklama kabinetlarimizdagi lid-forma reklamalari bo‘yicha (2026-yil noyabrgacha) o‘rtacha lid narxi ta’limda $1,59, B2B va ishlab chiqarishda $1,89, mebel va interyerda $4,39. Bu reklama raqami, sotuv emas. Undan amaliy xulosa: arizaga puli to‘langan, shuning uchun kabinetga kira olmay qolgan bir kun ham zarar keltiradi.
 

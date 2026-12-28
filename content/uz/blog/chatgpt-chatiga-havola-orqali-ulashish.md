@@ -41,7 +41,7 @@ Havolani o‘chirish asl suhbatni o‘chirmaydi. Suhbatni o‘zini o‘chirsangi
 
 ## Level Marketing tajribasi: mijozga nimani yuborish kerak
 
-Biz Toshkentdagi marketing agentlikmiz: 50 dan ortiq loyihada ishlaganmiz va oylik hisobotni mijozning ofisida shaxsan topshiramiz. Shu tajribadan maslahat: AI bilan ishlangan qoralamani havola sifatida yubormang, natijani toza hujjatga ko‘chirib bering.
+Biz Toshkentdagi marketing agentlikmiz: 200 dan ortiq loyihada ishlaganmiz va oylik hisobotni mijozning ofisida shaxsan topshiramiz. Shu tajribadan maslahat: AI bilan ishlangan qoralamani havola sifatida yubormang, natijani toza hujjatga ko‘chirib bering.
 
 Sababi oddiy. Suhbatda sinab ko‘rilgan variantlar, ichki izohlar, ba’zan byudjet yoki telefon raqami qoladi. Mijozga esa bitta tasdiqlanadigan matn kerak. Havolani jamoa ichida prompt yoki yechim yo‘lini ko‘rsatish uchun ishlating: hamkasb xuddi shu suhbatni o‘z akkauntida davom ettira oladi. Vazifa tugagach havolani o‘chiring.
 

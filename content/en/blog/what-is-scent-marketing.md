@@ -38,7 +38,7 @@ Ask the supplier for a safety data sheet and certificate, keep the device out of
 
 ## From Level Marketing's experience: test the scent with numbers
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects. Our process starts at a "point A" and ends with a report on "point B". For scent we advise the same: record average bill, visits and purchase share for two weeks first, then add the aroma.
+We are a marketing agency in Tashkent, three years old, with more than 200 projects. Our process starts at a "point A" and ends with a report on "point B". For scent we advise the same: record average bill, visits and purchase share for two weeks first, then add the aroma.
 
 Scent does not appear in ads, but the customer journey starts there. Across our ad accounts the average lead-form cost in furniture and interiors is about $4.39, so each enquiry is not cheap: the greeting, the atmosphere and the salesperson's words should not waste that enquiry. Reply to enquiries within 30 minutes.
 

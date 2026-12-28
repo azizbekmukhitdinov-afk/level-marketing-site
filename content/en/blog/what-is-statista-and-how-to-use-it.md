@@ -59,7 +59,7 @@ Never present a forecast as a fact. When converting currency, record the [Centra
 
 ## From Level Marketing's experience: collect your own numbers too
 
-Over 3 years our Tashkent marketing agency, Level Marketing, has worked on more than 50 projects. Global statistics give direction, but a budget needs figures from your own market.
+Over 3 years our Tashkent marketing agency, Level Marketing, has worked on more than 200 projects. Global statistics give direction, but a budget needs figures from your own market.
 
 For Meta lead forms across our ad accounts, the average cost per lead (up to November 2026) was $1.59 in education, $2.02 in real estate and construction, $4.39 in furniture and interior, and $0.49 in clinics. That is lead cost, not sales. Yours will depend on offer, region and creative, so test for two weeks and record your own measurement. We can plan the start in a [free audit](/en/request/).
 

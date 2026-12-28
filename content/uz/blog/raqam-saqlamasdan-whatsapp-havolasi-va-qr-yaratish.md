@@ -40,7 +40,7 @@ Har bir manbaga boshqa matn bering (masalan «sayt», «flayer»): shunda yozgan
 
 ## Level Marketing tajribasi: xabar yozish qulay bo‘lsa ham, hisob kerak
 
-Level Marketing — Toshkentdagi marketing agentlik: jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha qilingan. Har oy mijoz ofisida reja va fakt hisobotini topshiramiz, shuning uchun lid manbasini sanashga alohida ahamiyat beramiz.
+Level Marketing — Toshkentdagi marketing agentlik: jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, 200 dan ortiq loyiha qilingan. Har oy mijoz ofisida reja va fakt hisobotini topshiramiz, shuning uchun lid manbasini sanashga alohida ahamiyat beramiz.
 
 Mebel va interyer yo‘nalishidagi reklama kabinetlarimiz bo‘yicha Direct’ga yozish o‘rtacha taxminan $1,2 turadi, lid-forma arizasi esa $4,39. Bular ikki xil harakat: xabar — suhbat boshlanishi, ariza — telefon raqami. Maslahatimiz: faqat xabar narxiga qarab xulosa qilmang, yozgan odamlarning nechtasi buyurtmaga yetganini sanang. WhatsApp havolasidagi manbali tayyor matn aynan shu sanashni osonlashtiradi.
 

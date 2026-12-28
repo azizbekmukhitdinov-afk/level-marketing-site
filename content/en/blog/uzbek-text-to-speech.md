@@ -72,7 +72,7 @@ Fill in the table yourself: we do not name a "best", because voice quality is ju
 
 ## From Level Marketing's experience: check the Uzbek voice before the ad goes live
 
-Level Marketing is a marketing agency in Tashkent: 3 years, more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects, and over $700,000 of ad budgets managed in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years, more than 25 specialists (targeting, SMM, video, analytics), more than 200 projects, and over $700,000 of ad budgets managed in Meta ad accounts.
 
 We transcribed about 3,000 of our own ad videos and compared them by hook rate, hold rate and lead cost. Our advice on voice: the most valuable part of an ad is its first seconds, so record the hook with a live, natural voice as well, and start using a synthetic voice in the proof and explanation parts. Test a hook spoken by a person (a presenter or the specialist themselves) against a synthetic one.
 

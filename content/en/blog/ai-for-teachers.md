@@ -77,7 +77,7 @@ With AI: plans 3 × 20 = 60 minutes (10 to generate, 10 to edit), test 20 includ
 
 ## From Level Marketing's experience: how education businesses find students
 
-Level Marketing is a marketing agency in Tashkent: 3 years of work, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed. In education (schools, learning centres, courses, trainers) we have 25+ projects in our portfolio.
+Level Marketing is a marketing agency in Tashkent: 3 years of work, 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed. In education (schools, learning centres, courses, trainers) we have 25+ projects in our portfolio.
 
 Averages across our ad accounts (Meta lead-form ads, up to November 2026): in education about $146,000 was spent and about 92,000 leads came in, an average cost per lead of $1.59. These are ad numbers, not sales.
 

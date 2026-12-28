@@ -87,7 +87,7 @@ The simplest measures: record receipts and issues daily, limit access to the war
 
 ## From Level Marketing's experience: control starts with numbers
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists, over 50 projects and more than 30 brands. Our CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. We run strategy as plan versus actual and present the monthly report in person at the client's office.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists, over 200 projects and more than 30 brands. Our CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. We run strategy as plan versus actual and present the monthly report in person at the client's office.
 
 For a shop or warehouse, apply plan versus actual to stock as well. Once a week put sales, deliveries and balance side by side and look into a gap the same day. Wait until year end and the evidence and staff accounts are gone. To review your marketing channels and reporting together, [request a free audit](/en/request/).
 

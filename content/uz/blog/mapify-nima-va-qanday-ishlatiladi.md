@@ -45,7 +45,7 @@ Xizmat xalqaro karta bilan to‘lovni qabul qilishi ko‘rinadi, ammo O‘zbekis
 
 ## Level Marketing tajribasi: karta qaror uchun
 
-Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassisimiz bor, 50 dan ko‘p loyiha qilganmiz. Ishimiz olti bosqichda boradi: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. O‘z CRM tizimimizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan lidlarni eslatadigan AI yordamchi bor.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassisimiz bor, 200 dan ko‘p loyiha qilganmiz. Ishimiz olti bosqichda boradi: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. O‘z CRM tizimimizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan lidlarni eslatadigan AI yordamchi bor.
 
 Shu tartibdan maslahat: mind mapni chiroyli rasm uchun emas, keyingi harakat uchun tuzing. Masalan, mijoz brifini yuklab, chiqqan shoxlarni «auditoriya, taklif, e’tiroz, kanal» bo‘yicha qayta guruhlang va har biriga mas’ul odam yozing. AI chiqargan har bir fakt manbada borligini tekshiring. Marketing rejangizni tartibga solishda yordam kerak bo‘lsa, [bepul auditga yoziling](/ariza/).
 

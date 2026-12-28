@@ -103,7 +103,7 @@ According to Kling's official documentation, motion control is a mode that accep
 
 ## From Level Marketing's experience: an AI clip is material, not an ad
 
-Level Marketing is a marketing agency in Tashkent: 3 years on the market, 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 50 projects and over $700,000 in ad budgets managed in Meta accounts. Generators like Kling speed up production, but a clip does not sell an ad; its first second and its offer do. We know this from measurement: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules on hooks and video length come from that analysis.
+Level Marketing is a marketing agency in Tashkent: 3 years on the market, 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 200 projects and over $700,000 in ad budgets managed in Meta accounts. Generators like Kling speed up production, but a clip does not sell an ad; its first second and its offer do. We know this from measurement: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules on hooks and video length come from that analysis.
 
 Average lead cost across our ad accounts (Meta lead-form ads, to November 2026) in niches where video is common:
 

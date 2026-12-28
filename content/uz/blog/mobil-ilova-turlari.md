@@ -49,7 +49,7 @@ Gibrid ilovada ko‘p ekran aslida veb-sahifa bo‘lib, ilova qobig‘i ichida o
 
 ## Level Marketing tajribasi: ilovadan oldin talabni sinang
 
-Level Marketing — 3 yillik Toshkent marketing agentligi; bizga 30 dan ortiq brend ishonadi va 50 dan ortiq loyiha bo‘lgan. Ta’lim yo‘nalishida reklama kabinetlarimiz bo‘yicha lid formasidan bitta ariza o‘rtacha 1,59 dollar, klinika va tibbiyotda 0,49 dollar tushgan. Bu reklama raqamlari, sotuv emas.
+Level Marketing — 3 yillik Toshkent marketing agentligi; bizga 30 dan ortiq brend ishonadi va 200 dan ortiq loyiha bo‘lgan. Ta’lim yo‘nalishida reklama kabinetlarimiz bo‘yicha lid formasidan bitta ariza o‘rtacha 1,59 dollar, klinika va tibbiyotda 0,49 dollar tushgan. Bu reklama raqamlari, sotuv emas.
 
 Bundan maslahat chiqadi: xizmatga qiziqish borligini tekshirish uchun ilova shart emas. Avval lid formasi yoki oddiy sahifa orqali ariza yig‘ing, mijozlar qanday savol berishini ko‘ring, qaysi amalni qayta-qayta bajarishini yozing. Ilova o‘sha takrorlanadigan amalni osonlashtirsagina o‘zini oqlaydi: masalan, o‘quvchi har hafta dars jadvalini ko‘rsa yoki mijoz har oy buyurtma qilsa. Bir marta kelib ketadigan mijoz ilova o‘rnatmasligi mumkin.
 

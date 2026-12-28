@@ -60,7 +60,7 @@ Shartli misol: Toshkentdagi o‘quv markazida direktor va o‘rinbosar to‘liq 
 
 ## Level Marketing tajribasi: aktivlar mijozda qolsin
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Hisobotni har oy mijoz ofisida shaxsan taqdim etamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 200 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Hisobotni har oy mijoz ofisida shaxsan taqdim etamiz.
 
 Ko‘p sahifa bilan ishlagan jamoa sifatida maslahatimiz: hamkorlikni boshlashdan oldin kim qaysi huquqni oladi va shartnoma tugaganda nima yopiladi — yozib qo‘ying. Sahifa va reklama kabineti sizning portfelingizda tursin, tashqi jamoa hamkor sifatida ulansin. Shunda pudratchi almashsa ham sahifa, auditoriya va reklama tarixi yo‘qolmaydi. Lid yig‘iladigan sahifada xabarlarga kim javob berishini ham shu paytda hal qiling.
 

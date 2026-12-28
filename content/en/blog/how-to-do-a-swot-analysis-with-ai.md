@@ -50,7 +50,7 @@ Three actions follow: bring the reply time down to 30 minutes, test a daytime ch
 
 ## From Level Marketing's experience: ad numbers inside a SWOT
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects behind us. When a SWOT says "ads are expensive" or "the market is crowded" from gut feeling, we advise replacing the line with a number. Across our Meta ad accounts, the average cost of a lead-form enquiry in education is $1.59: $1.27 in Tashkent and $2.13 in the regions. For clinics it is $0.49. These are advertising figures, not sales, but they give you a reference point. If your enquiry costs far more, that belongs under weaknesses; if it costs less, under strengths.
+We are a marketing agency in Tashkent, three years old, with more than 200 projects behind us. When a SWOT says "ads are expensive" or "the market is crowded" from gut feeling, we advise replacing the line with a number. Across our Meta ad accounts, the average cost of a lead-form enquiry in education is $1.59: $1.27 in Tashkent and $2.13 in the regions. For clinics it is $0.49. These are advertising figures, not sales, but they give you a reference point. If your enquiry costs far more, that belongs under weaknesses; if it costs less, under strengths.
 
 In education we also see that a free first step, such as a trial lesson or a master class, makes enquiries several times cheaper. In a SWOT that is an opportunity you can test within a week. To go through your own numbers with us, [request a free audit](/en/request/).
 

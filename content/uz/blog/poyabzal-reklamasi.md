@@ -71,7 +71,7 @@ Kuniga 150 000 so‘mdan 7 kun sinasangiz, 1 050 000 so‘m ketadi. 45 000 so‘
 
 ## Level Marketing tajribasi: hudud va narx
 
-Biz Toshkentdagi marketing agentlikmiz, kiyim, bolalar tovari va zargarlik yo‘nalishida 5 dan ortiq biznes bilan ishlaganmiz va 50 dan ortiq loyiha qilganmiz. Poyabzal uchun alohida ariza narxini aytmaymiz, chunki ishonchli o‘rtacha raqamimiz yo‘q. Ko‘p yo‘nalishlarda esa hisoblarimizda faqat Toshkentga sozlangan auditoriya butun mamlakatdan qimmatroq chiqadi: masalan, asbob-uskuna do‘konida $0,68 va $0,45.
+Biz Toshkentdagi marketing agentlikmiz, kiyim, bolalar tovari va zargarlik yo‘nalishida 5 dan ortiq biznes bilan ishlaganmiz va 200 dan ortiq loyiha qilganmiz. Poyabzal uchun alohida ariza narxini aytmaymiz, chunki ishonchli o‘rtacha raqamimiz yo‘q. Ko‘p yo‘nalishlarda esa hisoblarimizda faqat Toshkentga sozlangan auditoriya butun mamlakatdan qimmatroq chiqadi: masalan, asbob-uskuna do‘konida $0,68 va $0,45.
 
 Bundan amaliy xulosa: viloyatlarga yetkazib bera olsangiz, butun respublika bo‘yicha alohida e’lon sinang va qaytarish ulushini hudud bo‘yicha solishtiring. Arzon ariza qaytgan quti bilan qimmatga tushishi mumkin. Lid-forma yoki Direct, qaysi biri yaxshi sotayotganini ham sotilgan juft bo‘yicha o‘lchashni maslahat beramiz. Bu kuzatuvlar boshqa tovarlar reklamasidan olingan, shuning uchun poyabzalda o‘z raqamlaringiz bilan tekshiring va xulosani kamida bir necha o‘nlab sotuvdan keyin chiqaring. Reklamangizni bepul ko‘rib beramiz: [ariza qoldiring](/ariza/).
 

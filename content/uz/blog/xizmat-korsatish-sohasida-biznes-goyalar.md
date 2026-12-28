@@ -60,7 +60,7 @@ Yaxshi ishlagan usulni butun jamoaga o‘rgating va ko‘rsatmani shunga qarab y
 
 ## Level Marketing tajribasi: tibbiyot va uy xizmatlarida lid
 
-Level Marketing — Toshkentdagi 3 yillik agentlik, portfelda 50 dan ortiq loyiha. Kabinetlarimiz bo‘yicha klinika va tibbiyotda o‘rtacha lid $0,49 bo‘lib, xizmat turiga qarab $0,15 dan $3 gacha o‘zgargan; mebel va interyerda $4,39. Demak, xizmatlar orasida ham farq katta. Bu lid-forma narxi, sotuv emas.
+Level Marketing — Toshkentdagi 3 yillik agentlik, portfelda 200 dan ortiq loyiha. Kabinetlarimiz bo‘yicha klinika va tibbiyotda o‘rtacha lid $0,49 bo‘lib, xizmat turiga qarab $0,15 dan $3 gacha o‘zgargan; mebel va interyerda $4,39. Demak, xizmatlar orasida ham farq katta. Bu lid-forma narxi, sotuv emas.
 
 Xizmat biznesiga maslahat: javob berish tezligi ko‘pincha reklamadan muhim — 30 daqiqada javob bering, ish kunini va narx oralig‘ini darhol ayting, bajarilgan ishdan keyin sharh so‘rang. Muayyan sohangiz bo‘yicha birga hisoblash uchun [bepul audit](/ariza/) so‘rang.
 

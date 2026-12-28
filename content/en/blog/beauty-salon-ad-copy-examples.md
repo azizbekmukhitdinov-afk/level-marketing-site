@@ -115,7 +115,7 @@ From the first visit alone the salon pays back the ad, and returning clients bri
 
 ## From Level Marketing's experience: answering a salon lead within 30 minutes
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We have no reliable cost-per-lead table specifically for beauty salons, so we do not invent one. Below are only rules tested across niches.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. We have no reliable cost-per-lead table specifically for beauty salons, so we do not invent one. Below are only rules tested across niches.
 
 Our rules:
 

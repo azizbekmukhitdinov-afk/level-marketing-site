@@ -77,7 +77,7 @@ Content pillars: ingredients explained, how to use it, customer experience and t
 
 ## From Level Marketing's experience: proof and the first seconds
 
-Level Marketing is a marketing agency in Tashkent that more than 30 brands trust, with over 50 projects. We studied about 3,000 of our own ad videos and compared how openings held viewers with lead cost, so we suggest testing cosmetics Reels that show the problem first and the brand second.
+Level Marketing is a marketing agency in Tashkent that more than 30 brands trust, with over 200 projects. We studied about 3,000 of our own ad videos and compared how openings held viewers with lead cost, so we suggest testing cosmetics Reels that show the problem first and the brand second.
 
 We have no separate lead-cost figures for cosmetics, so we promise none. Our advice is to measure lead and sale cost yourself with a small test budget. We work in six stages, from the starting point to the report. For your brand's first step, [request a free audit](/en/request/).
 

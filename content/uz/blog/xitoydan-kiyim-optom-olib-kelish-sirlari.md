@@ -47,7 +47,7 @@ Brak va sotilmaydigan 9 dona chiqsa, 291 dona qoladi: 23 100 000 ÷ 291 ≈ 79 4
 
 ## Level Marketing tajribasi: partiya kelmasidan talabni bilish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha qilganmiz. Portfelimizda kiyim, bolalar tovarlari va zargarlik yo‘nalishida 5 dan ortiq loyiha bor. Bu yo‘nalish bo‘yicha ishonchli o‘rtacha lid narxini e’lon qilmaymiz, shuning uchun raqam aytmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, 200 dan ortiq loyiha qilganmiz. Portfelimizda kiyim, bolalar tovarlari va zargarlik yo‘nalishida 5 dan ortiq loyiha bor. Bu yo‘nalish bo‘yicha ishonchli o‘rtacha lid narxini e’lon qilmaymiz, shuning uchun raqam aytmaymiz.
 
 Umumiy tajribamizdan bitta narsa kiyimga to‘g‘ri keladi: reklama kabinetlarimizda ko‘p nishalarda faqat Toshkentga qaratilgan auditoriya butun mamlakatga nisbatan qimmatroq chiqqan. Shu sababli optom kiyim sotmoqchi bo‘lsangiz, viloyat do‘konlari uchun alohida kampaniya sinab ko‘rishni maslahat beramiz. Namuna kelgan zahoti modelni videoga oling va buyurtma yig‘ib ko‘ring: qaysi rang va o‘lcham so‘ralayotgani katta partiyani tanlashda yordam beradi. Javobni kechiktirmang — o‘zimiz lidga 30 daqiqada javob berishni qoida qilganmiz. Reklama va sotuv rejasini [bepul audit](/ariza/) orqali birga ko‘rib chiqamiz.
 

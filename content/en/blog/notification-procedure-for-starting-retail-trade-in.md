@@ -67,7 +67,7 @@ Keep rent, fit-out, first stock and advertising as separate budget lines.
 
 ## From Level Marketing's experience: bringing customers to a new shop
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects and over 25 specialists. As marketers we advise anyone opening a shop to plan advertising before opening day.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects and over 25 specialists. As marketers we advise anyone opening a shop to plan advertising before opening day.
 
 Show the same address, hours and main offer everywhere, pin the shop on the map and film the interior in a short video. Answer leads fast; we aim for 30 minutes. Our projects have included clothing; a furniture lead in our accounts averaged USD 4.39, not a sale. We can discuss the opening campaign in a [free audit](/en/request/).
 

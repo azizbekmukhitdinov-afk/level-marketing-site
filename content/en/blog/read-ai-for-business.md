@@ -60,7 +60,7 @@ In mixed speech (Uzbek and Russian together) quality may drop, so always check t
 
 ## From Level Marketing's experience: calls, summaries and reply speed
 
-Level Marketing is a marketing agency in Tashkent: three years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets run in Meta accounts. Ads bring a lead and the sale is decided on the next call, so call quality matters to us.
+Level Marketing is a marketing agency in Tashkent: three years in business, 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets run in Meta accounts. Ads bring a lead and the sale is decided on the next call, so call quality matters to us.
 
 Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. The lesson for meeting summaries: a summary is useful when it is tied to a sales stage and a next step. Another rule of ours is to reply to a lead within 30 minutes. Without a fast reply even a perfect summary does nothing.
 

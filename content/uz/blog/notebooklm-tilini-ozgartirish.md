@@ -66,7 +66,7 @@ Aralash tilli manbalar bo‘lsa, javobdagi iqtibosni bosib asl jumlani o‘qing:
 
 ## Level Marketing tajribasi: avval qaysi tilda ishlashni kelishing
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha qilgan jamoa. O‘zbekistonda bitta biznesda manbalar ko‘pincha aralash bo‘ladi: narx ro‘yxati ruscha, mijoz yozishmalari o‘zbekcha, reklama matni ikkala tilda.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyiha qilgan jamoa. O‘zbekistonda bitta biznesda manbalar ko‘pincha aralash bo‘ladi: narx ro‘yxati ruscha, mijoz yozishmalari o‘zbekcha, reklama matni ikkala tilda.
 
 Maslahatimiz: har daftar uchun natija tilini oldindan belgilang va uni daftar nomiga yozing, masalan «Qabul — RU». Mahsulot nomlari va xizmat atamalarining to‘g‘ri yozilishini alohida hujjat qilib manbaga qo‘shing, shunda javobda bir narsa uch xil atalmaydi. Mijozga chiqadigan matnni odam o‘qimasdan yubormang. Reklama ham ikki tilda bo‘lsa, qaysi auditoriya qaysi tilda yozayotganini haftada bir marta ko‘rib turing. Arizalaringiz qaysi tilda ko‘proq sotuvga aylanayotganini birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

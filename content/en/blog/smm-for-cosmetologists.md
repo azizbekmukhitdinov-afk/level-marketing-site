@@ -71,7 +71,7 @@ To collect reviews, send a short request after the consultation: "How was your v
 
 ## From Level Marketing's experience: when the page and the ads work together
 
-Level Marketing is a marketing agency in Tashkent: 3 years in the market, 25+ specialists, 50+ projects. In Meta ad accounts we have managed more than $700,000 of budgets. We do not quote a lead cost for cosmetology itself; for medicine in general (15+ projects) the average cost per lead is $0.49 ($0.15 to $3 by service), and Tashkent and the regions barely differ.
+Level Marketing is a marketing agency in Tashkent: 3 years in the market, 25+ specialists, 200+ projects. In Meta ad accounts we have managed more than $700,000 of budgets. We do not quote a lead cost for cosmetology itself; for medicine in general (15+ projects) the average cost per lead is $0.49 ($0.15 to $3 by service), and Tashkent and the regions barely differ.
 
 What this means for a cosmetologist's SMM:
 

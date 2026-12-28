@@ -82,7 +82,7 @@ On the price of an install: [what is CPI](/en/blog/what-is-cpi-cost-per-install/
 
 ## From Level Marketing's experience: what a user costs before the install
 
-Level Marketing is a marketing agency in Tashkent: 3 years, more than 50 projects, over $700,000 of ad budgets. AdMob income depends on the number of users, so the main question for an app owner is what it costs to bring a user in. A few rules from what we see in our own ad accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years, more than 200 projects, over $700,000 of ad budgets. AdMob income depends on the number of users, so the main question for an app owner is what it costs to bring a user in. A few rules from what we see in our own ad accounts.
 
 First rule: measure the cost of a lead or install, do not guess it. We transcribed about 3,000 of our own ad videos and compared hook rate (who stays in the first seconds), hold rate (who watches to the end) and lead cost. Compare your install videos on the same three numbers.
 

@@ -83,7 +83,7 @@ Postda «izohga so‘z yozing» kabi chaqiriq o‘rniga ariza havolasini qo‘yi
 
 ## Level Marketing tajribasi: do‘kon uchun post va kreativ
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi. Biz 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan ishlaymiz, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va $700 000 dan ortiq reklama byudjeti Meta kabinetlarida boshqarilgan.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi. Biz 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan ishlaymiz, 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha va $700 000 dan ortiq reklama byudjeti Meta kabinetlarida boshqarilgan.
 
 Elektronika va asbob-uskuna do‘konlari bo‘yicha 5 dan ortiq loyihamiz bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha: taxminan $12 000 sarflandi, taxminan 30 000 ta lid olindi, lid narxi o‘rtacha $0,39 (bu reklama raqamlari, sotuv emas). Bo‘lib to‘lash taklif qilingan reklamalarda lid $0,16–0,47 oralig‘ida bo‘ladi. Xulosa: sizga ko‘rinish emas, tushunarli taklif va bo‘lib to‘lash sharti kerak. Shablonni chiroyli qilishga emas, ustunlikni birinchi qatorga qo‘yishga e’tibor bering.
 

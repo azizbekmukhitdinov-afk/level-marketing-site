@@ -82,7 +82,7 @@ Add your own dates to this table and use the [Telegram channel content plan temp
 
 ## From Level Marketing's experience: repeat purchases and a content system
 
-Level Marketing is a marketing agency in Tashkent, three years in business. We have 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700 000 of ad budgets managed.
+Level Marketing is a marketing agency in Tashkent, three years in business. We have 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700 000 of ad budgets managed.
 
 We do not give a separate cost-per-lead for cosmetics stores: we have no confirmed data for this niche and do not publish invented numbers. What we do have is a study of about 3 000 of our own ad videos, where we transcribed them and compared hold rate and first seconds. One practical conclusion carries over to Telegram: the first line decides the fate of a post. That is why every template here gets separate attention on its opening line.
 

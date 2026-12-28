@@ -50,7 +50,7 @@ Before buying materials or equipment, test demand cheaply. Post an offer with a 
 
 ## From Level Marketing's experience: customers can be found from home
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects. Our portfolio includes more than 5 businesses in clothing, children's goods and jewellery, and more than 20 in furniture and home goods.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects. Our portfolio includes more than 5 businesses in clothing, children's goods and jewellery, and more than 20 in furniture and home goods.
 
 Advice for home businesses: before advertising, make your Instagram profile show price, delivery area and how to order at a glance. Otherwise paid ads bring questions rather than orders. Use a simple order form: product, quantity, date, address, payment. We can review your page in a [free audit](/en/request/) and suggest where to begin.
 

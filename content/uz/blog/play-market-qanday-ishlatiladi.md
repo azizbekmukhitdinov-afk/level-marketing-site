@@ -124,7 +124,7 @@ Eng ko‘p ball olgan ilovani avval bitta xodim bir hafta sinasin, keyin butun j
 
 ## Level Marketing tajribasi: ish telefonidagi ilovalar mijozga javob tezligiga ta’sir qiladi
 
-Level Marketing Toshkentdagi 3 yillik marketing agentligi: 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Reklama ariza olib kelgach, keyingi hamma ish ko‘pincha telefonda bo‘ladi: qo‘ng‘iroq, messenjer, CRM. Shuning uchun Play Market bilan ishlashni biz sotuv masalasi deb ham qaraymiz.
+Level Marketing Toshkentdagi 3 yillik marketing agentligi: 200 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Reklama ariza olib kelgach, keyingi hamma ish ko‘pincha telefonda bo‘ladi: qo‘ng‘iroq, messenjer, CRM. Shuning uchun Play Market bilan ishlashni biz sotuv masalasi deb ham qaraymiz.
 
 Bizning ichki me’yorimiz: arizaga 30 daqiqa ichida javob berish. O‘z CRM’imizdagi AI yordamchi qo‘ng‘iroqsiz qolgan arizalarni jamoaga eslatadi. Undan kelib chiqadigan maslahatimiz oddiy: sotuvchi telefonida ariza bildirishnomasi keladigan ilova o‘rnatilgan, yangilangan va batareya tejash rejimi tomonidan «uxlatilmagan» bo‘lsin. Haftada bir marta o‘zingiz sinov arizasi yuboring va xabar necha daqiqada ko‘rilganini yozib boring.
 

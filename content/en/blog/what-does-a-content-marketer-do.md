@@ -50,7 +50,7 @@ In a small business one person may cover all three, but be realistic about the w
 
 ## From Level Marketing's experience: choosing content by numbers
 
-Level Marketing is a marketing agency in Tashkent with 3 years on the market. Our team has more than 25 specialists in ads, SMM, video and analytics, and we have done over 50 projects. Working with content taught us to trust measures, not "I like it". That is why we transcribed about 3,000 of our own ad videos and compared how well they hold viewers in the first seconds, whether people watch on, and what a lead costs.
+Level Marketing is a marketing agency in Tashkent with 3 years on the market. Our team has more than 25 specialists in ads, SMM, video and analytics, and we have done over 200 projects. Working with content taught us to trust measures, not "I like it". That is why we transcribed about 3,000 of our own ad videos and compared how well they hold viewers in the first seconds, whether people watch on, and what a lead costs.
 
 Our advice to a content marketer: next to every piece keep three columns, what you are testing, which metric decides, and when you will decide. If views are high but there are no leads, change the offer and next step before changing the topic. Our team produces Reels in 48 hours and presents the monthly report in person at the client's office. To find where interest drops off in your content, [book a free audit](/en/request/).
 

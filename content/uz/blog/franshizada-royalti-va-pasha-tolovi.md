@@ -48,7 +48,7 @@ Tushum 20 % ga past bo‘lib 64 000 000 bo‘lsa va boshqa xarajatlar o‘zgarma
 
 ## Level Marketing tajribasi: reklama to‘lovi franshiza to‘lovidan alohida
 
-Marketing yig‘imi markaziy reklamaga ketishi mumkin, lekin sizning nuqtangizga mijoz keltiradigan mahalliy reklama ko‘pincha alohida xarajat bo‘ladi. Biz Toshkentdagi marketing agentlikmiz, 50 dan ortiq loyihada ishlaganmiz. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda $1,59, stomatologiyada $1,71 (ma’lumot kam, ehtiyot bo‘ling). Bu reklama raqamlari, sotuv emas.
+Marketing yig‘imi markaziy reklamaga ketishi mumkin, lekin sizning nuqtangizga mijoz keltiradigan mahalliy reklama ko‘pincha alohida xarajat bo‘ladi. Biz Toshkentdagi marketing agentlikmiz, 200 dan ortiq loyihada ishlaganmiz. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda $1,59, stomatologiyada $1,71 (ma’lumot kam, ehtiyot bo‘ling). Bu reklama raqamlari, sotuv emas.
 
 Shartnomadan oldin marketing yig‘imi aniq nimani qoplashini, lidlar qaysi hududga taqsimlanishini va mahalliy reklamaga kim to‘lashini yozma so‘rang. Mahalliy reklama byudjetini rejalashda [bepul auditga yoziling](/ariza/).
 

@@ -88,7 +88,7 @@ Bolaning yuzi, ismi va videosi shaxsga doir ma’lumot hisoblanadi. O‘zbekisto
 
 ## Level Marketing tajribasi: ota-onalar bilan ishonch va birinchi qadam
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha. Portfelimizda 25 dan ortiq ta’lim loyihasi bor: maktab, o‘quv markaz, kurs va murabbiylar. Quyidagi raqamlar umuman ta’lim loyihalari bo‘yicha.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 200 dan ortiq loyiha. Portfelimizda 25 dan ortiq ta’lim loyihasi bor: maktab, o‘quv markaz, kurs va murabbiylar. Quyidagi raqamlar umuman ta’lim loyihalari bo‘yicha.
 
 | Ko‘rsatkich (ta’lim) | Qiymat |
 |---|---|

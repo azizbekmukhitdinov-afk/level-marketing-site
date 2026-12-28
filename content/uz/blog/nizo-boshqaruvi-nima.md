@@ -61,7 +61,7 @@ Shu uch qator shaxsiy ayblovni tekshiriladigan qoidaga aylantiradi.
 
 ## Level Marketing tajribasi: kelishmovchilikni raqam bilan yopish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yillik faoliyatda 50 dan ortiq loyihada ishlaganmiz. Reklamada eng tanish bahs — «lidlar sifatsiz» va «lidlarga qo‘ng‘iroq qilinmayapti». Uni hisobot yopadi: jarayonimiz strategiyada rejani yozishdan boshlanib, hisobotda amaldagi natija bilan solishtirish bilan tugaydi, oylik hisobot mijoz ofisida yuzma-yuz taqdim etiladi. O‘z CRM tizimimizdagi AI yordamchi esa sotuv qo‘ng‘iroqlari sifatini tekshirib, qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yillik faoliyatda 200 dan ortiq loyihada ishlaganmiz. Reklamada eng tanish bahs — «lidlar sifatsiz» va «lidlarga qo‘ng‘iroq qilinmayapti». Uni hisobot yopadi: jarayonimiz strategiyada rejani yozishdan boshlanib, hisobotda amaldagi natija bilan solishtirish bilan tugaydi, oylik hisobot mijoz ofisida yuzma-yuz taqdim etiladi. O‘z CRM tizimimizdagi AI yordamchi esa sotuv qo‘ng‘iroqlari sifatini tekshirib, qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
 
 Maslahatimiz: marketing va sotuv o‘rtasidagi nizoda fikr emas, bitta umumiy jadval bo‘lsin — ariza soni, javob vaqti va suhbat natijasi. Jadval bo‘lmasa, har kim o‘z tajribasidan kelib chiqib bahslashadi. Bunday o‘lchovni qurishda yordam kerak bo‘lsa, [bepul auditga yoziling](/ariza/).
 

@@ -65,7 +65,7 @@ Xulosa: yorliqni birdaniga tayyor chizmang, avval 3 ta tez eskiz va mijozlar ko�
 
 ## Level Marketing tajribasi: chiroyli rasm sotuvga qanday ulanadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 30 dan ortiq brend ishonchi, 50 dan ortiq loyiha. Ishimiz 6 bosqichdan iborat: brif va “A nuqta”, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish va hisobot, ya’ni “B nuqta”.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 30 dan ortiq brend ishonchi, 200 dan ortiq loyiha. Ishimiz 6 bosqichdan iborat: brif va “A nuqta”, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish va hisobot, ya’ni “B nuqta”.
 
 Illyustratsiya ushbu zanjirda kontent bosqichiga to‘g‘ri keladi, lekin uni boshlashdan oldin brif va strategiya turishi kerak. Shundan kelib chiqadigan qoida: avval “bu rasm kimga va qaysi harakatga chaqiradi” savoliga javob yozing, so‘ng chizishni boshlang.
 

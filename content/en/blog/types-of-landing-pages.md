@@ -48,7 +48,7 @@ A webinar page needs date, time, speaker, programme and form. A sign-up page sta
 
 ## From Level Marketing's experience: page and ads together
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and more than 50 projects. Even a good page fails if enquiries are answered late; we aim to reply within 30 minutes.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and more than 200 projects. Even a good page fails if enquiries are answered late; we aim to reply within 30 minutes.
 
 Meta lead forms are a page-free option: across our ad accounts the average lead cost is $1.59 in education, $4.39 in furniture and interiors and $2.02 in real estate. Test with and without a page on equal budgets and compare down to sales. A page usually informs more and filters better, but check it against your figures. In B2B a call button may beat a form. Before testing, qualify leads from both versions with the same questions: city, budget and timing, so you see quality as well as number. To plan page and ads, [book a free audit](/en/request/).
 

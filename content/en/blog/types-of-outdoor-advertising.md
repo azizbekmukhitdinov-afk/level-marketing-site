@@ -39,7 +39,7 @@ Lettering on a company car gives constant visibility. A legal entity notifies my
 
 ## From Level Marketing's experience: measure with online
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and more than 50 projects. Outdoor effect is hard to measure, so we advise giving it its own promo code or phone number.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and more than 200 projects. Outdoor effect is hard to measure, so we advise giving it its own promo code or phone number.
 
 For online comparison: across our ad accounts the average Meta lead-form lead cost was $4.39 in furniture and interiors, $1.59 in education and $2.02 in real estate. In most niches a Tashkent-only audience costs more than country-wide. Before assigning an outdoor budget, work out the local online volume too: a board reminds, digital ads collect enquiries straight away (see [types of online advertising](/en/blog/types-of-online-advertising/)). If a board and online ads run in one district, give each its own offer or promo code, or you will not know which worked. To plan both, [book a free audit](/en/request/).
 

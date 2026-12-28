@@ -61,7 +61,7 @@ Texts for your profile header are in [Instagram bio examples: 12 ready-made temp
 
 ## From Level Marketing's experience: booking as part of the funnel
 
-Level Marketing is a marketing agency in Tashkent: 3 years on the market, more than 50 projects, 30+ brands trust us with advertising, and we have managed over $700 000 of budgets in Meta ad accounts. Founder Aziz Mukhitdinov has worked in marketing for 6 years. We have no separate figures for beauty salons, so we describe practice that does not depend on the niche.
+Level Marketing is a marketing agency in Tashkent: 3 years on the market, more than 200 projects, 30+ brands trust us with advertising, and we have managed over $700 000 of budgets in Meta ad accounts. Founder Aziz Mukhitdinov has worked in marketing for 6 years. We have no separate figures for beauty salons, so we describe practice that does not depend on the niche.
 
 What from our work is useful to a salon owner connecting DIKIDI:
 

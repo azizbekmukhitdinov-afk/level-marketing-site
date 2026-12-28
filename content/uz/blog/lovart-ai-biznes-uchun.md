@@ -65,7 +65,7 @@ Shartli misol: bir afisha varianti kanvada o‘rtacha 80 kredit sarflasa (bu tax
 
 ## Level Marketing tajribasi: AI dizayndan keyingi qadam — brend va reklama bilan bog‘lash
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend va 50 dan ortiq loyiha. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz, shuning uchun kafe misoli biz uchun yaqin.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend va 200 dan ortiq loyiha. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz, shuning uchun kafe misoli biz uchun yaqin.
 
 Ish tartibimiz 6 qadamdan iborat: brif va A nuqtasi, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqtasi. Kontent — faqat 3-qadam. Shu sababli AI’dan olingan chiroyli to‘plam ham brifdan boshlanishi kerak: kim sizning mijozingiz, qaysi taklif, qaysi kanal.
 

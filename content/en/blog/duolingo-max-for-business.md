@@ -85,7 +85,7 @@ Speaking practice in ChatGPT voice mode also helps a centre: [ChatGPT voice mode
 
 ## From Level Marketing's experience: what brings a lead when the client already has an app
 
-We are a marketing agency in Tashkent: 3 years in the market, more than 25 specialists (target, SMM, video, analytics), over 50 projects and more than $700,000 of ad budgets in Meta accounts. In education we have 25+ projects, language schools among them.
+We are a marketing agency in Tashkent: 3 years in the market, more than 25 specialists (target, SMM, video, analytics), over 200 projects and more than $700,000 of ad budgets in Meta accounts. In education we have 25+ projects, language schools among them.
 
 Across our ad accounts (lead-form ads, periods to November 2026) the average education lead costs $1.59: $1.27 in Tashkent and $2.13 in the regions. Language schools typically see $2–4.
 

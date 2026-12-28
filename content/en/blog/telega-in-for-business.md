@@ -71,7 +71,7 @@ Conclusion: a big channel is not cheap advertising. Take the 2% and 50% assumpti
 
 ## From Level Marketing's experience: measurement decides, not the channel
 
-Level Marketing is a marketing agency in Tashkent: 3 years, more than 50 projects, over $700,000 in Meta ad budgets managed. A practical rule for buying Telegram placements: give every placement its own tracking link, otherwise you cannot tell which channel worked. The simplest way is a separate invite link per channel ([Telegram invite links](/en/blog/telegram-invite-links/)).
+Level Marketing is a marketing agency in Tashkent: 3 years, more than 200 projects, over $700,000 in Meta ad budgets managed. A practical rule for buying Telegram placements: give every placement its own tracking link, otherwise you cannot tell which channel worked. The simplest way is a separate invite link per channel ([Telegram invite links](/en/blog/telegram-invite-links/)).
 
 The second rule: an enquiry from an ad must be answered at once. Our working rule with clients is to reply to a lead within 30 minutes; a subscriber from an ad is not yet a sale.
 

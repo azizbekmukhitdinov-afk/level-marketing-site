@@ -64,7 +64,7 @@ In practice:
 
 ## From Level Marketing's experience: what call analysis gives you
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and more than $700,000 of Meta ad budgets managed. Across our ad accounts the average lead cost is $1.59 in education and $0.49 in medicine, but a lead is only the start: the money depends on what happens to it next.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 200 projects and more than $700,000 of Meta ad budgets managed. Across our ad accounts the average lead cost is $1.59 in education and $0.49 in medicine, but a lead is only the start: the money depends on what happens to it next.
 
 That is why our rule is to answer a lead within 30 minutes. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. More on the topic: [AI call analysis](/en/blog/ai-call-analysis/).
 

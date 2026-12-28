@@ -43,7 +43,7 @@ Tugmalar joylashuvi tarifga va yangilanishga qarab farq qiladi, rasmiy yordamdan
 
 ## Level Marketing tajribasi: tartib reklama natijasiga ta’sir qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yil ichida 50 dan ortiq loyihada ishlaganmiz va Reels’ni 48 soat ichida tayyorlaymiz. Shunday tezlik faqat materiallar tartibda bo‘lganda mumkin: brif, logotip, mahsulot rasmlari, narx va ssenariylar bitta joyda bo‘lishi kerak.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yil ichida 200 dan ortiq loyihada ishlaganmiz va Reels’ni 48 soat ichida tayyorlaymiz. Shunday tezlik faqat materiallar tartibda bo‘lganda mumkin: brif, logotip, mahsulot rasmlari, narx va ssenariylar bitta joyda bo‘lishi kerak.
 
 Maslahatimiz: SharePoint yoki boshqa omborda har loyiha uchun «brif, xom material, tayyor, hisobot» papkalarini oching va fayl nomiga sanani yozing. Bizning jarayonimizda 6 bosqich bor — brifdan «nuqta B» hisobotigacha; har bosqich natijasi alohida saqlansa, keyingi oyga o‘tish oson bo‘ladi. Kontent va reklama tartibingizni ko‘rib chiqishni istasangiz, [bepul auditga yoziling](/ariza/). Amalda ko‘p vaqt «oxirgi versiya qaysi?» degan savolga ketadi; fayl nomida sana va holat (qoralama, tasdiqlangan) yozilsa, kelishuv tezlashadi. Papka egasini va ko‘rib chiqish kunini ham yozib qo‘ying, shunda eskirgan narx yoki maket reklamaga chiqib ketmaydi.
 

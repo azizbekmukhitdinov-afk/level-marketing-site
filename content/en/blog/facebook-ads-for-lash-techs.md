@@ -82,7 +82,7 @@ The table is a starting point. Meta's interface changes often, so check button n
 
 ## From Level Marketing's experience: a small budget and a fast reply
 
-Level Marketing is a marketing agency in Tashkent, 3 years in business: 25+ specialists, more than 50 projects and more than $700,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, 3 years in business: 25+ specialists, more than 200 projects and more than $700,000 of ad budgets in Meta accounts.
 
 On a small budget the biggest loss is not in the ad but in the reply: a person writes, the master is with a client and stays silent for hours, and the person goes to another master. We answer leads within 30 minutes. For a solo master this works as a greeting message plus an auto-reply: "I am with a client, I will answer within an hour".
 

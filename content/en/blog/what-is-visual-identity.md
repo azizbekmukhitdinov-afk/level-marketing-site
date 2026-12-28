@@ -55,7 +55,7 @@ One repeating device often works harder than five decorations, because it is the
 
 ## From Level Marketing's experience: identity has to survive video
 
-We are a marketing agency in Tashkent with more than 50 projects behind us and a team of 25+ specialists in targeting, SMM, video and analytics. Identity work often stops at a logo and a business card, although customers mostly meet a brand in short videos in their feed. We produce Reels within 48 hours, and at that pace there is no time to choose fonts and colours again for every clip.
+We are a marketing agency in Tashkent with more than 200 projects behind us and a team of 25+ specialists in targeting, SMM, video and analytics. Identity work often stops at a logo and a business card, although customers mostly meet a brand in short videos in their feed. We produce Reels within 48 hours, and at that pace there is no time to choose fonts and colours again for every clip.
 
 Our advice: when you commission an identity, ask for a video kit as well, including a cover template, subtitle typeface and colour, a price plate and an end frame. We studied about 3,000 of our own ad videos, comparing hook rate, hold rate and lead cost. A video first has to stop the viewer, so we recommend not opening the first second with a large logo. If you want to check how your brand looks in the feed, [book a free audit](/en/request/). Your sign, three recent videos and your profile are enough to spot the gaps.
 

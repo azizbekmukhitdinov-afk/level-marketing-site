@@ -51,7 +51,7 @@ Xizmat shartlariga ko‘ra akkauntni boshqaga berish, sotish yoki ommaviy ochish
 
 ## Level Marketing tajribasi: ishda AI akkauntini qanday ochish kerak
 
-Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Ishimizda AI’ga oid bir narsa bor: CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan arizalarni eslatadi. Shu sababli bir qoidaga amal qilishni tavsiya qilamiz: AI vositaga mijoz ma’lumotini tashlashdan oldin kim ko‘rishi va qayerda saqlanishi bilib olinsin.
+Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Ishimizda AI’ga oid bir narsa bor: CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan arizalarni eslatadi. Shu sababli bir qoidaga amal qilishni tavsiya qilamiz: AI vositaga mijoz ma’lumotini tashlashdan oldin kim ko‘rishi va qayerda saqlanishi bilib olinsin.
 
 DeepSeek uchun amaliy tartib: kompaniya emailida alohida akkaunt, mijoz telefoni va shartnoma matni o‘rniga «Mijoz-1», «Summa-A» kabi belgilar, muhim javobni inson tekshiradi. Arizalarga javob tezligi ham muhim: biz mijozga 30 daqiqa ichida javob beramiz, bu vazifani botga to‘liq topshirib qo‘ymang. Marketing va sotuv jarayonini birga ko‘rib chiqmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

@@ -122,7 +122,7 @@ AI saves time, but it does not read 25–30 articles for you or analyse the data
 
 ## From Level Marketing's experience: education numbers
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects and over $700 000 of ad budgets managed in Meta accounts. Since the topic touches education, here are our numbers for that segment.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 200 projects and over $700 000 of ad budgets managed in Meta accounts. Since the topic touches education, here are our numbers for that segment.
 
 In education (schools, learning centres, courses, trainers) we have 25+ projects. Averages across our ad accounts (lead-form ads; these are ad numbers, not sales):
 

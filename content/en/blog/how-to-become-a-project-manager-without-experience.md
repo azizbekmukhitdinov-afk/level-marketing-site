@@ -52,7 +52,7 @@ Tools come second. A spreadsheet, a task tracker (Trello, Asana, Jira) and a sha
 
 ## From Level Marketing's experience: six stages of work
 
-Level Marketing is a three-year-old Tashkent agency with more than 25 specialists and over 50 projects completed. We work in six stages: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B.
+Level Marketing is a three-year-old Tashkent agency with more than 25 specialists and over 200 projects completed. We work in six stages: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B.
 
 Stages like these are a handy model for a project manager: each says what must be ready and who approves it. In your first exercise measure the starting point too, or you cannot show the change at the end. Keep plan and actual in neighbouring columns so delays show early. For an outside view of your marketing project plan, [book a free audit](/en/request/).
 

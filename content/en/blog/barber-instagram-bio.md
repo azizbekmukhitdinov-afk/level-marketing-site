@@ -91,7 +91,7 @@ For work showing a client's face, get consent, especially for Reels. It's easies
 
 ## From Level Marketing's experience: checking a service profile before ads
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $700 000 of ad budgets managed. We have no separate average lead cost for barbershops, so we give no numbers, only general rules.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 200 projects and over $700 000 of ad budgets managed. We have no separate average lead cost for barbershops, so we give no numbers, only general rules.
 
 First: a person from an ad or Reel opens the profile first. That is why our 6-step process starts with the brief and "point A": the profile, the booking path, reply speed. For a barber, "point A" means: does the link work, are the free slots up to date, is the price easy to find.
 

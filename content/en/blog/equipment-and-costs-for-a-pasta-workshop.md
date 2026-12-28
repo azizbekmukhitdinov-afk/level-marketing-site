@@ -50,7 +50,7 @@ Variable cost per kilogram: flour 6,200, energy 700, packaging 500, piece-rate l
 
 ## From Level Marketing's experience: getting onto the shelf
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects behind it and over 25 specialists. Our production and B2B work covers more than 10 projects, where a lead across our ad accounts averages 1.89 dollars: 1.33 in the regions, 2.18 in Tashkent. We have also worked with food and restaurant businesses, but we have no reliable average lead cost for them, so we give none.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects behind it and over 25 specialists. Our production and B2B work covers more than 10 projects, where a lead across our ad accounts averages 1.89 dollars: 1.33 in the regions, 2.18 in Tashkent. We have also worked with food and restaurant businesses, but we have no reliable average lead cost for them, so we give none.
 
 Pasta is a wholesale product, so your ad often needs to reach a shop owner or distributor rather than a home cook. State the minimum order, delivery day and terms for shops, try a call button and log every caller with a follow-up date. We can go through sales channels at a [free audit](/en/request/).
 

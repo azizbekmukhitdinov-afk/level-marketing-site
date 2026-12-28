@@ -40,7 +40,7 @@ In the last row fixed costs jump, so put that step in the plan in advance. If ea
 
 ## From Level Marketing's experience: more leads make reply speed matter
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and more than 50 projects. Raising the ad budget is the most visible part of scaling, but if the sales team cannot keep up, the money is wasted. That is why we work to a rule of replying to a lead within 30 minutes, and the AI assistant in our CRM reminds the team about leads that have not been called.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and more than 200 projects. Raising the ad budget is the most visible part of scaling, but if the sales team cannot keep up, the money is wasted. That is why we work to a rule of replying to a lead within 30 minutes, and the AI assistant in our CRM reminds the team about leads that have not been called.
 
 Before raising the budget, we advise measuring three things: how many leads a day you can handle well, how many of them reach a conversation and what one lead costs. Across our ad accounts the average lead cost differs widely by niche ($1.59 in education, $4.39 in furniture), so plan from your own numbers.
 

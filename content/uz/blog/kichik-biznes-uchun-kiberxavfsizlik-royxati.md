@@ -82,7 +82,7 @@ O‘z sohangizga mos bandni ro‘yxatga yigirma birinchi qilib yozing va unga ha
 
 ## Level Marketing tajribasi: marketing aktivlari ham himoya obyekti
 
-Level Marketing — Toshkentdagi marketing agentligi, uch yillik faoliyatimizda 50 dan ortiq loyiha bilan ishlaganmiz va jamoamizda 25 dan ortiq mutaxassis bor. Marketing ishida kirishlar ko‘p: reklama kabineti, Instagram sahifasi, sayt, analitika, CRM. Shu sabab xavfsizlik ro‘yxatiga buxgalteriya va bankdan tashqari bu aktivlarni ham kiritishni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentligi, uch yillik faoliyatimizda 200 dan ortiq loyiha bilan ishlaganmiz va jamoamizda 25 dan ortiq mutaxassis bor. Marketing ishida kirishlar ko‘p: reklama kabineti, Instagram sahifasi, sayt, analitika, CRM. Shu sabab xavfsizlik ro‘yxatiga buxgalteriya va bankdan tashqari bu aktivlarni ham kiritishni maslahat beramiz.
 
 Amaliy qoida: pudratchiga o‘z parolingizni emas, alohida ruxsat bering; shartnomada ish tugagach kirish qachon yopilishini yozing. Egasi har doim kompaniya bo‘lsin. CRM’da mijoz telefonlari saqlanadi, shuning uchun kim ko‘ra olishini va kim yuklab olishini alohida belgilang. Reklama va arizalar oqimi qanday tashkil etilganini birga ko‘rib chiqish uchun [bepul audit so‘rang](/ariza/) — biz marketing tomonini tahlil qilamiz.
 

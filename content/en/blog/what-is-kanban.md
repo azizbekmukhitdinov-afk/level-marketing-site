@@ -48,7 +48,7 @@ The rule: when a column is full, nothing new enters it until something ahead is 
 
 ## From Level Marketing's experience: an invisible queue loses leads
 
-We are a marketing agency in Tashkent with more than 25 specialists and over 50 projects. Our projects pass through six steps: brief and starting point, strategy, content, launch, optimisation, and a report on the result. That is not Kanban, but the idea is related: everyone should be able to see which stage the work is in.
+We are a marketing agency in Tashkent with more than 25 specialists and over 200 projects. Our projects pass through six steps: brief and starting point, strategy, content, launch, optimisation, and a report on the result. That is not Kanban, but the idea is related: everyone should be able to see which stage the work is in.
 
 Sales is where this matters most. Replying to a lead within 30 minutes is a standard we hold, and the AI assistant in our own CRM reminds the team about leads with no call. Our advice follows from that: build a board for sales too, and give the New enquiry column a deadline as well as a limit, so that no card waits there longer than half an hour. For naming the stages, see [CRM deal pipeline design](/en/blog/crm-deal-pipeline-design/).
 

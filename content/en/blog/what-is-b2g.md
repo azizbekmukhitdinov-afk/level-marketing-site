@@ -56,7 +56,7 @@ Illustrative example: 100 school desks. Cost 100 × 400,000 = 40,000,000 soums, 
 
 ## From Level Marketing's experience: visibility still matters
 
-Level Marketing is a three-year-old agency in Tashkent with more than 50 projects, over ten of them in B2B and manufacturing. We say it plainly: a public tender is decided by compliant documents and price, not by advertising. Our work is on the commercial side: awareness, a website, a catalogue and a flow of B2B customers.
+Level Marketing is a three-year-old agency in Tashkent with more than 200 projects, over ten of them in B2B and manufacturing. We say it plainly: a public tender is decided by compliant documents and price, not by advertising. Our work is on the commercial side: awareness, a website, a catalogue and a flow of B2B customers.
 
 Our advice is not to let tenders be your only income. A government order can be delayed or go to someone else, and commercial customers then keep the company going. Across our ad accounts a lead-form lead in B2B and manufacturing cost $1.89 on average, and a call button often works better than a form. We can review your commercial channel in a [free audit](/en/request/).
 

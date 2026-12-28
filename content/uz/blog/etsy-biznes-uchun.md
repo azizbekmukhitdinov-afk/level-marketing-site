@@ -71,7 +71,7 @@ Yana bir qoida: tavsifni xaridor so‘raydigan savollarga javob bilan boshlang. 
 
 ## Level Marketing tajribasi: hunarmand mahsulotini sotuvga tayyorlash
 
-Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yildan beri ishlaymiz; 50 dan ortiq loyihada 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Hunarmand uchun bu tajribadan chiqadigan amaliy xulosalar quyidagicha.
+Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yildan beri ishlaymiz; 200 dan ortiq loyihada 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Hunarmand uchun bu tajribadan chiqadigan amaliy xulosalar quyidagicha.
 
 Birinchidan, kanal tanlashdan oldin 6 bosqichli ketma-ketlikni o‘zingizga qo‘llang: brif va «A nuqta» (hozir nechta buyurtma, o‘rtacha chek, qaysi mahsulot yaxshi ketadi), strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va «B nuqta». Etsy ham shu ketma-ketlikka tushadi: avval maqsad raqami, keyin listing.
 

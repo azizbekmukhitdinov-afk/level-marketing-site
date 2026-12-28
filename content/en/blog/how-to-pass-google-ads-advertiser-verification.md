@@ -79,7 +79,7 @@ If the account type turns out to be wrong, fix it before uploading, because the 
 
 ## From Level Marketing's experience: decide who owns the account
 
-Level Marketing is a Tashkent marketing agency with 3 years of work, more than 25 specialists and over 50 projects. Our six-step process opens with a brief and a clear starting point. That is where we advise putting verification: before anyone writes ad copy, note who has admin access, whose payments profile is used, where the registration document is and whether your industry needs a permit.
+Level Marketing is a Tashkent marketing agency with 3 years of work, more than 25 specialists and over 200 projects. Our six-step process opens with a brief and a clear starting point. That is where we advise putting verification: before anyone writes ad copy, note who has admin access, whose payments profile is used, where the registration document is and whether your industry needs a permit.
 
 If a contractor runs your ads, do not pass documents around in chats; let a responsible employee upload them in the account. In the monthly review, look at account notifications as well as cost per enquiry, because an ignored requirement with a deadline can stop a campaign that was doing well. Writing these duties down with a named owner saves days of searching later. We can look at your starting point in a [free audit](/en/request/).
 

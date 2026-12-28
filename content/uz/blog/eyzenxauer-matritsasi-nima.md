@@ -51,7 +51,7 @@ Hisob: agar egasi 3-kvadrat ishlarga haftasiga 8 soat sarflab, bir soatini shart
 
 ## Level Marketing tajribasi: arizalar va ustuvorlik
 
-Level Marketing — Toshkentdagi marketing agentligi; 50 dan ortiq loyihada ishlaganmiz va 700 000 dollardan ko‘proq reklama byudjetini boshqarganmiz. Reklama ishlayotgan biznesda birinchi kvadrat ko‘pincha yangi lidlardir: puli to‘langan ariza javobsiz qolsa, keyingi kvadratlarda nima qilinayotgani muhim bo‘lmay qoladi. Shuning uchun bizda arizaga 30 daqiqa ichida javob berish qoidasi bor, CRM’dagi AI yordamchi esa qo‘ng‘iroq qilinmagan lidlarni eslatadi.
+Level Marketing — Toshkentdagi marketing agentligi; 200 dan ortiq loyihada ishlaganmiz va 700 000 dollardan ko‘proq reklama byudjetini boshqarganmiz. Reklama ishlayotgan biznesda birinchi kvadrat ko‘pincha yangi lidlardir: puli to‘langan ariza javobsiz qolsa, keyingi kvadratlarda nima qilinayotgani muhim bo‘lmay qoladi. Shuning uchun bizda arizaga 30 daqiqa ichida javob berish qoidasi bor, CRM’dagi AI yordamchi esa qo‘ng‘iroq qilinmagan lidlarni eslatadi.
 
 Ikkinchi kvadratga esa strategiya, kontent va hisobot tahlilini qo‘yish kerak. 6 bosqichli jarayonimizda strategiya ishga tushirishdan oldin turadi: avval reja va faktning boshlang‘ich nuqtasi belgilanadi, keyin reklama yoqiladi.
 

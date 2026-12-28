@@ -65,7 +65,7 @@ A minimal order for moving to a work chat:
 
 ## From Level Marketing's experience: what is left after a meeting
 
-We present the monthly report to a client in person in their office, so we know well that a meeting's result has to turn into a clear decision on paper. Level Marketing is a marketing agency in Tashkent, 3 years in business, with 25+ specialists and more than 50 projects.
+We present the monthly report to a client in person in their office, so we know well that a meeting's result has to turn into a clear decision on paper. Level Marketing is a marketing agency in Tashkent, 3 years in business, with 25+ specialists and more than 200 projects.
 
 Practical rules for meetings and chats:
 

@@ -37,7 +37,7 @@ Most small companies should try RAG, or simply uploading a file, first.
 
 ## From Level Marketing's experience: a knowledge base starts with customer questions
 
-Level Marketing is a marketing agency in Tashkent with more than 30 brands trusting us and over 50 projects. With every client we start from a brief and a clear starting point, then move to strategy. We advise the same order for a knowledge base: collect what customers really ask before choosing the technology.
+Level Marketing is a marketing agency in Tashkent with more than 30 brands trusting us and over 200 projects. With every client we start from a brief and a clear starting point, then move to strategy. We advise the same order for a knowledge base: collect what customers really ask before choosing the technology.
 
 Across our ad accounts the average lead-form cost is $1.59 in education and $0.49 for clinics. Each lead asks about price, address and schedule; if the answer comes from an outdated file, interest you paid for fades. Give every document an owner and an update date, and put a new price into the base the same day. Speed counts too: our standard is to reply to a lead within 30 minutes.
 

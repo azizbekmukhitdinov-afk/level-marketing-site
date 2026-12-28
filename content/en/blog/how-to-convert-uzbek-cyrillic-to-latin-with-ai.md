@@ -48,7 +48,7 @@ Send long texts in portions of one or two pages. With a large file a model may s
 
 ## From Level Marketing's experience: one ad, two scripts
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects behind it and 30+ brands that trust us. Across our ad accounts, a Tashkent-only audience costs more than a country-wide one in most niches: for courses a lead is $1.58 in the capital and $0.55 nationwide. If you advertise nationwide in such a niche, your text may be read by people used to different scripts.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects behind it and 30+ brands that trust us. Across our ad accounts, a Tashkent-only audience costs more than a country-wide one in most niches: for courses a lead is $1.58 in the capital and $0.55 nationwide. If you advertise nationwide in such a niche, your text may be read by people used to different scripts.
 
 Our practical advice: approve one main version of the advert first, then transliterate it and ask a few people to read it. Do not guess whether Cyrillic or Latin will perform better. Test both on a small budget and compare the cost per lead. We can discuss what fits your niche in a [free audit](/en/request/).
 

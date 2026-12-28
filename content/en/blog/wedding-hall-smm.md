@@ -89,7 +89,7 @@ Decision rule: decide in advance who answers DMs. Even if an agency or freelance
 
 ## From Level Marketing's experience: how SMM for a hall is assembled
 
-We are a marketing agency in Tashkent, three years old, with more than 25 specialists (ads, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. We have worked with more than 10 restaurant, food and hotel businesses; a wedding hall is close to that circle, since booking is made in advance and the guest's impression decides everything.
+We are a marketing agency in Tashkent, three years old, with more than 25 specialists (ads, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta ad accounts. We have worked with more than 10 restaurant, food and hotel businesses; a wedding hall is close to that circle, since booking is made in advance and the guest's impression decides everything.
 
 Three rules come out of that practice. First, the work follows six steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. For a hall, point A is usually «how many free dates a month and how many tours», and point B is the dates actually booked.
 

@@ -88,7 +88,7 @@ For more on local promotion read [Local SEO: ranking in local search and on maps
 
 ## From Level Marketing's experience: a website and ads for a clinic
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta accounts. We have worked with more than 15 medical projects, so we know that a website starts working after the ad. An ad or lead form creates an enquiry; the website turns it into a booking.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 200 projects and over $700,000 of ad budgets in Meta accounts. We have worked with more than 15 medical projects, so we know that a website starts working after the ad. An ad or lead form creates an enquiry; the website turns it into a booking.
 
 Across our ad accounts, the average cost of a lead-form lead in clinics and medicine is about $0.49 (roughly 132,000 leads, ≈ $65,000 spend); for dentistry the data is thinner, averaging $1.71, and a rule of thumb for Tashkent is ≈ $2. These are ad numbers, not sales. One useful conclusion follows: even a cheap lead is easily lost to a sluggish website or a late reply.
 

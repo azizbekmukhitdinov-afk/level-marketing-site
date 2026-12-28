@@ -58,7 +58,7 @@ Important: do not assume which specific service runs on AI until you have seen i
 
 ## From Level Marketing's experience: reply speed defines service quality
 
-In a public service and in business alike, the customer notices one thing: how long it took to get an answer. Level Marketing is a marketing agency in Tashkent: three years in the market, 25+ specialists, 30+ brands trust us, and we have delivered more than 50 projects.
+In a public service and in business alike, the customer notices one thing: how long it took to get an answer. Level Marketing is a marketing agency in Tashkent: three years in the market, 25+ specialists, 30+ brands trust us, and we have delivered more than 200 projects.
 
 For us, speed is set by routine. We reply to a lead within 30 minutes, present the monthly report to the client in person at their office, produce Reels in 48 hours, and our specialists' bonus depends on the client renewing. That link points people at results rather than at mechanically "closing a task". AI in public services works the same way: a chat assistant speeds up the first reply, but responsibility and the final decision stay with a person.
 

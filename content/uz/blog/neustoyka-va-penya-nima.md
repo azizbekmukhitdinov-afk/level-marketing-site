@@ -52,7 +52,7 @@ Shu stavkada chegaraga 125-kunda yetiladi (20 000 000 ÷ 160 000). Undan keyin p
 
 ## Level Marketing tajribasi: muddatlarni yozma kelishish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qilganmiz. Marketing xizmatida kechikish ikki tomonlama bo‘ladi: ijrochi materialni, buyurtmachi esa tasdiq yoki to‘lovni kechiktirishi mumkin. Shuning uchun maslahatimiz: shartnomada faqat penya stavkasini emas, har bir bosqichning muddatini va kim nimani necha kunda tasdiqlashini yozing.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 200 dan ortiq loyiha qilganmiz. Marketing xizmatida kechikish ikki tomonlama bo‘ladi: ijrochi materialni, buyurtmachi esa tasdiq yoki to‘lovni kechiktirishi mumkin. Shuning uchun maslahatimiz: shartnomada faqat penya stavkasini emas, har bir bosqichning muddatini va kim nimani necha kunda tasdiqlashini yozing.
 
 Bizning ish tartibimiz olti bosqichdan iborat: brif, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot. Reels 48 soatda tayyorlanadi, oylik hisobot esa mijoz ofisida shaxsan taqdim etiladi. Bunday aniq nuqtalar bahsni kamaytiradi: kechikish bo‘lganmi yoki yo‘qmi, sanaga qarab ko‘rinadi.
 

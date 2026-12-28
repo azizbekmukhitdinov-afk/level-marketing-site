@@ -52,7 +52,7 @@ If a buyer speaks sharply in the group, have one employee write to them separate
 
 ## From Level Marketing's experience: a tidy group is part of service
 
-Level Marketing is a marketing agency in Tashkent: three years, over 25 specialists, the trust of more than 30 brands and more than 50 projects. We consider replying to a lead within 30 minutes important.
+Level Marketing is a marketing agency in Tashkent: three years, over 25 specialists, the trust of more than 30 brands and more than 200 projects. We consider replying to a lead within 30 minutes important.
 
 We suggest the same principle for groups: the faster spam and abuse are removed, the less annoyed the customer who asked a question. Write down in advance who gets removed and when, and give moderators the same rules. Do not confuse an unhappy customer with a spammer; removing them does not solve the problem, only moves it elsewhere. Set a duty rota too: spam is heavier in the evenings and at weekends, and everyone should know who watches then. In a group with no owner one advert can stay for hours. To look together at how the group affects sales, [book a free audit](/en/request/).
 

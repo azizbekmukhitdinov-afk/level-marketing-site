@@ -45,7 +45,7 @@ Bu O‘zbekiston uchun asosiy cheklov: mahalliy auditoriya uchun Telegram kanal 
 
 ## Level Marketing tajribasi: vosita kontentni yaratmaydi, jarayon yaratadi
 
-Rejalashtirish vositasi kontent o‘rniga ishlamaydi. Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend, 50 dan ortiq loyiha. Shu tajribadan SMM bo‘yicha amaliy qoidalar:
+Rejalashtirish vositasi kontent o‘rniga ishlamaydi. Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend, 200 dan ortiq loyiha. Shu tajribadan SMM bo‘yicha amaliy qoidalar:
 
 - **Hisobotni mijoz ko‘ziga ko‘rsating.** Biz oylik hisobotni mijozning ofisida shaxsan taqdim etamiz. Tahlil jadvalidagi raqam mijozga tushunarli bo‘lmasa, uni PDF sifatida jo‘natish yetmaydi. Hootsuite kabi vositalar raqamni beradi, izohni siz berasiz.
 - **Reja amalda bajarilsin.** Strategiya «reja va haqiqat»ni solishtirishdan iborat: kalendarda nima rejalashtirilgan va nima chiqqan. Kalendar vositasi buni ko‘rsatadi, lekin kimdir har hafta ko‘rib chiqishi shart.

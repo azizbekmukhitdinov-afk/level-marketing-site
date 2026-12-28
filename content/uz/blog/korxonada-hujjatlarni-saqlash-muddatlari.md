@@ -44,7 +44,7 @@ Elektron hujjatlar uchun ham papka, mas’ul va zaxira nusxani belgilang.
 
 ## Level Marketing tajribasi: reklama materiallarini yig‘ib boring
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, asoschimiz Aziz Muxitdinovning marketingda 6 yillik tajribasi bor, 50 dan ortiq loyiha qilganmiz. O‘z reklama videolarimizning taxminan 3 000 tasini o‘rganib chiqqanmiz: matnini yozib, ko‘rsatkichlarini solishtirganmiz. Shu tajribadan maslahat: har bir e’lonni sanasi, matni va natijasi bilan saqlang.
+Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, asoschimiz Aziz Muxitdinovning marketingda 6 yillik tajribasi bor, 200 dan ortiq loyiha qilganmiz. O‘z reklama videolarimizning taxminan 3 000 tasini o‘rganib chiqqanmiz: matnini yozib, ko‘rsatkichlarini solishtirganmiz. Shu tajribadan maslahat: har bir e’lonni sanasi, matni va natijasi bilan saqlang.
 
 Bu nafaqat qonuniy muddat uchun: qaysi reklama ishlaganini eslab qolasiz. Reklama arxivingiz va natijalarni bepul auditda birga ko‘rib chiqamiz: [ariza qoldiring](/ariza/). Huquqiy muddatlar bo‘yicha buxgalter yoki yuristdan so‘rang. Shuningdek [reklama to‘g‘risidagi qonun](/blog/reklama-togrisidagi-qonun/) va [biznes reglamentlari](/blog/biznes-reglamentlari/) foydali.
 

@@ -48,7 +48,7 @@ Creating, renaming and closing topics requires the right permission; see [Telegr
 
 ## From Level Marketing's experience: every question has a place
 
-A word about who is advising: Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists in targeting, SMM, video and analytics and over 50 projects.
+A word about who is advising: Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists in targeting, SMM, video and analytics and over 200 projects.
 
 Our advice: build topics around customer questions and name them in members’ words, not department names. A «Prices and orders» section lets the sales person spot buyers quickly. Give each topic one owner; we favour replying to leads within 30 minutes. Review monthly, close dead sections and turn repeated questions into content, which is where optimisation starts in our six-step process.
 

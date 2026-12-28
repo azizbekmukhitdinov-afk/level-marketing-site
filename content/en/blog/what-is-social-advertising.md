@@ -49,7 +49,7 @@ Do not use figures without a source. Fear grabs attention fast but can make peop
 
 ## From Level Marketing's experience: testing the message
 
-In both social and sales videos the hardest part is the opening. We are a marketing agency in Tashkent; we have taken part in more than 50 projects and managed over $700,000 in ad budgets in Meta ad accounts. We transcribed around 3,000 of our own ad videos and compared hold rate and cost per lead.
+In both social and sales videos the hardest part is the opening. We are a marketing agency in Tashkent; we have taken part in more than 200 projects and managed over $700,000 in ad budgets in Meta ad accounts. We transcribed around 3,000 of our own ad videos and compared hold rate and cost per lead.
 
 That leads to a practical tip: squeeze the message into one sentence and test two or three openings on a small budget. Count the desired action rather than views: a registration, a call, a donated book. In our six-step process the task and starting point are written down first and the result is compared with the plan at the end, which helps a social campaign too. We can discuss channels for your project in a [free audit](/en/request/).
 

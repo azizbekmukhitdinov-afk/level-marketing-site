@@ -74,7 +74,7 @@ Label a template a "general sample", not "legally correct": every case is indivi
 
 ## From Level Marketing's experience: legal services and expert personal brands
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, more than 30 brands and more than 50 projects. We have worked on more than 5 legal, accounting and business-service projects and on more than 5 more for experts' personal brands. We do not quote lead costs for lawyers: there is too little data, and for a lawyer lead quality matters more than its price.
+Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, more than 30 brands and more than 200 projects. We have worked on more than 5 legal, accounting and business-service projects and on more than 5 more for experts' personal brands. We do not quote lead costs for lawyers: there is too little data, and for a lawyer lead quality matters more than its price.
 
 Lessons from practice:
 

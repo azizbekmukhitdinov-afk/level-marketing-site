@@ -59,7 +59,7 @@ Biznes uchun xulosa: strimerni tanlayotganda uning Affiliate yoki Partner ekani 
 
 ## Level Marketing tajribasi: kichik auditoriyadan o‘lchanadigan lidgacha
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan. Elektronika va asbob-uskuna do‘konlari bo‘yicha reklama kabinetlarimizdagi o‘rtacha ko‘rsatkichlar quyida; ular strimerga to‘lanadigan pulni baholashda taqqoslash uchun asos bo‘ladi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan. Elektronika va asbob-uskuna do‘konlari bo‘yicha reklama kabinetlarimizdagi o‘rtacha ko‘rsatkichlar quyida; ular strimerga to‘lanadigan pulni baholashda taqqoslash uchun asos bo‘ladi.
 
 | Ko‘rsatkich | Qiymat |
 |---|---|

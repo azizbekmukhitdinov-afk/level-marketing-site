@@ -61,7 +61,7 @@ Once a day is often enough and spares the site.
 
 ## From Level Marketing's experience: collect data for a decision
 
-Level Marketing is a marketing agency in Tashkent with three years of work and more than 50 projects. We do not offer Browse AI services, but we are clear about analysis: we compared about 3,000 of our own ad videos and derived rules on length and openings.
+Level Marketing is a marketing agency in Tashkent with three years of work and more than 200 projects. We do not offer Browse AI services, but we are clear about analysis: we compared about 3,000 of our own ad videos and derived rules on length and openings.
 
 So before collecting thousands of rows, write down which decision they will change. Across our ad accounts the average Meta lead-form cost is $0.39 for electronics and tool stores, and $0.16 to $0.47 with instalments. These are ad figures, not sales. The offer terms often matter more than price alone. If data never changes a decision, stop collecting it. To go through your metrics, [request a free audit](/en/request/). Review that after the first month.
 

@@ -156,7 +156,7 @@ Check: do not copy anyone's text, only analyse it. Count the numbers yourself: m
 
 ## From Level Marketing's experience: the price of a customer outside the listing
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets managed in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 200+ projects and more than $700,000 of ad budgets managed in Meta ad accounts.
 
 What our numbers give a marketplace seller: knowing what a customer costs in your own channel (Instagram, Telegram, a site). Across our ad accounts, lead-form ads cost on average per lead:
 

@@ -54,7 +54,7 @@ Kesish belgilarini faqat bosmaxona so‘rasa qo‘shing. Boshqa dasturlarda ham 
 
 ## Level Marketing tajribasi: aniq topshiriq vaqtni tejaydi
 
-Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi va 50 dan ortiq loyiha. Ish jarayonimiz brif bosqichidan boshlanadi, keyin strategiya va kontent keladi. Bosma materialda ham shu mantiq foydali: maqsad, auditoriya va o‘lcham yozilmasdan boshlangan maket ko‘pincha qayta ishlanadi.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi va 200 dan ortiq loyiha. Ish jarayonimiz brif bosqichidan boshlanadi, keyin strategiya va kontent keladi. Bosma materialda ham shu mantiq foydali: maqsad, auditoriya va o‘lcham yozilmasdan boshlangan maket ko‘pincha qayta ishlanadi.
 
 Maslahatimiz: brifda bitta asosiy xabar, bitta chaqiruv va o‘lchash usulini yozing, masalan alohida QR kod yoki promokod. Keyin flayerdan kelgan odamni CRMda manba bilan belgilang va reklamadagi lidlar kabi 30 daqiqa ichida javob bering. Oflayn material natijasini qanday o‘lchash [Oflayn reklama natijasini o‘lchash: QR, promokod va CRM](/blog/oflayn-reklama-natijasi/) maqolasida.
 

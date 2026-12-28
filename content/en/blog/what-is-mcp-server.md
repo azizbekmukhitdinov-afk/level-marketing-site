@@ -75,7 +75,7 @@ A person reviews the result before publishing. This works where the official pro
 
 ## From Level Marketing's experience: on connections and process
 
-We are a marketing agency in Tashkent, working for 3 years: more than 50 projects and over $700,000 of ad budgets in Meta ad accounts. More than 25 specialists (targeting, SMM, video, analytics) work with leads and reports every day, so we see MCP not as "technology" but as a **way to shorten a process**.
+We are a marketing agency in Tashkent, working for 3 years: more than 200 projects and over $700,000 of ad budgets in Meta ad accounts. More than 25 specialists (targeting, SMM, video, analytics) work with leads and reports every day, so we see MCP not as "technology" but as a **way to shorten a process**.
 
 We have a practical rule: process first, connection second. Our work has six steps: brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B. If it is unclear where a lead lands, who calls and when the report comes out, an AI will speed up that mess, not fix it.
 

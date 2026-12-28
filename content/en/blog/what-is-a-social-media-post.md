@@ -52,7 +52,7 @@ The first hours after publishing matter, so whoever answers should be free then.
 
 ## From Level Marketing's experience: what to measure
 
-We are a marketing agency in Tashkent, 3 years old, with more than 25 specialists and over 50 projects behind us. We transcribed about 3,000 of our own ad videos and compared openings, retention and lead cost. Our advice from that work: the most valuable part of a post is the first line or first frame, so write it first, not last, and prepare 2–3 versions.
+We are a marketing agency in Tashkent, 3 years old, with more than 25 specialists and over 200 projects behind us. We transcribed about 3,000 of our own ad videos and compared openings, retention and lead cost. Our advice from that work: the most valuable part of a post is the first line or first frame, so write it first, not last, and prepare 2–3 versions.
 
 Second, give each post one metric. A useful post is judged by saves, a sales post by messages and enquiries, a conversation post by comments. In furniture and interiors, the average lead costs $4.39 across our ad accounts, while a message in Direct costs about $1.20. These are advertising figures, not sales, but they help when choosing a call to action: a small step is cheaper. We can look through your content in a [free audit](/en/request/).
 

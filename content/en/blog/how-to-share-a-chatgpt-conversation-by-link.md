@@ -41,7 +41,7 @@ Deleting a link does not delete the original chat. Deleting the chat removes its
 
 ## From Level Marketing's experience: what to send a client
 
-Our agency in Tashkent has worked on more than 50 projects, and we present the monthly report in person at the client's office. Hence our advice: do not forward an AI-assisted draft as a link; move the result into a clean document.
+Our agency in Tashkent has worked on more than 200 projects, and we present the monthly report in person at the client's office. Hence our advice: do not forward an AI-assisted draft as a link; move the result into a clean document.
 
 The reason is simple. A conversation keeps discarded versions, internal remarks and sometimes a budget or a phone number, while the client needs one text to approve. Keep links for the team, when you want to show a prompt or how a solution was reached, because a colleague can continue the same chat in their own account. Delete the link when the task is over.
 

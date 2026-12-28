@@ -44,7 +44,7 @@ Video tayyor bo‘lgach, natija kartasidagi yuklab olish belgisini bosing. Andro
 
 ## Level Marketing tajribasi: telefonda sinab, ishni tekshiring
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. O‘zimizning reklama videolarimizdan taxminan 3 000 tasini o‘rganganmiz: videoning birinchi soniyalari va uzunligi haqidagi qoidalarimiz shundan chiqqan.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. O‘zimizning reklama videolarimizdan taxminan 3 000 tasini o‘rganganmiz: videoning birinchi soniyalari va uzunligi haqidagi qoidalarimiz shundan chiqqan.
 
 Maslahatimiz: AI bilan olingan klipni reklamaga qo‘yishdan oldin uni mahsulot surati bilan solishtiring. Rang, logotip yoki yozuv o‘zgarsa, mijoz aldanganini his qiladi. Bir xil mahsulotni oddiy telefon videosi bilan ham suratga oling va qaysi biri ko‘proq ariza keltirishini o‘lchang.
 

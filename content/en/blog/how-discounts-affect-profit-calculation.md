@@ -47,7 +47,7 @@ A dash means the discount consumed the whole margin. In Excel, with margins in c
 
 ## From Level Marketing's experience: count the discount with the ads
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects. Advertising usually grows along with a discount, so we advise counting both together: divide ad spend by units sold and subtract it from unit margin.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects. Advertising usually grows along with a discount, so we advise counting both together: divide ad spend by units sold and subtract it from unit margin.
 
 Do not judge a promotion by the number of leads. Across our accounts, lead cost for electronics and tool stores with instalments ranged from $0.16 to $0.47, averaging $0.39, and a lead is not a sale. Record units actually sold and the margin that remains. For a plan, request a [free audit](/en/request/).
 

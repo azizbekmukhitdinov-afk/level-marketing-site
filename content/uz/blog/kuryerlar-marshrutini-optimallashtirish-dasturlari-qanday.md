@@ -45,7 +45,7 @@ Mijoz telefoni va manzili shaxsiy ma’lumot: xizmatga faqat keraklisini yuborin
 
 ## Level Marketing tajribasi: yetkazish va murojaat bir rejada
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, biz 50 dan ortiq loyihada ishlaganmiz. Ishimizda vaqt me’yori bor: murojaatga 30 daqiqa ichida javob berish. Yetkazish rejasi ham shunday aniq bo‘lsa, mijozga aytilgan vaqt oraliq bo‘lib chiqadi. Kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida Meta lid-forma murojaati o‘rtacha $0,39 turgan; ko‘p yo‘nalishlarda Toshkentga yo‘naltirilgan auditoriya butun mamlakatga nisbatan qimmatroq (tibbiyot istisno).
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, biz 200 dan ortiq loyihada ishlaganmiz. Ishimizda vaqt me’yori bor: murojaatga 30 daqiqa ichida javob berish. Yetkazish rejasi ham shunday aniq bo‘lsa, mijozga aytilgan vaqt oraliq bo‘lib chiqadi. Kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida Meta lid-forma murojaati o‘rtacha $0,39 turgan; ko‘p yo‘nalishlarda Toshkentga yo‘naltirilgan auditoriya butun mamlakatga nisbatan qimmatroq (tibbiyot istisno).
 
 Maslahat: reklama auditoriyasini kengaytirishdan oldin yetkazish hududi va muddatini tekshiring: viloyatdan kelgan arizaga yetkaza olmasangiz, pul behuda ketadi. Buni rejalashtirish uchun [bepul auditga ariza qoldiring](/ariza/).
 

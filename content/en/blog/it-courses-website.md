@@ -76,7 +76,7 @@ Button texts you can copy: "Book a trial lesson", "Get the programme and prices"
 
 ## From Level Marketing's experience: what shows up when ads lead to a course site
 
-Level Marketing is a Tashkent marketing agency, 3 years in business, with over $700,000 of Meta ad budgets managed across more than 50 projects. In education we have 25+ projects.
+Level Marketing is a Tashkent marketing agency, 3 years in business, with over $700,000 of Meta ad budgets managed across more than 200 projects. In education we have 25+ projects.
 
 What our ad accounts show for education and courses (lead-form ads, all periods to November 2026):
 

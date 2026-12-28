@@ -66,7 +66,7 @@ Look at row seven: it is the screen people forget most often. For more on the or
 
 ## From Level Marketing's experience: start the prototype from the traffic source
 
-Level Marketing is a marketing agency in Tashkent. We are three years old, have more than 25 specialists and have worked on over 50 projects. Our process has six steps: brief and starting point, a strategy with planned and actual figures, content, launch, optimisation, then a report on where you ended up.
+Level Marketing is a marketing agency in Tashkent. We are three years old, have more than 25 specialists and have worked on over 200 projects. Our process has six steps: brief and starting point, a strategy with planned and actual figures, content, launch, optimisation, then a report on where you ended up.
 
 That shapes our advice on prototypes: write into the brief where the visitor comes from and what they should do. Across our Meta ad accounts, the average cost of a lead-form lead is about $1.59 in education and $4.39 in furniture and interiors. These are advertising figures, not sales, but the conclusion is plain: every enquiry costs money, so the form and the screen after it deserve testing while they are still a prototype. Reply speed is part of the path too; we answer our leads within 30 minutes.
 

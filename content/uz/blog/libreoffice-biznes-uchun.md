@@ -70,7 +70,7 @@ Raqamlar uchun Calc varag‘i, xulosa uchun Impress’da uchta slayd, ikkalasini
 
 ## Level Marketing tajribasi: mijoz haqiqatan ochadigan fayllar
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha bilan. Oylik hisobotimiz mijoz ofisida shaxsan taqdim etiladi. Siz ham mijozga boradigan fayllar istalgan kompyuterda ochilishi va toza chop etilishiga ishonch hosil qiling.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha bilan. Oylik hisobotimiz mijoz ofisida shaxsan taqdim etiladi. Siz ham mijozga boradigan fayllar istalgan kompyuterda ochilishi va toza chop etilishiga ishonch hosil qiling.
 
 Buni o‘z fayllaringiz uchun qoidaga aylantiring: kompaniyadan chiqadigan hamma narsa (narx taklifi, hisobot, shartnoma loyihasi) PDF bo‘lib ketsin. Tahrirlanadigan fayllarni (.docx, .xlsx, .odt, .ods) jamoa ichida saqlang. Shunda "jo‘natuvchi qaysi dasturda yozgan" degan savol mijoz uchun ahamiyatini yo‘qotadi.
 

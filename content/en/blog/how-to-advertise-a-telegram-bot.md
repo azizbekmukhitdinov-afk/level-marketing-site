@@ -69,7 +69,7 @@ Post A brought more people, but leads are cheaper with B. So the money moves to 
 
 ## From Level Marketing's experience: the reply after the bot
 
-We are a marketing agency in Tashkent with more than 25 specialists and over 50 projects. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. A bot has the same weak spot: someone leaves a request and nobody answers.
+We are a marketing agency in Tashkent with more than 25 specialists and over 200 projects. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. A bot has the same weak spot: someone leaves a request and nobody answers.
 
 That is why we aim to reply to a lead within 30 minutes. Before launch, decide where requests land and who answers, or ad money disappears into silence. For our work with a Telegram audience see [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/). We will look at your bot advertising for free: [send a request](/en/request/).
 

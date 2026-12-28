@@ -76,7 +76,7 @@ Study versions of prompts for English practice: [AI prompts for learning English
 
 ## From Level Marketing's experience: education and AI
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; 30+ brands trust us, and we have run more than 50 projects and managed over $700,000 of ad budgets. In education we have 25+ projects: schools, learning centres, courses and trainers.
+Level Marketing is a marketing agency in Tashkent, 3 years old; 30+ brands trust us, and we have run more than 200 projects and managed over $700,000 of ad budgets. In education we have 25+ projects: schools, learning centres, courses and trainers.
 
 Average figures across our Meta ad accounts (lead-form ads); these are ad numbers, not sales:
 

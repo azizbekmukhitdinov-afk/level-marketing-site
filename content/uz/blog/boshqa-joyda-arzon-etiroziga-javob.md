@@ -63,7 +63,7 @@ Yorliqdagi farq 600 000 so‘m sizga qarshi edi, umumiy hisobda esa 280 000 so�
 
 ## Level Marketing tajribasi: narx taqqoslashi reklamadan boshlanadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yilda 50 dan ortiq loyiha bilan ishladik va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqardik. Mebel va uy tovarlari bo‘yicha lid-forma reklamalarimizda taxminan 4 600 ta ariza o‘rtacha 4,39 dollardan tushgan; tayyor mebel va matraslarda esa oraliq 0,2–3 dollar. Bu reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yilda 200 dan ortiq loyiha bilan ishladik va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqardik. Mebel va uy tovarlari bo‘yicha lid-forma reklamalarimizda taxminan 4 600 ta ariza o‘rtacha 4,39 dollardan tushgan; tayyor mebel va matraslarda esa oraliq 0,2–3 dollar. Bu reklama raqamlari, sotuv emas.
 
 Ulardan amaliy xulosa chiqadi: har bir ariza uchun pul to‘langan, shuning uchun «u yerda arzon ekan» degan gapda suhbatni yopib yuborish qimmatga tushadi. Maslahatimiz: reklama matnida narxga nima kirishini oldindan yozing, sotuvchiga taqqoslash jadvalini bering va e’tirozlarni CRMda belgilang. Haftada bir marta qaysi raqobat taklifi ko‘p tilga olinayotganini ko‘rib chiqing. Sotuv va reklama qayerda uzilayotganini [bepul audit](/ariza/)da birga ko‘rib chiqishimiz mumkin.
 

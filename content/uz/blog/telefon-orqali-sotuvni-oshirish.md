@@ -43,7 +43,7 @@ Birinchi 20 soniyada mijoz uch narsani tushunishi kerak: kim qo‘ng‘iroq qily
 
 ## Level Marketing tajribasi: tez javob va o‘tkazib yuborilgan lidlar
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyihada qatnashganmiz. Telefon sotuvi ko‘pincha reklamadan keyin boshlanadi, shuning uchun biz arizaga 30 daqiqa ichida javob berishni qoida qilib olganmiz. O‘z CRM tizimimizda sun’iy intellekt yordamchisi sotuv qo‘ng‘iroqlari sifatini tekshiradi va hali qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyihada qatnashganmiz. Telefon sotuvi ko‘pincha reklamadan keyin boshlanadi, shuning uchun biz arizaga 30 daqiqa ichida javob berishni qoida qilib olganmiz. O‘z CRM tizimimizda sun’iy intellekt yordamchisi sotuv qo‘ng‘iroqlari sifatini tekshiradi va hali qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatadi.
 
 Bundan olinadigan amaliy xulosa: menejerning xotirasiga tayanmang. Har bir ariza tizimda ko‘rinsin, unga mas’ul odam va muddat biriktirilsin, muddati o‘tgani alohida ro‘yxatga tushsin. Rahbar haftada bir marta kamida besh suhbatni eshitib, bitta aniq narsani tuzatishni maslahat beramiz. Reklama va sotuv bo‘limi o‘rtasida qayerda lid yo‘qolayotganini bilmasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

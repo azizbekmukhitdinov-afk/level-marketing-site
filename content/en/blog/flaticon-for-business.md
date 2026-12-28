@@ -89,7 +89,7 @@ If you need more than 100 icons on a permanent basis, consider having your own s
 
 ## From Level Marketing's experience: an icon is not proof
 
-Level Marketing has 25+ specialists, more than 30 brands trust us, and we have run over 50 projects. The "Advantages" block on a site must answer one question: why should the client pick you. An icon does not answer it; it only catches the eye. The answer comes from a number.
+Level Marketing has 25+ specialists, more than 30 brands trust us, and we have run over 200 projects. The "Advantages" block on a site must answer one question: why should the client pick you. An icon does not answer it; it only catches the eye. The answer comes from a number.
 
 The practical rule: add a number and a period to the icon, using your own real facts.
 

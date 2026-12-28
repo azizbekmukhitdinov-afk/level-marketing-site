@@ -47,7 +47,7 @@ Check announcements on the provider's own website or official channel. For state
 
 ## From Level Marketing's experience: goals and reporting
 
-We are a marketing agency in Tashkent, three years old, with more than 25 specialists and over 50 projects. We do not award grants or write grant applications for clients, but the logic of our work closely resembles a grant project.
+We are a marketing agency in Tashkent, three years old, with more than 25 specialists and over 200 projects. We do not award grants or write grant applications for clients, but the logic of our work closely resembles a grant project.
 
 Every project goes through six steps: brief and point A, strategy with a plan, content, launch, optimisation, and a report with point B. A grant form asks the same things: where you are now, where you want to be, and which indicator will prove it.
 

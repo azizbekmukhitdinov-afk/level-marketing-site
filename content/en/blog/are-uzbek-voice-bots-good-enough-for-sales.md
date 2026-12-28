@@ -54,7 +54,7 @@ Illustrative example: if 24 of 30 calls capture everything correctly, success is
 
 ## From Level Marketing's experience: script first, bot second
 
-Level Marketing is a three-year-old marketing agency in Tashkent that has run more than 50 projects. The AI assistant in our CRM checks sales call quality and reminds us about leads with no call. In education, the average lead in our ad accounts costs $1.59, $1.27 in Tashkent and $2.13 in the regions, and each muddled or missed conversation wastes that money. Before a bot, record a strong operator's calls, turn the questions and answers into a script and test the bot only within it. We can review lead handling and advertising together [in a free audit](/en/request/).
+Level Marketing is a three-year-old marketing agency in Tashkent that has run more than 200 projects. The AI assistant in our CRM checks sales call quality and reminds us about leads with no call. In education, the average lead in our ad accounts costs $1.59, $1.27 in Tashkent and $2.13 in the regions, and each muddled or missed conversation wastes that money. Before a bot, record a strong operator's calls, turn the questions and answers into a script and test the bot only within it. We can review lead handling and advertising together [in a free audit](/en/request/).
 
 Listen to the test results with your salespeople: they notice irritation in a caller's voice faster than a spreadsheet does.
 

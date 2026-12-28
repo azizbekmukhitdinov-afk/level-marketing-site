@@ -70,7 +70,7 @@ Twelve months of service is 1,200,000 soums and the device is bought once. A vir
 
 ## From Level Marketing's experience: the till and the ad report
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects. The first question about shop advertising is what a person who came from the ad bought. We advise adding a simple "source" column next to the receipt number: the seller asks how they heard about you. Then lead cost and sales sit in one table. An example of work with a retail outlet is the [iComfort case](/en/blog/case-icomfort/). We can set up the measurement plan together in a [free audit](/en/request/).
+We are a marketing agency in Tashkent, three years old, with more than 200 projects. The first question about shop advertising is what a person who came from the ad bought. We advise adding a simple "source" column next to the receipt number: the seller asks how they heard about you. Then lead cost and sales sit in one table. An example of work with a retail outlet is the [iComfort case](/en/blog/case-icomfort/). We can set up the measurement plan together in a [free audit](/en/request/).
 
 Beyond the source column, ask customers one question in one form and compare the answers with ad spend once a month, so a record rather than a guess shows which ad became a sale. Across our ad accounts the average lead cost for electronics and tool stores is $0.39; that is an advertising figure, not sales, which is why the link to the till matters.
 

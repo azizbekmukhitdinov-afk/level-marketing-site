@@ -127,7 +127,7 @@ Bu reklama raqamlari, sotuv emas. Ulardan matn uchun uch xulosa chiqadi. Birinch
 
 Videoreklamalarda ham bir xil: biz 3 000 ga yaqin o‘z reklama videolarimizni transkripsiya qilib, hook, ushlab turish va lid narxini solishtirdik — o‘quv markazi uchun ham birinchi sekundlarda muammoni aytish qoidasi shundan.
 
-Bizda 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, lidga 30 daqiqada javob va har oy mijoz ofisida shaxsan hisobot. Markazingiz reklamasini bepul auditdan o‘tkazmoqchimisiz — [ariza qoldiring](/ariza/).
+Bizda 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, lidga 30 daqiqada javob va har oy mijoz ofisida shaxsan hisobot. Markazingiz reklamasini bepul auditdan o‘tkazmoqchimisiz — [ariza qoldiring](/ariza/).
 
 ## Uz va ru variantlar: ikki tilda reklama yuritish
 

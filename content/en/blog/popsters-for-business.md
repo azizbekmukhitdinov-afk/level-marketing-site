@@ -103,7 +103,7 @@ The last column matters most: it holds your own idea, not a copy. If you collect
 
 ## From Level Marketing's experience: what to look at in a competitor's post
 
-Level Marketing is a marketing agency in Tashkent: three years, more than 50 projects, over $700,000 of ad budgets managed. We transcribed about 3,000 of our own ad videos and compared hook rate (holding people at the start), hold rate (watching to the end) and cost per lead. The practical takeaway for reading other people's posts: look not at the number of reactions but at the first seconds and at how long the clip keeps the viewer.
+Level Marketing is a marketing agency in Tashkent: three years, more than 200 projects, over $700,000 of ad budgets managed. We transcribed about 3,000 of our own ad videos and compared hook rate (holding people at the start), hold rate (watching to the end) and cost per lead. The practical takeaway for reading other people's posts: look not at the number of reactions but at the first seconds and at how long the clip keeps the viewer.
 
 So for each video in your Popsters list ask three questions: what is in the first 3 seconds, where is the turn, what is asked at the end. Do not copy just because "it has many likes": the like count often depends on the topic itself, while your customer may respond to something else.
 

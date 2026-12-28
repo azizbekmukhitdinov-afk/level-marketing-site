@@ -51,7 +51,7 @@ If the trip leads to an order of 2,000 units, it adds 12,000 soums to each. For 
 
 ## From Level Marketing's experience: learn what your buyers want first
 
-Level Marketing is a Tashkent marketing agency, three years old, with more than 25 specialists and over 50 projects. We have more than ten projects in manufacturing and B2B. Across our Meta ad accounts the average lead there cost 1.89 dollars: 1.33 in the regions and 2.18 in Tashkent.
+Level Marketing is a Tashkent marketing agency, three years old, with more than 25 specialists and over 200 projects. We have more than ten projects in manufacturing and B2B. Across our Meta ad accounts the average lead there cost 1.89 dollars: 1.33 in the regions and 2.18 in Tashkent.
 
 For a wholesaler heading to Guangzhou this means a small campaign before the trip can show what shops and distributors are waiting for, so you walk the halls with a list. In B2B a call button often works better than a form. See [TEH case: a power tools wholesaler goes online — 18,661 enquiries at $0.51 each](/en/blog/case-teh-power-tools/). We can plan the demand test with you in a [free audit](/en/request/).
 

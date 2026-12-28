@@ -67,7 +67,7 @@ Raqamingiz ham o‘zgargan bo‘lsa, eski raqamga kodlar boradi: avval kirish us
 
 ## Level Marketing tajribasi: xaridor va sotuvchi ilovasi aralashmasin
 
-Ortimizda 50 dan ortiq loyiha bor: biz Level Marketing, Toshkent agentligi. Marketpleys bilan ishlaydigan biznesga birinchi maslahatimiz: kim qaysi ilovada ishlashini yozib qo‘ying. Egasi xaridor hisobidan sotuv buyurtmalarini izlab yurmasin.
+Ortimizda 200 dan ortiq loyiha bor: biz Level Marketing, Toshkent agentligi. Marketpleys bilan ishlaydigan biznesga birinchi maslahatimiz: kim qaysi ilovada ishlashini yozib qo‘ying. Egasi xaridor hisobidan sotuv buyurtmalarini izlab yurmasin.
 
 Amaliy tartib:
 

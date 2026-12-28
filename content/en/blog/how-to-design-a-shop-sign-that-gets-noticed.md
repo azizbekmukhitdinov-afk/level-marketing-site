@@ -72,7 +72,7 @@ Illustrative example: one maker quotes 4,000,000 soums and another 5,200,000 sou
 
 ## From Level Marketing's experience: the street and the phone should match
 
-Level Marketing is a marketing agency in Tashkent; 30+ brands trust us and we have delivered more than 50 projects. Our process starts with a brief on the current position and ends with a report, and the same habit helps with a sign.
+Level Marketing is a marketing agency in Tashkent; 30+ brands trust us and we have delivered more than 200 projects. Our process starts with a brief on the current position and ends with a report, and the same habit helps with a sign.
 
 Before changing the facade, write down how many people walk in, call or ask for directions today, then compare the same numbers after installation. Otherwise the effect of the new sign stays a guess. Keep the name, colours and logo on the street identical to those in your ads and Instagram profile, so that someone who saw an ad on a phone recognises the door. When online ads send people to an address they cannot find, part of the budget is lost.
 

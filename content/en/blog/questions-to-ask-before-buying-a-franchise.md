@@ -45,7 +45,7 @@ Under the Civil Code, the parties to a franchising (complex business licence) ag
 
 ## From Level Marketing's experience: ask about advertising early
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects. We have over 25 projects in education (schools, learning centres, courses): across our ad accounts the average lead cost is $1.59, $1.27 in Tashkent and $2.13 in the regions. We have also worked with over 10 restaurant and food businesses, without a reliable lead cost there.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects. We have over 25 projects in education (schools, learning centres, courses): across our ad accounts the average lead cost is $1.59, $1.27 in Tashkent and $2.13 in the regions. We have also worked with over 10 restaurant and food businesses, without a reliable lead cost there.
 
 Ask the franchisor whether enquiry cost is in the payback model and which region it comes from. Who will own the ad account, customer database and pages, and what happens to them when the contract ends? If there is no answer, recalculate with extra costs. To go through it together, [book a free audit](/en/request/).
 

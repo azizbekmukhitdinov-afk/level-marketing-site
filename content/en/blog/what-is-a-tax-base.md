@@ -51,7 +51,7 @@ With the same rate, an error in the base becomes an error in the tax. Understati
 
 ## From Level Marketing's experience: choosing the right basis
 
-We are a Tashkent agency with more than 25 specialists and over 50 projects behind us. In our work, too, the question of what we calculate from is decisive: a wrong basis gives a wrong conclusion.
+We are a Tashkent agency with more than 25 specialists and over 200 projects behind us. In our work, too, the question of what we calculate from is decisive: a wrong basis gives a wrong conclusion.
 
 For instance, in our ad accounts a lead-form lead averages $0.49 in medicine and $1.59 in education. These are advertising figures, not sales: if you take the number of leads as the basis, poor leads are counted too. Our advice: relate ad spend to revenue or paid orders as well. To check the basis of your own calculations, [request a free audit](/en/request/). Likewise, write down once which figure your report takes as its basis and keep it, otherwise months cannot be compared.
 

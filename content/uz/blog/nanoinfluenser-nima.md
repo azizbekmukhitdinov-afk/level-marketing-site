@@ -63,7 +63,7 @@ Buyurtma foydasi 83 600 so‘mdan yuqorimi — shu savolga javob bering. Raqamla
 
 ## Level Marketing tajribasi: kichik hajmdan boshlab o‘lchash
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda va 50 dan ortiq loyiha. Ishimiz 6 bosqichda: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda va 200 dan ortiq loyiha. Ishimiz 6 bosqichda: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta.
 
 Nanoinfluenserlar bilan ham shu tartib yordam beradi. Boshlashdan oldin A nuqtani yozing: haftasiga nechta buyurtma yoki xabar bor. Keyin kichik to‘lqin qiling va natijani o‘sha raqam bilan solishtiring. Har muallifga alohida promokod bersangiz, keyingi safar kim bilan davom etishni bilasiz. Muallif videosi yaxshi chiqsa, ruxsat bilan o‘z sahifangizga qo‘yish mumkin. Rejani birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

@@ -57,7 +57,7 @@ Kirishda Google, Apple yoki pochtaga keladigan havoladan foydalaniladi; Claude a
 
 ## Level Marketing tajribasi: ilovani o‘rnatish ishning 1 foizi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha yuritganmiz. Sun’iy intellektni ishda ham qo‘llaymiz: o‘z CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 200 dan ortiq loyiha yuritganmiz. Sun’iy intellektni ishda ham qo‘llaymiz: o‘z CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi.
 
 Bundan amaliy qoida: AI ilovasini “hamma ishlatsin” deb o‘rnatmang. Avval bitta takrorlanadigan vazifani tanlang, masalan mijozning tez-tez beradigan savollariga javob qoralamasi. Namuna javob, narxlar va taqiqlangan va’dalar ro‘yxatini tayyorlang. Bir hafta natijani odam tekshirsin. Mijozning telefon raqami va shaxsiy ma’lumotlarini kerak bo‘lmasa kiritmang. Reklamadan kelgan arizalar qayerda yo‘qolayotganini birga ko‘rmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 

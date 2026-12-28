@@ -80,7 +80,7 @@ This is the safest job for AI. Alt text describes an image for visually impaired
 
 ## From Level Marketing's experience: what a site must do after the ad
 
-We are Level Marketing, a Tashkent agency with 3 years behind us, a team of 25+ and more than 50 projects; the ad budgets we have managed in Meta accounts exceed $700,000. The numbers below are advertising numbers, not sales.
+We are Level Marketing, a Tashkent agency with 3 years behind us, a team of 25+ and more than 200 projects; the ad budgets we have managed in Meta accounts exceed $700,000. The numbers below are advertising numbers, not sales.
 
 A site works together with advertising, so its job is not to look nice but to collect enquiries. Average lead-form lead cost across our ad accounts: B2B and production $1.89 ($2.18 in Tashkent, $1.33 in the regions), furniture and interior $4.39, with interior design the most expensive. In an expensive niche the site has to earn trust in 2–3 seconds or the costly lead is wasted.
 

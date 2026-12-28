@@ -79,7 +79,7 @@ Bu reja AI-video ishini kamaytirmaydi, balki uni boshqariladigan qiladi: har bir
 
 ## Level Marketing tajribasi: AI video qayerda foydali
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25+ mutaxassis, 30+ brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Reels’ni 48 soatda tayyorlaymiz, lidga 30 daqiqa ichida javob beramiz va oylik hisobotni mijoz ofisida shaxsan taqdim etamiz. Mutaxassislarimizning bonusi mijoz bilan shartnoma yangilanishiga bog‘liq, shuning uchun biz uchun «chiroyli klip» emas, ishlaydigan reklama muhim.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25+ mutaxassis, 30+ brend, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Reels’ni 48 soatda tayyorlaymiz, lidga 30 daqiqa ichida javob beramiz va oylik hisobotni mijoz ofisida shaxsan taqdim etamiz. Mutaxassislarimizning bonusi mijoz bilan shartnoma yangilanishiga bog‘liq, shuning uchun biz uchun «chiroyli klip» emas, ishlaydigan reklama muhim.
 
 Sora tarixi bizning ish tamoyilimizga mos tushadi: video bo‘yicha qarorni vositaga emas, ko‘rsatkichga bog‘laymiz. Biz o‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz va qoidalarimiz shundan chiqqan. Bunday tahlil vositaga bog‘liq emas: klipni Sora, Kling yoki oddiy telefon yasaganmi, birinchi soniyalar va taklif bir xil o‘lchanadi. Shu sababli klientlarga AI-vositani «asos» qilib bermaymiz: AI klip — material, hisobot esa reklama ko‘rsatkichlari.
 

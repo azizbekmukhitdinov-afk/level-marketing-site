@@ -107,7 +107,7 @@ In the first case you are punished for getting faster. In the second you get the
 
 ## From Level Marketing's experience: the line between freelancer and agency
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (ads, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Below is our way of working that a freelancer can borrow.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (ads, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. Below is our way of working that a freelancer can borrow.
 
 We build work in 6 steps: brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B. For a freelancer this is a useful model: record each client's starting position first, otherwise at the end of the month there is nothing to answer "what changed".
 

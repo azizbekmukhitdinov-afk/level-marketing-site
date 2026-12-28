@@ -37,7 +37,7 @@ Pick the legal form using our comparison of [sole proprietor and LLC](/en/blog/s
 
 ## From Level Marketing's experience: where producers find buyers
 
-We are a marketing agency in Tashkent with more than 25 specialists and over 50 projects. Across our ad accounts, B2B and production covers more than ten projects: about $37,000 spent on lead forms brought roughly 20,000 enquiries, an average of $1.89 per lead. In the regions a lead cost $1.33, against $2.18 in Tashkent.
+We are a marketing agency in Tashkent with more than 25 specialists and over 200 projects. Across our ad accounts, B2B and production covers more than ten projects: about $37,000 spent on lead forms brought roughly 20,000 enquiries, an average of $1.89 per lead. In the regions a lead cost $1.33, against $2.18 in Tashkent.
 
 Two practical points follow for a plastics workshop. Do not limit ads to the capital, since wholesale buyers sit across the country and are often cheaper to reach there. And test a call button next to the form: a purchasing manager typically wants price and delivery time right away. Call back quickly; our own rule is to answer a lead within 30 minutes. For an example of a wholesaler moving online, see the [TEH case](/en/blog/case-teh-power-tools/). If you want to discuss a launch plan for your products, [book a free audit](/en/request/).
 

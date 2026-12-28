@@ -47,7 +47,7 @@ Chatterbox is an open model you run yourself. Its multilingual version includes 
 
 ## From Level Marketing's experience: calls and trust in a voice
 
-Level Marketing is a marketing agency in Tashkent; more than 30 brands trust us and we have delivered over 50 projects. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. Replying to a lead within 30 minutes is our standard.
+Level Marketing is a marketing agency in Tashkent; more than 30 brands trust us and we have delivered over 200 projects. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. Replying to a lead within 30 minutes is our standard.
 
 Our advice for the age of synthetic voices: confirm any voice request about money or passwords through a second channel. Write down one company rule: if the director asks for a payment by voice message, the accountant calls back on the saved number. It depends on no software and costs nothing. To review your ads and how you answer enquiries, [request a free audit](/en/request/).
 

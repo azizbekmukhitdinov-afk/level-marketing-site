@@ -47,7 +47,7 @@ If 9 pieces are defective, 291 remain: 23,100,000 ÷ 291 ≈ 79,400 soums. Price
 
 ## From Level Marketing's experience: test demand before the batch lands
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 50 projects behind it. Our portfolio includes more than five projects in clothing, children's goods and jewellery. We do not have a reliable average lead cost for this segment to publish, so we will not quote one.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 200 projects behind it. Our portfolio includes more than five projects in clothing, children's goods and jewellery. We do not have a reliable average lead cost for this segment to publish, so we will not quote one.
 
 One general observation from our ad accounts does apply: in most niches a Tashkent-only audience cost more than a country-wide one. If you sell clothing wholesale, we suggest testing a separate campaign aimed at shops in the regions. As soon as the sample arrives, film it and collect pre-orders, so demand by colour and size guides the main order. Answer quickly: our own rule is to reply to a lead within 30 minutes. We can review your advertising and sales plan in a [free audit](/en/request/).
 

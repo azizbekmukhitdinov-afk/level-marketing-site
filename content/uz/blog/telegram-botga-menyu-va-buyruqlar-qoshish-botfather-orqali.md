@@ -58,7 +58,7 @@ Bot API turli til va foydalanuvchi guruhlari uchun har xil buyruqlar ro‘yxatin
 
 ## Level Marketing tajribasi: menyu mijoz yo‘lini qisqartirsin
 
-Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada ishlaganmiz. Botda reklamadan kelgan odam birinchi bosishda kerakli narsani topishi kerak, shuning uchun maslahatimiz: menyuda «narx», «buyurtma» va «operator» birinchi uchlikda bo‘lsin.
+Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassis bilan 200 dan ortiq loyihada ishlaganmiz. Botda reklamadan kelgan odam birinchi bosishda kerakli narsani topishi kerak, shuning uchun maslahatimiz: menyuda «narx», «buyurtma» va «operator» birinchi uchlikda bo‘lsin.
 
 Ta’lim yo‘nalishida (o‘rtacha lid $1.59, reklama kabinetlarimiz bo‘yicha) bepul birinchi qadam lidni bir necha baravar arzonlashtiradi. Botda ham /sinov kabi bepul dars tugmasi yaxshi ishlaydigan ochiq taklif. Operatorga yuborilgan so‘rovni tez qabul qiling: bizda lidga 30 daqiqa ichida javob berish qoidasi bor.
 

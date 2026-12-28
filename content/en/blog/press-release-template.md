@@ -58,7 +58,7 @@ No "best" or "revolutionary" here, only facts and dates.
 
 ## From Level Marketing's experience: what happens after the story runs
 
-Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over 50 projects delivered. A release alone does not create a flow of customers: a reader sees the news, opens your profile or site and waits for an answer. Prepare the receiving side before you send.
+Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over 200 projects delivered. A release alone does not create a flow of customers: a reader sees the news, opens your profile or site and waits for an answer. Prepare the receiving side before you send.
 
 We keep a standard of replying to a lead within 30 minutes, and it matters on publication day too, so decide in advance who picks up the phone. If you plan to amplify the story with ads, know the reference points: across our ad accounts a lead-form lead costs about $2.02 in real estate and $0.49 in medicine.
 

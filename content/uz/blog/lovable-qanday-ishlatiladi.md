@@ -57,7 +57,7 @@ Forma bosilganda ism va telefon qayerga tushishini alohida so‘rang: «Formadan
 
 ## Level Marketing tajribasi: sayt tayyor bo‘lgach reklama nimani ko‘rsatadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Lovable’da sahifa bir kechada tayyor bo‘lishi mumkin, lekin reklama yoqilgandan keyin natijani raqam hal qiladi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Lovable’da sahifa bir kechada tayyor bo‘lishi mumkin, lekin reklama yoqilgandan keyin natijani raqam hal qiladi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari, 2026-yil noyabrigacha) ta’limda bir lid taxminan 1,59 dollar: Toshkentda 1,27, viloyatlarda 2,13. Bepul birinchi qadam, masalan sinov darsi yoki master-klass, lidni bir necha barobar arzonlashtiradi. B2B’da esa forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Shuning uchun sahifani quruvchi prompt’da formani ham, qo‘ng‘iroq tugmasini ham so‘rang va qaysi biri ko‘proq ariza berishini sinang.
 

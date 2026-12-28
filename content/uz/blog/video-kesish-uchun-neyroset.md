@@ -144,7 +144,7 @@ Amaliy jadval: har bir rolik uchun hook matni, joylangan sana, hook ko‘rsatkic
 - Birinchi soniyalar ko‘rsatkichi past bo‘lsa, rolik mazmuni emas, boshlanishini o‘zgartiring: bir xil bo‘lakni boshqa hook bilan qayta joylash mumkin.
 - Ushlab turish ko‘rsatkichi o‘rtada tushsa, bo‘lakni qisqartiring.
 
-Biz 50 dan ortiq loyihada ishlaganmiz va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Jarayonimiz 6 qadamdan iborat: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Shaxsiy brend, yurist, shifokor va ekspertlar bilan ishlagan tajribamiz bor: ochiq keys — [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/). Mutaxassislarimizning mukofoti mijoz shartnomani uzaytirishiga bog‘liq, shuning uchun natija bizni haqiqatan qiziqtiradi. Intervyuingizdan Reels rejasini bepul audit bilan ko‘rib chiqing: [ariza qoldiring](/ariza/).
+Biz 200 dan ortiq loyihada ishlaganmiz va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Jarayonimiz 6 qadamdan iborat: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Shaxsiy brend, yurist, shifokor va ekspertlar bilan ishlagan tajribamiz bor: ochiq keys — [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/). Mutaxassislarimizning mukofoti mijoz shartnomani uzaytirishiga bog‘liq, shuning uchun natija bizni haqiqatan qiziqtiradi. Intervyuingizdan Reels rejasini bepul audit bilan ko‘rib chiqing: [ariza qoldiring](/ariza/).
 
 ## YouTube’dagi videoni kesish mumkinmi
 

@@ -51,7 +51,7 @@ Har hafta natijasini [haftalik hisobot](/blog/haftalik-hisobot-namuna/)ga yozing
 
 ## Level Marketing tajribasi: reja va fakt yonma-yon
 
-Level Marketing — Toshkentdagi agentlik: 3 yillik tajriba, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 30 dan ortiq brend ishonchi. Har bir loyihani brif va boshlang‘ich nuqtadan boshlaymiz, keyin reja va faktni yonma-yon qo‘yadigan strategiya tuzamiz, kontent, ishga tushirish, optimallashtirish va yakuniy nuqta bo‘yicha hisobot keladi. Oylik reja uchun amaliy maslahatimiz: oy boshida «A nuqta» raqamlarini yozib oling. Oy oxirida o‘sha ko‘rsatkichlar bilan solishtirsangiz, nima o‘zgargani munozarasiz ko‘rinadi. Videokontent rejaga kirsa, ishlab chiqarish muddatini ham qo‘ying: bizda Reels 48 soatda tayyorlanadi. Rejangizni birga tekshirish uchun [bepul audit](/ariza/) so‘rang.
+Level Marketing — Toshkentdagi agentlik: 3 yillik tajriba, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va 30 dan ortiq brend ishonchi. Har bir loyihani brif va boshlang‘ich nuqtadan boshlaymiz, keyin reja va faktni yonma-yon qo‘yadigan strategiya tuzamiz, kontent, ishga tushirish, optimallashtirish va yakuniy nuqta bo‘yicha hisobot keladi. Oylik reja uchun amaliy maslahatimiz: oy boshida «A nuqta» raqamlarini yozib oling. Oy oxirida o‘sha ko‘rsatkichlar bilan solishtirsangiz, nima o‘zgargani munozarasiz ko‘rinadi. Videokontent rejaga kirsa, ishlab chiqarish muddatini ham qo‘ying: bizda Reels 48 soatda tayyorlanadi. Rejangizni birga tekshirish uchun [bepul audit](/ariza/) so‘rang.
 
 Reja bir sahifada tursa, uni jamoa haqiqatan o‘qiydi. Qo‘shimcha tafsilotlarni alohida vazifa ro‘yxatida saqlang.
 

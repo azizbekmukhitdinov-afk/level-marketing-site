@@ -43,7 +43,7 @@ Uchinchi prompt natijasi gipoteza, tadqiqot emas: uni sotuvchilar eshitgan haqiq
 
 ## Level Marketing tajribasi: mijoz qayerda qidiradi
 
-Level Marketing Toshkentda ishlaydigan marketing agentlik bo‘lib, 30 dan ortiq brend bizga ishonch bildirgan va 50 dan ortiq loyiha bajarganmiz. Biz uchun qidiruv vositasi faqat o‘zingiz ma’lumot topadigan joy emas, mijoz sizni topadigan joy ham.
+Level Marketing Toshkentda ishlaydigan marketing agentlik bo‘lib, 30 dan ortiq brend bizga ishonch bildirgan va 200 dan ortiq loyiha bajarganmiz. Biz uchun qidiruv vositasi faqat o‘zingiz ma’lumot topadigan joy emas, mijoz sizni topadigan joy ham.
 
 Kabinetlarimizda Toshkent auditoriyasi ko‘pchilik nishalarda butun mamlakatga qaraganda qimmatroq: masalan, asbob-uskuna do‘konida 0,68 va 0,45 dollar, o‘quv kurslarida 1,58 va 0,55 dollar. Tibbiyot bundan mustasno. Xulosa: auditoriya va narxni taxmin bilan emas, o‘z o‘lchovingiz bilan aniqlang. Qidiruv javobi bozorni tasvirlashi mumkin, ammo sizning lid narxingizni faqat sinov kampaniyasi ko‘rsatadi.
 

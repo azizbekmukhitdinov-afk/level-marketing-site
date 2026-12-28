@@ -109,7 +109,7 @@ People need a reason to join: a sign by the mirror saying "Free slots every day 
 
 ## From Level Marketing's experience: the job of the channel and the numbers
 
-Level Marketing has worked in Tashkent for 3 years, with more than 25 specialists (target, SMM, video, analytics) and more than 50 projects. Here are four practical points that fit a barbershop channel too.
+Level Marketing has worked in Tashkent for 3 years, with more than 25 specialists (target, SMM, video, analytics) and more than 200 projects. Here are four practical points that fit a barbershop channel too.
 
 - **One job.** Our process has 6 steps: brief and point A, strategy (plan vs actual), content, launch, optimisation, report. Start the channel the same way. Point A is how many hours a week stand empty; point B is how many of them the channel should fill. Without that number "is the channel working?" has no answer.
 - **The first line.** We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules for hooks and video length come from that. A tip for channel posts: put the most useful thing in the first line. A subscriber reads "Free today 17:00 and 19:30" and scrolls past "Dear clients!".

@@ -68,7 +68,7 @@ Bir shartnoma oyiga 3 000 000 so‘m bo‘lsa, farq oyiga 3–6 mln so‘m. Rasm
 
 ## Level Marketing tajribasi: SMM’chi nimani ko‘rsatishi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: bizda target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis ishlaydi, 50 dan ortiq loyiha qilganmiz, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Shu tajribadan SMM mutaxassis profili uchun uchta qoida chiqadi.
+Level Marketing — Toshkentdagi marketing agentligi: bizda target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis ishlaydi, 200 dan ortiq loyiha qilganmiz, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Shu tajribadan SMM mutaxassis profili uchun uchta qoida chiqadi.
 
 Birinchisi — dalil sifatida «ko‘rishlar» emas, buyurtmachining pul ketadigan ko‘rsatkichi turadi. O‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Shu sababli biz uchun «yaxshi video» — odam to‘xtagan, oxirigacha ko‘rgan va ariza qoldirgan video. Keys kartochkangizda ham shu zanjir bo‘lsin: ko‘rish → yozilish → ariza.
 

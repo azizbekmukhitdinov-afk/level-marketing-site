@@ -51,7 +51,7 @@ More: [Creative fatigue: when ads burn out and how to replace them](/en/blog/cre
 
 ## From Level Marketing's experience: education, electronics and lead cost
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, more than 50 projects and over $700,000 of budgets in Meta accounts. We do not break our figures down by city. The numbers below are averages across our own ad accounts (Meta lead-form ads, up to November 2026) and a general figure for the regions, not for Namangan.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, more than 200 projects and over $700,000 of budgets in Meta accounts. We do not break our figures down by city. The numbers below are averages across our own ad accounts (Meta lead-form ads, up to November 2026) and a general figure for the regions, not for Namangan.
 
 - **Education** (25+ projects): average cost per lead $1.59; Tashkent $1.27, regions $2.13. Language schools usually $2–4. A free first step (a trial lesson, a master class) makes leads several times cheaper.
 - **Electronics and tool stores:** about $0.39 on average; with instalments it is $0.16–0.47.

@@ -87,7 +87,7 @@ Kerak bo‘lsa, ma’lumotni anonimlashtiring: ism o‘rniga «Xodim A», summa 
 
 ## Level Marketing tajribasi: buxgalteriya biznesi va AI
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25+ mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Huquq, buxgalteriya va biznes xizmatlari sohasida 5 dan ortiq mijoz bilan ishlaganmiz, ammo bu nishada ishonchli lid narxi raqamini keltirmaymiz: ma’lumot yetarli emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25+ mutaxassis (targetolog, SMM, video, analitika), 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Huquq, buxgalteriya va biznes xizmatlari sohasida 5 dan ortiq mijoz bilan ishlaganmiz, ammo bu nishada ishonchli lid narxi raqamini keltirmaymiz: ma’lumot yetarli emas.
 
 Shu tajribadan bitta kuzatuv, bu ma’lumotlar emas, amaliy fikrimiz: buxgalteriya xizmatida mijoz arzon narxga emas, ishonchga to‘laydi. «AI bilan 2 baravar arzon» degan va’da bu nishada xavfli, chunki mijoz xatoning narxini biladi. Obuna mijozlarini topish haqida: [buxgalteriya xizmati marketingi](/blog/buxgalteriya-xizmati-marketing/).
 

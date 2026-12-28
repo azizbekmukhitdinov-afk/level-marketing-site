@@ -83,7 +83,7 @@ Huquqiy da’vo, sog‘liqqa zarar yoki katta pul nizosi bo‘lsa, AI matniga ta
 
 ## Level Marketing tajribasi: tez javob va takrorlanadigan sabab
 
-Biz Toshkentdagi marketing agentlikmiz — Level Marketing: hisobimizda 50 dan ortiq loyiha, bizga 30 dan ziyod brend ishonadi. Arizaga 30 daqiqa ichida javob berishni o‘zimizda qoida qilganmiz; shikoyatda ham birinchi javob tez bo‘lishi foydali: avval eshitganingizni bildiring, keyin yechim bilan qayting.
+Biz Toshkentdagi marketing agentlikmiz — Level Marketing: hisobimizda 200 dan ortiq loyiha, bizga 30 dan ziyod brend ishonadi. Arizaga 30 daqiqa ichida javob berishni o‘zimizda qoida qilganmiz; shikoyatda ham birinchi javob tez bo‘lishi foydali: avval eshitganingizni bildiring, keyin yechim bilan qayting.
 
 Oylik hisobotni mijozning ofisida shaxsan taqdim etamiz; sizga ham doimiy mijozlar bilan yuzma-yuz gaplashib turishni maslahat beramiz. Restoran, ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz; bu sohada ochiq sharhga javobni bir kishi nazorat qilsa yaxshi. Shikoyatga javob tezligi va sababini kuzatish reklama hisobotidan alohida emas: e’lon va’dasi bilan haqiqiy xizmat farq qilsa, norozilik o‘sha yerda boshlanadi.
 

@@ -45,7 +45,7 @@ Illustrative example: ads bring 1,000 clicks, 200 people (20%) leave a contact a
 
 ## From Level Marketing's experience: a funnel needs a reply
 
-Level Marketing is a Tashkent marketing agency: 3 years, 25+ specialists, more than 50 projects. We work in 6 steps and aim to reply to a lead within 30 minutes. In our accounts the average lead cost in education is $1.59: $1.27 in Tashkent and $2.13 in the regions (Meta lead forms). In our experience a free first step, such as a trial lesson, makes leads several times cheaper.
+Level Marketing is a Tashkent marketing agency: 3 years, 25+ specialists, more than 200 projects. We work in 6 steps and aim to reply to a lead within 30 minutes. In our accounts the average lead cost in education is $1.59: $1.27 in Tashkent and $2.13 in the regions (Meta lead forms). In our experience a free first step, such as a trial lesson, makes leads several times cheaper.
 
 A platform automates the steps but does not replace your offer and response speed. To review your sales path, [request a free audit](/en/request/). A practical example: [personal brand cases](/en/blog/case-personal-brand/).
 

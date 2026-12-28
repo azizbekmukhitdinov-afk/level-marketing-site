@@ -92,7 +92,7 @@ Ko‘proq tekshiruv uchun [Sayt dizayni chek-listi: ishga tushirishdan oldin 30 
 
 ## Level Marketing tajribasi: chizma sayt emas, ariza keltirishi kerak
 
-Level Marketing agentligi Toshkentda uchinchi yildan beri ishlaydi. Bugun jamoamizda target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha va Meta’da 700 000 dollardan ko‘p reklama xarajati ortda qolgan.
+Level Marketing agentligi Toshkentda uchinchi yildan beri ishlaydi. Bugun jamoamizda target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, 200 dan ortiq loyiha va Meta’da 700 000 dollardan ko‘p reklama xarajati ortda qolgan.
 
 Prototip — jarayonning boshlanishi, oxiri emas. Biz ishni olti qadamda olib boramiz: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Landing prototipi «strategiya» va «kontent» o‘rtasida turadi, va uni mezon bilan baholaymiz: reklamadan kelgan odam formani to‘ldiradimi.
 

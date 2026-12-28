@@ -72,7 +72,7 @@ The sizes highlight answers the most common question. Write the model's height a
 
 ## From Level Marketing's experience: checking a clothing and kids' goods profile
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $700 000 of ad budgets managed. We have worked with clothing, kids' goods and jewellery businesses in 5+ projects. We have no reliable average lead cost for this niche, so we give no numbers.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 200 projects and over $700 000 of ad budgets managed. We have worked with clothing, kids' goods and jewellery businesses in 5+ projects. We have no reliable average lead cost for this niche, so we give no numbers.
 
 The practical consequence: a person from an ad opens the profile first, so step one of our 6-step process is the brief and "point A". For a clothing store, "point A" means: is there a size chart, does the catalogue link work, are delivery and payment written down. Checking this before ads is the cheapest step.
 

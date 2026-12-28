@@ -47,7 +47,7 @@ Bloklash keskinroq chora: tahdid va haqorat, firibgarlik havolalari, sizning nom
 
 ## Level Marketing tajribasi: mijozni spam bilan aralashtirmang
 
-Level Marketing — Toshkentdagi marketing agentligi; jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyiha tajribasi bor. Reklama bilan ishlaganda biz arizaga tez, 30 daqiqa ichida javob berishni standart deb bilamiz. Shundan maslahat: jahli chiqqan mijozni darhol bloklamang.
+Level Marketing — Toshkentdagi marketing agentligi; jamoada 25 dan ortiq mutaxassis, 200 dan ortiq loyiha tajribasi bor. Reklama bilan ishlaganda biz arizaga tez, 30 daqiqa ichida javob berishni standart deb bilamiz. Shundan maslahat: jahli chiqqan mijozni darhol bloklamang.
 
 Norozi xaridor ko‘pincha yechim kutadi. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma narxi klinika va tibbiyotda 0,49 dollar, stomatologiyada 1,71 dollar (stomatologiya bo‘yicha ma’lumot kam); ya’ni har bir murojaat ortida sarflangan pul turadi. Avval ochiq va xotirjam javob bering, keyin Direct’da hal qiling; bloklash faqat tahdid va firibgarlikda qolsin. Kim va qancha vaqtda javob berishini oldindan yozib qo‘ysangiz, norozi mijoz jim kutib qolmaydi. Shikoyatni mijoz bilan ishlayotgan menejerga ham yetkazing, shunda masala izohlarda qolib ketmaydi. Murojaatlar qayerda yo‘qolayotganini tekshirish uchun [bepul auditga yoziling](/ariza/).
 

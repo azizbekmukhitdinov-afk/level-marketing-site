@@ -38,7 +38,7 @@ Diffuzor tarkibi haqida yetkazib beruvchidan xavfsizlik pasporti va sertifikat s
 
 ## Level Marketing tajribasi: hidni raqam bilan tekshirish
 
-Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qilganmiz. Ish jarayonimiz A nuqtadan boshlanib, oxirida B nuqta bilan hisobotlanadi. Aromamarketingda ham shu yondashuvni maslahat beramiz: avval ikki haftalik o‘rtacha chek, tashrif soni va xarid ulushini yozing, keyin hidni qo‘shing.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 200 dan ortiq loyiha qilganmiz. Ish jarayonimiz A nuqtadan boshlanib, oxirida B nuqta bilan hisobotlanadi. Aromamarketingda ham shu yondashuvni maslahat beramiz: avval ikki haftalik o‘rtacha chek, tashrif soni va xarid ulushini yozing, keyin hidni qo‘shing.
 
 Hid reklamada ko‘rinmaydi, lekin mijoz kirishidan oldingi yo‘l reklamada boshlanadi. Kabinetlarimiz bo‘yicha mebel va interyer lid-formasining o‘rtacha narxi taxminan 4,39 $, ya’ni har bir ariza qimmatga tushadi: salonda uni kutib olish, muhit va sotuvchi gapi arizani behuda qilmasligi kerak. Javobni ham 30 daqiqadan kechiktirmang.
 

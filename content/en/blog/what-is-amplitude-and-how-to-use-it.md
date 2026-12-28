@@ -50,7 +50,7 @@ Name events consistently and keep a document. Do not send phone, name or passpor
 
 ## From Level Marketing's experience: numbers should lead to decisions
 
-Level Marketing is a Tashkent agency: 3 years, 25+ specialists, 30+ brands, more than 50 projects. We work in 6 steps and present the monthly report in the client’s office. Our own CRM has an AI assistant that checks sales call quality and reminds the team about leads with no call.
+Level Marketing is a Tashkent agency: 3 years, 25+ specialists, 30+ brands, more than 200 projects. We work in 6 steps and present the monthly report in the client’s office. Our own CRM has an AI assistant that checks sales call quality and reminds the team about leads with no call.
 
 The lesson: analytics is more than charts. In our Meta lead-form accounts the average lead cost is $0.39 for electronics stores and $2.02 for real estate (not website events). Only internal events show what happens after a cheap enquiry. To plan measurement together, [request a free audit](/en/request/).
 

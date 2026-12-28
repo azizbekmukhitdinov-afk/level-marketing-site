@@ -61,7 +61,7 @@ The salesperson has not yet mentioned a product but already has three criteria. 
 
 ## From Level Marketing's experience: checking call quality
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind us. Our CRM has an AI assistant that reviews call quality and flags enquiries nobody has phoned yet.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind us. Our CRM has an AI assistant that reviews call quality and flags enquiries nobody has phoned yet.
 
 Ads bring the lead, but the conversation decides the sale. We advise listening to a few calls each week and marking which of the five questions was missed. Across our ad accounts a lead cost 1.59 dollars in education and 0.49 in clinics; do not lose such leads by quoting a price without a single question. These are advertising figures, not sales. We can look at sales alongside ads in a [free audit](/en/request/).
 

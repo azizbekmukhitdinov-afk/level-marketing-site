@@ -48,7 +48,7 @@ Use large type: the main headline should be readable from three metres. Match co
 
 ## From Level Marketing's experience: one stand, one offer
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind it. We have studied about 3,000 of our own ad videos, and our rules for the first seconds come from that work. We advise treating a stand the same way: a passer-by gives little attention, so keep one clear idea instead of dense text.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind it. We have studied about 3,000 of our own ad videos, and our rules for the first seconds come from that work. We advise treating a stand the same way: a passer-by gives little attention, so keep one clear idea instead of dense text.
 
 In our process the brief and point A are written first and content follows, so the stand should grow from the goal of the campaign rather than from wanting it to look nice. Set a response time for contacts from the event; we reply to leads within 30 minutes.
 

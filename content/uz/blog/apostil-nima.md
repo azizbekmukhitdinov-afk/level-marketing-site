@@ -60,7 +60,7 @@ Qabul qiluvchi davlat tarjima talab qilsa, tartib bunday: avval tarjimon hujjatn
 
 ## Level Marketing tajribasi: hujjat xizmati ko‘rsatuvchilar uchun
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha. Reklama kabinetlarimiz bo‘yicha ta’lim yo‘nalishida o‘rtacha ariza narxi $1,59, Toshkentda $1,27, viloyatlarda $2,13; huquqiy va biznes xizmatlarida ham beshdan ortiq kompaniya bilan ishlaganmiz. Chet elda o‘qish maslahati, tarjima byurosi yoki notarial yordam ko‘rsatsangiz, maslahatimiz: «apostil tez va arzon» emas, odamning aniq vaziyatini yozing — «diplomni Koreyaga topshiryapsizmi?».
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 200 dan ortiq loyiha. Reklama kabinetlarimiz bo‘yicha ta’lim yo‘nalishida o‘rtacha ariza narxi $1,59, Toshkentda $1,27, viloyatlarda $2,13; huquqiy va biznes xizmatlarida ham beshdan ortiq kompaniya bilan ishlaganmiz. Chet elda o‘qish maslahati, tarjima byurosi yoki notarial yordam ko‘rsatsangiz, maslahatimiz: «apostil tez va arzon» emas, odamning aniq vaziyatini yozing — «diplomni Koreyaga topshiryapsizmi?».
 
 Narx ichiga nima kirishini ajrating: davlat yig‘imi alohida, xizmat haqi alohida. O‘zingiz bajara olmaydigan muddatni va’da qilmang. Bepul birinchi qadam, masalan hujjat ro‘yxatini tekshirish, ariza qoldirishni osonlashtiradi; javob esa 30 daqiqa ichida bo‘lsin. Reklamangizni ko‘rib chiqish uchun [bepul audit](/ariza/) so‘rang. Mijozga hujjatlar ro‘yxatini yozma yuborsangiz, takroriy savollar kamayadi.
 

@@ -51,7 +51,7 @@ After materials and 1% tax each order leaves 35,000 − 4,000 − 350 = 30,650 s
 
 ## From Level Marketing's experience: bringing customers to a small service spot
 
-Level Marketing is a marketing agency in Tashkent; over three years we have run more than 50 projects. In our ad accounts, a Tashkent-only audience costs more than a country-wide one in many niches. That does not transfer directly to alterations, since nobody carries trousers across the city. Our advice is to limit ads to a radius around the shop and show the price of your most common job in the ad itself.
+Level Marketing is a marketing agency in Tashkent; over three years we have run more than 200 projects. In our ad accounts, a Tashkent-only audience costs more than a country-wide one in many niches. That does not transfer directly to alterations, since nobody carries trousers across the city. Our advice is to limit ads to a radius around the shop and show the price of your most common job in the ad itself.
 
 A second practical rule is to answer enquiries within 30 minutes, the standard we hold ourselves to. Someone who needs a hem done by evening will not wait long and will walk to the next tailor. Photograph work before and after too: for a service with a visible result, a picture persuades better than a description. To plan an ad budget, [request a free audit](/en/request/).
 

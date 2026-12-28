@@ -72,7 +72,7 @@ More on Claude: [Claude Artifacts and Projects: calculators and team assistants]
 
 ## From Level Marketing's experience: making a calculator and landing bring leads
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 50+ projects and more than $700,000 of ad budgets managed in Meta ad accounts. The most common mistake we see: the landing is pretty, but a person from an ad does not know what to do next.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 200+ projects and more than $700,000 of ad budgets managed in Meta ad accounts. The most common mistake we see: the landing is pretty, but a person from an ad does not know what to do next.
 
 If you build a landing or calculator in Canvas, check:
 

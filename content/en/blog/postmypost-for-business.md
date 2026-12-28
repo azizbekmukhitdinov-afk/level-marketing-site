@@ -58,7 +58,7 @@ and CTA. The CTA is always a link to a lead form, never "write in the comments".
 
 ## From Level Marketing's experience: the plan, approval and report chain
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; we have 25+ specialists (targeting, SMM, video, analytics) and more than 50 projects. We present the monthly report to the client in person at their office, so the content plan must be ready, approved and visible before the report.
+Level Marketing is a marketing agency in Tashkent, 3 years old; we have 25+ specialists (targeting, SMM, video, analytics) and more than 200 projects. We present the monthly report to the client in person at their office, so the content plan must be ready, approved and visible before the report.
 
 Practical rules, whatever tool you use. First: Reels can be produced in 48 hours, so keep the approval window to 24–48 hours, otherwise the calendar stands empty. Second: assign an owner and an approval deadline to each post, and agree in advance what happens if the owner stays silent: the post goes out automatically or it does not. Third: we studied about 3,000 of our own ad videos, comparing hook rate, hold rate and lead cost, so we advise keeping separate calendar columns for the first line and the video length.
 

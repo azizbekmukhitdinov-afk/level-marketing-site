@@ -82,7 +82,7 @@ Profile and highlights: [Wedding hall Instagram profile](/en/blog/wedding-hall-i
 
 ## From Level Marketing's experience: how a plan connects to a booked date
 
-We are a Tashkent marketing agency, three years old: 25+ specialists, 50+ projects and more than $700,000 of ad budgets in Meta ad accounts. We have worked with 10+ businesses in restaurants, food and hotels, and a wedding hall is close to that experience: booking is done in advance and several people decide.
+We are a Tashkent marketing agency, three years old: 25+ specialists, 200+ projects and more than $700,000 of ad budgets in Meta ad accounts. We have worked with 10+ businesses in restaurants, food and hotels, and a wedding hall is close to that experience: booking is done in advance and several people decide.
 
 We do not have a reliable average cost per enquiry for wedding halls, so we give no numbers for this niche. These are the rules that came out of practice:
 

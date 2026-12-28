@@ -54,7 +54,7 @@ Bitta qoida ko‘p vaqtni tejaydi: har bir material uchun jadvalda holat yuritil
 
 ## Level Marketing tajribasi: bo‘limda natija uchun kim javob beradi
 
-Biz Level Marketing’da, Toshkentda, 25 dan ortiq mutaxassis bilan ishlaymiz: target, SMM, video va analitika alohida yo‘nalishlar. 30 dan ortiq brend bizga ishonadi va 50 dan ko‘p loyiha qilganmiz. Jamoa tuzuvchilar uchun o‘z tartibimizdan uch narsani aytamiz.
+Biz Level Marketing’da, Toshkentda, 25 dan ortiq mutaxassis bilan ishlaymiz: target, SMM, video va analitika alohida yo‘nalishlar. 30 dan ortiq brend bizga ishonadi va 200 dan ko‘p loyiha qilganmiz. Jamoa tuzuvchilar uchun o‘z tartibimizdan uch narsani aytamiz.
 
 Birinchisi, mutaxassisning bonusi mijoz hamkorlikni davom ettirishiga bog‘liq. Ichki jamoada bunga o‘xshash narsa — bonusni post soniga emas, saqlanib qolayotgan natijaga bog‘lash. Ikkinchisi, Reels 48 soatda tayyorlanadi: aniq muddat bo‘lmasa, montaj navbati butun rejani to‘xtatadi. Uchinchisi, lidga 30 daqiqada javob beramiz va CRM’dagi yordamchi qo‘ng‘iroqsiz qolgan lidlarni eslatadi. Bo‘limingizda «kim javob beradi» savoli ochiq bo‘lsa, yaxshi kontent ham bekor ketadi. Tuzilmangizni [bepul auditda](/ariza/) birga ko‘rib chiqishimiz mumkin.
 

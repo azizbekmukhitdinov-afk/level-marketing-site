@@ -62,7 +62,7 @@ An expert can make a clean avatar from a good source photo: even light, neutral 
 
 ## From Level Marketing's experience: photo honesty and what converts
 
-We are a marketing agency in Tashkent, three years in the market, with 25+ specialists and more than 50 projects. In our Meta ad accounts we have managed more than $700 000 of budgets, so we look at photos through one lens: does it help a stranger decide to write to you?
+We are a marketing agency in Tashkent, three years in the market, with 25+ specialists and more than 200 projects. In our Meta ad accounts we have managed more than $700 000 of budgets, so we look at photos through one lens: does it help a stranger decide to write to you?
 
 Two facts from our accounts shape the advice. Clinics and medicine are one of our biggest niches: across our ad accounts, lead-form ads in medicine cost about $0.49 per lead on average, and the spread by service is wide ($0.15 to $3). In education the average is about $1.59 (these are ad numbers, not sales). In both niches people judge trust within a second, and a face that looks "too perfect" is exactly what makes a patient or a parent hesitate.
 

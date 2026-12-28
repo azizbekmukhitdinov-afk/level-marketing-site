@@ -84,7 +84,7 @@ Boshqa variantlar haqida batafsil: [Gmail nima: o‘z domeni pochtasi, 5 kishili
 
 ## Level Marketing tajribasi: pochta reklama arizasini yo‘qotmasligi uchun
 
-Level Marketing — Toshkentdagi marketing agentligi: bizga 3 yil, jamoamizda 25+ mutaxassis, 50+ loyiha va 30+ brend ishonchi. Reklama ariza olib keladi, har bir ariza haqidagi xabar esa kerakli odamlarga yetib borishi shart. Shu sababli pochta haqida amaliy maslahatlar.
+Level Marketing — Toshkentdagi marketing agentligi: bizga 3 yil, jamoamizda 25+ mutaxassis, 200+ loyiha va 30+ brend ishonchi. Reklama ariza olib keladi, har bir ariza haqidagi xabar esa kerakli odamlarga yetib borishi shart. Shu sababli pochta haqida amaliy maslahatlar.
 
 Birinchisi: lid-forma bildirishnomalari va CRM’dan xabarlar kompaniyaning umumiy manzilida (masalan, info@) emas, bir kishining shaxsiy qutisida yig‘ilmasin. Ariza kelganda javob 30 daqiqa ichida berilishi kerak, ya’ni xabar kamida ikki odamga bir vaqtda yetsin. Ikkinchisi: reklama kabineti, Instagram va domen hisoblari o‘z domeningizdagi manzilga bog‘lansin, bir xodimning shaxsiy Mail.ru qutisiga emas, chunki xodim ketsa, kirish ham ketadi.
 

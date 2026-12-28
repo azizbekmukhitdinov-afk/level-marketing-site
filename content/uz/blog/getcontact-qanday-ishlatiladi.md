@@ -120,7 +120,7 @@ Ko‘rsatkichni bir xil kunda yozib boring, shunda o‘zgarish seziladi. Teg yom
 
 ## Level Marketing tajribasi: notanish raqamdan qo‘ng‘iroqqa javob olish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yoshda, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Biz reklama orqali ariza olib kelamiz, arizadan keyin esa odatda qo‘ng‘iroq bo‘ladi. Mijoz sizni shu ilovada ko‘rishi mumkin.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yoshda, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Biz reklama orqali ariza olib kelamiz, arizadan keyin esa odatda qo‘ng‘iroq bo‘ladi. Mijoz sizni shu ilovada ko‘rishi mumkin.
 
 Reklama kabinetlarimiz bo‘yicha lid-forma so‘rovining o‘rtacha narxi B2B va ishlab chiqarishda $1,89. Bu reklama raqami, sotuv emas. Shartli misol: oyiga 200 ariza kelsa, reklama 200 × $1,89 = $378 turadi, shartli 12 000 so‘mlik kursda bu taxminan 4 536 000 so‘m. Agar arizalarning 30 foizi telefonni ko‘tarmasa, 60 ta ariza, ya’ni 1 360 800 so‘mlik reklama gaplashilmay qoladi. Ko‘rsatkichlar sizda boshqacha bo‘ladi, hisobni o‘z raqamlaringiz bilan takrorlang.
 

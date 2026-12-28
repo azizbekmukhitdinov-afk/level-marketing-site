@@ -80,7 +80,7 @@ At the end: the 5 main mistakes, the correct version, one line of explanation fo
 
 ## From Level Marketing's experience: learning centres and AI
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects and over $700,000 in ad budgets (across our Meta ad accounts). Our education portfolio has 25+ projects: schools, learning centres, courses, trainers.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 200 projects and over $700,000 in ad budgets (across our Meta ad accounts). Our education portfolio has 25+ projects: schools, learning centres, courses, trainers.
 
 Averages across our ad accounts (Meta lead-form ads, all periods to November 2026):
 

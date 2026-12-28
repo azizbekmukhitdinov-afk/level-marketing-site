@@ -54,7 +54,7 @@ Qonun majburiyatni faqat pul bilan emas, boshqa usullarda ham bajarilgan deb tan
 
 ## Level Marketing tajribasi: eksportda pul kelishidan oldin mijoz tanlanadi
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, 50 dan ortiq loyihada qatnashgan. Ishlab chiqarish va B2B bo‘yicha 10 dan ortiq loyihamiz bor: ularning lid-forma reklamasiga taxminan $37 000 sarflanib, taxminan 20 000 ariza olingan, o‘rtacha $1,89.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, 200 dan ortiq loyihada qatnashgan. Ishlab chiqarish va B2B bo‘yicha 10 dan ortiq loyihamiz bor: ularning lid-forma reklamasiga taxminan $37 000 sarflanib, taxminan 20 000 ariza olingan, o‘rtacha $1,89.
 
 Bu raqamlar eksport emas, reklama ko‘rsatkichlari, lekin tamoyil foydali: xaridorni ko‘p ariza emas, tekshirilgan ariza belgilaydi. Maslahatimiz: xorijlik mijoz bilan shartnomadan oldin kompaniyani tekshiring, to‘lov tartibini va muddatini yozing, muddatdan oldin eslatma qo‘ying. Ulgurji savdogar tajribasi: [TEH keysi](/blog/keys-teh-elektr-asboblar/). Mijoz oqimini ko‘rib chiqish uchun [bepul auditga ariza](/ariza/) qoldiring.
 

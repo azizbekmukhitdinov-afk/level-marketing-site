@@ -49,7 +49,7 @@ A model cannot be better than its data. If CRM stages are left blank or managers
 
 ## From Level Marketing's experience: plan with numbers
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects. In our six-step process the strategy is built as plan versus actual: we write the assumption first and compare it with the result later.
+We are a marketing agency in Tashkent, three years old, with more than 200 projects. In our six-step process the strategy is built as plan versus actual: we write the assumption first and compare it with the result later.
 
 In our ad accounts the average lead cost in B2B and production is 1.89 dollars, 1.33 in the regions and 2.18 in Tashkent. Such figures can start a budget forecast but are no guarantee, since your product, price and sales team change outcomes. Our advice: treat the first month as a small test and update the forecast after it. [Request a free audit](/en/request/).
 

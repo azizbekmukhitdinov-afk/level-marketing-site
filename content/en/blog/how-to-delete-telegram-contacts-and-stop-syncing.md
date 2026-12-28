@@ -56,7 +56,7 @@ A new customer who writes appears as a chat, so you need not add them to contact
 
 ## From Level Marketing's experience: customer numbers should not live on a personal phone
 
-Level Marketing is a marketing agency in Tashkent: three years, over 25 specialists and more than 50 projects. In our own CRM an AI assistant reminds the team about leads that have had no call.
+Level Marketing is a marketing agency in Tashkent: three years, over 25 specialists and more than 200 projects. In our own CRM an AI assistant reminds the team about leads that have had no call.
 
 So our advice: the customer base should live in a CRM or at least a shared sheet, not the phone book. If a seller keeps customer numbers on a personal phone with syncing on, they also go into the personal account, and the base leaves with them when they quit. Set up a separate work number or turn syncing off. Keep one list of who writes from which number and tell a new employee on day one that customer numbers go into the shared base, not a personal phone book. Removing duplicates once a month also helps. To review how you handle customer data, [book a free audit](/en/request/).
 

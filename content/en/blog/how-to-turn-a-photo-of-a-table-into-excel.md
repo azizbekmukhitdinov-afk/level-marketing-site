@@ -53,7 +53,7 @@ Suppose the notebook says 1,920,000 soum. Recalculate in Excel with `=B2*C2` and
 
 ## From Level Marketing's experience: know where a number came from
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects. We present the monthly report to each client in person at their office, so there must be an answer to where a figure came from. A table copied from paper raises the same question.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects. We present the monthly report to each client in person at their office, so there must be an answer to where a figure came from. A table copied from paper raises the same question.
 
 We advise keeping the photo file name, the date and the checker's name in separate columns. If enquiries or calls are still written in a notebook, do not stop at digitising: replying to a lead within 30 minutes means the record must reach a spreadsheet immediately, and a photo taken in the evening is already late. To set up tracking from advertising enquiry to sale, [request a free audit](/en/request/). For a small business the cheapest fix is often not new software but one shared sheet on the phone instead of a notebook, with a clear agreement on who fills it and when.
 

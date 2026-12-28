@@ -79,7 +79,7 @@ Copy the table and replace room names, distances and prices with your own. Check
 
 ## From Level Marketing's experience: what to put first in hotel content
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics) and more than 50 projects. More than 10 of them are restaurant, food and hotel businesses. Working in that field gives three practical rules for hotel content.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics) and more than 200 projects. More than 10 of them are restaurant, food and hotel businesses. Working in that field gives three practical rules for hotel content.
 
 **Rule one: what you show must match what the guest finds.** If the photo shows one room and the guest gets another, trust is gone in a minute. Both Reels and posts should show the real room and the real breakfast.
 

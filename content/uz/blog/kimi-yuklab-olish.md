@@ -55,7 +55,7 @@ Kimi Work siz bergan mahalliy papkalardagi fayllarni o‘qiy va yarata oladi. Sh
 
 ## Level Marketing tajribasi: o‘rnatishdan oldin ish qoidasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Yangi AI vositasiga maslahatimiz bir xil: uni avval bitta takrorlanadigan ishda sinang, masalan reklama matnining uch variantida yoki uzun hisobotning qisqa bayonida. Natijani odam tekshirsin va bir haftadan keyin vaqt tejalganini solishtiring.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Yangi AI vositasiga maslahatimiz bir xil: uni avval bitta takrorlanadigan ishda sinang, masalan reklama matnining uch variantida yoki uzun hisobotning qisqa bayonida. Natijani odam tekshirsin va bir haftadan keyin vaqt tejalganini solishtiring.
 
 Ikkinchi qoida: mijoz ismi, telefoni, shartnoma va ichki raqamlarni chatga qo‘ymang. Kompyuter dasturiga papka ulaganda mijozlar bazasi turgan katalogni bermang, faqat nusxa va namunalar turadigan papka oching. Nimani kiritmaslikni [AI va maxfiy ma’lumotlar](/blog/ai-va-maxfiy-malumotlar/) maqolasida batafsil yozganmiz. Marketing va sotuv jarayonida AI qayerda foyda berishini birga ko‘rish uchun [bepul audit so‘rang](/ariza/).
 

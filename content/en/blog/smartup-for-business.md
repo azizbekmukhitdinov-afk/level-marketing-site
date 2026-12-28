@@ -78,7 +78,7 @@ Samarkand is at 75%, 25% behind. Actual per agent: Tashkent 880 / 12 ≈ 73 m, S
 
 ## From Level Marketing's experience: sort out enquiries first, ERP second
 
-At Level Marketing, a Tashkent marketing agency with a team of 25+ specialists, we have run more than 50 projects in 3 years, over 10 of them for wholesale and production companies.
+At Level Marketing, a Tashkent marketing agency with a team of 25+ specialists, we have run more than 200 projects in 3 years, over 10 of them for wholesale and production companies.
 
 Across our ad accounts the average cost per lead-form lead in this niche looks like this:
 

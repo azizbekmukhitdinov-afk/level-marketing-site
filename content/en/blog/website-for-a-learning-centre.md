@@ -77,7 +77,7 @@ After the form is sent, the lead should land in three places: the administrator'
 
 ## From Level Marketing's experience: a page per course and the ads that feed it
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects and over $700,000 of ad budgets in Meta. Education is one of our biggest areas: 25+ projects in our portfolio, about $146,000 spent on lead-form ads and about 92,000 leads received.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 200 projects and over $700,000 of ad budgets in Meta. Education is one of our biggest areas: 25+ projects in our portfolio, about $146,000 spent on lead-form ads and about 92,000 leads received.
 
 Average lead cost across our ad accounts is $1.59. In Tashkent it is $1.27, in the regions $2.13; language schools usually see $2–4. These are ad numbers, not sales. A practical rule follows: a free first step (a trial or open lesson) makes a lead several times cheaper, so the ad should invite people to a trial lesson, not just to a form.
 

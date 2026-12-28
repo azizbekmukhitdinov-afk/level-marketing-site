@@ -47,7 +47,7 @@ The differentiated schedule is cheaper but heavier at the start. If early cash i
 
 ## From Level Marketing's experience: before spending a loan on ads
 
-Level Marketing is a Tashkent marketing agency with more than 50 projects, and over $700,000 of ad budget has passed through our accounts. A lead is not a sale: average lead cost across our accounts differs widely by niche, for example about $0.49 for clinics and $4.39 for furniture and interiors. So if you plan to put borrowed money into advertising, first test on a small budget whether leads turn into purchases. We do not promise guaranteed revenue and we do not advise anyone to borrow; that is a financial decision. You can find weak points in your funnel by [requesting a free audit](/en/request/).
+Level Marketing is a Tashkent marketing agency with more than 200 projects, and over $700,000 of ad budget has passed through our accounts. A lead is not a sale: average lead cost across our accounts differs widely by niche, for example about $0.49 for clinics and $4.39 for furniture and interiors. So if you plan to put borrowed money into advertising, first test on a small budget whether leads turn into purchases. We do not promise guaranteed revenue and we do not advise anyone to borrow; that is a financial decision. You can find weak points in your funnel by [requesting a free audit](/en/request/).
 
 In the small test, record the cost per lead, how quickly calls are answered and the share that ends in a purchase. Until you know those figures, scaling ads with borrowed money is guesswork.
 

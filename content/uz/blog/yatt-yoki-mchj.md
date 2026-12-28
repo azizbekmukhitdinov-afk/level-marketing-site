@@ -98,7 +98,7 @@ Har hafta biznesdan pul olib turadigan egaga bu tartib og‘irlik qiladi. Foyda 
 
 ## Level Marketing tajribasi: shakl reklama va sotuvga qanday ta’sir qiladi
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 30 dan ortiq brend bilan ishlaganmiz. Huquqiy shaklni biz tanlamaymiz, lekin yangi biznes marketingga kelganda qaysi savollar yana ko‘tarilishini ko‘rsatib bera olamiz.
+Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 200 dan ortiq loyiha va 30 dan ortiq brend bilan ishlaganmiz. Huquqiy shaklni biz tanlamaymiz, lekin yangi biznes marketingga kelganda qaysi savollar yana ko‘tarilishini ko‘rsatib bera olamiz.
 
 Birinchisi: ariza qayerga tushadi va kim javob beradi. Bizning amaliyotimizda lidga javob 30 daqiqa ichida beriladi. YaTTda telefonni ko‘pincha egasining o‘zi ko‘taradi, MChJda menejer. Ikkalasida ham ish akkaunti, raqam va to‘lov rekvizitlari biznesga tegishli bo‘lsin, aks holda shakl almashganda hammasi qayta yig‘iladi.
 

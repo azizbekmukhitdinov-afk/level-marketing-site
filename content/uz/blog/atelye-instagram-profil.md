@@ -119,7 +119,7 @@ Postlarni vizual jihatdan bir xil ushlang: bir xil yorug‘lik, 2–3 asosiy ran
 
 ## Level Marketing tajribasi: profil nimani hal qiladi
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha. Kiyim, bolalar tovarlari va zargarlik bo‘yicha 5 dan ortiq loyiha bilan ishlaganmiz; atelye bo‘yicha raqam keltirmaymiz.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha. Kiyim, bolalar tovarlari va zargarlik bo‘yicha 5 dan ortiq loyiha bilan ishlaganmiz; atelye bo‘yicha raqam keltirmaymiz.
 
 Bu tajribadan profilga oid xulosalar:
 

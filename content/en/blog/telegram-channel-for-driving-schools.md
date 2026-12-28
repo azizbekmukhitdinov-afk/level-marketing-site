@@ -78,7 +78,7 @@ The practical takeaway: lead cost depends on the city, but what matters more is 
 
 Our public driving school case: [Express School driving school case: from 40 to 300+ students a month](/en/blog/case-express-school-driving-school/). Read it to see what stages are needed.
 
-We have worked in Tashkent for 3 years, with 25+ specialists and more than 50 projects. We reply to a lead within 30 minutes; let it be so in a driving school too: someone who left a request can message another school an hour later. We studied about 3,000 of our own ad videos, and our hook rule comes from that: the useful part goes in the first sentence ("Group from 20 December, 6 seats left").
+We have worked in Tashkent for 3 years, with 25+ specialists and more than 200 projects. We reply to a lead within 30 minutes; let it be so in a driving school too: someone who left a request can message another school an hour later. We studied about 3,000 of our own ad videos, and our hook rule comes from that: the useful part goes in the first sentence ("Group from 20 December, 6 seats left").
 
 If you want to see how ads and the channel connect, [leave a request for a free audit](/en/request/).
 

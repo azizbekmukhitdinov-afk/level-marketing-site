@@ -43,7 +43,7 @@ Sinov prompti: «Quyidagi ichki qoidaga tayanib javob ber. Matnda javob bo‘lma
 
 ## Level Marketing tajribasi: avval vazifa, keyin model
 
-Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 30 dan ko‘p brend bizga ishonadi, 50 dan ortiq loyiha. O‘z CRM tizimimizda qo‘ng‘iroqlar sifatini tekshiradigan AI yordamchi bor. Agentligimizda ish brifdan hisobotgacha olti bosqichda boradi, strategiyada reja va fakt solishtiriladi.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 30 dan ko‘p brend bizga ishonadi, 200 dan ortiq loyiha. O‘z CRM tizimimizda qo‘ng‘iroqlar sifatini tekshiradigan AI yordamchi bor. Agentligimizda ish brifdan hisobotgacha olti bosqichda boradi, strategiyada reja va fakt solishtiriladi.
 
 Shunga asoslangan maslahat: modelni o‘rnatishdan oldin u qaysi ko‘rsatkichni yaxshilashini yozing — javob vaqti, xato soni yoki xodim vaqtini. Server, sozlash va qo‘llab-quvvatlash xarajatini tayyor bulut xizmati narxi bilan yonma-yon qo‘ying. Ochiq model «bepul» ko‘rinsa ham, elektr, server va mutaxassis pul turadi. Sun’iy intellektni savdo jarayoniga ulash rejasini birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

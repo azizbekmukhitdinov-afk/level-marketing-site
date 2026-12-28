@@ -53,7 +53,7 @@ This is a minimum. Illustrative: average pay 6,000,000 soums and four years give
 
 ## From Level Marketing's experience: check the costs first
 
-Level Marketing is a marketing agency in Tashkent with over 50 projects and more than 30 brands behind it. The legal part above is sourced; what follows is business advice.
+Level Marketing is a marketing agency in Tashkent with over 200 projects and more than 30 brands behind it. The legal part above is sourced; what follows is business advice.
 
 Redundancy is often considered when revenue drops. First look at the sales funnel in numbers: are there fewer enquiries, or are they being lost? In our own CRM an AI assistant reminds the team of leads with no call and checks call quality; if the problem is there, cutting people will not fix it. With advertising, too, do not cut budget and team without seeing which channel brings enquiries. Compare other options in [cutting business costs](/en/blog/cutting-business-costs/).
 

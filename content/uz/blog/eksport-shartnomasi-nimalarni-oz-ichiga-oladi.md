@@ -67,7 +67,7 @@ Akkreditivda bank hujjatlarni harfma-harf tekshiradi: invoysdagi tovar nomi shar
 
 ## Level Marketing tajribasi: chet ellik xaridor shartnomagacha qanday keladi
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yillik agentlik, 50 dan ortiq loyiha, 700 ming dollardan ortiq boshqarilgan reklama byudjeti. B2B va ishlab chiqarishda 10 dan ortiq loyiha bilan ishlaganmiz, bu sohada kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi $1,89.
+Level Marketing Toshkentdagi marketing agentligi: 3 yillik agentlik, 200 dan ortiq loyiha, 700 ming dollardan ortiq boshqarilgan reklama byudjeti. B2B va ishlab chiqarishda 10 dan ortiq loyiha bilan ishlaganmiz, bu sohada kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi $1,89.
 
 Raqam mahalliy auditoriya uchun, eksport xaridori uchun kafolat emas. Lekin tartib foydali: ulgurji xaridor avval savol beradi, shartnoma keyin keladi. Shuning uchun shartnomadan oldin tijorat taklifida minimal hajm, yetkazish sharti, to‘lov usuli va ishlab chiqarish muddatini yozib qo‘yishni maslahat beramiz. Shunda muzokara ikki marta boshlanmaydi.
 

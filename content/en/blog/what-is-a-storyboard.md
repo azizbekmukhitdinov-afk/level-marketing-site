@@ -34,7 +34,7 @@ A [script](/en/blog/what-is-a-script/) describes what happens and what is said, 
 
 ## From Level Marketing's experience: from plan to shoot
 
-Level Marketing is an agency in Tashkent trusted by more than 30 brands, with over 50 projects behind it. We work in six steps: brief and starting point, strategy, content, launch, optimisation, report and end point. Video belongs to the content step, after the goal has been settled, and we produce Reels in 48 hours.
+Level Marketing is an agency in Tashkent trusted by more than 30 brands, with over 200 projects behind it. We work in six steps: brief and starting point, strategy, content, launch, optimisation, report and end point. Video belongs to the content step, after the goal has been settled, and we produce Reels in 48 hours.
 
 That leads to a practical suggestion. Before sketching frames, write in one sentence whom the video should move to do what. Without it even good-looking shots fall apart. When time is short, a table with six to eight shots is enough. Describe the first shot in more detail than the rest, because that is when the viewer decides whether to stay. It also helps to agree who signs off the plan and by when, so that filming does not wait for a late opinion. If your video ads are not delivering, [request a free audit](/en/request/).
 

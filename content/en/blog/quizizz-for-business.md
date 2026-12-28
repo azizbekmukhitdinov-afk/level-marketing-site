@@ -93,7 +93,7 @@ Ordering and matching types may be restricted on some plans; replace them with o
 
 ## From Level Marketing's experience: teaching and advertising education
 
-We are a marketing agency in Tashkent, 3 years old, with more than 50 projects behind us. Education is one of our largest niches, with 25+ projects: schools, learning centres, courses, trainers. Across our ad accounts (lead-form ads), an average lead costs about $1.59, about $1.27 in Tashkent and about $2.13 in the regions. These are ad numbers, not sales.
+We are a marketing agency in Tashkent, 3 years old, with more than 200 projects behind us. Education is one of our largest niches, with 25+ projects: schools, learning centres, courses, trainers. Across our ad accounts (lead-form ads), an average lead costs about $1.59, about $1.27 in Tashkent and about $2.13 in the regions. These are ad numbers, not sales.
 
 The practitioner rule that follows: a free first step (a trial lesson, a master class) makes leads several times cheaper. A quiz at an open lesson is exactly such a step: a short test, then a request form at the end. But a lead alone means nothing; it needs a reply within 30 minutes, and that is the standard we hold ourselves to.
 

@@ -26,8 +26,8 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
 <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=a5ae015a">
-<script src="/js/en.js?v=6e57399f" defer></script>
+<link rel="stylesheet" href="/style.css?v=7f0ccd74">
+<script src="/js/en.js?v=3c26890a" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "What is PostgreSQL and how to use it: a simple guide", "description": "PostgreSQL is a free open source database: versions, installing it, a first table and query, backups, how it differs from MySQL and a business example.", "image": {"@type": "ImageObject", "url": "https://levelm.uz/p/62055181.jpg", "width": 1280, "height": 720}, "datePublished": "2026-12-26T09:00:00+05:00", "dateModified": "2026-12-26T09:00:00+05:00", "inLanguage": "en", "articleSection": "Apps", "wordCount": 878, "mainEntityOfPage": "https://levelm.uz/en/blog/what-is-postgresql-and-how-to-use-it/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/en/editorial/"}, "publisher": {"@type": "Organization", "@id": "https://levelm.uz/#org", "name": "Level Marketing", "url": "https://levelm.uz/", "logo": {"@type": "ImageObject", "url": "https://levelm.uz/logo.png"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Level Marketing", "item": "https://levelm.uz/en/"}, {"@type": "ListItem", "position": 2, "name": "Articles", "item": "https://levelm.uz/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Apps and services", "item": "https://levelm.uz/en/topic/apps-and-services/"}, {"@type": "ListItem", "position": 4, "name": "What is PostgreSQL and how to use it: a simple guide", "item": "https://levelm.uz/en/blog/what-is-postgresql-and-how-to-use-it/"}]}</script>
 </head>
 <body>
@@ -75,7 +75,7 @@
 <h2 id="indexes-and-speed">Indexes and speed</h2>
 <p>As tables grow, searches can slow. Put an index on a frequently searched column, for example <code>CREATE INDEX ON payments (date);</code>, but not on everything, because writes get slower. <code>EXPLAIN</code> shows why a query is slow.</p>
 <h2 id="from-level-marketings-experience-messy-customer-data">From Level Marketing's experience: messy customer data</h2>
-<p>Level Marketing is a marketing agency in Tashkent with more than 50 projects in three years, and we use our own CRM. Its AI assistant checks sales call quality and reminds the team about leads with no call, which is only possible with orderly data.</p>
+<p>Level Marketing is a marketing agency in Tashkent with more than 200 projects in three years, and we use our own CRM. Its AI assistant checks sales call quality and reminds the team about leads with no call, which is only possible with orderly data.</p>
 <p>Before choosing technology, write down the required fields: phone, source, date, status, owner. If an ad lead has no source recorded, you cannot tell which advert worked. In B2B and production our ad accounts showed about $1.89 per lead, $1.33 in the regions against $2.18 in Tashkent, and that comparison needs a region field. To review how you collect data, <a href="/en/request/">request a free audit</a>.</p>
 <p>Before choosing a database, write down who fills it in every day and who checks it.</p>
 <h2 id="installing-and-starting">Installing and starting</h2>

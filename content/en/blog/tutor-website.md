@@ -82,7 +82,7 @@ Language: make Uzbek and Russian versions of the page. In Tashkent many parents 
 
 ## From Level Marketing's experience: sites and leads in education
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. In education we have 25+ projects. Averages across our ad accounts (lead-form ads; these are ad numbers, not sales):
+We are a marketing agency in Tashkent, three years old, with more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. In education we have 25+ projects. Averages across our ad accounts (lead-form ads; these are ad numbers, not sales):
 
 | Metric | Education, average |
 |---|---|

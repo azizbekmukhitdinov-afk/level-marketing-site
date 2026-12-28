@@ -75,7 +75,7 @@ Hook haqida batafsil: [Reels uchun 10 ta hook: birinchi 3 soniyada e'tiborni ush
 
 ## Level Marketing tajribasi: gruming kabi mahalliy xizmat reklamasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ko‘p byudjet. Gruming nishasi bo‘yicha alohida raqam keltirmaymiz: o‘zimizning kabinetlarimizda bunday salonlar bo‘yicha ishonchli statistika yo‘q, qo‘shni nishalarning raqamini bu yerga ko‘chirish esa noto‘g‘ri bo‘lardi.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ko‘p byudjet. Gruming nishasi bo‘yicha alohida raqam keltirmaymiz: o‘zimizning kabinetlarimizda bunday salonlar bo‘yicha ishonchli statistika yo‘q, qo‘shni nishalarning raqamini bu yerga ko‘chirish esa noto‘g‘ri bo‘lardi.
 
 Bizda amalda tasdiqlangan narsa — jarayon va tajriba:
 

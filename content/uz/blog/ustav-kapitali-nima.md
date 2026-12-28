@@ -51,7 +51,7 @@ Fondni ko‘paytirish yoki kamaytirish mumkin: bu umumiy yig‘ilish qarori va u
 
 ## Level Marketing tajribasi: kompaniya ochilgach, mijoz qayerdan keladi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Ustav kapitali va ro‘yxatdan o‘tish — boshlanish, keyingi savol esa mijoz oqimi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Ustav kapitali va ro‘yxatdan o‘tish — boshlanish, keyingi savol esa mijoz oqimi.
 
 Ishni olti bosqichda olib boramiz: brif va boshlang‘ich holat, reja bilan haqiqatni solishtiradigan strategiya, kontent, ishga tushirish, optimallashtirish va yakuniy hisobot. Huquq, buxgalteriya kabi biznes xizmatlari bo‘yicha ishonchli lid narxi ma’lumotimiz yo‘q, shuning uchun raqam va’da qilmaymiz. Bu sohalarda 5 dan ortiq loyiha tajribamiz bor.
 

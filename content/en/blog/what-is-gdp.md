@@ -43,7 +43,7 @@ Nominal GDP uses current prices, while real GDP removes price changes. Use the r
 
 ## From Level Marketing's experience: region and sector change the picture
 
-Level Marketing is a marketing agency in Tashkent that has run more than 50 projects. GDP paints a national picture, but a business decision depends on a particular sector and region. Our ad accounts show it in the average cost of a lead-form lead: in B2B and manufacturing it is $1.33 in the regions and $2.18 in Tashkent; in real estate it is $1.29 countrywide and $2.75 in the regions. No single rule applies: B2B is cheaper in the regions, housing works the other way.
+Level Marketing is a marketing agency in Tashkent that has run more than 200 projects. GDP paints a national picture, but a business decision depends on a particular sector and region. Our ad accounts show it in the average cost of a lead-form lead: in B2B and manufacturing it is $1.33 in the regions and $2.18 in Tashkent; in real estate it is $1.29 countrywide and $2.75 in the regions. No single rule applies: B2B is cheaper in the regions, housing works the other way.
 
 So do not assume that a growing economy means growing sales for you. Test your market on a small budget. For property, see the [Global Avenue case](/en/blog/case-global-avenue/). We can discuss which region to start with in a [free audit](/en/request/).
 

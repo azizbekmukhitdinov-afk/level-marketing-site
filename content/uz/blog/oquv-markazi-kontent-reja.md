@@ -101,7 +101,7 @@ Batafsil yillik reja: [Imtihon mavsumi: o‘quv markazi reklamasi uchun yillik r
 
 ## Level Marketing tajribasi: ta’lim kontentidan arizaga
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Ta’lim nishasida (maktablar, o‘quv markazlari, kurslar, trenerlar) 25 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Ta’lim nishasida (maktablar, o‘quv markazlari, kurslar, trenerlar) 25 dan ortiq loyihamiz bor.
 
 Reklama kabinetlarimiz bo‘yicha (lid-forma reklamasi) ta’lim nishasi raqamlari:
 

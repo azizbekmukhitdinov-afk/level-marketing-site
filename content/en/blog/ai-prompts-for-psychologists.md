@@ -97,7 +97,7 @@ Check: the scientific meaning of the term must not change.
 
 ## From Level Marketing's experience: experts and personal brands
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, over $700,000 of ad budgets managed across more than 50 projects. We have more than 5 projects with experts and personal brands, including doctors and lawyers, see [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/).
+Level Marketing is a marketing agency in Tashkent: 3 years in business, over $700,000 of ad budgets managed across more than 200 projects. We have more than 5 projects with experts and personal brands, including doctors and lawyers, see [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/).
 
 We give no lead cost for psychologists: we have no reliable average for this niche. But we do have rules from our work with expert pages.
 

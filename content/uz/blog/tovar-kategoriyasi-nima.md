@@ -58,7 +58,7 @@ Aylanma taxminan tannarx bo‘yicha savdo ÷ o‘rtacha zaxira. Tozalash vosital
 
 ## Level Marketing tajribasi: reklamani kategoriya bo‘yicha ajratish
 
-Biz Level Marketing — Toshkentdagi agentlik, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada ishlaganmiz va Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Uy tovarlari va mebel bo‘yicha kabinetlarimizda lid narxi nisbatan yuqori: o‘rtacha $4.39 bo‘lgan, tayyor mebel va matraslar esa $0.2–3 oralig‘ida. Elektronika va asbob do‘konlarida o‘rtacha $0.39. Bu reklama ko‘rsatkichlari, sotuv emas, ammo bitta saboq aniq: bir do‘kondagi turli kategoriya turlicha reklama narxiga ega.
+Biz Level Marketing — Toshkentdagi agentlik, 25 dan ortiq mutaxassis bilan 200 dan ortiq loyihada ishlaganmiz va Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Uy tovarlari va mebel bo‘yicha kabinetlarimizda lid narxi nisbatan yuqori: o‘rtacha $4.39 bo‘lgan, tayyor mebel va matraslar esa $0.2–3 oralig‘ida. Elektronika va asbob do‘konlarida o‘rtacha $0.39. Bu reklama ko‘rsatkichlari, sotuv emas, ammo bitta saboq aniq: bir do‘kondagi turli kategoriya turlicha reklama narxiga ega.
 
 Shuning uchun maslahatimiz: har bir asosiy kategoriyaga alohida reklama va alohida hisob yuriting, hammasini bitta e’longa tiqmang. Qaysi bo‘limni birinchi reklama qilishni [bepul auditda](/ariza/) birga aniqlaymiz.
 

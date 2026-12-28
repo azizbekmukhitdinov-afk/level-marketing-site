@@ -97,7 +97,7 @@ Kvadrat qavsdagini o‘zingiznikiga almashtiring. Narxlar va muddatlar shartli: 
 
 ## Level Marketing tajribasi: yuridik xizmatlar reklamasi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Yuridik, buxgalteriya va biznes xizmatlari bilan 5 dan ortiq loyihada ishlaganmiz; bu soha uchun ishonchli lid narxini keltirmaymiz, chunki ma’lumotimiz yetarli emas.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Yuridik, buxgalteriya va biznes xizmatlari bilan 5 dan ortiq loyihada ishlaganmiz; bu soha uchun ishonchli lid narxini keltirmaymiz, chunki ma’lumotimiz yetarli emas.
 
 Shaxsiy brend va ekspertlar yo‘nalishida yuristlar bilan ham ishlaganmiz — ochiq keys sahifasi: [shaxsiy brend keyslari](/blog/keys-shaxsiy-brend/). Amaliyotdan olgan uchta qoidamiz:
 

@@ -53,7 +53,7 @@ Daromad hisobi ham shartli: soatiga 30 000 so‘m, haftasiga 13 soat bo‘lsa, 4
 
 ## Level Marketing tajribasi: portfolio so‘zdan kuchli
 
-Biz Toshkentdagi marketing agentlikmiz: 50 dan ortiq loyiha, jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis. Videolarimiz bo‘yicha bir qoidamiz bor: Reels 48 soatda tayyor bo‘ladi; biz taxminan 3 000 ta o‘z reklama videomizni o‘rganib, hook va ushlab turish ko‘rsatkichlarini solishtirganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 200 dan ortiq loyiha, jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis. Videolarimiz bo‘yicha bir qoidamiz bor: Reels 48 soatda tayyor bo‘ladi; biz taxminan 3 000 ta o‘z reklama videomizni o‘rganib, hook va ushlab turish ko‘rsatkichlarini solishtirganmiz.
 
 Talabaga maslahat: montaj yoki matn bo‘yicha ishlasangiz, birinchi 3 soniyani alohida mashq qiling va har namunaning ikki variantini ko‘rsating. Ish beruvchi sizning tez o‘rganishingizni shundan ko‘radi. Jamoamizning ish jarayonini biznes egasi sifatida ko‘rmoqchi bo‘lsangiz yoki o‘z xizmatingizni sotmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 

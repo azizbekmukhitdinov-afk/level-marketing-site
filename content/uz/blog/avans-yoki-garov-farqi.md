@@ -56,7 +56,7 @@ Mijoz buyurtmani tez-tez bekor qilsa, zakalat xavfni kamaytiradi, ammo aybingiz 
 
 ## Level Marketing tajribasi: kelishuvni yozib qo‘yish
 
-Level Marketing — Toshkentdagi marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyiha qilganmiz. Huquqiy maslahat bermaymiz, lekin reklama jarayonimizda tartib bunday: brif va boshlang‘ich nuqta yozib olinadi, strategiyada reja va haqiqiy natija ko‘rsatiladi, oylik hisobot mijozning ofisida shaxsan taqdim etiladi.
+Level Marketing — Toshkentdagi marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyiha qilganmiz. Huquqiy maslahat bermaymiz, lekin reklama jarayonimizda tartib bunday: brif va boshlang‘ich nuqta yozib olinadi, strategiyada reja va haqiqiy natija ko‘rsatiladi, oylik hisobot mijozning ofisida shaxsan taqdim etiladi.
 
 Ishimiz olti bosqichdan iborat: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Maslahatimiz: har bosqichda nima kelishilganini yozib boring. Shu odatni to‘lov shartlariga ham qo‘llasangiz, xodim almashsa ham mijozga bir xil javob beriladi va eski yozishmani qidirib o‘tirmaysiz.
 

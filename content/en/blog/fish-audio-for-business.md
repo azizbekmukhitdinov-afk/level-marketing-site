@@ -100,7 +100,7 @@ A universal template: "[Text]. Tone: warm, confident. Pace: medium. Numbers in w
 
 ## From Level Marketing's experience: how voice works in ads
 
-Level Marketing is a marketing agency in Tashkent: 3 years in the market, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our advice follows: the viewer leaves in the first seconds, so a clear voice and a strong first sentence matter more than whether the voice is "expensive" or "cheap".
+Level Marketing is a marketing agency in Tashkent: 3 years in the market, 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our advice follows: the viewer leaves in the first seconds, so a clear voice and a strong first sentence matter more than whether the voice is "expensive" or "cheap".
 
 How this applies to an AI voice (our suggestions):
 

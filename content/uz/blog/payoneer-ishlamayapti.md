@@ -61,7 +61,7 @@ Holat sahifasida hodisa ko‘rsatilgan bo‘lsa, parolni almashtirish yoki ilova
 
 ## Level Marketing tajribasi: bitta to‘lov yo‘liga bog‘lanmang
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Xalqaro to‘lov oladigan kichik jamoalarga maslahatimiz bunday.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Xalqaro to‘lov oladigan kichik jamoalarga maslahatimiz bunday.
 
 Mijoz bilan shartnomada ikkinchi to‘lov yo‘lini (masalan, bank o‘tkazmasi) oldindan yozib qo‘ying, shunda bitta xizmat to‘xtasa, ish to‘xtamaydi. Muddatli xarajatlar uchun balansda oxirgi kunni kutmang: yechishni bir necha ish kuni oldin boshlang. Har bir invoys uchun sana, summa va holatni alohida jadvalda yuriting, shunda yordam xizmatiga aniq savol berasiz. Payoneer’ga kirish egasining emaili va raqamida bo‘lsin. Bu to‘lov tomoni; mijoz oqimini esa alohida qurish kerak, buni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

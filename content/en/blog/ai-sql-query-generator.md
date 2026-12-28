@@ -103,7 +103,7 @@ The most common error is duplicate rows after joining orders to leads. Illustrat
 
 ## From Level Marketing's experience: CRM numbers and reporting rules
 
-A report whose number does not reach sales stays a story about advertising. Level Marketing is a marketing agency in Tashkent: 3 years old, more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. These are our rules for working with reports from a database.
+A report whose number does not reach sales stays a story about advertising. Level Marketing is a marketing agency in Tashkent: 3 years old, more than 25 specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. These are our rules for working with reports from a database.
 
 First rule: ad numbers and sales are different things. Our average lead costs are figures from Meta lead-form ads, not sales. So in SQL count "lead" and "sale" as separate statuses and read them side by side: leads by source and how many of them reached a sale.
 

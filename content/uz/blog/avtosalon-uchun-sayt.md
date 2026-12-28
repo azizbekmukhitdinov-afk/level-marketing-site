@@ -74,7 +74,7 @@ Tugmadan keyin mijozga «Rahmat, menejer 30 daqiqa ichida yozadi» degan sahifa 
 
 ## Level Marketing tajribasi: avtosalon sayti reklamadan keyin nima qiladi
 
-Toshkentdagi Level Marketing agentligida 25 dan ortiq mutaxassis ishlaydi va 50 dan ortiq loyiha amalga oshirilgan. Avtosalonlar bo‘yicha o‘rtacha lid narxi raqamimiz yo‘q, chunki ishonchli umumiy ma’lumot to‘planmagan; raqamni o‘ylab topishdan ko‘ra, sayt uchun ishlaydigan qoidalarni aytamiz.
+Toshkentdagi Level Marketing agentligida 25 dan ortiq mutaxassis ishlaydi va 200 dan ortiq loyiha amalga oshirilgan. Avtosalonlar bo‘yicha o‘rtacha lid narxi raqamimiz yo‘q, chunki ishonchli umumiy ma’lumot to‘planmagan; raqamni o‘ylab topishdan ko‘ra, sayt uchun ishlaydigan qoidalarni aytamiz.
 
 Umumiy qoidalarni aytish mumkin. Birinchi: mijoz arizadan keyin javobni kutadi, shuning uchun biz lidga 30 daqiqa ichida javob beramiz. Ikkinchi: biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, qarashni ushlab qolish va lid narxi bo‘yicha solishtirganmiz; bundan chiqadigan amaliy xulosa shu: sahifa ham reklama kabi birinchi soniyalarda aniq va’da berishi kerak. Uchinchi: ish jarayonimiz oltita qadamdan iborat — brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta; saytni strategiyaning bir bo‘lagi deb o‘ylang, alohida bezak deb emas.
 

@@ -70,7 +70,7 @@ Bu xarid narxining 20 %. To‘lov 45 kunga kechiksa va oyiga 1 000 dona bersangi
 
 ## Level Marketing tajribasi: javondagi tovar o‘zi sotilmaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyihada qatnashganmiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz; B2B va ishlab chiqarishda esa reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 1,89 dollar.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyihada qatnashganmiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz; B2B va ishlab chiqarishda esa reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 1,89 dollar.
 
 Maslahatimiz: sinov davrida tarmoqdagi savdoni qo‘llab-quvvatlash rejasini oldindan taqdim qiling. Qaysi do‘konlarda mahsulot borligini ko‘rsatadigan videolar, mahalliy auditoriyaga reklama va degustatsiya kunlari xaridorga dalil bo‘ladi. Biz Reels videolarini 48 soatda tayyorlaymiz, oylik hisobotni esa mijoz ofisida shaxsan taqdim etamiz. Ulgurji savdoga oid ochiq keys: [TEH keysi: elektr asboblari ulgurjichisi onlayn savdoga chiqdi — $0,51 dan 18 661 ta murojaat](/blog/keys-teh-elektr-asboblar/). Taklifingizni birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

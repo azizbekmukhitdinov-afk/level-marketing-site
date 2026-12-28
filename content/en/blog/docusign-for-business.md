@@ -68,7 +68,7 @@ A simple rule: an internal document means ERI. For a contract with a foreigner, 
 
 ## From Level Marketing's experience: the signature starts the work, it does not finish it
 
-Level Marketing is a marketing agency in Tashkent: three years old, more than 50 projects and more than $700,000 of Meta ad budgets managed. Whatever service you sign with, a contract is worth what it says about results and reporting; the signature only formalises the agreement.
+Level Marketing is a marketing agency in Tashkent: three years old, more than 200 projects and more than $700,000 of Meta ad budgets managed. Whatever service you sign with, a contract is worth what it says about results and reporting; the signature only formalises the agreement.
 
 Practical advice for an owner choosing how to sign:
 

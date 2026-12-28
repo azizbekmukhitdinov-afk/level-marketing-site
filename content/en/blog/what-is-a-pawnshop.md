@@ -65,7 +65,7 @@ The sooner the debt is closed, the less you pay. Confirm that early repayment ch
 
 ## From Level Marketing's experience: clear terms build trust
 
-Level Marketing is a marketing agency in Tashkent with three years of work, more than 30 brands that trust us and over 50 projects. We advise advertisers of financial services not to hide terms: how an item is appraised, what the daily rate is in soums and what happens on late payment. A clear answer reduces questions and complaints.
+Level Marketing is a marketing agency in Tashkent with three years of work, more than 30 brands that trust us and over 200 projects. We advise advertisers of financial services not to hide terms: how an item is appraised, what the daily rate is in soums and what happens on late payment. A clear answer reduces questions and complaints.
 
 You can see our work for a jewellery and gold business in the [Chorsu Gold Center case](/en/blog/case-chorsu-gold-center/). Try to reply to enquiries within 30 minutes: someone who urgently needs money will not wait, but should not be rushed into a decision either. To have your ad text checked, [book a free audit](/en/request/). Loan advertising also has warning requirements, described in [this article](/en/blog/loan-advertising-risk-warning-uzbekistan/).
 

@@ -87,7 +87,7 @@ Conclusion: the average (7.85) is above the median (6), pulled up by two tasks o
 
 ## From Level Marketing's experience: a board shows speed but does not create it
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics) and 50+ projects. A practical rule for a content flow: before adding a column to a board, set a time limit for each one.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics) and 200+ projects. A practical rule for a content flow: before adding a column to a board, set a time limit for each one.
 
 Reels are produced in 48 hours. It helps to split such a deadline across the "Editing" and "Approval" columns in hours: if a card sits in approval for more than a day, the guilty column is visible at once. Client approval is usually the longest wait, so give it a column of its own.
 

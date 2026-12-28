@@ -59,7 +59,7 @@ Eng muhimi — savodli yozish va tartib. Kompyuterda matn va jadval dasturlarida
 
 ## Level Marketing tajribasi: so‘rovga kim va qachon javob beradi
 
-Level Marketing — Toshkentdagi marketing agentligi, jamoada 25 dan ortiq mutaxassis bor va 50 dan ortiq loyiha bilan ishlaganmiz. Ishimizda bitta qoida kotib-referentga ham to‘g‘ri keladi: lidga 30 daqiqa ichida javob beriladi. Xat va qo‘ng‘iroq ham shunday: javob muddati yozilmagan bo‘lsa, u istalgancha cho‘ziladi.
+Level Marketing — Toshkentdagi marketing agentligi, jamoada 25 dan ortiq mutaxassis bor va 200 dan ortiq loyiha bilan ishlaganmiz. Ishimizda bitta qoida kotib-referentga ham to‘g‘ri keladi: lidga 30 daqiqa ichida javob beriladi. Xat va qo‘ng‘iroq ham shunday: javob muddati yozilmagan bo‘lsa, u istalgancha cho‘ziladi.
 
 Mijozlar bilan oylik hisobotni ularning ofisida shaxsan taqdim etamiz, ishni esa olti bosqichda olib boramiz: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Kotibga ham shunday oddiy zanjir foydali: kim so‘radi, kim bajaradi, qachon tayyor bo‘ladi, natija qayerda saqlanadi. CRM tizimimizda qo‘ng‘iroqsiz qolgan lidlar jamoaga eslatiladi; sizda bunday tizim bo‘lmasa, yuqoridagi jurnaldan boshlashni maslahat beramiz. Mijoz so‘rovlari reklamadan kelsa va yo‘qolayotgan bo‘lsa, [bepul auditga ariza](/ariza/) qoldirishingiz mumkin.
 

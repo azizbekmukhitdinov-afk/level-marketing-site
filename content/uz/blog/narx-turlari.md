@@ -52,7 +52,7 @@ Ulgurji sotuvchiga bir donadan 2 000 so‘m, do‘konga chakana narxda 3 000 so�
 
 ## Level Marketing tajribasi: narxni reklamada aytish
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi; 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Reklama kabinetlarimiz bo‘yicha uy pardalari yo‘nalishida taxminan 500 ta lid-forma arizasi o‘rtacha 1,17 dollardan (Toshkentda 0,81), mebel va uy tovarlarida 4 600 tachasi 4,39 dollardan tushgan. Bu reklama raqamlari, sotuv emas.
+Level Marketing Toshkentda 3 yildan beri ishlaydi; 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Reklama kabinetlarimiz bo‘yicha uy pardalari yo‘nalishida taxminan 500 ta lid-forma arizasi o‘rtacha 1,17 dollardan (Toshkentda 0,81), mebel va uy tovarlarida 4 600 tachasi 4,39 dollardan tushgan. Bu reklama raqamlari, sotuv emas.
 
 Amaliy maslahat: e’londa «dan boshlab» narx ishlatsangiz, nima kirishini yozing, aks holda sotuvchi har suhbatda narxni oqlaydi. Aksiya sanasini ko‘rsating va muddat tugagach, haqiqatan tugating. Chakana va ulgurji narx bir e’londa bo‘lsa, shartini aniq ajrating. Narx qanday taqdim etilayotganini va arizadan sotuvgacha yo‘lni [bepul audit](/ariza/)da ko‘ramiz. Narxni o‘zgartirganda reklama va menejerlar uchun matnni bir kunda yangilang, eski e’lonlar qolib ketmasin.
 

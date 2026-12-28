@@ -91,7 +91,7 @@ Raqobatchilarni yomonlamang va «arzon» bilan musobaqa qilmang. [Ijtimoiy isbot
 
 ## Level Marketing tajribasi: oziq-ovqat bizneslarida SMM
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend, 50 dan ortiq loyiha. Bizning ro‘yxatimizda restoran, oziq-ovqat va mehmonxona yo‘nalishidagi 10 dan ortiq biznes bor, ular bilan ishlash tajribasi konditer uchun ham yaroqli. Bu nishada ishonchli lid narxi raqami bermaymiz: ma’lumot yetarli emas, buyurtma esa har biznesda har xil.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend, 200 dan ortiq loyiha. Bizning ro‘yxatimizda restoran, oziq-ovqat va mehmonxona yo‘nalishidagi 10 dan ortiq biznes bor, ular bilan ishlash tajribasi konditer uchun ham yaroqli. Bu nishada ishonchli lid narxi raqami bermaymiz: ma’lumot yetarli emas, buyurtma esa har biznesda har xil.
 
 Amaliyotdan uchta qoida:
 

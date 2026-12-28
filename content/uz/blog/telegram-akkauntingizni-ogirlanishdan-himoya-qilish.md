@@ -54,7 +54,7 @@ Ulangan botlarni ham ko‘rib chiqing: bot tokeni begona qo‘lga tushsa, u nomi
 
 ## Level Marketing tajribasi: kanal egasi kim
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi va biz 50 dan ortiq loyihada ishlaganmiz. O‘zbekistonda ko‘p biznes uchun Telegram kanal va guruh mijozlar bilan asosiy aloqa yo‘li, shu sabab kanal egasining akkaunti biznes aktivi hisoblanadi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi va biz 200 dan ortiq loyihada ishlaganmiz. O‘zbekistonda ko‘p biznes uchun Telegram kanal va guruh mijozlar bilan asosiy aloqa yo‘li, shu sabab kanal egasining akkaunti biznes aktivi hisoblanadi.
 
 Maslahatimiz: kanal shaxsan SMM xodimi nomiga ochilmasin — egasi rahbar yoki kompaniyaga tegishli raqam bo‘lsin, xodimlarga esa faqat kerakli huquqlar bilan administratorlik bering. Har administratorda ikki bosqichli tekshiruv yoqilganini so‘rang. Arizalar botga yoki shaxsiy xabarga tushsa, ularni CRM’da ham qayd eting: akkaunt yo‘qolsa, mijozlar ro‘yxati qoladi. Telegramdan arizagacha bo‘lgan yo‘lni ko‘rib chiqish uchun [bepul audit so‘rang](/ariza/).
 

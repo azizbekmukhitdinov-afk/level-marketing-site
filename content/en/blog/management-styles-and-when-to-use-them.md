@@ -70,7 +70,7 @@ The first is telling a newcomer "decide yourself", which is abandonment rather t
 
 ## From Level Marketing's experience: rules keep the speed
 
-Level Marketing is a marketing agency in Tashkent with 3 years of work, over 50 projects and more than 25 specialists. We work to clear result standards: a reply to a lead within 30 minutes, Reels produced in 48 hours, a monthly report presented in person at the client's office, and specialist bonuses tied to clients renewing. Inside such limits, giving people freedom in creative decisions is much safer.
+Level Marketing is a marketing agency in Tashkent with 3 years of work, over 200 projects and more than 25 specialists. We work to clear result standards: a reply to a lead within 30 minutes, Reels produced in 48 hours, a monthly report presented in person at the client's office, and specialist bonuses tied to clients renewing. Inside such limits, giving people freedom in creative decisions is much safer.
 
 Our practical advice is to list on one page what is fixed by a rule and what the employee decides. Our own CRM has an AI assistant that reminds the team about leads with no call; when a system holds the control instead of a manager's memory, a harsh tone is needed less often. A simple spreadsheet with reminders is a fine start.
 

@@ -56,7 +56,7 @@ Ball teng bo‘lsa, sinov vazifasi bering. Ball qaror o‘rnini bosmaydi, faqat 
 
 ## Level Marketing tajribasi: anketadan adaptatsiyagacha
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Jamoa ishlashi uchun kimni olayotganingiz bilan birga, unga nima kutilishi ham aniq bo‘lishi kerak. Bizda mutaxassislarning bonusi mijoz hamkorlikni davom ettirishiga bog‘langan: natija egasi aniq. Biznes egalariga maslahatimiz — anketaga 1–2 amaliy vazifa qo‘shing, masalan «mijozning arizasiga 3 qatorli javob yozing». Yozma javob nomzod arizaga 30 daqiqa ichida qanday javob berishini tasavvur qilishga yordam beradi. Sotuv va marketing jamoangizni birga ko‘rib chiqish uchun [bepul audit](/ariza/) so‘rang.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Jamoa ishlashi uchun kimni olayotganingiz bilan birga, unga nima kutilishi ham aniq bo‘lishi kerak. Bizda mutaxassislarning bonusi mijoz hamkorlikni davom ettirishiga bog‘langan: natija egasi aniq. Biznes egalariga maslahatimiz — anketaga 1–2 amaliy vazifa qo‘shing, masalan «mijozning arizasiga 3 qatorli javob yozing». Yozma javob nomzod arizaga 30 daqiqa ichida qanday javob berishini tasavvur qilishga yordam beradi. Sotuv va marketing jamoangizni birga ko‘rib chiqish uchun [bepul audit](/ariza/) so‘rang.
 
 Anketa natijalarini bitta jadvalga yig‘ing: keyingi vakansiyada oldingi kuchli nomzodlarni qayta topish mumkin, faqat buning uchun ularning roziligini oling.
 

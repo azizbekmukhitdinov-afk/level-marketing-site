@@ -46,7 +46,7 @@ Har kadrda bitta fikr bo‘lsin: 1–2 qisqa gap va katta harflar. Ovozsiz ko‘
 
 ## Level Marketing tajribasi: hikoya reklamaning o‘rnini bosmaydi, uni kuchaytiradi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; jamoada 25 dan ortiq mutaxassis bor, 50 dan ortiq loyihada ishlaganmiz. Biz o‘z reklama videolarimizning 3 000 ga yaqinini matnga o‘girib, ilgak (hook rate), ushlab turish (hold rate) va lid narxini solishtirganmiz. Shundan kelib chiqib maslahatimiz: Stories hikoyasida ham birinchi kadrga alohida vaqt sarflang, chunki u ushlamasa, qolgan to‘rttasi ko‘rilmaydi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; jamoada 25 dan ortiq mutaxassis bor, 200 dan ortiq loyihada ishlaganmiz. Biz o‘z reklama videolarimizning 3 000 ga yaqinini matnga o‘girib, ilgak (hook rate), ushlab turish (hold rate) va lid narxini solishtirganmiz. Shundan kelib chiqib maslahatimiz: Stories hikoyasida ham birinchi kadrga alohida vaqt sarflang, chunki u ushlamasa, qolgan to‘rttasi ko‘rilmaydi.
 
 Ekspert yuzi bilan ishlaydigan sohalarda hikoya ayniqsa foydali: [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) sahifasida bunday ishlarimizni ko‘rishingiz mumkin. Hikoyadan keyin yozgan odamga tez javob berish ham muhim: bizda qoida — lidga 30 daqiqa ichida javob. Stories’dan kelgan «TORT» yoki «NARX» so‘zi kechgacha o‘qilmay tursa, hikoyaning kuchi yo‘qoladi.
 

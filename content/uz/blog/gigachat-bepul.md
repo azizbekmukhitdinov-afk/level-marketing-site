@@ -66,7 +66,7 @@ API uchun ro‘yxatdan o‘tish ham o‘sha Sber ID bilan ([ko‘rsatma](https:/
 
 ## Level Marketing tajribasi: bepul bo‘lishi mos kelishi emas
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 50 dan ortiq loyiha qilgan. AI vositasini tanlashda uchta savolni tekshirishni maslahat beramiz: u sizning raqamingiz bilan ochiladimi, tijoratda ishlatishga ruxsat bormi va mijoz tilida nima qila oladi. Ochilmaydigan yoki reklamani taqiqlaydigan bepul tarif hech narsani tejamaydi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 200 dan ortiq loyiha qilgan. AI vositasini tanlashda uchta savolni tekshirishni maslahat beramiz: u sizning raqamingiz bilan ochiladimi, tijoratda ishlatishga ruxsat bormi va mijoz tilida nima qila oladi. Ochilmaydigan yoki reklamani taqiqlaydigan bepul tarif hech narsani tejamaydi.
 
 O‘zimizning taxminan 3 000 ta reklama videomizni tahlil qilganmiz va maslahatimiz shu: obunani tanlashdan ko‘ra birinchi gapga ko‘proq vaqt ajrating. Shuning uchun har qanday neyroset qoralamasini ovoz chiqarib o‘qing va xaridoringiz uchun qayta yozing, ayniqsa o‘zbek tilida. Vositani tanlagach, bir haftalik kichik sinov o‘tkazing va necha daqiqa tejalganini yozib boring. Matn va reklamangizni tekshirmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

@@ -106,7 +106,7 @@ These criteria are applied in separate articles: [Freepik AI for business: Magni
 
 ## From Level Marketing's experience: the hook decides, not the template
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists and more than 50 projects behind it.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists and more than 200 projects behind it.
 
 Stock and templates save time, but they do not decide how an ad performs. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on how a video starts and how long it runs come from that. Practical rule: a template intro should not be long. A pretty 3-second logo animation eats the hook, because someone who does not hear the point in the first seconds leaves.
 

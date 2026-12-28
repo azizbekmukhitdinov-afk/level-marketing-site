@@ -38,7 +38,7 @@ Hamma startap bir xil maqsadga intilmaydi. Miqyosli startap tez o‘sishni va sa
 
 ## Level Marketing tajribasi: startap uchun birinchi trafik
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyihada qatnashganmiz. Startap asoschisiga maslahatimiz: kod yozishdan oldin kichik reklama bilan talabni tekshiring.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyihada qatnashganmiz. Startap asoschisiga maslahatimiz: kod yozishdan oldin kichik reklama bilan talabni tekshiring.
 
 Reklama kabinetlarimiz bo‘yicha lid narxi sohaga qarab keskin farq qiladi: ta’limda o‘rtacha $1,59, B2B va ishlab chiqarishda $1,89, mebelda $4,39. B2B taklifda ko‘pincha lid formadan ko‘ra qo‘ng‘iroq tugmasi yaxshi ishlashini ham ko‘ramiz. Bu raqamlar o‘rtacha va sotuvni anglatmaydi, startapingizning haqiqiy narxini o‘z testingiz ko‘rsatadi. Sinov dars yoki bepul birinchi qadam kabi taklif lidni arzonlashtirishi ta’lim sohasida kuzatilgan. Testdan oldin uch narsani yozib oling: kimga sotasiz, nimani va’da qilasiz va qancha sarflashga tayyorsiz. Keyin kelgan har bir arizaga 30 daqiqa ichida javob beradigan odamni belgilang, aks holda natija talabni emas, javob sekinligini ko‘rsatadi. Test rejasini birga tuzishni istasangiz, [bepul auditga yozing](/ariza/).
 

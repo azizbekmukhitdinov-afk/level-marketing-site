@@ -53,7 +53,7 @@ Line up at least two suppliers for key categories and ask whether they take back
 
 ## From Level Marketing's experience: advertising for a corner shop
 
-Level Marketing is a three-year-old marketing agency in Tashkent with 25+ specialists and more than 50 projects behind it. We have worked with over ten restaurant and food businesses, but we have no reliable average lead cost for this niche, so we will not quote one.
+Level Marketing is a three-year-old marketing agency in Tashkent with 25+ specialists and more than 200 projects behind it. We have worked with over ten restaurant and food businesses, but we have no reliable average lead cost for this niche, so we will not quote one.
 
 What we can share is the order of work: record point A first, meaning today's receipts and sales, then make a plan and compare it with the facts. We aim to answer a lead within 30 minutes, and we suggest a shop that delivers holds itself to the same standard in Telegram. Begin with a map listing, a channel and a notice aimed at a 1–2 km radius; save the bigger budget for when customers already come back. We can go through your launch plan in a [free audit](/en/request/).
 

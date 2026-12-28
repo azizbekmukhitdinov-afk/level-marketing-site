@@ -91,7 +91,7 @@ The job: turn weekly numbers (ad spend, leads, sales) into a short human summary
 
 ## From Level Marketing's experience: AI works when it sits inside a process
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of Meta ad budgets managed. One practical conclusion from that work: an AI tool does not produce results on its own; embedding it in an existing process does.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of Meta ad budgets managed. One practical conclusion from that work: an AI tool does not produce results on its own; embedding it in an existing process does.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Doing that by hand would have been impossible; volume and a system made it possible. The same logic applies to Dify: first identify which question or task repeats every day, then choose the platform.
 

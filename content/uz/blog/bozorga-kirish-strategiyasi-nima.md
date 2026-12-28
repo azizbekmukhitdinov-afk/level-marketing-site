@@ -59,7 +59,7 @@ Hisob: 15 000 000 ÷ 14 000 ≈ 1 072, 15 000 000 ÷ 7 000 ≈ 2 143. Kirish nar
 
 ## Level Marketing tajribasi: arzon kirishni reklamada o‘lchash
 
-Biz Level Marketing — Toshkentdagi agentlik, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha tajribasiga egamiz, Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Ko‘pchilik nishada Toshkentga qaratilgan auditoriya butun respublikaga qaratilganidan qimmat: masalan, kurslarda $1.58 ga qarshi $0.55, asbob do‘konida $0.68 ga qarshi $0.45. Tibbiyot bundan mustasno.
+Biz Level Marketing — Toshkentdagi agentlik, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha tajribasiga egamiz, Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Ko‘pchilik nishada Toshkentga qaratilgan auditoriya butun respublikaga qaratilganidan qimmat: masalan, kurslarda $1.58 ga qarshi $0.55, asbob do‘konida $0.68 ga qarshi $0.45. Tibbiyot bundan mustasno.
 
 Bu kirish strategiyasida muhim: avval qaysi hududda ulush olmoqchi ekaningizni belgilang, aks holda byudjet tarqalib ketadi. Maslahatimiz: kirish narxi bilan reklama qiling, lekin ikkinchi xarid ulushini ham yozing, chunki faqat arzonlikka kelgan xaridor qaytmasligi mumkin. Rejani [bepul auditda](/ariza/) birga tuzamiz.
 

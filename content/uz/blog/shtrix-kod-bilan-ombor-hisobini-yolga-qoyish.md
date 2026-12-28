@@ -52,7 +52,7 @@ Skanerning QR va ikki o‘lchamli kodlarni o‘qiy olishini, dastur bilan ulanis
 
 ## Level Marketing tajribasi: hisob reklamadan oldin turadi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yillik, 50 dan ortiq loyiha ortimizda. Mebel va uy tovarlari yo‘nalishida reklama kabinetlarimiz bo‘yicha lid-forma orqali ariza o‘rtacha 4,39 dollar; tayyor mebel va matraslarda 0,2–3 dollar, Telegram yoki DM xabari esa taxminan 1,2 dollar. Har ariza pulga keladi, shuning uchun «bor» deb javob berilgan tovar omborda yo‘q chiqsa, reklama puli behuda ketadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yillik, 200 dan ortiq loyiha ortimizda. Mebel va uy tovarlari yo‘nalishida reklama kabinetlarimiz bo‘yicha lid-forma orqali ariza o‘rtacha 4,39 dollar; tayyor mebel va matraslarda 0,2–3 dollar, Telegram yoki DM xabari esa taxminan 1,2 dollar. Har ariza pulga keladi, shuning uchun «bor» deb javob berilgan tovar omborda yo‘q chiqsa, reklama puli behuda ketadi.
 
 Reklamadagi tovar nomi va ombordagi kartochka nomi bir xil yozilsa, operator arizadagi mahsulotni adashmay topadi.
 

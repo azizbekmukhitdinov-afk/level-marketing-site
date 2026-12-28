@@ -43,7 +43,7 @@ Asosiy farq — ishonch va tezlik o‘rtasidagi tanlov. Oddiy videoda haqiqiy od
 
 ## Level Marketing tajribasi: avatardan oldin nimani tekshiramiz
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; jamoada 25 dan ortiq mutaxassis bor va 50 dan ortiq loyiha qilganmiz. O‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Shu tajribadan kelib chiqib, bitta amaliy maslahat beramiz: video qiyofadan ko‘ra birinchi jumla va g‘oyaga ko‘proq tayanadi. Zaif ssenariyni chiroyli avatar qutqarmaydi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; jamoada 25 dan ortiq mutaxassis bor va 200 dan ortiq loyiha qilganmiz. O‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Shu tajribadan kelib chiqib, bitta amaliy maslahat beramiz: video qiyofadan ko‘ra birinchi jumla va g‘oyaga ko‘proq tayanadi. Zaif ssenariyni chiroyli avatar qutqarmaydi.
 
 Shuning uchun avval bitta ssenariyni telefonda xodim bilan suratga oling, keyin xuddi shu matnni avatar bilan tayyorlang va ikkalasini kichik byudjetda yonma-yon sinang. Qaysi biri arzonroq va sifatliroq ariza bersa, shunisini kengaytiring. Bizda Reels 48 soatda tayyorlanadi, shu sababli haqiqiy odam bilan suratga olish ham ko‘pincha uzoq ish emas.
 

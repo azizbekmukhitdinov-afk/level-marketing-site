@@ -53,7 +53,7 @@ If you answer yes to the first two, a single brand or a sub-brand is usually eno
 
 ## From Level Marketing's experience: give every name its own tracking
 
-Level Marketing is a three-year-old marketing agency in Tashkent, trusted by more than 30 brands, with over 50 projects. Across our ad accounts the average lead-form lead in furniture and interiors costs $4.39: interior design is the most expensive part, ready furniture and mattresses range from $0.2 to $3, and a direct message costs about $1.2.
+Level Marketing is a three-year-old marketing agency in Tashkent, trusted by more than 30 brands, with over 200 projects. Across our ad accounts the average lead-form lead in furniture and interiors costs $4.39: interior design is the most expensive part, ready furniture and mattresses range from $0.2 to $3, and a direct message costs about $1.2.
 
 If prices differ that much inside one niche, a single campaign for all your lines will lead you to wrong conclusions. We advise a separate ad set and a separate source tag for every brand or range, so you can see which name earns its effort. These are advertising enquiry figures, not sales. To go through your portfolio together, [request a free audit](/en/request/).
 

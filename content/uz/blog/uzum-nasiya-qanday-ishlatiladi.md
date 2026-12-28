@@ -112,7 +112,7 @@ Telefoningizga ko‘chirib oling:
 
 ## Level Marketing tajribasi: nasiya taklifi reklamada qanday o‘qiladi
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, 50 dan ortiq loyihada qatnashganmiz. Meta reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida bitta lead-forma arizasi o‘rtacha $0,39 ga tushgan, muddatli to‘lov taklif qilinganda esa narx $0,16–0,47 oralig‘igacha pasaygan. Bu reklama ko‘rsatkichi, sotuv natijasi emas.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, 200 dan ortiq loyihada qatnashganmiz. Meta reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida bitta lead-forma arizasi o‘rtacha $0,39 ga tushgan, muddatli to‘lov taklif qilinganda esa narx $0,16–0,47 oralig‘igacha pasaygan. Bu reklama ko‘rsatkichi, sotuv natijasi emas.
 
 Shu raqamdan do‘kon egasi uchun chiqadigan qoida: arizalar arzonlashgani bilan ularning hammasi limitga ega xaridor emas. Ro‘yxatdan o‘tmagan, rad javobi olgan yoki limiti kichik odam ham forma to‘ldiradi. Shuning uchun sotuvchi birinchi qo‘ng‘iroqda uch narsani so‘rasin: Uzum Nasiya’da ro‘yxatdan o‘tganmi, limiti qancha, qaysi oylik to‘lov unga qulay.
 

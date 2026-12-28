@@ -42,7 +42,7 @@ It is popular in image generators: a product, face or drawing style can be taugh
 
 ## From Level Marketing's experience: organise samples first
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects. We transcribed about 3 000 of our own ad videos and compared their results. The advice we draw: before training or tuning a model, collect your best material and write down why it worked.
+We are a marketing agency in Tashkent, three years old, with more than 200 projects. We transcribed about 3 000 of our own ad videos and compared their results. The advice we draw: before training or tuning a model, collect your best material and write down why it worked.
 
 An adapter trained on mixed or weak samples only cements the errors. For a small business the first step is usually not LoRA but a good prompt and a document base. A [free audit](/en/request/) can help you decide which fits.
 

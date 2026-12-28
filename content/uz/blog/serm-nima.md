@@ -59,7 +59,7 @@ Sharhlarni yig‘ish va javob shabloni [onlayn obro‘](/blog/onlayn-obro-sharhl
 
 ## Level Marketing tajribasi: reklama qidiruvdagi taassurot bilan uchrashadi
 
-Level Marketing — Toshkentdagi marketing agentligi. Agentlik 3 yildan beri ishlaydi, jamoada 25 dan ortiq mutaxassis bor va biz 50 dan ortiq loyihada ishlaganmiz.
+Level Marketing — Toshkentdagi marketing agentligi. Agentlik 3 yildan beri ishlaydi, jamoada 25 dan ortiq mutaxassis bor va biz 200 dan ortiq loyihada ishlaganmiz.
 
 Meta reklama kabinetlarimizda klinika va tibbiyot yo‘nalishida lid-formali reklamadan kelgan lidning o‘rtacha narxi $0,49, ta’limda $1,59 atrofida. Bu reklama raqamlari, sotuv emas. Ulardan kelib chiqadigan maslahat: ariza qoldirgan odam qo‘ng‘iroqdan oldin nomingizni qidirishi mumkin, shuning uchun reklama yoqishdan oldin qidiruv natijalarini ham ko‘zdan kechiring. Arizaga biz 30 daqiqada javob beramiz; sharh va izohlarga ham aniq javob muddati belgilab qo‘yishni maslahat beramiz. Har oylik hisobotni mijoz ofisida shaxsan taqdim etamiz.
 

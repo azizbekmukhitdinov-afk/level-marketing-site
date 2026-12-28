@@ -100,7 +100,7 @@ Qoidalar: formada «ism, telefon» so‘ramang; savolni nashr qilishdan oldin un
 
 ## Level Marketing tajribasi: ekspert kanali va ishonch
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend bizga ishonadi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha bor, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend bizga ishonadi, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha bor, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz.
 
 Psixolog kanali uchun uchta qoida.
 

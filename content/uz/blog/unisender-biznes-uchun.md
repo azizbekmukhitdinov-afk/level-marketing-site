@@ -56,7 +56,7 @@ Oyda bir marta bitta xat: 3 ta yangilik, 1 ta foydali maslahat, 1 ta taklif. Qoi
 
 ## Level Marketing tajribasi: lid pulga tushadi, uni yo‘qotmang
 
-Pochta ro‘yxatingizdagi har bir manzil bir paytlar reklama yoki tavsiya orqali kelgan lid bo‘lgan. Level Marketing’da 3 yildan beri reklama bilan shug‘ullanamiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida 700 000 $ dan ortiq byudjet. Lid narxi nishaga qarab farq qiladi — quyida Meta lid-forma reklamalari bo‘yicha o‘z reklama kabinetlarimizdagi o‘rtacha ko‘rsatkichlar (bu reklama raqamlari, sotuv emas):
+Pochta ro‘yxatingizdagi har bir manzil bir paytlar reklama yoki tavsiya orqali kelgan lid bo‘lgan. Level Marketing’da 3 yildan beri reklama bilan shug‘ullanamiz: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta kabinetlarida 700 000 $ dan ortiq byudjet. Lid narxi nishaga qarab farq qiladi — quyida Meta lid-forma reklamalari bo‘yicha o‘z reklama kabinetlarimizdagi o‘rtacha ko‘rsatkichlar (bu reklama raqamlari, sotuv emas):
 
 | Nisha | O‘rtacha lid narxi |
 |---|---|

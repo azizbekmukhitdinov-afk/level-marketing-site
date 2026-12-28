@@ -75,7 +75,7 @@ In "Contraindications" do not compile a medical list yourself: a general pointer
 
 ## From Level Marketing's experience: a service where trust decides
 
-More than 50 projects, more than 30 brands and over $700,000 of Meta ad budgets, all in 3 years in Tashkent: that is Level Marketing. We have experience with the personal brands of doctors, lawyers and experts, and from it comes a practical rule: in a service sold on trust, a person often chooses the person rather than the service.
+More than 200 projects, more than 30 brands and over $700,000 of Meta ad budgets, all in 3 years in Tashkent: that is Level Marketing. We have experience with the personal brands of doctors, lawyers and experts, and from it comes a practical rule: in a service sold on trust, a person often chooses the person rather than the service.
 
 Rule one: do not hide your face. On a PMU artist's profile it should be clear who the master is: face, name, years of experience. Our public case on the personal-brand theme is [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/).
 

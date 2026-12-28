@@ -84,7 +84,7 @@ To see where your time goes use the table in [Time management for business owner
 
 ## From Level Marketing's experience: a rule only works with a number
 
-A rule without a number is a wish. Level Marketing is a marketing agency in Tashkent: 3 years in the market, 25+ specialists, 30+ brands and more than 50 projects. At that volume order rests on a few numbers, and a task app is a good place to write them down as deadlines.
+A rule without a number is a wish. Level Marketing is a marketing agency in Tashkent: 3 years in the market, 25+ specialists, 30+ brands and more than 200 projects. At that volume order rests on a few numbers, and a task app is a good place to write them down as deadlines.
 
 The first number is replying to a lead within 30 minutes. A person who left a request after seeing an ad may have written to several companies, so speed affects whether the conversation starts. In TickTick set it as a recurring task "Check new leads" on weekdays at 10:00, 13:00 and 16:00. The official site has a "Constant Reminder" feature that repeats the notification until the task is done; check on the pricing page which plan includes it.
 

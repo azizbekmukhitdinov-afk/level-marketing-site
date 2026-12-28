@@ -71,7 +71,7 @@ Conclusion: the cost of weekly monitoring of 100 queries is usually driven by th
 
 ## From Level Marketing's experience: from rank to lead
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 50+ projects and over $700,000 of ad budgets managed in Meta accounts. A rule from advertising fits positions too: a rank number is a waypoint, not a goal.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 200+ projects and over $700,000 of ad budgets managed in Meta accounts. A rule from advertising fits positions too: a rank number is a waypoint, not a goal.
 
 Across our ad accounts the cost of a lead depends heavily on buyer intent: about $1.59 on average in education, $0.49 for clinics and medicine, $4.39 for furniture and interiors (lead-form ads). A search position is priced the same way: first place for "implant price" (a decision is near) is worth far more than first place for "why does a tooth hurt". So put the queries that bring money into monitoring first.
 

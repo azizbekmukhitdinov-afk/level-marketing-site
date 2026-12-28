@@ -40,7 +40,7 @@ Takrorlanadigan xizmat (obuna, abonement, oylik buxgalteriya) daromadni oldindan
 
 ## Level Marketing tajribasi: xizmat turiga qarab murojaat narxi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyiha qilgan. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi xizmat sohasiga qarab keskin farq qiladi:
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 200 dan ortiq loyiha qilgan. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi xizmat sohasiga qarab keskin farq qiladi:
 
 | Soha | O‘rtacha lid narxi |
 |---|---|

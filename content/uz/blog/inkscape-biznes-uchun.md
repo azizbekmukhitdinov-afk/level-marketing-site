@@ -82,7 +82,7 @@ Fayl formati va rang rejimini bosmaxonadan yozma tasdiqlating, shunda keyin qayt
 
 ## Level Marketing tajribasi: vektor fayl — brendning poydevori
 
-Ishimiz 6 qadamli jarayon bo‘yicha boradi: brif va A nuqta, so‘ng strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Vektor logotipni kontent bosqichidan oldin tayyorlab qo‘ying. Agentlik Toshkentda 3 yildan beri ishlaydi, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va $700 000 dan ziyod reklama byudjeti bilan. Bonus mutaxassislarga mijoz shartnomani yangilasa to‘lanadi.
+Ishimiz 6 qadamli jarayon bo‘yicha boradi: brif va A nuqta, so‘ng strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Vektor logotipni kontent bosqichidan oldin tayyorlab qo‘ying. Agentlik Toshkentda 3 yildan beri ishlaydi, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va $700 000 dan ziyod reklama byudjeti bilan. Bonus mutaxassislarga mijoz shartnomani yangilasa to‘lanadi.
 
 Ishlab chiqarish va B2B bo‘yicha reklama kabinetlarimizdagi o‘rtacha ko‘rsatkichlar (lid-forma, 2026-yil noyabrgacha): 10 dan ortiq loyiha, ≈ $37 000 sarf, ≈ 20 000 lid, o‘rtacha lid narxi $1,89. Viloyatlarda $1,33, Toshkentda $2,18. B2B uchun forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Bu reklama raqamlari, sotuv emas.
 

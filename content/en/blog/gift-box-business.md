@@ -48,7 +48,7 @@ A sole proprietor may sell at retail; the [list of activities](https://lex.uz/do
 
 ## From Level Marketing's experience: advertise before the season
 
-Level Marketing is a marketing agency in Tashkent; more than 30 brands trust us and we have worked on over 50 projects. For seasonal selling we suggest testing ads with a small budget at least three weeks before the date rather than one, so you know which photo and offer bring cheaper enquiries before the peak.
+Level Marketing is a marketing agency in Tashkent; more than 30 brands trust us and we have worked on over 200 projects. For seasonal selling we suggest testing ads with a small budget at least three weeks before the date rather than one, so you know which photo and offer bring cheaper enquiries before the peak.
 
 In many niches in our accounts a Tashkent-only audience costs more than the whole country. If your box ships to the regions, test that too and state delivery cost up front. Reply within 30 minutes, since gift shoppers decide quickly. We can draft a season plan in a [free audit](/en/request/).
 

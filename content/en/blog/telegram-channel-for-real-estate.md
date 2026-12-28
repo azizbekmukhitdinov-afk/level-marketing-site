@@ -74,7 +74,7 @@ Video shows rooms, the view and the courtyard before the visit, so only serious 
 
 ## From Level Marketing's experience: real estate leads
 
-We have worked on more than 10 real estate and construction projects; in total we have run 50+ projects and over $700,000 of ad budgets in Meta accounts. Averages across our ad accounts (Meta lead-form ads, up to November 2026; these are ad numbers, not sales):
+We have worked on more than 10 real estate and construction projects; in total we have run 200+ projects and over $700,000 of ad budgets in Meta accounts. Averages across our ad accounts (Meta lead-form ads, up to November 2026; these are ad numbers, not sales):
 
 | Metric | Real estate and construction |
 |---|---|

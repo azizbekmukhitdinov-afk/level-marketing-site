@@ -72,7 +72,7 @@ This is an illustrative example, not research. Suppose a manager spends 3 hours 
 
 ## From Level Marketing's experience: put the standard into the video
 
-Level Marketing is a marketing agency in Tashkent that is three years old, with 25+ specialists (target, SMM, video, analytics) and more than 50 projects behind it. The Camtasia videos worth recording are the ones where your own standard is visible on screen, not a tour of buttons.
+Level Marketing is a marketing agency in Tashkent that is three years old, with 25+ specialists (target, SMM, video, analytics) and more than 200 projects behind it. The Camtasia videos worth recording are the ones where your own standard is visible on screen, not a tour of buttons.
 
 Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. If your CRM has similar reminders, record exactly how a manager reacts to one: opens the lead, calls, writes the result. A new employee learns the habit, not just the screen.
 

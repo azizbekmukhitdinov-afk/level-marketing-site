@@ -60,7 +60,7 @@ Promptlar tuzilishi haqida [40 ta tayyor prompt](/blog/chatgpt-uchun-promptlar/)
 
 ## Level Marketing tajribasi: talab aniq bo‘lsa, tekshirish oson
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Biz o‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, ochilish qismi va ushlab turish ko‘rsatkichlarini solishtirganmiz; video uzunligi va ochilish bo‘yicha qoidalarimiz shundan kelib chiqadi. Saboq oddiy: talab aniq yozilsa, natijani solishtirish mumkin bo‘ladi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Biz o‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, ochilish qismi va ushlab turish ko‘rsatkichlarini solishtirganmiz; video uzunligi va ochilish bo‘yicha qoidalarimiz shundan kelib chiqadi. Saboq oddiy: talab aniq yozilsa, natijani solishtirish mumkin bo‘ladi.
 
 Shaxsiy ko‘rsatmada ham “yaxshi yoz” o‘rniga o‘lchanadigan talab yozing: birinchi gap savolga javob bersin, 3 variant bo‘lsin, so‘z soni cheklansin. Reklama matni va ssenariylaringizni ko‘rib chiqish kerak bo‘lsa, [bepul auditga yoziling](/ariza/). Masalan, reklama matni uchun “har bir variant bitta aniq taklif bilan boshlansin” degan talab bilan chiqqan uch matnni yonma-yon qo‘yib, qaysi biri savolga tezroq javob berayotganini o‘zingiz ko‘rasiz. Keyin talabni o‘sha natijaga qarab aniqlashtirasiz.
 

@@ -68,7 +68,7 @@ Kichik idishni faqat tatib ko‘rish uchun sotish mumkin, lekin foyda takroriy v
 
 ## Level Marketing tajribasi: oziq-ovqatda ehtiyotkor raqam
 
-Biz Toshkentdagi marketing agentlikmiz, restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz, umumiy portfelda 50 dan ortiq loyiha bor. Bu yo‘nalish bo‘yicha ishonchli o‘rtacha ariza narximiz yo‘q, shuning uchun uni e’lon qilmaymiz va o‘z sinovingizdan boshlashni maslahat beramiz.
+Biz Toshkentdagi marketing agentlikmiz, restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz, umumiy portfelda 200 dan ortiq loyiha bor. Bu yo‘nalish bo‘yicha ishonchli o‘rtacha ariza narximiz yo‘q, shuning uchun uni e’lon qilmaymiz va o‘z sinovingizdan boshlashni maslahat beramiz.
 
 Ulgurji savdo haqida boshqa yo‘nalishdan bitta kuzatuv bor: B2B va ishlab chiqarish reklamalarimizda ko‘pincha lid-formadan ko‘ra qo‘ng‘iroq tugmasi yaxshi ishlaydi. Choyxona va do‘konlarga asal taklif qilsangiz, ikkalasini sinab ko‘ring. Oila xaridori uchun esa asalarichining yuzi va ovozi bor videoni birinchi sinovga qo‘ying. Videoni ko‘rganlar soni emas, buyurtma narxi va qayta xarid ulushi asosida xulosa qiling: oziq-ovqatda birinchi sotuv foyda emas, faqat tanishuv berishi mumkin. Bepul audit uchun [ariza qoldiring](/ariza/).
 

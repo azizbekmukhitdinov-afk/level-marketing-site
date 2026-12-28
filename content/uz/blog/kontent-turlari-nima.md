@@ -50,7 +50,7 @@ Bitta mavzudan olti post chiqadi, shuning uchun g‘oya yetmaydi degan muammo as
 
 ## Level Marketing tajribasi: turlarni sonda emas, natijada solishtirish
 
-Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha yuritganmiz. O‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini taqqoslab chiqqanmiz. Shu ish bergan asosiy saboq oddiy: «bizga video kerak» degan gapning o‘zi reja emas, bir xil formatdagi ikki rolik boshlanishiga qarab butunlay boshqacha ishlashi mumkin.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 200 dan ortiq loyiha yuritganmiz. O‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini taqqoslab chiqqanmiz. Shu ish bergan asosiy saboq oddiy: «bizga video kerak» degan gapning o‘zi reja emas, bir xil formatdagi ikki rolik boshlanishiga qarab butunlay boshqacha ishlashi mumkin.
 
 Shuning uchun maslahatimiz: har oy turlarni ko‘rishlar bo‘yicha emas, ular keltirgan savol va arizalar bo‘yicha saralang. Saqlashlar ko‘p bo‘lsa — o‘rgatuvchi kontent ishlayapti; Direct’ga narx so‘rab yozishsa — sotuvchi va ishontiruvchi kontent. Ta’lim sohasida reklama kabinetlarimiz bo‘yicha lead-forma arizasi o‘rtacha $1,59 turadi va sinov darsi kabi bepul birinchi qadam arizani bir necha barobar arzonlashtiradi, demak sotuvchi postda aynan shunday qadamni taklif qiling. Qaysi turlar sizga yetishmayotganini [bepul auditda](/ariza/) birga ko‘rib chiqamiz.
 

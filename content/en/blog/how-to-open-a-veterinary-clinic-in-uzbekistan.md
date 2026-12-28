@@ -50,7 +50,7 @@ With 25 million so‘m of monthly fixed costs and 70,000 so‘m left per visit, 
 
 ## From Level Marketing's experience: introducing a new service
 
-We are a marketing agency in Tashkent with more than 50 projects and over $700,000 of ad budgets managed. We have no reliable lead-cost data for veterinary work, so we will not quote one. What we do have is a six-step method: starting point, strategy, content, launch, optimisation and a final report.
+We are a marketing agency in Tashkent with more than 200 projects and over $700,000 of ad budgets managed. We have no reliable lead-cost data for veterinary work, so we will not quote one. What we do have is a six-step method: starting point, strategy, content, launch, optimisation and a final report.
 
 Our advice to a clinic: start with a small budget, one service such as vaccination and a nearby audience, and count requests and visits separately. A video showing the vet and a clean room builds trust. In our own projects we aim to deliver Reels within 48 hours and answer a lead within 30 minutes. We can discuss your plan in a [free audit](/en/request/).
 

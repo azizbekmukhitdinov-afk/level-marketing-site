@@ -48,7 +48,7 @@ Connector tools can link services without code; for example [Albato](/en/blog/al
 
 ## From Level Marketing's experience: speed of reply
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects behind us. With Meta lead forms we follow one rule: answer a lead within 30 minutes. If contacts are copied into a CRM by hand, that deadline is usually the first thing to break, so automatic delivery matters as much as the ads themselves.
+We are a marketing agency in Tashkent, three years old, with more than 200 projects behind us. With Meta lead forms we follow one rule: answer a lead within 30 minutes. If contacts are copied into a CRM by hand, that deadline is usually the first thing to break, so automatic delivery matters as much as the ads themselves.
 
 In education, the average lead-form cost across our ad accounts is 1.59 dollars, so every enquiry that nobody calls is money already spent. The AI assistant in our own CRM reminds the team about leads with no call. Our advice: after connecting a webhook, send a test enquiry every week and note how long it takes to reach a manager. To review the path from ad to phone call together, [request a free audit](/en/request/).
 

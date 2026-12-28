@@ -87,7 +87,7 @@ Kirim va chiqimni kunlik yozish, omborga kirish huquqini cheklash, qimmat tovarl
 
 ## Level Marketing tajribasi: nazorat raqamlardan boshlanadi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, 30 dan ortiq brend ishonchi. CRM tizimimizda qo‘ng‘iroqsiz qolgan lidlarni eslatib turadigan va sotuv qo‘ng‘iroqlari sifatini tekshiradigan AI yordamchi bor. Bizning jarayonimizda strategiya reja-fakt ko‘rinishida yuritiladi va oylik hisobot mijoz ofisida shaxsan topshiriladi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, 30 dan ortiq brend ishonchi. CRM tizimimizda qo‘ng‘iroqsiz qolgan lidlarni eslatib turadigan va sotuv qo‘ng‘iroqlari sifatini tekshiradigan AI yordamchi bor. Bizning jarayonimizda strategiya reja-fakt ko‘rinishida yuritiladi va oylik hisobot mijoz ofisida shaxsan topshiriladi.
 
 Do‘kon yoki ombor uchun maslahatimiz: reja-fakt yondashuvini qoldiqqa ham qo‘llang. Har hafta sotuv, kirim va qoldiqni yonma-yon qo‘ying, farq paydo bo‘lgan kuni sababini tekshiring. Yil oxirigacha kutsangiz, dalil va xodim tushuntirishi yo‘qoladi. Marketing kanallaringiz va hisobot tartibini birga ko‘rib chiqishni istasangiz, [bepul auditga yoziling](/ariza/).
 

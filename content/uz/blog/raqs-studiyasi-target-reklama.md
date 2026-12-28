@@ -61,7 +61,7 @@ Odam bir kunda “yarim yillik abonement” sotib olmaydi. Birinchi qadam kichik
 
 ## Level Marketing tajribasi: bepul birinchi qadam lid narxini qanday o‘zgartiradi
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz, 50 dan ortiq loyihada Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjetni boshqarganmiz. Raqs studiyasi bo‘yicha alohida reklama statistikasini e’lon qilmaymiz — bu soha uchun ishonchli o‘rtacha raqamimiz yo‘q. Eng yaqin qo‘shni soha — ta’lim; shuning uchun quyidagi raqamlar raqs studiyasining emas, **qo‘shni soha benchmarki** sifatida beriladi.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz, 200 dan ortiq loyihada Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjetni boshqarganmiz. Raqs studiyasi bo‘yicha alohida reklama statistikasini e’lon qilmaymiz — bu soha uchun ishonchli o‘rtacha raqamimiz yo‘q. Eng yaqin qo‘shni soha — ta’lim; shuning uchun quyidagi raqamlar raqs studiyasining emas, **qo‘shni soha benchmarki** sifatida beriladi.
 
 | Ko‘rsatkich (ta’lim, reklama kabinetlarimiz bo‘yicha o‘rtacha) | Qiymat |
 |---|---|

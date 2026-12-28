@@ -48,7 +48,7 @@ Masalan, o‘quv markazi egasi uchun so‘rov: «Ingliz tili kursi haqida 7 slay
 
 ## Level Marketing tajribasi: bepul taklifni mijozga yuborishdan oldin
 
-Level Marketing Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qilganmiz. Har oyning hisobotini mijozning ofisida jonli taqdim etamiz, shuning uchun slaydning qayerda «ishlashini» yaxshi bilamiz.
+Level Marketing Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz va 200 dan ortiq loyiha qilganmiz. Har oyning hisobotini mijozning ofisida jonli taqdim etamiz, shuning uchun slaydning qayerda «ishlashini» yaxshi bilamiz.
 
 Maslahat: bepul limitni bitta haqiqiy vazifaga sarflang. Masalan, o‘tgan haftada bergan taklifingizni Gamma’da qayta yig‘ib, yonma-yon qo‘ying. Birinchi slayd mijozning muammosi haqida bo‘lsin, Gamma’ning chiroyli mavzusi haqida emas. Taklifni yuborgach, 30 daqiqada javob beradigan odam belgilang: biz arizalarga shunday tartibda javob beramiz. Bepul tarifda belgi bo‘lgani uchun taklifni yuborishdan oldin uni mijoz nigohi bilan o‘qing: pastdagi yozuv ishonchga ta’sir qiladimi, o‘zingiz qaror qiling. Narx va muddatni sun’iy intellekt o‘ylab topmasin, ularni siz yozing. Sotuv yo‘lini birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

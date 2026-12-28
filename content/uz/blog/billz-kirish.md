@@ -45,7 +45,7 @@ Bir akkauntga bir necha qurilmadan kirishda tarif shartlarini tekshiring: foydal
 
 ## Level Marketing tajribasi: kirish huquqi ham hisobot manbasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha. Meta reklama kabinetlarimizda elektronika va asbob do‘konlarida lid o‘rtacha $0,39 tushadi, muddatli to‘lov bilan esa $0,16–0,47. Bu reklama raqami. Qancha sotilganini esa do‘kon hisobidan ko‘rasiz, ya’ni ikkala manba birga turishi kerak. Faqat lid soniga qarab byudjetni oshirish xatarli.
+Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha. Meta reklama kabinetlarimizda elektronika va asbob do‘konlarida lid o‘rtacha $0,39 tushadi, muddatli to‘lov bilan esa $0,16–0,47. Bu reklama raqami. Qancha sotilganini esa do‘kon hisobidan ko‘rasiz, ya’ni ikkala manba birga turishi kerak. Faqat lid soniga qarab byudjetni oshirish xatarli.
 
 Shuning uchun maslahatimiz:
 

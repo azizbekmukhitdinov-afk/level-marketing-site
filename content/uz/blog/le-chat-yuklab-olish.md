@@ -55,7 +55,7 @@ Oddiy savol uchun Chat yetadi. Work’ga pochta yoki hujjatlaringizni ulashdan o
 
 ## Level Marketing tajribasi: nom o‘zgarganda
 
-Biz Level Marketing’miz: uch yildan beri Toshkentda ishlaymiz va 50 dan ko‘p loyiha yuritganmiz. AI ilovasi nomini o‘zgartirganda, jamoada soxta nusxalar uchun qulay payt paydo bo‘ladi: xodim do‘konda eski nomni yozadi va birinchi chiqqanini o‘rnatadi.
+Biz Level Marketing’miz: uch yildan beri Toshkentda ishlaymiz va 200 dan ko‘p loyiha yuritganmiz. AI ilovasi nomini o‘zgartirganda, jamoada soxta nusxalar uchun qulay payt paydo bo‘ladi: xodim do‘konda eski nomni yozadi va birinchi chiqqanini o‘rnatadi.
 
 Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz va bilamiz: mijozga noto‘g‘ri narx yozilgan bitta javob arzon tushmaydi.
 

@@ -96,7 +96,7 @@ Promptlar bilan: reja 1 soat, postlar 12 × 12 daqiqa = 2,4 soat, ssenariylar 8 
 
 ## Level Marketing tajribasi: promptdan oldin nima kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan.
 
 Bizning amaliyotimizda prompt ikkinchi o‘rinda turadi: avval ish rejasi. Biz har bir mijoz bilan 6 qadamda ishlaymiz: brif va A nuqta, strategiya (reja va fakt taqqoslanadi), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Promptlar shu zanjirning uchinchi qadamini, ya’ni kontent tayyorlashni tezlashtiradi, qolgan qadamlarni almashtirmaydi.
 

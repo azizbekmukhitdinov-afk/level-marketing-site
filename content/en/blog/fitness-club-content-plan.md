@@ -74,7 +74,7 @@ An illustrative example (not real data): a gym with 400 members and 3 000 Instag
 
 ## From Level Marketing's experience: how a content plan works in a gym
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands that trust us, 50+ projects and more than $700 000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands that trust us, 200+ projects and more than $700 000 of ad budgets managed in Meta accounts.
 
 Three rules we apply when building content plans:
 

@@ -45,7 +45,7 @@ Illustrative calculation: if an employee’s hour costs 40,000 soums, Plus equal
 
 ## From Level Marketing's experience: write the task down first
 
-Level Marketing is a marketing agency in Tashkent. Over three years we have run more than 50 projects with a team of over 25 specialists. More than $700,000 of ad budgets has gone through our accounts, so we advise checking every expense against results.
+Level Marketing is a marketing agency in Tashkent. Over three years we have run more than 200 projects with a team of over 25 specialists. More than $700,000 of ad budgets has gone through our accounts, so we advise checking every expense against results.
 
 We advise looking at an AI subscription the same way. In education the average lead cost in our ad accounts is $1.59, so a month of Plus equals about 12 leads. For one week, note what you did on the free plan and where a limit stopped you. If no limit ever stopped the work, you do not need the subscription yet.
 

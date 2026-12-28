@@ -93,7 +93,7 @@ Shu tekshiruvdan keyin qoralama chiroyli, lekin darsda ishlamaydigan matn emas, 
 
 ## Level Marketing tajribasi: o‘quv markazida dars shabloni va reklama bir-biriga bog‘liq
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi. Biz 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet bilan ishlaganmiz. Ta’lim sohasi bizning eng katta yo‘nalishlarimizdan biri: portfelimizda 25 dan ortiq o‘quv markazi, maktab, kurs va trener bor.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi. Biz 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet bilan ishlaganmiz. Ta’lim sohasi bizning eng katta yo‘nalishlarimizdan biri: portfelimizda 25 dan ortiq o‘quv markazi, maktab, kurs va trener bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (lid-forma reklamalari, 2026-yil noyabrigacha, bu reklama raqamlari, sotuv emas):
 

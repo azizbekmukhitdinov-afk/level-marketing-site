@@ -61,7 +61,7 @@ Skan qilingan shartnomalar va dalolatnomalar telefon yoki kompyuter buzilsa yo�
 
 ## Level Marketing tajribasi: video va fayllar tartibi
 
-Video va maket bilan ishlaganda tartib uchun narx to‘laysiz: noto‘g‘ri versiya reklamaga chiqsa, byudjet behuda ketadi. Level Marketing — Toshkentdagi agentlik; 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va 30 dan ortiq brend bizga ishonadi. Reels’ni 48 soat ichida tayyorlashni standart qilganmiz, shuning uchun fayllar tezda harakat qilishi kerak.
+Video va maket bilan ishlaganda tartib uchun narx to‘laysiz: noto‘g‘ri versiya reklamaga chiqsa, byudjet behuda ketadi. Level Marketing — Toshkentdagi agentlik; 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va 30 dan ortiq brend bizga ishonadi. Reels’ni 48 soat ichida tayyorlashni standart qilganmiz, shuning uchun fayllar tezda harakat qilishi kerak.
 
 Bu tajribadan egalar uchun uchta qoida:
 1. Papka nomlarini ish bosqichiga bog‘lang. Bizda jarayon 6 bosqichdan iborat: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Shu tartibni papka nomlariga ko‘chirsangiz, kim qaysi bosqichda ekanini ko‘rasiz.

@@ -48,7 +48,7 @@ Talablar ([Android](https://support.google.com/photomath/answer/14328049)): Andr
 
 ## Level Marketing tajribasi: bepul qismini o‘quv ishiga moslash
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha; ta’lim sohasida 25 dan ortiq loyiha bilan ishlaganmiz. O‘quv markazi egasiga maslahat: ota-onaga «ilovadan foydalanmang» deb emas, «avval o‘zingiz yeching, keyin solishtiring» deb yozing.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha; ta’lim sohasida 25 dan ortiq loyiha bilan ishlaganmiz. O‘quv markazi egasiga maslahat: ota-onaga «ilovadan foydalanmang» deb emas, «avval o‘zingiz yeching, keyin solishtiring» deb yozing.
 
 Reklama kabinetlarimizda ta’limda o‘rtacha lid narxi $1,59 (lead-forma reklamasi, 2026-yil noyabrgacha; bu sotuv emas), bepul birinchi qadam (sinov dars) lidni bir necha baravar arzonlashtiradi. Matematika markazi uchun bunday sinov darsida o‘quvchi yechimni og‘zaki tushuntirsin. Ota-ona farqni o‘z ko‘zi bilan ko‘radi: ilova ko‘rsatgan qadamni takrorlash va uni tushunib aytib berish boshqa-boshqa narsa. Reklamangizni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

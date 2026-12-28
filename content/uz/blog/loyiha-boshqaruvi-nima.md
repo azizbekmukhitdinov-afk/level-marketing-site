@@ -64,7 +64,7 @@ Jami 180 million so‘m; 10 foiz zaxira (18 million) alohida ko‘rsatiladi. Eng
 
 ## Level Marketing tajribasi: olti bosqichli ish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil ichida 50 dan ortiq loyihada ishlaganmiz. Har bir loyiha bir xil yo‘ldan o‘tadi: brief va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimizatsiya, hisobot va B nuqta. Reels 48 soatda tayyorlanadi, oylik hisobot mijoz ofisida yuzma-yuz taqdim etiladi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil ichida 200 dan ortiq loyihada ishlaganmiz. Har bir loyiha bir xil yo‘ldan o‘tadi: brief va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimizatsiya, hisobot va B nuqta. Reels 48 soatda tayyorlanadi, oylik hisobot mijoz ofisida yuzma-yuz taqdim etiladi.
 
 Maslahat: marketing kampaniyasini ham loyiha sifatida yuriting. Boshlanish nuqtasini — hozirgi arizalar soni va narxini — yozib qo‘ymasangiz, oxirida natijani baholay olmaysiz. Kampaniyangizning A nuqtasini aniqlashda yordam kerak bo‘lsa, [bepul auditga yoziling](/ariza/). Kampaniyada ham egasi, muddat va natija o‘lchovi oldindan yozilsa, oy oxiridagi suhbat taxmin emas, raqam ustida o‘tadi. Har hafta reja bilan faktni yonma-yon qo‘yib borsangiz, chetlanishni tuzatishga vaqt qoladi. Kichik kampaniyada ham shu uch narsa yetarli.
 

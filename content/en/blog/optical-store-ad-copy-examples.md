@@ -121,7 +121,7 @@ The lines must match your real conditions: use your actual opening hours and pri
 
 ## From Level Marketing's experience: how copy and creatives get checked
 
-We are Level Marketing, an agency in Tashkent: 25+ specialists, 50+ projects and more than $700,000 of ad budgets managed in Meta ad accounts. For optical stores we do not quote a separate lead cost: there is no reliable average for this niche, and a figure from a neighbouring niche would be wrong to use.
+We are Level Marketing, an agency in Tashkent: 25+ specialists, 200+ projects and more than $700,000 of ad budgets managed in Meta ad accounts. For optical stores we do not quote a separate lead cost: there is no reliable average for this niche, and a figure from a neighbouring niche would be wrong to use.
 
 What helps us when working on copy:
 

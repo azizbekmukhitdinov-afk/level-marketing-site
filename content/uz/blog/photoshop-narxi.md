@@ -50,7 +50,7 @@ O‘rnatish tartibi alohida: [Photoshop yuklab olish](/blog/photoshop-yuklab-oli
 
 ## Level Marketing tajribasi: obuna kimga arziydi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyiha. Obunani tanlashdan oldin bitta savol bering: oyiga nechta banner kerak?
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyiha. Obunani tanlashdan oldin bitta savol bering: oyiga nechta banner kerak?
 
 Shartli hisob: oyiga 3 ta banner chiqaradigan do‘kon uchun 124 600 so‘mlik obuna har bannerga 41 500 so‘m qo‘shadi, 20 ta bannerda esa 6 200 so‘m. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi elektronika do‘konlarida $0,39, ta’limda $1,59: banner sifatidan ko‘ra taklifni sinash ko‘proq ta’sir qiladi. Bu reklama raqamlari, sotuv emas.
 

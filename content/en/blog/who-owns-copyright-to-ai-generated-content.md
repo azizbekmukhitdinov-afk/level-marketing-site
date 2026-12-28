@@ -40,7 +40,7 @@ Not being the author is one problem; infringing someone else's right is another.
 
 ## From Level Marketing's experience: keep the source files
 
-Level Marketing is a marketing agency in Tashkent with over 50 projects in 3 years, and we produce Reels in 48 hours. In fast production it is easy to forget where a shot came from, so we advise a simple folder for each project: original photos and video, prompts, AI variants, human edits and the source of the music.
+Level Marketing is a marketing agency in Tashkent with over 200 projects in 3 years, and we produce Reels in 48 hours. In fast production it is easy to forget where a shot came from, so we advise a simple folder for each project: original photos and video, prompts, AI variants, human edits and the source of the music.
 
 For lasting brand elements such as a logo, character or mascot, treat AI output as a sketch and let a designer make the final version. To review weak points in your content, [request a free audit](/en/request/).
 

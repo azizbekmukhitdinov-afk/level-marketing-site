@@ -58,7 +58,7 @@ CTR is clicks divided by impressions, times 100 (21 ÷ 520 × 100 ≈ 4.0%).
 
 ## From Level Marketing's experience: from visibility to enquiries
 
-Level Marketing is a marketing agency in Tashkent; in three years we have handled more than 50 projects. Figures in a search panel are not the goal — enquiries and calls are what count in the end.
+Level Marketing is a marketing agency in Tashkent; in three years we have handled more than 200 projects. Figures in a search panel are not the goal — enquiries and calls are what count in the end.
 
 That is why we advise placing webmaster data next to sales data: record in your CRM which page produced each enquiry and compare it with clicks. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads nobody has phoned; a request from search should not sit unanswered either. We also present a monthly report in person at the client's office and set plan against actual results. If you would like your site and advertising reviewed together, [request a free audit](/en/request/).
 

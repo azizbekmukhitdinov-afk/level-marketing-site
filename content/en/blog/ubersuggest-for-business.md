@@ -86,7 +86,7 @@ Below are 30 search queries. Split them into 5-6 topic groups. For each group pr
 
 ## From Level Marketing's experience: from keyword to ad
 
-We are a marketing agency in Tashkent, 3 years old; our founder has 6 years in marketing. 25+ specialists, more than 50 projects and over $700 000 of ad budgets managed in Meta ad accounts. The practical conclusion: the most reliable data on demand comes from real actions of people on your site and in your ads, not from third-party estimates.
+We are a marketing agency in Tashkent, 3 years old; our founder has 6 years in marketing. 25+ specialists, more than 200 projects and over $700 000 of ad budgets managed in Meta ad accounts. The practical conclusion: the most reliable data on demand comes from real actions of people on your site and in your ads, not from third-party estimates.
 
 So test an idea from Ubersuggest in two steps: first against your own site's impressions in Search Console, then with a small ad test. For electronics stores the average lead cost across our ad accounts is about $0.39, and with installments offered it was $0.16–0.47. These are ad numbers, not SEO, but the lesson is the same: when the offer is concrete, demand shows quickly. An example from electronics: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 

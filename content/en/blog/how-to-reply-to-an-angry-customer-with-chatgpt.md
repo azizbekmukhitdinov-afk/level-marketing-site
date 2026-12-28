@@ -77,7 +77,7 @@ With a legal claim, harm to health or a large money dispute, do not rely on AI t
 
 ## From Level Marketing's experience: a quick answer and repeating causes
 
-Level Marketing is a marketing agency in Tashkent with 30+ brands trusting us and more than 50 projects done. We hold ourselves to replying to a lead within 30 minutes, and in a complaint a fast first response helps too: confirm you heard them, then come back with the fix.
+Level Marketing is a marketing agency in Tashkent with 30+ brands trusting us and more than 200 projects done. We hold ourselves to replying to a lead within 30 minutes, and in a complaint a fast first response helps too: confirm you heard them, then come back with the fix.
 
 We present the monthly report in person at the client's office, and we advise you too to talk to regular customers face to face now and then. We have worked with 10+ businesses in restaurants, food and hotels, where one person handling public reviews is sensible. A practical tip: record the cause of each complaint in a table and, if it repeats three times, change the process. We can review the advertising and service chain in a [free audit](/en/request/).
 

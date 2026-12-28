@@ -67,7 +67,7 @@ Haqiqiy javob boshqacha chiqishi mumkin. Uni faktlarga solishtiring: yosh, sinov
 
 ## Level Marketing tajribasi: promptni o‘lchanadigan vazifaga bog‘lash
 
-Level Marketing — Toshkentdagi marketing agentligi; 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. O‘z reklama videolarimizdan taxminan 3 000 tasini matnga o‘girib, boshida ushlab qolish va lid narxini solishtirganmiz. CRM’imizda qo‘ng‘iroq sifatini tekshiruvchi AI yordamchi ham bor.
+Level Marketing — Toshkentdagi marketing agentligi; 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. O‘z reklama videolarimizdan taxminan 3 000 tasini matnga o‘girib, boshida ushlab qolish va lid narxini solishtirganmiz. CRM’imizda qo‘ng‘iroq sifatini tekshiruvchi AI yordamchi ham bor.
 
 Har oyning natijasini mijoz ofisida yuzma-yuz hisobot qilib beramiz, shuning uchun har bir ishni raqam bilan asoslash kerak bo‘ladi. Prompt bo‘yicha maslahatimiz: model yozgan matnni yakuniy deb qabul qilmang. Har bir so‘rovga natija qanday tekshirilishini qo‘shing: sarlavha uchun besh variant so‘rab, ikkitasini reklamada kichik byudjetda sinash; javob xati uchun sotuv xodimidan «shunday gapirarmidingiz?» deb so‘rash. Narx, muddat va kafolatni modeldan emas, o‘zingizning hujjatingizdan kiriting.
 

@@ -46,7 +46,7 @@ Taboola’ning [kichik biznes uchun qo‘llanmasi](https://realize.com/help/en/a
 
 ## Level Marketing tajribasi: klik emas, sifat
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Lid narxi nisha bo‘yicha juda farq qiladi: Meta lid-formalarida kabinetlarimiz bo‘yicha o‘rtacha B2B va ishlab chiqarishda 1,89 dollar, elektronika do‘konlarida 0,39 dollar. Bu Taboola raqamlari emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Lid narxi nisha bo‘yicha juda farq qiladi: Meta lid-formalarida kabinetlarimiz bo‘yicha o‘rtacha B2B va ishlab chiqarishda 1,89 dollar, elektronika do‘konlarida 0,39 dollar. Bu Taboola raqamlari emas.
 
 Shuning uchun nativ tarmoqda ham natijani bosishlar soni bilan emas, ariza va sotuv bilan baholang: arzon klik qiziqmaydigan mehmon bo‘lishi mumkin. Kanal tanlashda yordam kerak bo‘lsa, [bepul audit so‘rang](/ariza/).
 

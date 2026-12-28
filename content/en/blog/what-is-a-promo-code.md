@@ -57,7 +57,7 @@ Orders grew by 30% while profit dipped slightly: the code pays off only above 13
 
 ## From Level Marketing's experience: codes and sales sources
 
-We are a marketing agency in Tashkent with more than 50 projects behind us. Our working routine includes presenting the monthly report in person at the client's office and replying to a lead within 30 minutes. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads that have not been called.
+We are a marketing agency in Tashkent with more than 200 projects behind us. Our working routine includes presenting the monthly report in person at the client's office and replying to a lead within 30 minutes. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads that have not been called.
 
 Our advice is to give every blogger, channel and ad group its own code and record it on the lead in your CRM. Not every buyer will use one, so measure alongside [UTM tags](/en/blog/utm-tags/). If you need help tracking channels, [request a free audit](/en/request/). Make sure sales staff know the terms, so customers get quick answers. Mark leads without a code in the source field as well.
 

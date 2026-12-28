@@ -71,7 +71,7 @@ Oyiga 600 lid, har biri 1 ta asosiy jarayon + 1 ta eslatma tekshiruvi bo‘lsa �
 
 ## Level Marketing tajribasi: lidni tez qayta ishlash va AI
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Avtomatlashtirish haqida bizning amaliy qoidalarimiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Avtomatlashtirish haqida bizning amaliy qoidalarimiz.
 
 Birinchi: reklama raqami lid sotuvga aylangan degani emas. Bizning kabinetlarimiz bo‘yicha o‘rtacha lid narxi nishaga qarab farq qiladi: masalan ta’limda ≈ $1,59, tibbiyotda ≈ $0,49, mebel va interer sohasida ≈ $4,39 (lid formali Meta reklamalari, 2026-yil noyabrgacha). Lid qimmat bo‘lsa, har bir yo‘qotilgan lid qimmat turadi; shuning uchun lidni «tushdi» deb qoldirmaslik kerak — avtomatik xabar va eslatma aynan shu uchun.
 

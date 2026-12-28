@@ -57,7 +57,7 @@ Har videoga bitta asosiy yo‘l tanlang: to‘rtta elementning hammasini to‘ld
 
 ## Level Marketing tajribasi: keyingi qadam har videoda bo‘lsin
 
-Biz Toshkentdagi marketing agentlikmiz: 3 yil ichida 50 dan ortiq loyiha qildik, jamoada 25 dan ortiq mutaxassis bor. Har oylik hisobotni mijoz ofisiga borib shaxsan taqdim etamiz. Video bo‘yicha maslahatimiz — «ko‘rildi» bilan cheklanmay, keyin nima bo‘lganini ham so‘rash.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil ichida 200 dan ortiq loyiha qildik, jamoada 25 dan ortiq mutaxassis bor. Har oylik hisobotni mijoz ofisiga borib shaxsan taqdim etamiz. Video bo‘yicha maslahatimiz — «ko‘rildi» bilan cheklanmay, keyin nima bo‘lganini ham so‘rash.
 
 Shuning uchun maslahatimiz: yakuniy ekranni video suratga olinishidan oldin rejalang. Boshlovchi oxirgi gapida aniq bitta harakatni aytsin — «narx videosiga o‘ting» — va ekranda aynan o‘sha element tursin. Gap bilan blok bir-biriga mos kelmasa, tomoshabin ikkalasini ham o‘tkazib yuboradi. Ariza so‘raydigan bo‘lsangiz, telefon yoki Telegram manzilini tavsifning birinchi satriga ham yozing, chunki tashqi havola hamma kanalda ochiq emas.
 

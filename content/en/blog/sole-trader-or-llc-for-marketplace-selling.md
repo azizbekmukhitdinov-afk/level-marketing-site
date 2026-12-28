@@ -42,7 +42,7 @@ Marketplace commission, logistics fee, returns and product cost are left out bec
 
 ## From Level Marketing's experience: the legal form does not sell for you
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind it. Averages from our own Meta ad accounts are a useful guide when you pick a product: in electronics and tool stores a lead-form lead costs about $0.39, while in furniture and interiors it is about $4.39. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind it. Averages from our own Meta ad accounts are a useful guide when you pick a product: in electronics and tool stores a lead-form lead costs about $0.39, while in furniture and interiors it is about $4.39. These are advertising figures, not sales.
 
 The practical point: the product category changes the price of reaching a buyer a great deal, and the choice between sole trader and LLC does not. So before registering, work out the margin on at least one product and decide whether you need a channel of your own, such as Instagram or Telegram, next to the marketplace. We can go through the starting channel and budget in a free audit: [send a request](/en/request/).
 

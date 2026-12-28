@@ -61,7 +61,7 @@ Qoida: tarif olishdan oldin Studio’dagi ovoz tanlash menyusida o‘zbek va rus
 
 ## Level Marketing tajribasi: yuz va ovoz ishonch masalasi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassisimiz (targetolog, SMM, video, analitika) bor, 30 dan ortiq brend bizga ishongan, 50 dan ortiq loyiha qilingan. Tajribamizda ekspertlar va shaxsiy brendlar bilan 5 dan ortiq loyiha bor, shuning uchun “yuz kadrda” masalasini yaqindan bilamiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassisimiz (targetolog, SMM, video, analitika) bor, 30 dan ortiq brend bizga ishongan, 200 dan ortiq loyiha qilingan. Tajribamizda ekspertlar va shaxsiy brendlar bilan 5 dan ortiq loyiha bor, shuning uchun “yuz kadrda” masalasini yaqindan bilamiz.
 
 Avatar haqida bizning amaliy fikrimiz: avatar aytadigan gap yangi odamni jalb qilmaydi, ishonchni esa odamning o‘zi beradi. Shifokor, yurist yoki biznes egasining haqiqiy yuzi va ovozi ishonchni oshiradi; avatar esa takrorlanadigan, ishonch talab qilmaydigan javoblar uchun: yetkazib berish muddati, ish vaqti, manzil.
 

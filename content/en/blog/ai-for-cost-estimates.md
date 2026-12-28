@@ -72,7 +72,7 @@ Note: when painting, some foremen price door and window reveals separately. It d
 
 ## From Level Marketing's experience: what a lead costs in renovation and construction
 
-An estimate starts after a client enquiry, and the client has to be found first. Level Marketing is a marketing agency in Tashkent: 3 years old, more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. For owners of repair, construction and furniture companies the most useful numbers come from these niches.
+An estimate starts after a client enquiry, and the client has to be found first. Level Marketing is a marketing agency in Tashkent: 3 years old, more than 200 projects and more than $700,000 of ad budgets managed in Meta accounts. For owners of repair, construction and furniture companies the most useful numbers come from these niches.
 
 Averages across our ad accounts (lead-form ads, through November 2026):
 

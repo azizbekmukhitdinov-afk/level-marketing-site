@@ -70,7 +70,7 @@ Birinchi xato — yangi xodimga “o‘zing hal qil” deyish: bu erkinlik emas,
 
 ## Level Marketing tajribasi: tezlik va nazoratni qoida bilan ushlash
 
-Level Marketing — Toshkentdagi marketing agentlik, 3 yil davomida 50 dan ko‘p loyiha; jamoada 25 dan ortiq mutaxassis. Bizda ayrim natija talablari aniq belgilangan: lidga 30 daqiqa ichida javob, Reels 48 soatda, oylik hisobot mijoz ofisida shaxsan taqdim etiladi, mutaxassis bonusi mijoz hamkorlikni davom ettirishiga bog‘liq. Bunday qat’iy chegara bor joyda ijodiy qarorlarda xodimga erkinlik berish xavfsizroq bo‘ladi.
+Level Marketing — Toshkentdagi marketing agentlik, 3 yil davomida 200 dan ko‘p loyiha; jamoada 25 dan ortiq mutaxassis. Bizda ayrim natija talablari aniq belgilangan: lidga 30 daqiqa ichida javob, Reels 48 soatda, oylik hisobot mijoz ofisida shaxsan taqdim etiladi, mutaxassis bonusi mijoz hamkorlikni davom ettirishiga bog‘liq. Bunday qat’iy chegara bor joyda ijodiy qarorlarda xodimga erkinlik berish xavfsizroq bo‘ladi.
 
 Amaliy maslahatimiz: qaysi qarorlar qoida bilan yopilganini va qaysilari xodim ixtiyorida ekanini bir varaqqa yozing. O‘z CRM’imizda qo‘ng‘iroqsiz qolgan lidlarni eslatadigan AI yordamchi bor — nazoratni rahbarning xotirasiga emas, tizimga yuklash avtoritar ohangga ehtiyojni kamaytiradi. Siz ham oddiy eslatma yoki jadval bilan boshlashingiz mumkin.
 

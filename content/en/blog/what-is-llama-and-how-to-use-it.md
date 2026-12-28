@@ -43,7 +43,7 @@ A test prompt: "Answer from the internal rule below. If the text has no answer, 
 
 ## From Level Marketing's experience: task first, model second
 
-We are a marketing agency in Tashkent with more than 25 specialists, over 30 brands that trust us and more than 50 projects. Our own CRM has an AI assistant that checks the quality of calls. Our work follows six steps from brief to report, and the strategy compares plan with actual.
+We are a marketing agency in Tashkent with more than 25 specialists, over 30 brands that trust us and more than 200 projects. Our own CRM has an AI assistant that checks the quality of calls. Our work follows six steps from brief to report, and the strategy compares plan with actual.
 
 The advice is to write down before installing which measure the model will improve: answer time, error count or staff hours. Put server, setup and support costs next to the price of a ready cloud service. An open model looks free, but power, hardware and a specialist cost money. To plan how AI could fit your sales process, [book a free audit](/en/request/).
 

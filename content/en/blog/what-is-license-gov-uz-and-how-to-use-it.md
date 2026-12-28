@@ -53,7 +53,7 @@ The activity code matches your documents, the signature is valid, there is no ta
 
 ## From Level Marketing's experience: permit first, ads second
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects behind it. In licensed fields we have worked with more than 15 clinic and medical projects; across our ad accounts the average lead-form lead there costs about $0.49, ranging from $0.15 to $3 by service. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects behind it. In licensed fields we have worked with more than 15 clinic and medical projects; across our ad accounts the average lead-form lead there costs about $0.49, ranging from $0.15 to $3 by service. These are advertising figures, not sales.
 
 Use the waiting weeks well: prepare the page text, answers to common questions and the person who will handle enquiries.
 

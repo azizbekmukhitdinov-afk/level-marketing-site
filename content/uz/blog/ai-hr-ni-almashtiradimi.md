@@ -78,7 +78,7 @@ Lidga 30 daqiqa ichida javob berish qoidasi bor. Shu kabi qoida nomzodga ham teg
 | Mutaxassislar bonusi | mijoz shartnomani yangilashiga bog‘liq |
 | Mijozga oylik hisobot | mijoz ofisida shaxsan |
 
-Bundan ikkita amaliy qoida kelib chiqadi. Birinchisi: avtomatlashtirishni mijoz yoki nomzod bilan birinchi aloqadan boshlang, chunki aynan shu yerda kechikish pulga tushadi. Ikkinchisi: AI chiqargan har bir «baho»ni odam ko‘zdan kechirsin, xulosa bo‘yicha suhbatni esa rahbar o‘tkazsin. Reklama tomonida ham shunday: 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan ishlagan tajriba shuni ko‘rsatdiki, avtomatika tezlik beradi, mas’uliyatni esa baribir kimdir o‘z zimmasiga olishi kerak.
+Bundan ikkita amaliy qoida kelib chiqadi. Birinchisi: avtomatlashtirishni mijoz yoki nomzod bilan birinchi aloqadan boshlang, chunki aynan shu yerda kechikish pulga tushadi. Ikkinchisi: AI chiqargan har bir «baho»ni odam ko‘zdan kechirsin, xulosa bo‘yicha suhbatni esa rahbar o‘tkazsin. Reklama tomonida ham shunday: 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan ishlagan tajriba shuni ko‘rsatdiki, avtomatika tezlik beradi, mas’uliyatni esa baribir kimdir o‘z zimmasiga olishi kerak.
 
 Jamoangizda qaysi vazifani AI’ga berish mumkinligini birga ajratib beramiz: [bepul audit uchun ariza qoldiring](/ariza/).
 

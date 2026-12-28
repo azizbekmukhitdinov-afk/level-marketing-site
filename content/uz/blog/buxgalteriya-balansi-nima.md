@@ -48,7 +48,7 @@ Foyda 45 millionga oshgan, ammo hisobdagi pul kamaygan. Sababi ko‘rinib turibd
 
 ## Level Marketing tajribasi: balans va reklama rejasi
 
-Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentligi; jamoamizda targeting, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, loyihalarimiz soni 50 dan oshgan. Kiyim, bolalar mollari va zargarlik yo‘nalishida ham 5 dan ortiq biznes bilan ishlaganmiz. Shunga o‘xshash do‘konda balansda zaxira shishib turgan bo‘lsa, reklama vazifasi boshqacha qo‘yiladi: yangi tovar ko‘rsatishdan oldin ombordagi qoldiqni aylantirish.
+Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentligi; jamoamizda targeting, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, loyihalarimiz soni 200 dan oshgan. Kiyim, bolalar mollari va zargarlik yo‘nalishida ham 5 dan ortiq biznes bilan ishlaganmiz. Shunga o‘xshash do‘konda balansda zaxira shishib turgan bo‘lsa, reklama vazifasi boshqacha qo‘yiladi: yangi tovar ko‘rsatishdan oldin ombordagi qoldiqni aylantirish.
 
 Maslahatimiz — reklama rejasini tuzayotganda ikkita raqamni yoningizga oling: zaxira summasi va bo‘sh pul. Birinchisi nimani targ‘ib qilishni, ikkinchisi byudjet hajmini belgilaydi. Bizda har oy hisobot mijoz ofisida shaxsan taqdim etiladi va reja bilan fakt solishtiriladi; shu muhokamaga moliyaviy raqamlaringizni oldindan tayyorlab qo‘yishni maslahat beramiz. Reklama va sotuv jarayonini tekshirtirmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

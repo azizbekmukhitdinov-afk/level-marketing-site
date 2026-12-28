@@ -54,7 +54,7 @@ So‘rovnomada uchta savol yetadi: nimani tez-tez qidirasiz, nima xalaqit beradi
 
 ## Level Marketing tajribasi: javobsiz savol qolmasin
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoamizda 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha qilingan. Ishimizda lidga 30 daqiqa ichida javob berish qoidasi bor va oylik hisobot mijoz ofisida shaxsan topshiriladi.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoamizda 25 dan ortiq mutaxassis bor, 200 dan ortiq loyiha qilingan. Ishimizda lidga 30 daqiqa ichida javob berish qoidasi bor va oylik hisobot mijoz ofisida shaxsan topshiriladi.
 
 Hamjamiyatga moslangan maslahatimiz: savollarni jadvalga yozib boring, kim javob berganini belgilang va 24 soatdan keyin javobsiz qolganini ko‘tarib bering. Jadvalda uchta ustun yetadi: savol, javob bergan odam va holat. Shunda qaysi mavzu takrorlanayotgani ham ko‘rinadi. Oyiga bir marta a’zolarga «sizning fikringiz bo‘yicha nimani o‘zgartirdik» degan qisqa hisobot yozing: odamlar fikri eshitilayotganini ko‘rsa, yana yozadi. Auditoriya yig‘ish bo‘yicha [Onlayn kurslar keysi: Telegram'da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/) sahifasini ko‘ring. Sotuvga olib chiqishda yordam kerak bo‘lsa, [bepul audit so‘rang](/ariza/).
 

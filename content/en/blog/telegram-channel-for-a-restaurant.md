@@ -105,7 +105,7 @@ This is a starting hypothesis; in your own channel check at which hours views pe
 
 ## From Level Marketing's experience: what a restaurant or cafe should watch
 
-Level Marketing is a Tashkent agency with 25+ specialists and more than 50 projects. We have worked with 10+ restaurant, food and hotel businesses, so we know the guest journey well: saw it, thought about it, booked, came back.
+Level Marketing is a Tashkent agency with 25+ specialists and more than 200 projects. We have worked with 10+ restaurant, food and hotel businesses, so we know the guest journey well: saw it, thought about it, booked, came back.
 
 Practical rules:
 

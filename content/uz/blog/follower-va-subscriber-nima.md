@@ -58,7 +58,7 @@ Sotib olingan akkauntlar ko‘rmaydi va sotib olmaydi, lekin statistikani buzadi
 
 ## Level Marketing tajribasi: organik auditoriya namunalari
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 50 dan ortiq loyiha va 30 dan ortiq brend ishonchi bilan. Ochiq keyslarimizdan birida premium avtomobil detailing studiyasi organik kontent bilan auditoriya yig‘gan: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/).
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 200 dan ortiq loyiha va 30 dan ortiq brend ishonchi bilan. Ochiq keyslarimizdan birida premium avtomobil detailing studiyasi organik kontent bilan auditoriya yig‘gan: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/).
 
 Bunday natijani va’da sifatida emas, yo‘nalish sifatida ko‘ring: har bir biznesda mahsulot, shahar va kontent boshqa. Maslahatimiz — obunachi sonini emas, undan keyingi harakatni maqsad qiling: nechta odam yozdi, narx so‘radi yoki filialga keldi. Oyiga bir marta shu raqamlarni obunachi o‘sishi yoniga yozib qo‘ying: son o‘sib, so‘rov o‘smayotgan bo‘lsa, auditoriya yoki taklifni ko‘rib chiqish kerak. Lidga reklama kerak bo‘lsa, auditoriya yig‘ishdan alohida kampaniya quriladi. Sahifangizni ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

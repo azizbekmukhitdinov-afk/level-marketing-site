@@ -73,7 +73,7 @@ Genius is Booking's loyalty programme; you join it through Opportunities in the 
 
 ## From Level Marketing's experience: turning a platform guest into your own customer
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We have worked with 10+ restaurant, food and hotel businesses, and we have 5 tourism projects.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. We have worked with 10+ restaurant, food and hotel businesses, and we have 5 tourism projects.
 
 One rule from this work: a booking platform is a channel for finding guests, but the guest's contact stays with the platform. So the job of your website and ads is to bring the guest back directly the **second** time, not the first.
 

@@ -68,7 +68,7 @@ O‘sha FAQ’da aytilgan: kartadan balans to‘ldirishda platforma 3DS tekshiru
 
 ## Level Marketing tajribasi: biznesni bitta chatga bog‘lamang
 
-Toshkentdagi Level Marketing agentligida 25 dan ortiq mutaxassis ishlaydi va hisobimizda 50 dan ortiq loyiha bor. AI ish tizimimizda ham bor: CRM’dagi yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan arizalarni eslatadi.
+Toshkentdagi Level Marketing agentligida 25 dan ortiq mutaxassis ishlaydi va hisobimizda 200 dan ortiq loyiha bor. AI ish tizimimizda ham bor: CRM’dagi yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan arizalarni eslatadi.
 
 Uzilish bo‘yicha maslahatimiz oddiy: har bir AI vazifasining zaxira yo‘li bo‘lsin. E’lon matnlari va mijozlarga javoblarni faqat chat tarixida emas, o‘z hujjatingizda saqlang. Shoshilinch post uchun qo‘lda to‘ldiriladigan shablonni oldindan tayyorlab qo‘ying. Chat ochilmadi deb mijoz kutib qolmasin: bizda arizaga 30 daqiqa ichida javob beriladi va bu neyrotarmoqqa bog‘liq emas.
 

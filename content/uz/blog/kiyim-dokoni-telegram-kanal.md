@@ -100,7 +100,7 @@ Haftasiga 3–5 post yetarli; kuniga 5 ta post o‘chirib yuborishga sabab bo‘
 
 ## Level Marketing tajribasi: Telegram va kiyim bo‘yicha nimani bilamiz
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Kiyim, bolalar tovarlari va zargarlik nishasida 5 dan ortiq loyiha bilan ishlaganmiz, shuning uchun bu nishada raqam keltirmaymiz, tajribadan qoidalarni aytamiz.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Kiyim, bolalar tovarlari va zargarlik nishasida 5 dan ortiq loyiha bilan ishlaganmiz, shuning uchun bu nishada raqam keltirmaymiz, tajribadan qoidalarni aytamiz.
 
 Birinchi qoida: Telegram’ga odam reklamadan ham, Instagram’dan ham keladi, shuning uchun har bir reklama uchun alohida taklif havolasi oching, shunda manbani ko‘rasiz ([taklif havolalari](/blog/telegram-taklif-havolalari/)). Ikkinchi qoida: lidga 30 daqiqa ichida javob; kiyimda xaridor bir necha do‘konga yozadi va birinchi javob bergan sotuvchiga yaqinroq bo‘ladi.
 

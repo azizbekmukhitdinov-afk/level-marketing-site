@@ -70,7 +70,7 @@ Work only on a copy. Do not publish changes to the live server until a developer
 
 ## From Level Marketing's experience: what to settle before a coding agent
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 50 projects and over $700,000 of ad budgets in Meta accounts. We want automation, but before any tool we settle one question: which process are we speeding up.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 200 projects and over $700,000 of ad budgets in Meta accounts. We want automation, but before any tool we settle one question: which process are we speeding up.
 
 In our six-step process (brief and point A, strategy, content, launch, optimisation, report and point B) it is easy to say where a coding agent helps: cleaning reports, preparing tables, simple pages. Strategy and client conversations stay with people.
 

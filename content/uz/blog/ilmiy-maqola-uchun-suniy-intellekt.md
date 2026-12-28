@@ -62,7 +62,7 @@ Prompt 4–6’da bir xil qoida bor: «yangi narsa qo‘shma». Shu qator AI’n
 
 ## Level Marketing tajribasi: ma’lumotga tayanish qoidasi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Ekspertlar va shaxsiy brend yo‘nalishida 5 dan ortiq loyihamiz bor, shuning uchun «ekspert maqolasi» mavzusi bizga yaqin.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Ekspertlar va shaxsiy brend yo‘nalishida 5 dan ortiq loyihamiz bor, shuning uchun «ekspert maqolasi» mavzusi bizga yaqin.
 
 Yana bir raqam: biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Shu ishdan amaliy qoida kelib chiqadi: xulosa o‘lchangan ma’lumotdan chiqishi kerak, «tuyg‘u»dan emas. Ilmiy maqolada ham xuddi shunday: har bir da’vo ostida o‘zingiz ko‘rgan manba yoki o‘zingiz yig‘gan ma’lumot turishi kerak.
 

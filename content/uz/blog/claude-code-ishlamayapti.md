@@ -55,7 +55,7 @@ Yana bir tuzoq: terminalda eski `ANTHROPIC_API_KEY` o‘zgaruvchisi qolib ketgan
 
 ## Level Marketing tajribasi: vosita to‘xtasa, ish to‘xtamasin
 
-Agentligimiz Level Marketing Toshkentda 3 yildan beri faoliyat yuritadi, loyihalar soni 50 dan oshgan. CRM tizimimizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan AI yordamchi bor, shu sabab AI vositasiga bog‘liqlik mavzusi bizga amaliy.
+Agentligimiz Level Marketing Toshkentda 3 yildan beri faoliyat yuritadi, loyihalar soni 200 dan oshgan. CRM tizimimizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan AI yordamchi bor, shu sabab AI vositasiga bog‘liqlik mavzusi bizga amaliy.
 
 Maslahatimiz: mijozga javob, hisobot yoki saytdagi forma bitta AI sessiyasiga bog‘lanib qolmasin. Har bir avtomatlashtirilgan ishning qo‘lda bajariladigan zaxira yo‘lini va mas’ul odamini yozib qo‘ying, kodni esa git’da saqlang: shunda vosita ishlamasa ham o‘zgarishni odam davom ettiradi. Kalit va akkauntlarni ham oldindan tartibga soling: kim kiradi, limit tugasa kim xabar oladi, xodim ketsa kirishni kim yopadi. Shu uch savolga yozma javob bo‘lsa, nosozlik paytida vaqt qidiruvga emas, ishga ketadi. Marketing jarayoningizdagi zaif joyni topish uchun [bepul audit uchun ariza qoldiring](/ariza/).
 

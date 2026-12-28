@@ -57,7 +57,7 @@ Fixed costs are 16,000,000 soum and variable costs are 94,000 soum per cake. Con
 
 ## From Level Marketing's experience: where advertising goes
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects behind it. We advise splitting promotion spend in two: service fees, subscriptions and team salaries go to fixed costs, while the ad budget that depends on the number of leads goes to variable costs.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 200 projects behind it. We advise splitting promotion spend in two: service fees, subscriptions and team salaries go to fixed costs, while the ad budget that depends on the number of leads goes to variable costs.
 
 Across our ad accounts the average cost of a lead-form lead differs a lot by niche:
 

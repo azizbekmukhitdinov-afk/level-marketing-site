@@ -85,7 +85,7 @@ A practical rule: after rewriting, the text must contain your number, your examp
 
 ## From Level Marketing's experience: what not to lose when you rewrite
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists (targeting, SMM, video, analytics), more than 50 projects, and over $700,000 of ad budgets managed in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists (targeting, SMM, video, analytics), more than 200 projects, and over $700,000 of ad budgets managed in Meta ad accounts.
 
 Three rules for working with text follow from that experience.
 

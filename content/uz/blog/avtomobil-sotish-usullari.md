@@ -55,7 +55,7 @@ Avtomobilni bir vaqtda ikki-uch joyga joylash mantiqli: e’lon saytlari, Telegr
 
 ## Level Marketing tajribasi: avtomobil mavzusida nimani tavsiya qilamiz
 
-Biz Toshkentdagi marketing agentligimizda 3 yildan beri ishlaymiz, portfelimizda 50 dan ortiq loyiha va 30 dan ortiq brend ishonchi bor. Avtomobil yo‘nalishida organik kontent bo‘yicha ochiq keysimiz mavjud: [avtomobil detailingi bo‘yicha targetsiz keys](/blog/keys-autorobot/). Uni o‘qib chiqsangiz, video bilan auditoriya qanday yig‘ilishini ko‘rasiz.
+Biz Toshkentdagi marketing agentligimizda 3 yildan beri ishlaymiz, portfelimizda 200 dan ortiq loyiha va 30 dan ortiq brend ishonchi bor. Avtomobil yo‘nalishida organik kontent bo‘yicha ochiq keysimiz mavjud: [avtomobil detailingi bo‘yicha targetsiz keys](/blog/keys-autorobot/). Uni o‘qib chiqsangiz, video bilan auditoriya qanday yig‘ilishini ko‘rasiz.
 
 Sotuvchi yoki avtosalon uchun maslahatimiz oddiy: har bir mashinaga qisqa video oling. Yurgizish ovozi, salon, panel va kamchilikni bir-ikki daqiqada ko‘rsating. Arizaga 30 daqiqa ichida javob berishga harakat qiling, chunki xaridor bir vaqtda bir nechta e’longa yozadi. Har bir murojaat natijasini (ko‘rikka keldi, narx yoqmadi, javob yo‘q) daftarga yozing: bir haftadan keyin nima to‘siq bo‘layotgani ko‘rinadi.
 

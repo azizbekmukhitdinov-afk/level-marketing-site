@@ -462,7 +462,7 @@ APP_JS = r"""(function () {
   if (bar && window.IntersectionObserver) {
     var place = function () { tick = false; bar.classList.toggle('on', scrollY > innerHeight * .8 && !near.size); };
     var io = new IntersectionObserver(function (list) { list.forEach(function (e) { near[e.isIntersecting ? 'add' : 'delete'](e.target); }); place(); });
-    D.querySelectorAll('.lead-hero, .final, .foot, .post-cta, .c-out, #contact, .nbox, main .btn').forEach(function (e) { io.observe(e); });
+    D.querySelectorAll('.lead-hero, .final, .foot, .post-cta, .c-out, #contact, .nbox, .vrow, main .btn').forEach(function (e) { io.observe(e); });
     addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(place); } }, {passive: true});
   }
 })();
@@ -564,17 +564,29 @@ APP_JS_2 = r"""(function () {
       last = b; panel.hidden = false; D.body.classList.add('s-open'); hold(true); ps.input.focus();
     });
   });
-  /* client videos open in a window */
+  /* client videos play inside their own card, one at a time */
   D.querySelectorAll('[data-video]').forEach(function (a) {
     a.addEventListener('click', function (e) {
-      if (!window.HTMLDialogElement) return;
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
       e.preventDefault();
-      var d = D.createElement('dialog'); d.className = 'vd'; d.setAttribute('aria-label', a.getAttribute('aria-label'));
-      d.innerHTML = '<button type="button" aria-label="' + U.close + '">×</button><video controls autoplay playsinline poster="' + a.querySelector('img').getAttribute('src') + '"><source src="' + a.getAttribute('href') + '" type="video/mp4">'
-        + JSON.parse(a.dataset.video).map(function (s) { return '<track kind="subtitles" srclang="' + s[0] + '" label="' + s[1] + '" src="' + s[2] + '"' + (s[3] ? ' default' : '') + '>'; }).join('') + '</video>';
-      D.body.appendChild(d); d.showModal();
-      d.addEventListener('close', function () { d.remove(); a.focus(); });
-      d.addEventListener('click', function (x) { if (x.target === d || x.target.tagName === 'BUTTON') d.close(); });
+      var box = D.createElement('div'), subs = JSON.parse(a.dataset.video), v; box.className = 'vbox';
+      box.innerHTML = '<video controls playsinline preload="auto" src="' + a.getAttribute('href') + '" poster="' + a.querySelector('img').getAttribute('src') + '" aria-label="' + a.getAttribute('aria-label').replace(/"/g, '&quot;') + '">'
+        + subs.map(function (s) { return '<track kind="subtitles" srclang="' + s[0] + '" label="' + s[1] + '" src="' + s[2] + '"' + (s[3] ? ' default' : '') + '>'; }).join('') + '</video>';
+      a.hidden = true; a.parentNode.insertBefore(box, a); v = box.firstChild;
+      v.addEventListener('play', function () { D.querySelectorAll('.vbox video').forEach(function (o) { if (o !== v) o.pause(); }); });
+      /* Safari switches every track off while it loads the file: turn the right one on once more when the video starts */
+      function captions() { subs.forEach(function (s, i) { if (v.textTracks[i]) v.textTracks[i].mode = s[3] ? 'showing' : 'disabled'; }); }
+      captions(); v.addEventListener('playing', captions, {once: true});
+      /* at the end the cover is back; in full screen only after leaving it */
+      function done() {
+        if (!v.ended || !box.parentNode || D.fullscreenElement || v.webkitDisplayingFullscreen) return;
+        var f = box.contains(D.activeElement); box.remove(); a.hidden = false; if (f) a.focus({preventScroll: true});
+      }
+      ['ended', 'fullscreenchange', 'webkitendfullscreen'].forEach(function (n) { v.addEventListener(n, done); });
+      v.addEventListener('webkitbeginfullscreen', function () { v.className = 'big'; });
+      v.addEventListener('webkitendfullscreen', function () { v.className = ''; });
+      var p = v.play(); if (p && p.catch) p.catch(function () {});
+      v.focus({preventScroll: true}); box.scrollIntoView({block: 'nearest', inline: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
     });
   });
   /* the chip of the open topic is in view */
@@ -609,7 +621,7 @@ def app_js(lang, topic_ids):
     u = UI[lang]
     chips = "".join(f'<a class="chip" href="{topic_path(lang, x)}">{topic_short(x, lang)}</a>' for x in topic_ids[:12])
     first = {"gads": SITE.get("gads_id", ""), "lead": SITE.get("gads_lead", ""), "modal": lead_modal(lang), "bar": phone_bar(lang)}
-    second = {"index": f"/search/{lang}.json", "blog": f"{PREFIX[lang]}/blog/", "none": u["search_none"], "close": u["search_close"],
+    second = {"index": f"/search/{lang}.json", "blog": f"{PREFIX[lang]}/blog/", "none": u["search_none"],
               "topics": [topic_short(x, lang) for x in topic_ids] + [T[lang]["case_label"]],
               "panel": f'<div class="s-panel" id="s-panel" hidden role="dialog" aria-modal="true" aria-label="{u["search"]}"><div class="s-box">'
                        f'<button class="s-x" type="button" aria-label="{u["search_close"]}">×</button>{search_form(lang)}<div class="chips wraps">{chips}</div></div></div>'}
@@ -758,7 +770,7 @@ def clients_block(lang):
 
 
 def video_card(lang, v):
-    """A cover that opens the video in a window. Without the script it is a plain link to the file."""
+    """A cover; a tap plays the video in the same place. Without the script it is a plain link to the file."""
     R = reviews.PAGE[lang]
     subs = json.dumps([[l, LANG_NAMES[l], f"/video/{v['id']}.{l}.vtt", l == lang and not (l == "uz" and v["burned"])] for l in LANGS], ensure_ascii=False)
     links = ""
@@ -768,7 +780,7 @@ def video_card(lang, v):
         links += f'<a href="https://www.instagram.com/reel/{v["reel"]}/" target="_blank" rel="noopener">{R["full"]} →</a>'
     who, role = v["who"][lang], v["role"][lang]
     return (f'<figure class="vcard"><a class="vplay" href="/video/{v["id"]}.mp4" data-video="{html.escape(subs)}" aria-label="{html.escape(R["play"])}: {html.escape(who)}, {html.escape(role)}">'
-            f'<img src="/video/{v["id"]}.webp" alt="{html.escape(who)}, {html.escape(role)}" loading="lazy" decoding="async" width="540" height="720"><i>{ICON_PLAY}</i><small>{v["sec"]} {R["sec"]}</small></a>'
+            f'<img src="/video/{v["id"]}.webp" alt="{html.escape(who)}, {html.escape(role)}" loading="lazy" decoding="async" width="540" height="960"><i>{ICON_PLAY}</i><small>{v["sec"]} {R["sec"]}</small></a>'
             f'<figcaption><blockquote>{html.escape(v["quote"][lang])}</blockquote><b>{html.escape(who)}</b><span>{html.escape(role)}</span>{f"<p>{links}</p>" if links else ""}</figcaption></figure>')
 
 

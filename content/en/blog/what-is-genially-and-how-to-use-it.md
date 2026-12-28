@@ -44,7 +44,7 @@ Illustrative case: a furniture showroom in Tashkent builds an interactive catalo
 
 ## From Level Marketing's experience: enquiries over beauty
 
-Level Marketing is a marketing agency in Tashkent with 3 years of work, more than 25 specialists and over 50 projects. Across our Meta ad accounts the average lead cost in furniture and interior was 4.39 dollars: interior design is the most expensive, ready furniture and mattresses 0.2 to 3. A direct message cost about 1.2 dollars. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent with 3 years of work, more than 25 specialists and over 200 projects. Across our Meta ad accounts the average lead cost in furniture and interior was 4.39 dollars: interior design is the most expensive, ready furniture and mattresses 0.2 to 3. A direct message cost about 1.2 dollars. These are advertising figures, not sales.
 
 So decide before building what the viewer should do: call, fill in a form or message. Heavy animation hides that button. The page reached from an ad must open fast on a phone. We can review your catalogue or landing page in a [free audit](/en/request/).  Write down which source each enquiry came from so you know what works.
 

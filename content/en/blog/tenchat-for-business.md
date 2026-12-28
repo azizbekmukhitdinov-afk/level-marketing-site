@@ -113,7 +113,7 @@ The official main page gives no information about a "tenchat api". If you need a
 
 ## From Level Marketing's experience: B2B and personal brand
 
-We are a marketing agency in Tashkent: 3 years of work, 25+ specialists, more than 50 projects, trusted by 30+ brands. We present the monthly report in person at the client's office.
+We are a marketing agency in Tashkent: 3 years of work, 25+ specialists, more than 200 projects, trusted by 30+ brands. We present the monthly report in person at the client's office.
 
 For B2B and production the average lead cost across our ad accounts is $1.89: $1.33 in the regions and $2.18 in Tashkent. In B2B a call button often works better than a form. So before choosing a channel, find out which way of contacting you suits your buyer: a form, a call or a message.
 

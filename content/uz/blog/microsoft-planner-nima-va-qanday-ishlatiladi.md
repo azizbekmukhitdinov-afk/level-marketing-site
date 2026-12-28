@@ -47,7 +47,7 @@ Muddatlar shartli. Har vazifa bitta odamda bo‘lsin, «hamma» degan mas’ul i
 
 ## Level Marketing tajribasi: jarayon va mas’ullik
 
-Level Marketing Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Jarayonimiz 6 bosqichli: brif, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. Reels’ni 48 soatda tayyorlaymiz va lidlarga 30 daqiqada javob beramiz. Bunday muddatlar faqat har bosqich egasi aniq bo‘lsa bajariladi.
+Level Marketing Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Jarayonimiz 6 bosqichli: brif, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. Reels’ni 48 soatda tayyorlaymiz va lidlarga 30 daqiqada javob beramiz. Bunday muddatlar faqat har bosqich egasi aniq bo‘lsa bajariladi.
 
 Maslahatimiz: rejani vazifa ro‘yxati emas, muddat va javobgarlik shartnomasi sifatida yuriting. Har kartochkada natija qanday ko‘rinishi yozilsin: «post tayyor» emas, «mijoz tasdiqlagan post». Kechikkan vazifani jazo uchun emas, sababini topish uchun ko‘rib chiqing. Reklama jarayoningizda bosqichlar qayerda uzilayotganini [bepul auditda](/ariza/) ko‘rib chiqamiz. Yangi mijoz bilan ishlashda ham birinchi haftada aynan shu tartibni kiriting: brif, reja va hisobot sanasi bitta joyda tursin. Shu bilan kim nimani kutayotgani hammaga ayon bo‘ladi.
 

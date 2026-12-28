@@ -80,7 +80,7 @@ Illustrative example: a team of 5 on Pro billed annually: 5 × $14.16 = $70.80 a
 
 ## From Level Marketing's experience: a meeting record does not replace speed on a lead
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects and over $700,000 of Meta ad budgets managed. Calls and meetings are the core of sales, so call quality control is a topic close to us.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 200 projects and over $700,000 of Meta ad budgets managed. Calls and meetings are the core of sales, so call quality control is a topic close to us.
 
 Three rules from our practice:
 

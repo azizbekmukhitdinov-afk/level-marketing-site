@@ -67,7 +67,7 @@ Javobdagi raqamlardan kamida bittasini asl sahifada tekshiring. Noto‘g‘ri ch
 
 ## Level Marketing tajribasi: bepul vosita ham aniq savol talab qiladi
 
-Level Marketing Toshkentdagi marketing agentligi: 50 dan ortiq loyiha va 30 dan ortiq brend. O‘z reklama roliklarimizdan 3 000 ga yaqinini matnga o‘girib tahlil qilganmiz. Katta hujjat yoki jadvaldan foyda olish savol aniq bo‘lganda boshlanadi.
+Level Marketing Toshkentdagi marketing agentligi: 200 dan ortiq loyiha va 30 dan ortiq brend. O‘z reklama roliklarimizdan 3 000 ga yaqinini matnga o‘girib tahlil qilganmiz. Katta hujjat yoki jadvaldan foyda olish savol aniq bo‘lganda boshlanadi.
 
 Tavsiyamiz: bepul ikki hujjatni eng qimmat qarorga sarflang, masalan ijara yoki yetkazib berish shartnomasiga. Summa va sanani albatta asl sahifadan o‘qing. Shartli misol: 30 sahifali shartnomadan jarima bandlarini o‘zingiz qidirsangiz 40 daqiqa, savol berib, havolani tekshirsangiz 10 daqiqa ketadi. Reklamangizdagi takliflarni ham shunday aniq savollar bilan tahlil qilib beramiz: [bepul auditga ariza qoldiring](/ariza/).
 

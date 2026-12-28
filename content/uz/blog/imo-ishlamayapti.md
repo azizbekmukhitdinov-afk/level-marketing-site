@@ -66,7 +66,7 @@ Do‘konda bir nechta o‘xshash ilova bo‘lsa, ishlab chiquvchisi **imo.im** e
 
 ## Level Marketing tajribasi: mijoz yozgan xabar yo‘qolmasin
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyihada ishlaganmiz. Reklamadan kelgan arizaga 30 daqiqa ichida javob berish bizning ish tartibimiz. Messenjer «indamay» ishlamay qolsa, bu tartib buziladi: xodim xabar yo‘q deb o‘ylaydi, mijoz esa javob kutadi.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyihada ishlaganmiz. Reklamadan kelgan arizaga 30 daqiqa ichida javob berish bizning ish tartibimiz. Messenjer «indamay» ishlamay qolsa, bu tartib buziladi: xodim xabar yo‘q deb o‘ylaydi, mijoz esa javob kutadi.
 
 Maslahat: har kuni ertalab boshqa raqamdan ish raqamiga sinov xabari yuboring va bildirishnoma chiqqanini tekshiring. Saytda yoki reklamada faqat bitta messenjerni ko‘rsatmang, yoniga oddiy qo‘ng‘iroq raqamini ham qo‘ying. Mijozlarning ismi va raqamini o‘sha kuni umumiy jadval yoki CRM’ga ko‘chiring: ilova ochilmagan kuni ham ular qo‘lingizda bo‘ladi.
 

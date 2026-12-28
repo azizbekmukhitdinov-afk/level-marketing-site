@@ -45,7 +45,7 @@ While filtering, cross out names that are hard to spell by ear, copy a known pro
 
 ## From Level Marketing's experience: test the name in the market
 
-Level Marketing is a Tashkent marketing agency. We have worked for three years, run more than 50 projects and managed over $700,000 of ad budgets in Meta accounts. Our process has six steps: brief and starting point, strategy, content, launch, optimisation, and report. A name starts to make sense in the first two, once it is clear who the product is for and what it promises.
+Level Marketing is a Tashkent marketing agency. We have worked for three years, run more than 200 projects and managed over $700,000 of ad budgets in Meta accounts. Our process has six steps: brief and starting point, strategy, content, launch, optimisation, and report. A name starts to make sense in the first two, once it is clear who the product is for and what it promises.
 
 So before any brainstorm, write one sentence: whom you help, with which problem and how. In education we have seen that a free first step such as a trial lesson makes leads several times cheaper; our average lead cost there is about $1.59 across our ad accounts, which is the price of a lead-form enquiry and not of a sale. For a startup the lesson is similar: an offer that is easy to try matters more than a beautiful word.
 

@@ -66,7 +66,7 @@ Real answers will differ. Check the facts: ages, trial terms and address.
 
 ## From Level Marketing's experience: tie each prompt to a check
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and more than 50 projects. We transcribed about 3,000 of our own ad videos and compared retention at the start with lead cost. Our CRM has an AI assistant that checks sales call quality.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and more than 200 projects. We transcribed about 3,000 of our own ad videos and compared retention at the start with lead cost. Our CRM has an AI assistant that checks sales call quality.
 
 Our advice on prompts is not to treat model text as final. Add a way of checking to each request: ask for five headlines and test two on a small ad budget, or ask a salesperson "would you say this?" about a reply letter. Take prices, deadlines and guarantees from your own documents, not from the model.
 

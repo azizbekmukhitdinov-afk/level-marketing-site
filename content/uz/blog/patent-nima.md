@@ -51,7 +51,7 @@ Har bir qatorni alohida tekshiring: hammasi bitta arizada yopilmaydi.
 
 ## Level Marketing tajribasi: avval himoya, keyin ommaviy e’lon
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyihada qatnashganmiz. Patent rasmiylashtirmaymiz, lekin yangi mahsulotni reklamaga chiqaradigan tadbirkorga bir amaliy maslahat beramiz: mahsulotni hamma ko‘radigan videoda ko‘rsatishdan oldin patent mutaxassisiga ko‘rsating.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyihada qatnashganmiz. Patent rasmiylashtirmaymiz, lekin yangi mahsulotni reklamaga chiqaradigan tadbirkorga bir amaliy maslahat beramiz: mahsulotni hamma ko‘radigan videoda ko‘rsatishdan oldin patent mutaxassisiga ko‘rsating.
 
 Qonunda muallif oshkor qilganidan keyin 6 oy ichida ariza berilsa, bu yangilikni yo‘qotmaydi degan qoida bor, lekin uni isbotlash arizachi zimmasida, shuning uchun imkoniyatga suyanib qolmang. Reklama kabinetlarimiz bo‘yicha ishlab chiqarish va B2B’da o‘rtacha lid narxi 1,89 dollar; test e’loni oson va arzon ko‘rinadi, ammo e’londagi texnik tafsilot raqobatchiga ham ko‘rinadi. Testda foydani va natijani ko‘rsating, ichki mexanizmni esa yopiq tuting. Reklama rejangizni [bepul auditda](/ariza/) birga ko‘rib chiqamiz.
 

@@ -46,7 +46,7 @@ Bir vaqtda deraza va sariq chiroqni aralashtirmang — ranglar buziladi. Kiyim v
 
 ## Level Marketing tajribasi: foto reklamaga xizmat qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha qilganmiz. Reklama kabinetlarimiz bo‘yicha mebel va interyer yo‘nalishida lid narxi o‘rtacha 4,39 dollar (Meta lid-formalari), tayyor mebel va matrasda 0,2–3 dollar oralig‘ida. Elektronika va asbob do‘konlarida o‘rtacha 0,39 dollar. Bu reklama ko‘rsatkichi, sotuv natijasi emas, va sizda boshqacha chiqishi mumkin.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyiha qilganmiz. Reklama kabinetlarimiz bo‘yicha mebel va interyer yo‘nalishida lid narxi o‘rtacha 4,39 dollar (Meta lid-formalari), tayyor mebel va matrasda 0,2–3 dollar oralig‘ida. Elektronika va asbob do‘konlarida o‘rtacha 0,39 dollar. Bu reklama ko‘rsatkichi, sotuv natijasi emas, va sizda boshqacha chiqishi mumkin.
 
 Shu tajribadan maslahat: fotoni chiroyli bo‘lsin deb emas, xaridorning savoliga javob bersin deb oling — o‘lchami, materiali, ichi qanday. Bitta mahsulot uchun 2–3 xil asosiy rasm tayyorlab, reklamada qaysi biri ko‘proq ariza berishini tekshiring. Reklama va kreativni birga ko‘rish uchun [bepul auditga ariza](/ariza/) qoldiring.
 

@@ -52,7 +52,7 @@ Yakuniy matnni yurist tekshirsin.
 
 ## Level Marketing tajribasi: band kunlarni qanday to‘ldirish
 
-Level Marketing — Toshkent marketing agentligi, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyiha qildik. Restoran, ovqatlanish va mehmonxona bizneslarida 10 dan ortiq tajribamiz bor. Bu yo‘nalishda ishonchli o‘rtacha lid narxi yo‘q, shuning uchun to‘yxonaga tayyor raqam va’da qilmaymiz: o‘z narxingizni birinchi oyda o‘lchang.
+Level Marketing — Toshkent marketing agentligi, 25 dan ortiq mutaxassis bilan 200 dan ortiq loyiha qildik. Restoran, ovqatlanish va mehmonxona bizneslarida 10 dan ortiq tajribamiz bor. Bu yo‘nalishda ishonchli o‘rtacha lid narxi yo‘q, shuning uchun to‘yxonaga tayyor raqam va’da qilmaymiz: o‘z narxingizni birinchi oyda o‘lchang.
 
 Jarayonimiz olti qadam: boshlang‘ich nuqta, reja va fakt strategiyasi, kontent, ishga tushirish, optimallashtirish, hisobot. To‘yxona uchun maslahatimiz: avval bo‘sh sanalar ro‘yxatini tuzing, keyin reklamani aynan shu sanalarga qarating. Zalning kechki yoritilgan videosini, menyu va stol bezagini ko‘rsating, narx oralig‘ini yashirmang. So‘rovga 30 daqiqa ichida javob berilsin — oila bir kunda bir nechta to‘yxonaga qo‘ng‘iroq qiladi. Qaysi kanal qancha bron berayotganini yozib boring. Reklama rejangizni ko‘rib chiqishimiz uchun [bepul auditga ariza qoldiring](/ariza/); o‘xshash bosqichlar [to‘yxona lid narxi](/blog/toyxona-lid-narxi/) maqolasida hisoblangan.
 

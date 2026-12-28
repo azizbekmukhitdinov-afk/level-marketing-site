@@ -85,7 +85,7 @@ What not to give AI: the full contract text with the counterparty's name, tax nu
 
 ## From Level Marketing's experience: legal services and trust
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed. We have worked with more than 5 legal, accounting and business-services clients, but we do not quote a reliable cost per lead for this niche: the data is too thin.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed. We have worked with more than 5 legal, accounting and business-services clients, but we do not quote a reliable cost per lead for this niche: the data is too thin.
 
 From that experience comes a practical observation, not a measured statistic: for legal services the client chooses trust, not the cheapest price. So a promise like "3 times cheaper with AI" hurts here, because the client knows what a mistake costs. Trust is built on a person's face, explanations and an exact answer. Public personal-brand cases for lawyers and doctors: [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/). A client-finding system for a lawyer: [Marketing legal services: a trust system for lawyers and firms](/en/blog/marketing-legal-services/).
 

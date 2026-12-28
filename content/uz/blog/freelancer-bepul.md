@@ -74,7 +74,7 @@ Mijoz namunasi bo‘lmasa, o‘zingiz o‘ylab topgan loyihani «namuna ish» de
 
 ## Level Marketing tajribasi: arzon bid emas, aniq taklif
 
-Level Marketing Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Mijoz sifatida ijrochi tanlashda ham, ijrochi sifatida taklif yozishda ham bitta qoida ishlaydi: umumiy gap emas, vazifaga javob.
+Level Marketing Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Mijoz sifatida ijrochi tanlashda ham, ijrochi sifatida taklif yozishda ham bitta qoida ishlaydi: umumiy gap emas, vazifaga javob.
 
 Maslahatimiz: taklifni uch qismdan tuzing. Birinchisi, mijoz nimaga erishmoqchi ekani. Ikkinchisi, birinchi 3 kunda nima qilasiz. Uchinchisi, natijani qanday tekshirasiz. «Hammasini qilaman, arzon» degan matn ko‘pchilik ichida yo‘qoladi. Biz lidlarga 30 daqiqa ichida javob berishga amal qilamiz; frilanserga ham mijoz xabariga tez javob berishni maslahat beramiz.
 

@@ -71,7 +71,7 @@ The example is invented for the arithmetic; it is not a real client. A doctor he
 
 ## From Level Marketing's experience: how cutting long video really works
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 25 specialists (ads, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 25 specialists (ads, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta ad accounts.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The practical rule is simple: if a video does not hold viewers in the first seconds, the rest of the minute reaches nobody. So we treat an auto-cut clip as a draft, not a finished product: a person re-watches the hook and the first frame.
 

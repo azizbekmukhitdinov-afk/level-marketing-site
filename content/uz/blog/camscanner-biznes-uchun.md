@@ -66,7 +66,7 @@ Shartli misol (illustrative example): 6 sahifali shartnoma, har bir sahifa surat
 
 ## Level Marketing tajribasi: hujjat tezligi — lid narxi bilan bog‘liq
 
-Level Marketing — Toshkentdagi agentlik: 3 yoshda, 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha bajarilgan, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan.
+Level Marketing — Toshkentdagi agentlik: 3 yoshda, 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonadi, 200 dan ortiq loyiha bajarilgan, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan.
 
 Hujjat bilan ishlash tezligi savdoda pulga aylanadi. Reklama kabinetlarimiz bo‘yicha o‘rtacha bir lid narxi (lid-forma reklamasi, 2026-yil noyabrgacha) quyidagicha:
 

@@ -54,7 +54,7 @@ Checklist:
 
 ## From Level Marketing's experience: settle the music question at the brief
 
-Level Marketing is a marketing agency in Tashkent: three years old, with more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent: three years old, with more than 200 projects and over $700,000 of ad budgets managed in Meta ad accounts.
 
 A rule that follows from agency practice: music should not be the last step of editing. When Reels are produced in 48 hours, a sound problem raised at the end means re-editing a finished video or having the platform remove it. Our process has six steps and starts with the brief; add a "sound source" line to your own brief before any content is made: a library, a paid site with a licence, or your own recording.
 

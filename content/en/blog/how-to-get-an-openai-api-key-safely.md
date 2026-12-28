@@ -57,7 +57,7 @@ Models count text in tokens, with input and output priced separately, so a long 
 
 ## From Level Marketing's experience: a key is money and customer data
 
-Level Marketing is a marketing agency in Tashkent with three years on the market, more than 25 specialists and over 50 projects. We have managed more than $700,000 of ad budgets, so we treat payment access seriously.
+Level Marketing is a marketing agency in Tashkent with three years on the market, more than 25 specialists and over 200 projects. We have managed more than $700,000 of ad budgets, so we treat payment access seriously.
 
 We suggest one register where every access has an owner, a limit and a switch-off date. When an employee or freelancer leaves, revoke those keys the same day. If customer phone numbers reach a bot using the key, the matter is no longer just cost but personal data too.
 

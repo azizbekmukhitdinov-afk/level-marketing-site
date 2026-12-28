@@ -64,7 +64,7 @@ Qaytarilgan buyurtmaning katta sababi noaniq kelishuv. Har mijoz uchun yozib oli
 
 ## Level Marketing tajribasi: chevar uchun buyurtma kanali
 
-Biz Level Marketing, Toshkentdagi 3 yillik agentlikmiz; 50 dan ortiq loyiha qildik va 25 dan ortiq mutaxassisimiz bor. Kiyim va bolalar mollari bilan tajribamiz bor, lekin bu yo‘nalishda ishonchli lid narxi yo‘q. Yaqin nisha sifatida parda va uy tekstili bo‘yicha reklama kabinetlarimizda o‘rtacha lid narxi 1,17 dollar, Toshkentda 0,81 dollar bo‘lgan; hajm kichik (taxminan 600 dollar xarajat), shuning uchun buni yo‘naltiruvchi ko‘rsatkich deb qabul qiling.
+Biz Level Marketing, Toshkentdagi 3 yillik agentlikmiz; 200 dan ortiq loyiha qildik va 25 dan ortiq mutaxassisimiz bor. Kiyim va bolalar mollari bilan tajribamiz bor, lekin bu yo‘nalishda ishonchli lid narxi yo‘q. Yaqin nisha sifatida parda va uy tekstili bo‘yicha reklama kabinetlarimizda o‘rtacha lid narxi 1,17 dollar, Toshkentda 0,81 dollar bo‘lgan; hajm kichik (taxminan 600 dollar xarajat), shuning uchun buni yo‘naltiruvchi ko‘rsatkich deb qabul qiling.
 
 Amaliy xulosa: agar parda tiksangiz, sinov reklamasini tor hudud va aniq xizmat bilan boshlang, lidlarni 30 daqiqada qaytaring va necha foizi buyurtmaga aylanganini o‘zingiz yozing. Lid soni savdo degani emas. Kontentda ish jarayoni va tayyor natijani real odamda ko‘rsating. Profil va taklifingizni ko‘rib chiqishimiz uchun [bepul audit so‘rang](/ariza/).
 

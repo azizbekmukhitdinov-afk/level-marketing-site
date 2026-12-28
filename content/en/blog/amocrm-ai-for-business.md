@@ -67,7 +67,7 @@ Knowledge sources accept text only and only an admin or owner can add them ([kno
 
 ## From Level Marketing's experience: where AI in a CRM helps and where it hurts
 
-We are Level Marketing, an agency in Tashkent: three years in business, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Ads bring leads, but leads can get lost in the CRM: a late reply, a status nobody updated, a call nobody made. Our rule is speed of reply first, AI second.
+We are Level Marketing, an agency in Tashkent: three years in business, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. Ads bring leads, but leads can get lost in the CRM: a late reply, a status nobody updated, a call nobody made. Our rule is speed of reply first, AI second.
 
 Averages across our ad accounts (lead-form ads; these are ad numbers, not sales): education $1.59 per lead, clinics $0.49, B2B and production $1.89. A lead costs money, so every unanswered lead is a direct loss. Replying to a customer within 30 minutes is our own standard.
 

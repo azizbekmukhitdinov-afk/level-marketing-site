@@ -46,7 +46,7 @@ Microsoft’ning [rasmiy ogohlantirishiga](https://support.microsoft.com/en-us/m
 
 ## Level Marketing tajribasi: biznesda akkaunt tartibi
 
-Level Marketing — Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Ishimizning katta qismi mijoz materiallari bilan bog‘liq, shuning uchun AI yordamchiga kirishdan oldin bir savolga javob bering: ma’lumot kimniki va qaysi akkauntda qoladi?
+Level Marketing — Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Ishimizning katta qismi mijoz materiallari bilan bog‘liq, shuning uchun AI yordamchiga kirishdan oldin bir savolga javob bering: ma’lumot kimniki va qaysi akkauntda qoladi?
 
 Amaliy qoida oddiy. Kompaniya fayllari bilan ishlayotgan xodim shaxsiy Gmail bilan emas, ish akkaunti bilan kiradi: ishdan ketsa, kirishni bir joydan o‘chirasiz. Shaxsiy akkauntga mijozlar ro‘yxati, narx jadvali yoki shartnoma yuklamang. AI yozgan reklama matnini ham odam o‘qib tekshiradi: narx, muddat va va’dalar haqiqatga mos bo‘lishi shart.
 

@@ -89,7 +89,7 @@ Mehmon surati ishonchni reklamadan kuchliroq beradi, lekin faqat ruxsat bilan jo
 
 ## Level Marketing tajribasi: kofeyna kontentida nimani o‘lchash kerak
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz, lekin bu soha uchun ishonchli lid narxi raqami bermaymiz: kofeynaning asosiy natijasi odatda lid emas, xaritadan kelgan tashrif.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz, lekin bu soha uchun ishonchli lid narxi raqami bermaymiz: kofeynaning asosiy natijasi odatda lid emas, xaritadan kelgan tashrif.
 
 Shu sababli biz kontent-rejada yuqorida ko‘rgan qoidalarga tayanamiz:
 

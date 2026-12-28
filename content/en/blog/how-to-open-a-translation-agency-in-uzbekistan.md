@@ -51,7 +51,7 @@ Announce a rush coefficient in advance, and replace these figures with real tran
 
 ## From Level Marketing's experience: building a steady flow of orders
 
-We have worked in marketing in Tashkent for three years, with more than 25 specialists and over 50 projects behind us. We have no lead cost statistics of our own for translation agencies, so we give no figure.
+We have worked in marketing in Tashkent for three years, with more than 25 specialists and over 200 projects behind us. We have no lead cost statistics of our own for translation agencies, so we give no figure.
 
 Two rules from our work fit this business, though. First, reply to a lead within 30 minutes: someone who needs a document translated is usually in a hurry. Second, follow six steps: brief, strategy, content, launch, optimisation and report. In the brief, separate two audiences, private individuals and corporate buyers. Their questions, price sensitivity and channels differ. We can discuss where to start during a [free audit](/en/request/).
 

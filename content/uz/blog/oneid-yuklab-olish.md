@@ -64,7 +64,7 @@ Do‘kondagi tavsifga ko‘ra:
 
 ## Level Marketing tajribasi: ilova rahbarning telefonida tursin
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyihada ishlaganmiz. Tadbirkorlarga bir maslahatimiz bor: kompaniya nomidagi kirishlar, shu jumladan reklama kabineti va davlat portali, egasining o‘z telefonida va raqamida bo‘lsin.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyihada ishlaganmiz. Tadbirkorlarga bir maslahatimiz bor: kompaniya nomidagi kirishlar, shu jumladan reklama kabineti va davlat portali, egasining o‘z telefonida va raqamida bo‘lsin.
 
 OneID ilovasini buxgalter yoki yordamchi telefoniga rahbar akkaunti bilan o‘rnatmang: odam ketsa, kirish ham u bilan ketadi. Har kimga o‘z akkaunti va vakolati berilgani ma’qul. Telefonni almashtirsangiz, eski qurilmada ilovadan chiqing.
 

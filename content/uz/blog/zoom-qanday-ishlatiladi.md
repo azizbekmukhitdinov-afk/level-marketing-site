@@ -105,7 +105,7 @@ Telefonda ham «Share» bosiladi, keyin «Screen», «Photos» yoki hujjat tanla
 
 ## Level Marketing tajribasi: uchrashuv havoladan emas, tayyorgarlikdan boshlanadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Har oylik hisobotni mijozning ofisida shaxsan taqdim etishga odatlanganmiz, chunki raqamlarni birga ko‘rib chiqish keyingi qadamni tezroq hal qiladi. Zoom orqali uchrashuvda ham shu tamoyil ishlaydi: ekranda uzun taqdimot emas, qaror talab qiladigan 3–4 raqam tursin.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Har oylik hisobotni mijozning ofisida shaxsan taqdim etishga odatlanganmiz, chunki raqamlarni birga ko‘rib chiqish keyingi qadamni tezroq hal qiladi. Zoom orqali uchrashuvda ham shu tamoyil ishlaydi: ekranda uzun taqdimot emas, qaror talab qiladigan 3–4 raqam tursin.
 
 Jarayonimiz brif va boshlang‘ich nuqtadan boshlanib, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot bilan tugaydi: olti qadam. Birinchi brif uchrashuvi onlayn bo‘lsa, savollarni oldindan yuborish vaqtni tejaydi: 30 daqiqa mijozning maqsadi va hozirgi raqamlarini tushunishga ketadi, o‘zingiz haqingizda hikoyaga emas.
 

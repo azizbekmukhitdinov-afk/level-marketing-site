@@ -66,7 +66,7 @@ Shartli misol: haftasiga 3 ta ildiz × 6 so‘z = 18 yangi so‘z. 10 haftada 18
 
 ## Level Marketing tajribasi: onlayn repetitor ariza narxi va javob tezligi
 
-Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha qilingan, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Ta’lim yo‘nalishida 25 dan ortiq loyihamiz bor, shuning uchun o‘quv markazi va onlayn repetitor uchun raqamlar bor.
+Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend ishonadi, 200 dan ortiq loyiha qilingan, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Ta’lim yo‘nalishida 25 dan ortiq loyihamiz bor, shuning uchun o‘quv markazi va onlayn repetitor uchun raqamlar bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lead-forma reklamalari, 2026-yil noyabrgacha): ta’limda taxminan 146 000 dollar sarflanib, taxminan 92 000 ta ariza olingan, o‘rtacha ariza narxi 1,59 dollar. Toshkentda 1,27, viloyatlarda 2,13 dollar. Kurslar bo‘yicha Toshkent auditoriyasi (1,58 dollar) butun mamlakat auditoriyasidan (0,55 dollar) qimmatroq. Bu sotuv emas, reklama ko‘rsatkichi.
 

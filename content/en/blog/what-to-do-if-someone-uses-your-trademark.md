@@ -43,7 +43,7 @@ For similar unregistered names, the steps in [checking a brand name](/en/blog/ch
 
 ## From Level Marketing's experience: protect the brand before big campaigns
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, founded by Aziz Mukhitdinov, who has 6 years in marketing, with more than 30 brands trusting us and over 50 projects. We have managed more than $700,000 of advertising budgets in Meta accounts. Advertising draws attention to a name, so we advise checking the name and filing before a wide campaign, because renaming a known brand costs far more.
+Level Marketing is a marketing agency in Tashkent: 3 years old, founded by Aziz Mukhitdinov, who has 6 years in marketing, with more than 30 brands trusting us and over 200 projects. We have managed more than $700,000 of advertising budgets in Meta accounts. Advertising draws attention to a name, so we advise checking the name and filing before a wide campaign, because renaming a known brand costs far more.
 
 A useful habit is keeping your ad layouts, logo files and pages in one dated folder. It also helps in a dispute. We can look at your brand and advertising in a free audit: [send a request](/en/request/). Build the legal strategy with a patent attorney or lawyer.
 

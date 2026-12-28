@@ -71,7 +71,7 @@ Telegram umuman ochilmasa: [Telegram Web ishlamayapti](/blog/telegram-web-ishlam
 
 ## Level Marketing tajribasi: ish akkaunti kimning raqamida
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, portfelimizda 50 dan ortiq loyiha bor. Sotuv uchun Telegram ochayotganlarga beradigan maslahatimiz bitta: akkauntni menejerning shaxsiy raqamiga emas, firma nomidagi SIM kartaga oching. Menejer ketganda mijozlar yozishmasi va obunachilar u bilan ketib qolmasin.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, portfelimizda 200 dan ortiq loyiha bor. Sotuv uchun Telegram ochayotganlarga beradigan maslahatimiz bitta: akkauntni menejerning shaxsiy raqamiga emas, firma nomidagi SIM kartaga oching. Menejer ketganda mijozlar yozishmasi va obunachilar u bilan ketib qolmasin.
 
 Arizaga 30 daqiqa ichida javob berish bizning qoidamiz. Buning uchun telefon va kompyuter birga ishlashi qulay: telefonda ro‘yxatdan o‘tasiz, Web’ni ish joyiga ulaysiz. Ulangan qurilmalar ro‘yxatini haftada bir ko‘ring va ikki bosqichli parolni yoqing. Ish vaqti va avtomatik javob sozlamalari [Telegram Business](/blog/telegram-business/) maqolasida. Arizalar qayerda yo‘qolayotganini birga ko‘rmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

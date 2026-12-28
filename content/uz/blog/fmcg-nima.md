@@ -74,7 +74,7 @@ Ishlab chiqaruvchiga bir donadan 1 500 so‘m yalpi foyda qoladi. Aksiya uchun 5
 
 ## Level Marketing tajribasi: ishlab chiqaruvchi lidi hududga qarab o‘zgaradi
 
-Level Marketing Toshkentdagi marketing agentligi bo‘lib, loyihalarimiz 50 tadan oshgan. Reklama kabinetlarimizda ishlab chiqarish va B2B yo‘nalishidagi lid-forma arizasi o‘rtacha $1,89 ga tushgan: viloyatlarda $1,33, Toshkentda $2,18. Bu reklama o‘rtachasi, sotuv raqami emas, va FMCG brendi uchun aniq kafolat ham emas.
+Level Marketing Toshkentdagi marketing agentligi bo‘lib, loyihalarimiz 200 tadan oshgan. Reklama kabinetlarimizda ishlab chiqarish va B2B yo‘nalishidagi lid-forma arizasi o‘rtacha $1,89 ga tushgan: viloyatlarda $1,33, Toshkentda $2,18. Bu reklama o‘rtachasi, sotuv raqami emas, va FMCG brendi uchun aniq kafolat ham emas.
 
 Undan chiqadigan maslahat: diler yoki do‘kon hamkorini izlayotgan bo‘lsangiz, faqat poytaxtni nishonga olib qo‘ymang, viloyat byudjetini alohida sinab ko‘ring. B2B da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi, chunki do‘kon egasi gaplashib kelishishni afzal ko‘radi. Iste’molchiga qaratilgan reklamada esa taklif, qadoq va sotib olish mumkin bo‘lgan joy bitta kadrda ko‘rinsin. Qaysi auditoriyadan boshlashni [bepul auditda](/ariza/) birga aniqlaymiz.
 

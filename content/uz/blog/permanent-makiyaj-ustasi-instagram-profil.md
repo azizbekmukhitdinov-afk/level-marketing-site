@@ -75,7 +75,7 @@ Bio qisqa, aktual to‘liq gapiradi. Muqovalar uchun [aktual Stories dizayni](/b
 
 ## Level Marketing tajribasi: ishonch kerak bo‘lgan xizmat
 
-Level Marketing 3 yildan beri Toshkentda ishlaydi: 50 dan ortiq loyiha, 30 dan ortiq brend, Meta kabinetlarida 700 000 dollardan ortiq byudjet. Shifokor, yurist va ekspertlar shaxsiy brendi bilan ishlash tajribamiz bor, shundan amaliy qoida: ishonch bilan sotiladigan xizmatda odam ko‘pincha xizmatni emas, odamni tanlaydi.
+Level Marketing 3 yildan beri Toshkentda ishlaydi: 200 dan ortiq loyiha, 30 dan ortiq brend, Meta kabinetlarida 700 000 dollardan ortiq byudjet. Shifokor, yurist va ekspertlar shaxsiy brendi bilan ishlash tajribamiz bor, shundan amaliy qoida: ishonch bilan sotiladigan xizmatda odam ko‘pincha xizmatni emas, odamni tanlaydi.
 
 Birinchi qoida — yuzni yashirmang. Permanent ustasi profilida usta kim ekani ko‘rinsin: yuz, ism, tajriba yili. Bu soha bo‘yicha shaxsiy brend ishimizga o‘xshash ochiq keysimiz: [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/).
 

@@ -51,7 +51,7 @@ There is also perceived inflation, gathered through surveys, which may differ fr
 
 ## From Level Marketing's experience: ads after a price rise
 
-Level Marketing is a Tashkent agency with more than 50 projects in its portfolio. When a business raises prices, a painful and avoidable mistake is an old figure left in an ad or in a salesperson's notes: the customer reads one price and hears another on the phone.
+Level Marketing is a Tashkent agency with more than 200 projects in its portfolio. When a business raises prices, a painful and avoidable mistake is an old figure left in an ad or in a salesperson's notes: the customer reads one price and hears another on the phone.
 
 Our advice is to update ad copy, the lead form and the sales script on the same day, then watch cost per lead separately. Across our ad accounts, an education lead costs $1.59 on average and a furniture or interior lead $4.39. The dearer the enquiry, the more each lost customer hurts, which is why replying to a lead within 30 minutes is a working rule for us. A free first step, such as a trial lesson or a measurement visit, can help people accept the new price more calmly. To check your ads after repricing, request a [free audit](/en/request/).
 

@@ -83,7 +83,7 @@ Illustrative example: a 1.2 GB site is about 9,830 Mbit. At 40 Mbit/s copying ta
 
 ## From Level Marketing's experience: order when handing over a site
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; 30+ brands trust us and we have run 50+ projects. Uploading files is technical work, but the business result sits behind it: people from ads land on that page.
+Level Marketing is a marketing agency in Tashkent, 3 years old; 30+ brands trust us and we have run 200+ projects. Uploading files is technical work, but the business result sits behind it: people from ads land on that page.
 
 Practical rules for an owner that follow from our facts:
 

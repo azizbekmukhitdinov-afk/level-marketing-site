@@ -81,7 +81,7 @@ Copilot will add a chart or a PivotTable. For a presentation you will still poli
 
 ## From Level Marketing's experience: how we treat AI when numbers matter
 
-Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, more than 50 projects, over $700,000 of ad budgets managed in Meta accounts. We present a report to every client in person in their office each month, so we are used to answering for every number in a table.
+Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, more than 200 projects, over $700,000 of ad budgets managed in Meta accounts. We present a report to every client in person in their office each month, so we are used to answering for every number in a table.
 
 From that comes our rule: AI reads a table fast, but meaning is a human job. Across our ad accounts, the average cost of a lead depends heavily on the niche (these are ad numbers, not sales):
 

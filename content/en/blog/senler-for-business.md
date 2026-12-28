@@ -74,7 +74,7 @@ Do not paste phone numbers or names of customers into an AI chat: template data 
 
 ## From Level Marketing's experience: from subscriber to enquiry
 
-Level Marketing is a marketing agency in Tashkent; we have worked for three years, with a team of 25+ specialists (targeting, SMM, video, analytics) and more than 50 projects behind us. Our rule: reply to an enquiry within 30 minutes.
+Level Marketing is a marketing agency in Tashkent; we have worked for three years, with a team of 25+ specialists (targeting, SMM, video, analytics) and more than 200 projects behind us. Our rule: reply to an enquiry within 30 minutes.
 
 A mailing and a bot are not an acquisition channel but part of the path to an enquiry. In education across our ad accounts the average lead cost is $1.59: $1.27 in Tashkent and $2.13 in the regions; language schools usually $2–4. A free first step (a trial lesson, a master class) makes leads several times cheaper. These are ad numbers, not sales.
 

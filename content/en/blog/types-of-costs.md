@@ -49,7 +49,7 @@ Below 1,500 cups a month there is a loss. At 2,000 cups: 2,000 × 16,000 − 24,
 
 ## From Level Marketing's experience: where ad spend belongs
 
-Level Marketing is a Tashkent agency with more than 50 projects and over $700,000 of ad budget through our accounts. Ad spend is mixed by nature: a monthly service fee is close to fixed, while the ad budget grows when you raise it. Across our accounts the average lead costs about $0.39 for electronics and tool stores and $4.39 for furniture and interiors. Our advice: record budget and service fee on separate lines, then calculate cost per sale. These are lead costs, not sales. To review your spending, [request a free audit](/en/request/).
+Level Marketing is a Tashkent agency with more than 200 projects and over $700,000 of ad budget through our accounts. Ad spend is mixed by nature: a monthly service fee is close to fixed, while the ad budget grows when you raise it. Across our accounts the average lead costs about $0.39 for electronics and tool stores and $4.39 for furniture and interiors. Our advice: record budget and service fee on separate lines, then calculate cost per sale. These are lead costs, not sales. To review your spending, [request a free audit](/en/request/).
 
 A second tip: do not record all advertising on one line. Split by channel to see which brings leads and which brings purchases, then move money from the weak part to the working one.
 

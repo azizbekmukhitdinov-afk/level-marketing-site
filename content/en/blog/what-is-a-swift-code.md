@@ -57,7 +57,7 @@ An illustrative example: on a $5,000 invoice $40 is deducted on the way and $4,9
 
 ## From Level Marketing's experience: a foreign buyer will not wait a week
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects in three years and a team of over 25 specialists. We advise businesses entering foreign markets to prepare a requisites sheet in English in advance. When an interested buyer asks how to pay, the answer should go out within minutes.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects in three years and a team of over 25 specialists. We advise businesses entering foreign markets to prepare a requisites sheet in English in advance. When an interested buyer asks how to pay, the answer should go out within minutes.
 
 This is part of a wider rule for handling enquiries: try to reply within 30 minutes. In manufacturing and B2B the average lead-form cost in our ad accounts is $1.89: $1.33 in the regions and $2.18 in Tashkent. These are domestic advertising figures and export markets will differ, so start with a small test budget. To review your promotion plan, [ask for a free audit](/en/request/).
 

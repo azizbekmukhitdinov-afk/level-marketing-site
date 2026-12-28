@@ -56,7 +56,7 @@ A good request is half the result. A code prompt has four parts: what you have (
 
 ## From Level Marketing's experience: reply speed to a lead, in a sheet and in code
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, have done more than 50 projects and managed over $700,000 of ad budgets in Meta ad accounts. For the topic of code, one conclusion follows from those numbers: once ads bring a lead, money is lost on reply speed.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, have done more than 200 projects and managed over $700,000 of ad budgets in Meta ad accounts. For the topic of code, one conclusion follows from those numbers: once ads bring a lead, money is lost on reply speed.
 
 That is why our rule is to reply to a lead within 30 minutes. In a big team it is hard to watch this by hand, so our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. The logic you need is simple: "lead arrived, no call, time is up — mark it". It is simple enough to repeat in an ordinary sheet.
 

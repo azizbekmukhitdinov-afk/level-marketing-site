@@ -64,7 +64,7 @@ Industry guides: [Marketing a hotel: more direct bookings and higher occupancy](
 
 ## From Level Marketing's experience: a process you can check
 
-We are a marketing agency in Tashkent: 3 years in business, more than 25 specialists (ads, SMM, video, analytics), more than 50 projects and over 30 brands that trust us. We have worked on 5 tourism projects. Below we describe not the city but our SMM process.
+We are a marketing agency in Tashkent: 3 years in business, more than 25 specialists (ads, SMM, video, analytics), more than 200 projects and over 30 brands that trust us. We have worked on 5 tourism projects. Below we describe not the city but our SMM process.
 
 Our work follows 6 steps: brief and "point A" → strategy (plan versus actual) → content → launch → optimisation → report and "point B". This order answers the client's question "what am I paying for?". For a city like Samarkand we would highlight two things.
 

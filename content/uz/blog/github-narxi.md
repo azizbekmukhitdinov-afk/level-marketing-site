@@ -75,7 +75,7 @@ Hujjatlarga ko‘ra Team’ga oyiga $18 lik Actions hajmi kiradi. Linux serverid
 
 ## Level Marketing tajribasi: to‘lovdan oldin egani aniqlang
 
-Biz, Level Marketing, Toshkentda 3 yildan beri ishlaymiz va 50 dan ortiq loyihani boshdan kechirdik. Biznes egalariga maslahatimiz: sayt kodi va obuna kompaniya nomidagi tashkilot akkauntida bo‘lsin, dasturchining shaxsiy profilida emas.
+Biz, Level Marketing, Toshkentda 3 yildan beri ishlaymiz va 200 dan ortiq loyihani boshdan kechirdik. Biznes egalariga maslahatimiz: sayt kodi va obuna kompaniya nomidagi tashkilot akkauntida bo‘lsin, dasturchining shaxsiy profilida emas.
 
 Obuna olishdan oldin bitta savolga javob yozing: bu reja qaysi muammoni hal qiladi. Jamoa bir-birining kodini ko‘rib tasdiqlashi kerak bo‘lsa, Team o‘zini oqlaydi; faqat «rasmiyroq» ko‘rinsin desangiz, pul ketadi.
 

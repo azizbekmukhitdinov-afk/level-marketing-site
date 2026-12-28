@@ -50,7 +50,7 @@ Matn tasdiqlangach, ikkinchi so‘rov bering: «Shu matnni o‘zgartirmasdan, te
 
 ## Level Marketing tajribasi: sahifadan oldin ariza yo‘lini o‘ylang
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qilganmiz. Ishimiz 6 bosqichdan iborat: brief, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. Landingga ham shu ko‘z bilan qarashni maslahat beramiz: u alohida «chiroyli narsa» emas, reklama va sotuv bo‘limi orasidagi bo‘g‘in.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 200 dan ortiq loyiha qilganmiz. Ishimiz 6 bosqichdan iborat: brief, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. Landingga ham shu ko‘z bilan qarashni maslahat beramiz: u alohida «chiroyli narsa» emas, reklama va sotuv bo‘limi orasidagi bo‘g‘in.
 
 Sahifani chiqarishdan oldin uchta savolga javob yozing. Arizani kim oladi? Necha daqiqada qo‘ng‘iroq qiladi? Natija qayerda qayd etiladi? Biz o‘zimizda lidga 30 daqiqa ichida javob berishni me’yor qilganmiz; AI bir kechada yasagan sahifa ham javobsiz qolgan arizani qutqarmaydi.
 

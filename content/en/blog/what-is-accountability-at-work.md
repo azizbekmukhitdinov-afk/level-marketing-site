@@ -63,7 +63,7 @@ The last two lines turn the talk from finding a culprit into finding a fix.
 
 ## From Level Marketing's experience: reporting to the client
 
-Level Marketing is a marketing agency in Tashkent. In three years we have worked on more than 50 projects and managed over 700,000 US dollars of ad budgets in Meta ad accounts. Our process has six steps: brief, strategy (plan against actual), content, launch, optimisation and report. The monthly report is presented in person at the client's office, and a specialist's bonus depends on the client renewing. Those two rules move accountability from paper into practice.
+Level Marketing is a marketing agency in Tashkent. In three years we have worked on more than 200 projects and managed over 700,000 US dollars of ad budgets in Meta ad accounts. Our process has six steps: brief, strategy (plan against actual), content, launch, optimisation and report. The monthly report is presented in person at the client's office, and a specialist's bonus depends on the client renewing. Those two rules move accountability from paper into practice.
 
 A practical tip: before work starts with a contractor or employee, write down which three numbers the report will contain and fill in the "plan" column in advance. If metrics are chosen afterwards, a flattering one can always be found. To decide which numbers to track in your advertising, [book a free audit](/en/request/).
 

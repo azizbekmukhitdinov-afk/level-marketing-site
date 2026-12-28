@@ -78,7 +78,7 @@ A kindergarten teacher uses the same tools for a different job: not diagnosing o
 
 ## From Level Marketing's experience: how a parent finds a speech therapist and what it costs
 
-Level Marketing is a marketing agency in Tashkent. In education we have worked with 25+ projects, and overall we have more than 50 projects and more than 30 brands. For a private speech therapist or a children's centre the key question is where a new child comes from and what that costs.
+Level Marketing is a marketing agency in Tashkent. In education we have worked with 25+ projects, and overall we have more than 200 projects and more than 30 brands. For a private speech therapist or a children's centre the key question is where a new child comes from and what that costs.
 
 Average figures across our ad accounts (lead-form ads, period up to November 2026; these are ad numbers, not sales): in education about $146,000 of spend and about 92,000 leads, an average cost per lead of $1.59.
 

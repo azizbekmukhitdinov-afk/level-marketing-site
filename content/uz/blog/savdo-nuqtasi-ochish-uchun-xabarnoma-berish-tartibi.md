@@ -67,7 +67,7 @@ Byudjetda ijara, ta’mirlash, birinchi tovar partiyasi va reklama alohida satrd
 
 ## Level Marketing tajribasi: yangi nuqtaga mijoz olib kelish
 
-Level Marketing — Toshkentdagi marketing agentlik, 50 dan ortiq loyihada ishlaganmiz, 25 dan ortiq mutaxassisimiz bor. Yangi savdo nuqtasi ochayotgan tadbirkorga marketing tomonidan shuni maslahat beramiz: reklama ochilishdan oldin rejalashtirilsin.
+Level Marketing — Toshkentdagi marketing agentlik, 200 dan ortiq loyihada ishlaganmiz, 25 dan ortiq mutaxassisimiz bor. Yangi savdo nuqtasi ochayotgan tadbirkorga marketing tomonidan shuni maslahat beramiz: reklama ochilishdan oldin rejalashtirilsin.
 
 Manzil, ish vaqti va asosiy taklifni bir xil yozing, xaritada belgilang, qisqa videoda do‘kon ichini ko‘rsating. Arizalarga javobni kechiktirmang — biz 30 daqiqada javob berishga intilamiz. Kiyim sohasida ham loyihalarimiz bo‘lgan; mebel arizasi kabinetlarimizda o‘rtacha 4,39 dollar, bu sotuv emas. Ochilish kampaniyasini [bepul auditda](/ariza/) muhokama qilamiz.
 

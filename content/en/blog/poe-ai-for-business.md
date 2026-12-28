@@ -87,7 +87,7 @@ Such a bot is good for internal reply drafts for staff. Connecting it as a publi
 
 ## From Level Marketing's experience: how we choose among several AI tools
 
-Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, 30+ brands, more than 50 projects. We have managed more than $700,000 of ad budgets in Meta accounts, so we are used to comparing every cost line with its result. We treat AI subscriptions the same way.
+Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, 30+ brands, more than 200 projects. We have managed more than $700,000 of ad budgets in Meta accounts, so we are used to comparing every cost line with its result. We treat AI subscriptions the same way.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead. Our advice: different tasks need different models: sometimes you fix text, sometimes you shorten a long transcript, sometimes you need an image. An aggregator is handy for experiments, while for steady work a separate plan is better.
 

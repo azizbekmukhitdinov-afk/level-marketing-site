@@ -48,7 +48,7 @@ Ko‘rinib turibdiki, onlayn har doim arzon emas: ijara o‘rnini reklama va log
 
 ## Level Marketing tajribasi: hudud va reklama
 
-Level Marketing — Toshkentdagi agentlik, 50 dan ortiq loyiha tajribasi bor. Onlayn sotuv rejalayotgan biznesga birinchi maslahat: auditoriyani hudud bo‘yicha alohida sinang. Kabinetlarimizda ko‘p nishada faqat Toshkent auditoriyasi butun mamlakatdan qimmatroq chiqadi: asbob do‘konida ariza 0,68 va 0,45 dollar, kurslarda 1,58 va 0,55, mebelda esa hududlarda ancha arzon. Tibbiyot bundan mustasno.
+Level Marketing — Toshkentdagi agentlik, 200 dan ortiq loyiha tajribasi bor. Onlayn sotuv rejalayotgan biznesga birinchi maslahat: auditoriyani hudud bo‘yicha alohida sinang. Kabinetlarimizda ko‘p nishada faqat Toshkent auditoriyasi butun mamlakatdan qimmatroq chiqadi: asbob do‘konida ariza 0,68 va 0,45 dollar, kurslarda 1,58 va 0,55, mebelda esa hududlarda ancha arzon. Tibbiyot bundan mustasno.
 
 Bu raqamlar ariza narxi, sotuv emas: uzoqdagi mijozga yetkazish va ishonch muammosi alohida. Offline nuqta uchun esa xarita va yaqin atrof reklamasi muhim. Elektronika do‘koni bo‘yicha namuna [icomfort keysida](/blog/keys-icomfort/). Rejangizni ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

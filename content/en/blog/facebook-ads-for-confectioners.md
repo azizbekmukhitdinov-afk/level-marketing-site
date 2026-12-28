@@ -94,7 +94,7 @@ Replace prices and dates with yours. The call to action is always a form or link
 
 ## From Level Marketing's experience: advertising food and desserts
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta accounts.
 
 We have worked with 10+ restaurant, food and hotel businesses. From that practice come two pieces of advice for a confectioner. First: in food ads people decide by the picture, so the first frame should be the finished dessert or a cut, not a logo or text.
 

@@ -66,7 +66,7 @@ A phone's price changes during the day, so put a date on a price post and add "c
 
 ## From Level Marketing's experience: phone content and answering the enquiry
 
-Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, more than 50 projects. We have run 5+ projects for electronics and tools stores.
+Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, more than 200 projects. We have run 5+ projects for electronics and tools stores.
 
 Across our ad accounts, on average, a Meta lead-form enquiry in this niche costs about $0.39, and with an installment offer it falls between $0.16 and $0.47 (average ad numbers, not sales). For content the takeaway is that installments should be the largest pillar of the plan, 30%.
 

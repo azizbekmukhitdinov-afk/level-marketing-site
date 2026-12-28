@@ -57,7 +57,7 @@ Names, addresses and phone numbers are personal data, and Uzbekistan’s [Law on
 
 ## From Level Marketing's experience: answer fast
 
-Level Marketing is a marketing agency in Tashkent; we have worked on more than 50 projects with over 25 specialists. When a mailing draws few responses, each one matters, so no call should be lost. Our standard is to reply to a lead within 30 minutes, and the AI assistant in our CRM reminds the team about leads without a call.
+Level Marketing is a marketing agency in Tashkent; we have worked on more than 200 projects with over 25 specialists. When a mailing draws few responses, each one matters, so no call should be lost. Our standard is to reply to a lead within 30 minutes, and the AI assistant in our CRM reminds the team about leads without a call.
 
 For comparison, across our ad accounts a Meta lead-form lead in B2B averages $1.89. A response from a letter may cost far more, so use mail for your most valuable list and leave the broad audience to advertising.
 

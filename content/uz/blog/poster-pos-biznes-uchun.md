@@ -80,7 +80,7 @@ Poster sahifasida mijozlar bazasi, sodiqlik dasturi va aksiyalar ko‘rsatilgan.
 
 ## Level Marketing tajribasi: kafe uchun kassa va reklama
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri; 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama byudjetlaridan 700 000 dollardan ko‘pi boshqarilgan. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Ushbu soha uchun o‘rtacha lid narxini keltirmaymiz, chunki ishonchli raqam yo‘q.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri; 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta reklama byudjetlaridan 700 000 dollardan ko‘pi boshqarilgan. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Ushbu soha uchun o‘rtacha lid narxini keltirmaymiz, chunki ishonchli raqam yo‘q.
 
 Kassa ma’lumotidan reklama uchun uch narsa yetarli, shu yuqorida aytilganlar: o‘rtacha chek, eng ko‘p sotiladigan 5 mahsulot va soat bo‘yicha savdo. Qoida: reklamani yoqishdan oldin kassadagi o‘rtacha chek va sotuv soatlarini yozib oling, 2 haftadan keyin solishtiring. Shundagina reklama sotuvga ta’sir qilganini ko‘rasiz.
 

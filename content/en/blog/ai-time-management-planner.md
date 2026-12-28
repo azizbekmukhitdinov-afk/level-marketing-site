@@ -70,7 +70,7 @@ AI tends to under-fill the "urgent, not important" group because everything look
 
 ## From Level Marketing's experience: a plan needs "plan" and "actual" columns
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (media buying, SMM, video, analytics), more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. One habit keeps our time in order: every plan lives in two columns.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (media buying, SMM, video, analytics), more than 200 projects and more than $700,000 of ad budgets managed in Meta accounts. One habit keeps our time in order: every plan lives in two columns.
 
 Our process has 6 steps: brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B. At the strategy step "plan" and "actual" sit in one table, because the decision is made where the actual diverged from the plan. The same rule fits your week: a "week plan" column and a "what happened" column.
 

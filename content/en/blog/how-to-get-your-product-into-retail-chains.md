@@ -52,7 +52,7 @@ Bring a sample and answer questions on price, timing and volume at once.
 
 ## From Level Marketing's experience: shelf goods do not sell themselves
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects. We have worked with more than ten restaurants, food firms and hotels, and in B2B and manufacturing the average lead across our ad accounts costs 1.89 dollars.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects. We have worked with more than ten restaurants, food firms and hotels, and in B2B and manufacturing the average lead across our ad accounts costs 1.89 dollars.
 
 Our advice is to offer a sales support plan before the trial delivery: videos showing where the product is stocked, ads to nearby shoppers and tasting days all help the buyer say yes. We produce Reels in 48 hours and present the monthly report in person at the client's office. See an open wholesale case: [TEH case: a power tools wholesaler goes online — 18,661 enquiries at $0.51 each](/en/blog/case-teh-power-tools/). To review your offer together, [request a free audit](/en/request/).
 

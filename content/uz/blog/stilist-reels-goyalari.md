@@ -61,7 +61,7 @@ Bu videolar saqlanadi: odam do‘konga borishdan oldin ularni qayta ochadi. Yang
 
 ## Level Marketing tajribasi: nega Reels’da bitta format ishlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend va 50 dan ortiq loyiha. O‘z reklama videolarimizdan taxminan 3 000 tasini ko‘chirib yozdik va hook ushlab turishi, to‘liq ko‘rilishi hamda lid narxini solishtirdik. Hook va video uzunligi bo‘yicha qoidalarimiz shu tahlildan chiqqan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend va 200 dan ortiq loyiha. O‘z reklama videolarimizdan taxminan 3 000 tasini ko‘chirib yozdik va hook ushlab turishi, to‘liq ko‘rilishi hamda lid narxini solishtirdik. Hook va video uzunligi bo‘yicha qoidalarimiz shu tahlildan chiqqan.
 
 Stilist uchun uchta amaliy maslahat. Birinchisi: video birinchi soniyalarda natijani yoki savolni ko‘rsatsin, kirish so‘zlari esa kadrdan tashqarida qolsin. Ikkinchisi: bitta formatni (masalan, «bitta narsa — uch obraz») o‘n marta takrorlang: auditoriya formatni taniydi, siz esa tez suratga olasiz. Uchinchisi: oxirgi qadam yana videoga emas, formaga olib borsin, chunki ko‘rish hali xizmatni sotib olish degani emas.
 

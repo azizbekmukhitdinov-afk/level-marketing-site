@@ -112,7 +112,7 @@ The numbers are illustrative: take your own percentages from statistics. What ma
 
 ## From Level Marketing's experience: video rules for a hotel
 
-Our Reels rules come from studying about 3 000 of our own ad videos: we transcribed them and compared hook rate, hold rate and lead cost. Behind that is the experience of Level Marketing, a Tashkent agency that is 3 years old: 25+ specialists, more than 50 projects and over $700 000 of ad budgets in Meta ad accounts. We have worked with 10+ restaurant, food and hotel businesses.
+Our Reels rules come from studying about 3 000 of our own ad videos: we transcribed them and compared hook rate, hold rate and lead cost. Behind that is the experience of Level Marketing, a Tashkent agency that is 3 years old: 25+ specialists, more than 200 projects and over $700 000 of ad budgets in Meta ad accounts. We have worked with 10+ restaurant, food and hotel businesses.
 
 Three practical rules for a hotel owner from that experience:
 

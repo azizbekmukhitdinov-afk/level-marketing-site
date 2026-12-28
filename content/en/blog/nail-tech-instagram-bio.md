@@ -81,7 +81,7 @@ Before you call the profile finished, tick these:
 
 ## From Level Marketing's experience: why a profile must turn into a request
 
-We have worked in Tashkent for 3 years: 25+ specialists (targeting, SMM, video, analytics), 30+ brands that trust us, more than 50 projects and over $700,000 of ad budgets managed. In ads and content one thing is constant: if the page is messy, even a good video does not turn into a booking.
+We have worked in Tashkent for 3 years: 25+ specialists (targeting, SMM, video, analytics), 30+ brands that trust us, more than 200 projects and over $700,000 of ad budgets managed. In ads and content one thing is constant: if the page is messy, even a good video does not turn into a booking.
 
 That is why our work starts with six steps: brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B. A master can use this path in miniature: first fix point A (how many slots are free a week, how many bookings come), then correct the profile, then measure content and the booking path. The bio, highlights and link are the preparation before the "launch".
 

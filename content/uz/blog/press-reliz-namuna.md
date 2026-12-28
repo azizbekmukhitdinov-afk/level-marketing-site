@@ -58,7 +58,7 @@ E’tibor bering: matnda «eng zo‘r», «inqilobiy» yo‘q, faqat fakt va san
 
 ## Level Marketing tajribasi: yangilik ortidan keladigan murojaatlar
 
-Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyiha qilganmiz. Press-reliz yakka o‘zi mijoz oqimini yaratmaydi: odam yangilikni o‘qib, profilga yoki saytga o‘tadi va javob kutadi. Shuning uchun relizdan oldin qabul qiluvchi tomonni tayyorlang.
+Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyiha qilganmiz. Press-reliz yakka o‘zi mijoz oqimini yaratmaydi: odam yangilikni o‘qib, profilga yoki saytga o‘tadi va javob kutadi. Shuning uchun relizdan oldin qabul qiluvchi tomonni tayyorlang.
 
 Biz lidga 30 daqiqa ichida javob berishni me’yor qilamiz — nashr chiqadigan kuni ham shunday: kim telefonni ko‘tarishi oldindan belgilansin. Reklama bilan kuchaytirmoqchi bo‘lsangiz, soha o‘rtachasini biling: reklama kabinetlarimiz bo‘yicha lid formasidagi bitta lid ko‘chmas mulkda taxminan 2,02 dollar, tibbiyotda 0,49 dollar turadi.
 

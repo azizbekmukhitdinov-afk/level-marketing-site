@@ -107,7 +107,7 @@ The shortest path is about 3 weeks plus Google's review. The cost: the account $
 
 ## From Level Marketing's experience: where to find testers and leads before the app
 
-We are a marketing agency in Tashkent, 3 years old, with more than 50 projects and over $700,000 of Meta ad budgets managed. For a business, the app decision is a marketing question: where will the installs come from.
+We are a marketing agency in Tashkent, 3 years old, with more than 200 projects and over $700,000 of Meta ad budgets managed. For a business, the app decision is a marketing question: where will the installs come from.
 
 Across our ad accounts the average lead cost (lead-form ads) for electronics and tools stores is $0.39, and when instalments are offered, $0.16–0.47. This is an ad number, not sales. Illustrative math: to sign up 30 people for a test, counting each as one lead, takes about $12 of advertising. Gathering 12 testers is an organisational task, not a big budget.
 

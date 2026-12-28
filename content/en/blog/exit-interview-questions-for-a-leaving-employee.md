@@ -44,7 +44,7 @@ Explain the purpose: "Your answers will not be used against you; we need them to
 
 Level Marketing is a marketing agency in Tashkent with more than 25 specialists in targeting, SMM, video and analytics. Specialists' bonuses depend on the client renewing, and we present the monthly report in person at the client's office. So a change of person must not stop a project.
 
-For marketing roles, add a handover list: ad account, pages, content plan, file folders and unanswered leads. We advise keeping access in the company's name rather than on personal accounts. We have worked on over 50 projects and keep plan next to actual. For an outside look at your marketing, [request a free audit](/en/request/).
+For marketing roles, add a handover list: ad account, pages, content plan, file folders and unanswered leads. We advise keeping access in the company's name rather than on personal accounts. We have worked on over 200 projects and keep plan next to actual. For an outside look at your marketing, [request a free audit](/en/request/).
 
 One more tip: start the handover list on the day the resignation arrives and check it together with the new owner of the work.
 

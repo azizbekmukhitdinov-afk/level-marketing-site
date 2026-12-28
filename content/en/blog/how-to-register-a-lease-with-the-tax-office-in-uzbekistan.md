@@ -37,7 +37,7 @@ Names of both parties with personal or tax numbers, the address and cadastre dat
 
 ## From Level Marketing's experience: for businesses with an address, the lease affects ads
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects in 3 years. Our portfolio includes real estate (more than 10 projects) and address-bound fields such as restaurants, cafés and hotels. Across our ad accounts, the average lead cost in real estate is about $2.02, so every enquiry counts in the budget.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects in 3 years. Our portfolio includes real estate (more than 10 projects) and address-bound fields such as restaurants, cafés and hotels. Across our ad accounts, the average lead cost in real estate is about $2.02, so every enquiry counts in the budget.
 
 We advise launching ads for a new shop or branch once the address is final and the contract registered; otherwise ads may send people to a closed door. To plan opening marketing together, [request a free audit](/en/request/).
 

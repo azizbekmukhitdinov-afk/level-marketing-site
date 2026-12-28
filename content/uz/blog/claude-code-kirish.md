@@ -69,7 +69,7 @@ Ikkalasida bir vaqtda kirib turish uchun har biriga alohida sozlama papkasi beri
 
 ## Level Marketing tajribasi: kalit va akkaunt kimda turadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. O‘z CRM’imizda qo‘ng‘iroq sifatini tekshiradigan AI yordamchi bor, shuning uchun AI vositasini ish jarayoniga qo‘shishda birinchi savol bizga tanish: ma’lumotga kim kiradi va kirishni kim yopadi.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. O‘z CRM’imizda qo‘ng‘iroq sifatini tekshiradigan AI yordamchi bor, shuning uchun AI vositasini ish jarayoniga qo‘shishda birinchi savol bizga tanish: ma’lumotga kim kiradi va kirishni kim yopadi.
 
 Tadbirkorga maslahat: Claude Code’ni dasturchining shaxsiy akkauntiga bog‘lamang. Kompaniya pochtasida hisob oching, API kalitini fayl yoki guruh chatiga yozmang, xodim ketgan kuni kirishini yoping. Agentga mijozlar bazasining nusxasida sinov o‘tkazdiring, asl bazada emas. Avval bitta kichik vazifada natijani odam tekshirsin, keyin ruxsat doirasini kengaytiring. Jarayonlaringizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

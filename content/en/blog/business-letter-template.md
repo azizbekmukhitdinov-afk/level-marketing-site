@@ -64,7 +64,7 @@ If you are offering a product or service, you need a [commercial proposal](/en/b
 
 ## From Level Marketing's experience: one letter, one action
 
-Level Marketing is a marketing agency in Tashkent, three years old, with over 30 brands and more than 50 projects. Clients receive the monthly report in person at their office, and a specialist's bonus depends on the client renewing, so unclear agreements in correspondence matter to us.
+Level Marketing is a marketing agency in Tashkent, three years old, with over 30 brands and more than 200 projects. Clients receive the monthly report in person at their office, and a specialist's bonus depends on the client renewing, so unclear agreements in correspondence matter to us.
 
 We suggest carrying a principle from ad copy into business letters: once the letter is closed, the reader should know what to do. Instead of "please consider our request", write "please confirm one of the two options by Friday". Agree a reply speed for incoming enquiries too; our own standard for leads is 30 minutes. If you cannot answer a formal letter in full the same day, at least confirm receipt and name the date of your reply.
 

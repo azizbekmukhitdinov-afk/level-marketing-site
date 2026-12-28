@@ -38,7 +38,7 @@ Tekshiruv tezligini o‘zingiz boshqara olmaysiz, lekin qayta yuborishlar sonini
 
 ## Level Marketing tajribasi: sanani teskari hisoblash
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi va 50 dan ortiq loyihada qatnashgan. Ichki standartlarimizdan ikkitasi shu mavzuga yaqin: Reels 48 soatda tayyorlanadi, lidga 30 daqiqa ichida javob beriladi. Birinchisi kreativ tayyorlash muddatini oldindan bilish qulayligini, ikkinchisi reklama yoqilgan paytda javob beradigan odam kerakligini eslatadi.
+Level Marketing Toshkentda 3 yildan beri ishlaydi va 200 dan ortiq loyihada qatnashgan. Ichki standartlarimizdan ikkitasi shu mavzuga yaqin: Reels 48 soatda tayyorlanadi, lidga 30 daqiqa ichida javob beriladi. Birinchisi kreativ tayyorlash muddatini oldindan bilish qulayligini, ikkinchisi reklama yoqilgan paytda javob beradigan odam kerakligini eslatadi.
 
 Maslahatimiz: kampaniya sanasidan orqaga hisoblang. Avval manzil (kanal yoki bot), keyin matn, keyin moderatsiyaga yuborish, eng oxirida zaxira kunlar. Tekshiruv muddati noma’lum bo‘lgani uchun zaxirani tejamang. Reklama kutilmaganda tunda faollashsa, birinchi xabarlarga kim javob berishini ham oldindan belgilang. Telegram bilan bog‘liq ishimizdan bittasi: [Onlayn kurslar keysi: Telegram'da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/). Rejangizni birga ko‘rib chiqish uchun [bepul audit](/ariza/) mavjud.
 

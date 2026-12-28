@@ -53,7 +53,7 @@ Daftarda jami 1 920 000 so‘m yozilgan bo‘lsin. Excelda summa ustunini formul
 
 ## Level Marketing tajribasi: raqam yozilgan joyi muhim
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Biz mijozga hisobotni har oy ofisida shaxsan taqdim etamiz, shuning uchun raqamning qayerdan olingani savoliga javob bo‘lishi kerak. Qog‘ozdan ko‘chirilgan jadvalda ham shu savol turadi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Biz mijozga hisobotni har oy ofisida shaxsan taqdim etamiz, shuning uchun raqamning qayerdan olingani savoliga javob bo‘lishi kerak. Qog‘ozdan ko‘chirilgan jadvalda ham shu savol turadi.
 
 Maslahatimiz: Excel faylida asl surat nomini, sanani va kim tekshirganini alohida ustunda saqlang. Qo‘ng‘iroqlar yoki arizalar daftarda yuritilsa, ko‘chirish bilan cheklanmang: lidga 30 daqiqa ichida javob berish uchun yozuv darhol elektron jadvalga tushishi kerak — kechqurun suratga olish kech bo‘ladi. Arizalarni reklamadan sotuvgacha kuzatishni yo‘lga qo‘ymoqchi bo‘lsangiz, [bepul auditga yozilishingiz mumkin](/ariza/). Kichik biznes uchun eng arzon yechim ko‘pincha yangi dastur emas, balki daftar o‘rniga telefonda ochiladigan bitta umumiy jadval va uni kim, qachon to‘ldirishi haqidagi aniq kelishuvdir.
 

@@ -55,7 +55,7 @@ Kreditlar faqat GPU ishlagan vaqt uchun sarflanadi; workflow qurish bepul. Sahif
 
 ## Level Marketing tajribasi: AI vizual ishlab chiqarishda nimani o‘lchaymiz
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet. Vizual ishlab chiqarish uchun asbob tanlaganimizda bitta savol beramiz: bu rasm reklamada natija beradimi?
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet. Vizual ishlab chiqarish uchun asbob tanlaganimizda bitta savol beramiz: bu rasm reklamada natija beradimi?
 
 Shu sababli biz reklama videolarimizning taxminan 3 000 tasini transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Xulosa oddiy: chiroyli rasm yetmaydi, birinchi soniyalardagi g‘oya va aniq taklif hal qiladi. ComfyUI esa faqat “ishlab chiqarish tezligi”ni oshiradi, g‘oyani o‘zi o‘ylab topmaydi.
 

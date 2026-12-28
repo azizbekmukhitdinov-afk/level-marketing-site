@@ -86,7 +86,7 @@ Time saved (illustrative example): 40 descriptions by hand at 15 minutes each is
 
 ## From Level Marketing's experience: restaurants and food
 
-Level Marketing is a marketing agency in Tashkent, three years old; more than 30 brands trust us and we have run more than 50 projects. We have worked with more than 10 restaurant, food and hospitality businesses. We do not quote a general cost per lead for this sector: average ticket and location differ so much from one room to another that no reliable average exists.
+Level Marketing is a marketing agency in Tashkent, three years old; more than 30 brands trust us and we have run more than 200 projects. We have worked with more than 10 restaurant, food and hospitality businesses. We do not quote a general cost per lead for this sector: average ticket and location differ so much from one room to another that no reliable average exists.
 
 What we took from using AI in practice:
 

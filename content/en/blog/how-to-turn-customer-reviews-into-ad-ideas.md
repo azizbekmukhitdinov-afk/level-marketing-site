@@ -52,7 +52,7 @@ Here the first test uses home measurement and the second uses timing. Keep a the
 
 ## From Level Marketing's experience: the first seconds and the buyer's words
 
-Level Marketing is a marketing agency in Tashkent, trusted by more than 30 brands, with over 50 projects delivered. We studied about 3,000 of our own ad videos: we transcribed them and compared how well they held viewers and what a lead cost. Our rules for video openings and length come from that work.
+Level Marketing is a marketing agency in Tashkent, trusted by more than 30 brands, with over 200 projects delivered. We studied about 3,000 of our own ad videos: we transcribed them and compared how well they held viewers and what a lead cost. Our rules for video openings and length come from that work.
 
 When working from reviews, we suggest writing several openings for one theme and testing them separately. One starts with the customer's question, another with the result and a third with the objection, while the rest of the video stays the same. Then you can see that the opening made the difference. If you would like to go through which of your phrases is strongest, [request a free audit](/en/request/).
 

@@ -68,7 +68,7 @@ Pick the direction not by "AI will do it" but by "what do I know": AI will not t
 
 ## From Level Marketing's experience: what clients pay for
 
-We are a marketing agency in Tashkent, working for 3 years, trusted by more than 30 brands, with more than 25 specialists. After more than 50 projects we know well what clients are willing to pay for.
+We are a marketing agency in Tashkent, working for 3 years, trusted by more than 30 brands, with more than 25 specialists. After more than 200 projects we know well what clients are willing to pay for.
 
 First: speed and a clear answer. We reply to a lead within 30 minutes and produce Reels in 48 hours. This applies to your service too: "done with AI in 2 hours" interests a client, but "who fixes it if there is an error" matters more to them.
 

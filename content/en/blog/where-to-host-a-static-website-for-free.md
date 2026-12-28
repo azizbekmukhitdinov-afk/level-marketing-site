@@ -47,7 +47,7 @@ For GitHub Pages the source is chosen under Pages in repository settings; see th
 
 ## From Level Marketing's experience: make sure the lead arrives
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects behind it. Free hosting is fine for a trial, but before sending ad budget to a page, answer where the form data goes and who sees it. We aim to reply to a lead within 30 minutes, so we advise not publishing until the notification has been tested.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects behind it. Free hosting is fine for a trial, but before sending ad budget to a page, answer where the form data goes and who sees it. We aim to reply to a lead within 30 minutes, so we advise not publishing until the notification has been tested.
 
 Heavy ad traffic can use up a free limit quickly, so estimate your views and compress images. For reference, across our ad accounts the average lead-form cost in education is $1.59, so testing a Meta lead form instead of a page can also make sense. It is an advertising figure, not sales.
 

@@ -49,7 +49,7 @@ Yo‘lovchi yoki xaridor uchun alohida Yandex Taxi ro‘yxati shart emas: [Yande
 
 ## Level Marketing tajribasi: biznes akkauntini kim ochsin
 
-Level Marketing — Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Reklama kabineti, xaritadagi kartochka va statistika ko‘pincha bitta akkauntga bog‘lanadi. Shuning uchun maslahatimiz: uni frilanser yoki xodim o‘z nomiga emas, biznes egasi kompaniya raqamiga ochsin.
+Level Marketing — Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Reklama kabineti, xaritadagi kartochka va statistika ko‘pincha bitta akkauntga bog‘lanadi. Shuning uchun maslahatimiz: uni frilanser yoki xodim o‘z nomiga emas, biznes egasi kompaniya raqamiga ochsin.
 
 Ro‘yxatdan o‘tgan kuni uch ishni yozib qo‘ying: login, tiklash raqami va mas’ul odam. Pudratchiga parol bermang, xizmat ichida alohida ruxsat oching. Keyin hamkorlik tugasa ham, reklama tarixi va sharhlar sizda qoladi.
 

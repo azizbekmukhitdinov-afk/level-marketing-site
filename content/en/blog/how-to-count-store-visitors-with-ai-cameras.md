@@ -46,7 +46,7 @@ This is an illustrative example. Evenings bring many people but a lower share bu
 
 ## From Level Marketing's experience: linking footfall to ads
 
-Level Marketing is a marketing agency in Tashkent. Over three years we have run more than 50 projects and managed over $700,000 of Meta ad budgets. For electronics and tools stores, the average lead in our accounts costs $0.39. That is the price of an online enquiry, though; the ad account cannot show who actually walked into the shop. So we advise keeping door counts in the same table as your ad dates and comparing a promotion week with a normal one. Weather and holidays can also move the numbers. A public electronics example is [iComfort case](/en/blog/case-icomfort/). To review ads and footfall together, [ask for a free audit](/en/request/).
+Level Marketing is a marketing agency in Tashkent. Over three years we have run more than 200 projects and managed over $700,000 of Meta ad budgets. For electronics and tools stores, the average lead in our accounts costs $0.39. That is the price of an online enquiry, though; the ad account cannot show who actually walked into the shop. So we advise keeping door counts in the same table as your ad dates and comparing a promotion week with a normal one. Weather and holidays can also move the numbers. A public electronics example is [iComfort case](/en/blog/case-icomfort/). To review ads and footfall together, [ask for a free audit](/en/request/).
 
 A short note from the till about how customers heard of you adds useful context to the count.
 

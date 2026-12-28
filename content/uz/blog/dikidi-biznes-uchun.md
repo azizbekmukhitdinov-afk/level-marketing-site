@@ -61,7 +61,7 @@ Profil sarlavhasi matnlari — [Instagram bio namunalari: biznes uchun 12 ta tay
 
 ## Level Marketing tajribasi: yozilish voronkaning bir qismi sifatida
 
-Level Marketing — Toshkentdagi marketing agentligi: bozorda 3 yil, 50 dan ortiq loyiha, 30+ brend reklamani bizga ishonadi, Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Asoschi Aziz Muxitdinov marketingda 6 yildan beri ishlaydi. Go‘zallik salonlari bo‘yicha alohida raqamlarimiz yo‘q, shuning uchun nishaga bog‘liq bo‘lmagan amaliyotni aytamiz.
+Level Marketing — Toshkentdagi marketing agentligi: bozorda 3 yil, 200 dan ortiq loyiha, 30+ brend reklamani bizga ishonadi, Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Asoschi Aziz Muxitdinov marketingda 6 yildan beri ishlaydi. Go‘zallik salonlari bo‘yicha alohida raqamlarimiz yo‘q, shuning uchun nishaga bog‘liq bo‘lmagan amaliyotni aytamiz.
 
 DIKIDI’ni ulayotgan salon egasiga ishimizdan nima foydali:
 

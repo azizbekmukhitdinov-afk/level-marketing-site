@@ -64,7 +64,7 @@ Before shipping, clarify customs clearance, certificates, labelling and destinat
 
 ## From Level Marketing's experience: do not ship a batch untested
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects. In production and B2B a lead across our ad accounts averages $1.89, $1.33 in the regions and $2.18 in Tashkent. These are local numbers, not Amazon prices, but the rule holds: small test first, volume later.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects. In production and B2B a lead across our ad accounts averages $1.89, $1.33 in the regions and $2.18 in Tashkent. These are local numbers, not Amazon prices, but the rule holds: small test first, volume later.
 
 In furniture and interior, ready furniture and mattresses have produced leads from $0.2 to $3, a wide spread even within one niche. So calculate each product separately. We can show how to test local demand in a [free audit](/en/request/).
 

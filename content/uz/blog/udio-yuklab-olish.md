@@ -51,7 +51,7 @@ Obunani ilovada boshqarish uchun rasmiy yordam shunday yo‘lni ko‘rsatadi: pa
 
 ## Level Marketing tajribasi: reklamaga faylli musiqa oling
 
-Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilganmiz, Reels’ni 48 soatda tayyorlaymiz. Video montajida musiqa fayli kechikkanda butun ish to‘xtaydi, shuning uchun maslahatimiz: musiqani ssenariy bosqichida tanlang.
+Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha qilganmiz, Reels’ni 48 soatda tayyorlaymiz. Video montajida musiqa fayli kechikkanda butun ish to‘xtaydi, shuning uchun maslahatimiz: musiqani ssenariy bosqichida tanlang.
 
 Udio’ni faqat kayfiyatni eshitish uchun ishlating, reklama uchun esa hujjatli litsenziyasi bor manbadan fayl oling: [reklama videosi uchun musiqa](/blog/reklama-videosi-uchun-musiqa/). Litsenziya nusxasini loyiha papkasida saqlang, mijoz boshqa kanalda ishlatsa kerak bo‘ladi. Videoda asosiy vazifani birinchi soniyalar bajaradi: o‘zimizning taxminan 3 000 ta reklama videomizni tahlil qilganmiz. Kreativingizni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

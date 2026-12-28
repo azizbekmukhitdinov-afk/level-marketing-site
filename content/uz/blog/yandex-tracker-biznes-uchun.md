@@ -59,7 +59,7 @@ Taymer murojaat yaratilganda boshlanadi va navbat jamoasi a’zosi vazifa sahifa
 
 ## Level Marketing tajribasi: 30 daqiqa qoidasi qog‘ozda emas, taymerda bo‘lishi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqargan jamoamiz bor. Bizning qoidamiz oddiy: lidga 30 daqiqa ichida javob berish. Reklama pulini sarflab olingan murojaat javobsiz yotsa, lid narxining farqi qolmaydi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqargan jamoamiz bor. Bizning qoidamiz oddiy: lidga 30 daqiqa ichida javob berish. Reklama pulini sarflab olingan murojaat javobsiz yotsa, lid narxining farqi qolmaydi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (Meta lead-form reklamasi, reklama raqamlari, sotuv emas):
 

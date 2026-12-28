@@ -39,7 +39,7 @@ The employment contract should state the duties of both sides and how long a for
 
 ## From Level Marketing's experience: access for contractors
 
-Level Marketing is a marketing agency in Tashkent. It is 3 years old, has more than 25 specialists and has worked on over 50 projects. An advertising contractor inevitably sits close to a client's sensitive data: incoming leads, prices and calls. So secrecy is not only a matter for your own staff.
+Level Marketing is a marketing agency in Tashkent. It is 3 years old, has more than 25 specialists and has worked on over 200 projects. An advertising contractor inevitably sits close to a client's sensitive data: incoming leads, prices and calls. So secrecy is not only a matter for your own staff.
 
 Our CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call, so handling customer databases is part of daily work for us. More than $700,000 of ad budgets has passed through Meta accounts we manage.
 

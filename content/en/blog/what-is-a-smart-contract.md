@@ -44,7 +44,7 @@ The usual examples are digital tickets and certificates, recording the status of
 
 ## From Level Marketing's experience: automate only a clear rule
 
-Level Marketing is a Tashkent marketing agency with three years of work, more than 25 specialists and over 50 projects. We do not write smart contracts, but the general rule of automation is worth remembering: if a process is not clear on paper, software will not repair it. The AI assistant in our own CRM reminds the team about leads with no call, and even that reminder rests on a clear rule.
+Level Marketing is a Tashkent marketing agency with three years of work, more than 25 specialists and over 200 projects. We do not write smart contracts, but the general rule of automation is worth remembering: if a process is not clear on paper, software will not repair it. The AI assistant in our own CRM reminds the team about leads with no call, and even that reminder rests on a clear rule.
 
 Our advice is to list every case as "if this, then that" before automating: a late payment, a returned order, a customer who does not reply. The list also helps the sales team. To check the path of an enquiry, [request a free audit](/en/request/).
 

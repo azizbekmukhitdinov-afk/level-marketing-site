@@ -73,7 +73,7 @@ For filming and length, see [Shooting Reels on a phone: light, sound and framing
 
 ## From Level Marketing's experience: SMM and ads together in education
 
-Level Marketing is a marketing agency in Tashkent. We are three years old, with more than 50 projects and over $700 000 in ad budgets run through Meta accounts. In education our portfolio holds more than 25 projects: schools, learning centres, courses and trainers.
+Level Marketing is a marketing agency in Tashkent. We are three years old, with more than 200 projects and over $700 000 in ad budgets run through Meta accounts. In education our portfolio holds more than 25 projects: schools, learning centres, courses and trainers.
 
 Across our ad accounts, the average cost of a lead-form enquiry in education is $1.59. In Tashkent it is $1.27, in the regions $2.13. These are ad numbers, not sales. Three practical rules follow for a tutor:
 

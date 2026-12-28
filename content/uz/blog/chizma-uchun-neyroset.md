@@ -76,7 +76,7 @@ Mijozning chizmasi va obyekt manzili tijorat ma’lumoti. Uni begona xizmatga yu
 
 ## Level Marketing tajribasi: buyurtma ishlab chiqarish va chizma bilan sotuv
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti bilan. Mebel va interyer yo‘nalishida 20 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti bilan. Mebel va interyer yo‘nalishida 20 dan ortiq loyihamiz bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar:
 

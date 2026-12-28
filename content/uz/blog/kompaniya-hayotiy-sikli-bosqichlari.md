@@ -64,7 +64,7 @@ Byudjet bo‘yicha [marketing byudjeti rejasi](/blog/marketing-byudjeti-rejasi/)
 
 ## Level Marketing tajribasi: har bosqichga boshqa dalil
 
-Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyiha qilingan. Reklama kabinetlarimizdagi lid narxlari sohaga qarab keskin farq qiladi: ta’limda o‘rtacha 1,59 dollar, mebel va interyerda 4,39 dollar. Bosqichdan qat’i nazar o‘z raqamingizni o‘lchang.
+Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyiha qilingan. Reklama kabinetlarimizdagi lid narxlari sohaga qarab keskin farq qiladi: ta’limda o‘rtacha 1,59 dollar, mebel va interyerda 4,39 dollar. Bosqichdan qat’i nazar o‘z raqamingizni o‘lchang.
 
 Maslahatimiz: boshlanishda bitta kanalni puxta sinang, o‘sishda arizaga javob tizimini kuchaytiring, yetuklikda takroriy mijoz bilan ishlang. O‘zimizda lidga 30 daqiqada javob berish standarti bor; o‘sayotgan jamoada javobsiz qolgan ariza birinchi yo‘qotiladigan narsa bo‘ladi.
 

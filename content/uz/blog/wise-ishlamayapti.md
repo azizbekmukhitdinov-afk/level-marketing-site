@@ -59,7 +59,7 @@ Dam olish va bayram kunlari banklar ishlamaydi. Qabul qiluvchiga o‘tkazma kvit
 
 ## Level Marketing tajribasi: to‘lov tiqilsa, mijozga darhol yozing
 
-Level Marketing agentligida 3 yil ichida 50 dan ko‘proq loyiha ustida ishladik. Xorijiy mijoz bilan ishlaydigan tadbirkorga maslahatimiz: muammoni jim kutmang, mijozga qisqa xabar yuboring.
+Level Marketing agentligida 3 yil ichida 200 dan ko‘proq loyiha ustida ishladik. Xorijiy mijoz bilan ishlaydigan tadbirkorga maslahatimiz: muammoni jim kutmang, mijozga qisqa xabar yuboring.
 
 | Nima qilasiz | Kimga | Muddat (tavsiya) |
 |---|---|---|

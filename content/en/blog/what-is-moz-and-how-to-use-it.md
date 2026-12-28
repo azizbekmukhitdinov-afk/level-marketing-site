@@ -41,7 +41,7 @@ As of December 2026 the [pricing page](https://moz.com/products/pro/pricing) sho
 
 ## From Level Marketing's experience: results over scores
 
-Level Marketing is a Tashkent marketing agency: 3 years, 25+ specialists, 30+ brands, more than 50 projects. We present the monthly report in person at the client’s office, and the most useful question is always the same: what decision does this number lead to?
+Level Marketing is a Tashkent marketing agency: 3 years, 25+ specialists, 30+ brands, more than 200 projects. We present the monthly report in person at the client’s office, and the most useful question is always the same: what decision does this number lead to?
 
 In our Meta ad accounts the average lead cost in B2B and production is $1.89, while for legal and accounting services we give no reliable average. SEO is similar: DA or any score is not the goal, and a page tied to enquiries comes first. To review your site and ad channels together, [request a free audit](/en/request/).
 

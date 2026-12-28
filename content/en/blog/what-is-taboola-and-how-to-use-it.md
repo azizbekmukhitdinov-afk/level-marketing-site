@@ -46,7 +46,7 @@ Do not rush to block sites in a new campaign; the help advises that only for cle
 
 ## From Level Marketing's experience: quality, not clicks
 
-Level Marketing is a Tashkent agency: 3 years, 25+ specialists, more than 50 projects and over $700,000 of Meta ad budgets managed. Lead cost varies a lot by niche: in our lead-form accounts the average is $1.89 in B2B and production and $0.39 in electronics stores. These are not Taboola figures.
+Level Marketing is a Tashkent agency: 3 years, 25+ specialists, more than 200 projects and over $700,000 of Meta ad budgets managed. Lead cost varies a lot by niche: in our lead-form accounts the average is $1.89 in B2B and production and $0.39 in electronics stores. These are not Taboola figures.
 
 So on a native network too, judge results by enquiries and sales rather than clicks: a cheap click may be an uninterested visitor. For help choosing channels, [request a free audit](/en/request/).
 

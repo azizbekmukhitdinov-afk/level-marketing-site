@@ -66,7 +66,7 @@ Gather the five questions customers ask most (delivery, warranty, payment, retur
 
 ## From Level Marketing's experience: when text-to-video brings enquiries
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta ad accounts. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on hooks and video length come from that.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 200 projects and over $700,000 of ad budgets in Meta ad accounts. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on hooks and video length come from that.
 
 We work in six steps: brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B. For video that means goal first (why the video), format second. We present the report to the client in person at their office, and our specialists' bonus depends on the client renewing, so what matters to us is the result, not a pretty video.
 

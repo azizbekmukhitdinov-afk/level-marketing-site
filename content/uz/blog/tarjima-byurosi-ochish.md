@@ -51,7 +51,7 @@ Shoshilinch buyurtmaga ustama koeffitsienti qo‘ying va uni oldindan e’lon qi
 
 ## Level Marketing tajribasi: buyurtma oqimini tashkil qilish
 
-Biz Toshkentda 3 yildan beri marketing bilan shug‘ullanamiz, jamoada 25 dan ortiq mutaxassis ishlaydi, 50 dan ortiq loyiha bajarilgan. Tarjima byurolari bo‘yicha o‘z lid narxi statistikamiz yo‘q, shuning uchun raqam aytmaymiz.
+Biz Toshkentda 3 yildan beri marketing bilan shug‘ullanamiz, jamoada 25 dan ortiq mutaxassis ishlaydi, 200 dan ortiq loyiha bajarilgan. Tarjima byurolari bo‘yicha o‘z lid narxi statistikamiz yo‘q, shuning uchun raqam aytmaymiz.
 
 Ammo jarayonimizdan ikki narsa bu biznesga to‘g‘ri keladi. Birinchisi — arizaga 30 daqiqa ichida javob berish: hujjat tarjimasi kerak bo‘lgan odam odatda shoshilayotgan bo‘ladi. Ikkinchisi — olti bosqichli yondashuv: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Byuro uchun brifda ikki toifa mijozni ajrating: jismoniy shaxslar va korporativ buyurtmachilar. Ularning savoli, narx sezgisi va kanali boshqacha. Qaysi biridan boshlashni [bepul auditda](/ariza/) muhokama qilish mumkin.
 

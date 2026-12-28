@@ -47,7 +47,7 @@ Eslab qoling: to‘xtatishgacha yig‘ilgan qarz va jarimalar yo‘qolmaydi. Xod
 
 ## Level Marketing tajribasi: tanaffusdan oldin mijoz kanallarini saqlash
 
-Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz. Jarayonimiz 6 qadamdan iborat va u hozirgi holatni aniqlashdan boshlanadi. Faoliyatni muzlatayotgan tadbirkorga ham shu mantiqni maslahat beramiz: avval qaysi kanal mijoz keltirayotganini yozib oling.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 200 dan ortiq loyihada qatnashganmiz. Jarayonimiz 6 qadamdan iborat va u hozirgi holatni aniqlashdan boshlanadi. Faoliyatni muzlatayotgan tadbirkorga ham shu mantiqni maslahat beramiz: avval qaysi kanal mijoz keltirayotganini yozib oling.
 
 Tanaffus paytida reklama kampaniyalarini to‘xtating, ariza formalarini yoping va sahifaga qachon qaytishingizni yozing. Javobsiz qolgan murojaat ishonchni ketkazadi: o‘z ishimizda arizaga 30 daqiqa ichida javob berishni qoida qilganmiz. Mijozlar bazasi, raqamlar va sahifaga kirish huquqlari o‘zingizda qolsin. Qayta ochishdan bir necha hafta oldin kontent va byudjetni rejalashtiring. Qaytish rejasini tekshirib olish uchun [bepul auditga yoziling](/ariza/).
 

@@ -103,7 +103,7 @@ E’tibor bering: neyroset ko‘pincha bu jadvalni chiroyli yozadi, lekin «tikl
 
 ## Level Marketing tajribasi: fitnes kontenti va lid ortida nima turadi
 
-Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yil; 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan byudjet 700 000 dollardan ko‘p. Mashg‘ulot reja mavzusida biz trener va klublarga mana bu qoidalarni aytamiz.
+Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yil; 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 200 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan byudjet 700 000 dollardan ko‘p. Mashg‘ulot reja mavzusida biz trener va klublarga mana bu qoidalarni aytamiz.
 
 Birinchi: reja matni o‘zi mijoz keltirmaydi. Biz o‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirdik; hook va video uzunligi bo‘yicha qoidalarimiz shu tahlildan chiqqan. Amaliy qoida: «7 kunlik reja» lid-magniti uchun Reels’ning ochilishi matnning chiroyidan muhimroq: avval odamga nimani olishini bir jumlada ayting.
 

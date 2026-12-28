@@ -42,7 +42,7 @@ The value of a smart home shows up in scenarios:
 
 ## From Level Marketing's experience: advice for smart home sellers
 
-Level Marketing is a marketing agency in Tashkent with three years of work, more than 25 specialists and over 50 projects. If you sell smart devices, figures from neighbouring niches help. In electronics and tool stores, a lead-form lead across our ad accounts costs $0.39 on average, and $0.16–0.47 with instalment offers. In construction and real estate the average is $2.02.
+Level Marketing is a marketing agency in Tashkent with three years of work, more than 25 specialists and over 200 projects. If you sell smart devices, figures from neighbouring niches help. In electronics and tool stores, a lead-form lead across our ad accounts costs $0.39 on average, and $0.16–0.47 with instalment offers. In construction and real estate the average is $2.02.
 
 Our advice is to advertise a simple gadget as a product and a full installation as a consultation service, because the buyer and the decision time differ. In video, show one clear scenario such as shutting off water instead of a vague "home of the future". Reply to an enquiry within 30 minutes. [Request a free audit](/en/request/) and we will look at your ads and enquiry handling together.
 

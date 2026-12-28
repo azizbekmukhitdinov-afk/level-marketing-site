@@ -55,7 +55,7 @@ AGI haqidagi bahs qizg‘in, lekin kundalik foyda vositaning sizning tilingiz va
 
 ## Level Marketing tajribasi: kelajakni emas, vazifani rejalang
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassisimiz va 50 dan ortiq loyihamiz bor. AI haqidagi katta va’dalar bizni kundalik ishdan chalg‘itmasligi kerak deb hisoblaymiz va sizga ham shuni maslahat beramiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassisimiz va 200 dan ortiq loyihamiz bor. AI haqidagi katta va’dalar bizni kundalik ishdan chalg‘itmasligi kerak deb hisoblaymiz va sizga ham shuni maslahat beramiz.
 
 Amaliy misol: biz o‘zimizning 3 000 ga yaqin reklama rolikimizni matnga ko‘chirib, hook rate, hold rate va lid narxini solishtirganmiz. Bunday ish AGI talab qilmaydi — toza ma’lumot va aniq savol kerak. O‘z CRMimizda qo‘ng‘iroqlar sifatini tekshiradigan AI yordamchi ham tor, lekin foydali vazifani bajaradi.
 

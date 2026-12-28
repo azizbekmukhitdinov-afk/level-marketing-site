@@ -73,7 +73,7 @@ Ism, manzil va telefon — shaxsiy ma’lumot. [Shaxsga doir ma’lumotlar to‘
 
 ## Level Marketing tajribasi: javob tez bo‘lsin
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 50 dan ortiq loyihada ishlaganmiz va 25 dan ortiq mutaxassisimiz bor. Jo‘natmaga javob kam bo‘lsa, har bir murojaat ayniqsa qimmat, shuning uchun birorta qo‘ng‘iroqni yo‘qotib bo‘lmaydi. Ish standartimiz — lidga 30 daqiqa ichida javob berish, CRMimizdagi sun’iy intellekt yordamchisi esa qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
+Level Marketing — Toshkentdagi marketing agentligi, biz 200 dan ortiq loyihada ishlaganmiz va 25 dan ortiq mutaxassisimiz bor. Jo‘natmaga javob kam bo‘lsa, har bir murojaat ayniqsa qimmat, shuning uchun birorta qo‘ng‘iroqni yo‘qotib bo‘lmaydi. Ish standartimiz — lidga 30 daqiqa ichida javob berish, CRMimizdagi sun’iy intellekt yordamchisi esa qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
 
 Taqqoslash uchun: Meta lead-formalarida kabinetlarimiz bo‘yicha B2B lidi o‘rtacha 1,89 dollarga tushadi. Manzilli xatning bitta javobi ancha qimmat bo‘lishi mumkin, shuning uchun uni eng qiymatli ro‘yxatga ishlating, keng auditoriyani esa reklamaga qoldiring.
 

@@ -44,7 +44,7 @@ Revenue: 12 × 2,400,000 = 28,800,000 so‘m. If content and ads cost 7,000,000 
 
 ## From Level Marketing's experience: the funnel starts at point A
 
-Level Marketing is a marketing agency in Tashkent; over 3 years we have run more than 50 projects. Our process has six steps: brief and point A, a plan-versus-actual strategy, content, launch, optimisation, and a report at point B. The practical advice for a funnel: write down today's numbers before the first post, or a month later you will not be able to say what changed.
+Level Marketing is a marketing agency in Tashkent; over 3 years we have run more than 200 projects. Our process has six steps: brief and point A, a plan-versus-actual strategy, content, launch, optimisation, and a report at point B. The practical advice for a funnel: write down today's numbers before the first post, or a month later you will not be able to say what changed.
 
 In education, one lead-form enquiry has cost $1.59 on average across our ad accounts (more than 25 projects). What we notice in this niche is that a free first step, such as a trial lesson or a master class, makes enquiries several times cheaper. So at the decision stage, try offering a small free action with a clear outcome before asking for payment.
 

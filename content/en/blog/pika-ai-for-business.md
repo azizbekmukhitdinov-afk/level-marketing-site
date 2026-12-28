@@ -73,7 +73,7 @@ We found no restriction or guarantee for Uzbekistan on the official page, and in
 
 ## From Level Marketing's experience: what we measure before an AI clip goes into an ad
 
-Level Marketing is a Tashkent agency, three years old: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We make video every day: our Reels are produced in 48 hours, so saving time is nothing new to us.
+Level Marketing is a Tashkent agency, three years old: 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. We make video every day: our Reels are produced in 48 hours, so saving time is nothing new to us.
 
 When we judge an AI clip, we look at three things.
 

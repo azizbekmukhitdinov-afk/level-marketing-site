@@ -39,7 +39,7 @@ Linux is the usual operating system, with Windows Server for some corporate soft
 
 ## From Level Marketing's experience: a down site burns ad money
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects behind it. Ads send people to a website or a form, so a slow page or an unreachable server means the budget is spent for nothing. In our process launch is followed by optimisation, and we look at the path of the enquiry as well as ad metrics.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects behind it. Ads send people to a website or a form, so a slow page or an unreachable server means the budget is spent for nothing. In our process launch is followed by optimisation, and we look at the path of the enquiry as well as ad metrics.
 
 We have managed more than $700,000 of ad budgets in Meta accounts, so we treat a working page as part of the advertising cost. We advise naming in advance the person who pauses the ads if the site stops loading, and giving them access to the ad account.
 

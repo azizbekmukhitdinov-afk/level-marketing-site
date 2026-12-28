@@ -65,7 +65,7 @@ Android ilovasi Google Play’da (Android 10+), lekin [mobil sahifaga](https://k
 
 ## Level Marketing tajribasi: avval bitta vazifa
 
-Level Marketing — Toshkentdagi marketing agentligi, jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyihada ishlaganmiz. Dasturchi vositasini yuklayotgan tadbirkorga beradigan maslahatimiz: o‘rnatishdan oldin nima qurishingizni bir gap bilan yozing, masalan «ariza formasi va Telegram’ga xabar». Aks holda dastur o‘rnatiladi-yu, natija bo‘lmaydi.
+Level Marketing — Toshkentdagi marketing agentligi, jamoada 25 dan ortiq mutaxassis, 200 dan ortiq loyihada ishlaganmiz. Dasturchi vositasini yuklayotgan tadbirkorga beradigan maslahatimiz: o‘rnatishdan oldin nima qurishingizni bir gap bilan yozing, masalan «ariza formasi va Telegram’ga xabar». Aks holda dastur o‘rnatiladi-yu, natija bo‘lmaydi.
 
 Keyin ikkinchi savol: arizani kim qabul qiladi? Bizda lidga javob 30 daqiqada beriladi, shu sababli forma tayyor bo‘lishi bilan xabar kimga kelishini sinang. Kompaniya kodi shaxsiy kompyuterda yagona nusxada qolmasin: repozitoriy firmaniki bo‘lsin. Sayt va reklama voronkasini birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

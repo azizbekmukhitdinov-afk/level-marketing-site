@@ -51,7 +51,7 @@ If you keep figures in the shape of a [profit and loss statement](/en/blog/profi
 
 ## From Level Marketing's experience: ad spend and profit
 
-Our Tashkent agency has been working for three years, with more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We lead a client through six steps: brief, strategy, content, launch, optimisation and report.
+Our Tashkent agency has been working for three years, with more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. We lead a client through six steps: brief, strategy, content, launch, optimisation and report.
 
 For a company paying profit tax we advise keeping marketing costs transparent. With a contract, an electronic invoice and an act of completed work, the accountant has something to justify the expense with; ads paid from a personal card can simply drop out of the books. Confirm with your accountant the conditions for deducting a particular cost. Second, judge advertising by profit. Cheap leads that bring no margin are a poor result. A [profitability ratio](/en/blog/what-is-profitability-ratio/) is handy for comparing plan and actual. If you would like us to look at your ad account, [request an audit](/en/request/).
 

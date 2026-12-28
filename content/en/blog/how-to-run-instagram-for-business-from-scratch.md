@@ -57,7 +57,7 @@ Three Reels and two carousels a week are a good start. Build a [content plan](/e
 
 ## From Level Marketing's experience: how fast you reply
 
-Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over 50 projects behind it. Our working standard is to reply to a lead within 30 minutes, and an AI assistant in our CRM reminds the team about leads with no call. We advise a new business to decide before the first post who answers Direct and how quickly, or the person your content attracted will not wait. Log every chat in a simple table: date, question, outcome. We produce Reels in 48 hours, and a small business also benefits from a firm deadline for each video. To look at your starting point together, request a [free audit](/en/request/). Also note which post a question came from, so you learn which topic brings real buyers.
+Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over 200 projects behind it. Our working standard is to reply to a lead within 30 minutes, and an AI assistant in our CRM reminds the team about leads with no call. We advise a new business to decide before the first post who answers Direct and how quickly, or the person your content attracted will not wait. Log every chat in a simple table: date, question, outcome. We produce Reels in 48 hours, and a small business also benefits from a firm deadline for each video. To look at your starting point together, request a [free audit](/en/request/). Also note which post a question came from, so you learn which topic brings real buyers.
 
 ## When to add paid ads
 

@@ -65,7 +65,7 @@ Omborchi yordamchisi yoki xarid bo‘limi stajyori sifatida boshlash mumkin. Dar
 
 ## Level Marketing tajribasi: talab bilan ta’minot birga rejalansin
 
-Level Marketing — Toshkentdagi marketing agentligi; 50 dan ortiq loyihada qatnashganmiz, B2B va ishlab chiqarish sohasida 10 dan ortiq loyiha portfelimizda. Kabinetlarimiz bo‘yicha bu sohada reklama formasi lidining o‘rtacha narxi taxminan 1,89 dollar bo‘lgan (viloyatlarda 1,33, Toshkentda 2,18). Bu reklama ko‘rsatkichi, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi; 200 dan ortiq loyihada qatnashganmiz, B2B va ishlab chiqarish sohasida 10 dan ortiq loyiha portfelimizda. Kabinetlarimiz bo‘yicha bu sohada reklama formasi lidining o‘rtacha narxi taxminan 1,89 dollar bo‘lgan (viloyatlarda 1,33, Toshkentda 2,18). Bu reklama ko‘rsatkichi, sotuv emas.
 
 Ta’minotchiga tegishli amaliy xulosa: aksiya yoki reklama ishga tushishidan oldin ombor va ta’minot bilan gaplashing. Talab oshib, tovar tugasa, byudjet mijozlarni raqibga yuboradi. Maslahat — reklama rejasiga zaxira qoldig‘i va yetkazish muddatini bitta qator qilib qo‘shing, haftada bir marta tekshiring. B2B’da formaga nisbatan qo‘ng‘iroq tugmasi ko‘pincha qulayroq ishlashi mumkin, shuni ham sinab ko‘ring.
 

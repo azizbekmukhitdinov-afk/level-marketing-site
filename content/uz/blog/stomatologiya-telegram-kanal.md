@@ -63,7 +63,7 @@ Amaliyotchi uchun bundan chiqadigan xulosa: toshkentlik stomatologiya uchun pull
 | Stomatologiya (tibbiyotning bir qismi) | namuna kichik | 1,71 dollar |
 | Klinikalar va tibbiyot | 15+ | 0,49 dollar |
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Shifokorlar bilan shaxsiy brend ishlari bizning ochiq keysimizda: [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/). Klinikangiz uchun reklama va kanalni bog‘lashni birga ko‘rib chiqmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Shifokorlar bilan shaxsiy brend ishlari bizning ochiq keysimizda: [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/). Klinikangiz uchun reklama va kanalni bog‘lashni birga ko‘rib chiqmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 
 ## Obunachilar qayerdan keladi
 

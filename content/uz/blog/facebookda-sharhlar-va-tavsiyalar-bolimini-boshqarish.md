@@ -48,7 +48,7 @@ Bahsni ochiq olib bormang, shaxsiy ma’lumotni javobga yozmang. Batafsil namuna
 
 ## Level Marketing tajribasi: sharh reklamaning davomi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 30 dan ortiq brend ishonchi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Lidga 30 daqiqa ichida javob berishni muhim deb bilamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 30 dan ortiq brend ishonchi, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Lidga 30 daqiqa ichida javob berishni muhim deb bilamiz.
 
 Shu tajribadan kelib chiqib maslahatimiz: sharhga javob ham tez bo‘lsin va unga bitta mas’ul odam biriktirilsin. Reklama ko‘rgan odam sahifaga kirib, avval baho va javoblarni ko‘radi. Javobsiz shikoyat turgan bo‘lsa, byudjet sarflanadi-yu, ishonch yo‘qoladi. Sharhlarni haftada kamida ikki marta ko‘rib chiqing, takrorlanadigan shikoyatni mahsulot yoki xizmat jarayonida tuzating. Sotuvchilarga shikoyatning qaysi turi ko‘p kelayotganini ayting. Oyiga bir marta shikoyat sabablarini sanang: yetkazib berish, narx, muomala, sifat. Eng ko‘p uchragani bo‘yicha bitta aniq o‘zgarish qiling va keyingi oyda takrorlanishini kuzating. Sahifangiz mijozga qanday ko‘rinayotganini tekshirish uchun [bepul auditga yoziling](/ariza/).
 

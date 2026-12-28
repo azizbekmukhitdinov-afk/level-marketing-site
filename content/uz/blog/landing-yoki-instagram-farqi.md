@@ -51,7 +51,7 @@ Qidiruv reklamasi ham odatda landing talab qiladi: e’lon va sahifadagi so‘zl
 
 ## Level Marketing tajribasi: forma, Direct va arizani kuzatish
 
-Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Meta kabinetlarimiz bo‘yicha o‘rtacha lead-forma lidi mebel va interyerda $4,39, ta’limda $1,59; mebelda Direct xabari taxminan $1,2 turadi. Bular reklama raqamlari, sotuv emas, va ular landing natijasi haqida hech narsa demaydi: sahifangizni o‘zingiz o‘lchaysiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Meta kabinetlarimiz bo‘yicha o‘rtacha lead-forma lidi mebel va interyerda $4,39, ta’limda $1,59; mebelda Direct xabari taxminan $1,2 turadi. Bular reklama raqamlari, sotuv emas, va ular landing natijasi haqida hech narsa demaydi: sahifangizni o‘zingiz o‘lchaysiz.
 
 Shundan amaliy maslahat: qaysi yo‘l arzon ariza berishini emas, qaysi yo‘l sotuvga yaqin mijoz berishini solishtiring. Har bir arizaga manba belgilang va 30 daqiqa ichida javob bering. Interyer yo‘nalishidagi natija bilan [Interyer dizayni studiyasi keysi: uch yilda $4 dan deyarli 11 000 ta murojaat](/blog/keys-interyer-dizayn-studiyasi/) sahifasida tanishing. O‘z voronkangizni birga ko‘rib chiqish uchun [bepul audit uchun ariza qoldiring](/ariza/). O‘zingizdagi hozirgi ariza va sotuv raqamlarini ham olib keling.
 

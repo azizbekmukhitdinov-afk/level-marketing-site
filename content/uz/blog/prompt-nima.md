@@ -44,7 +44,7 @@ Bir martalik prompt — bitta savol va bitta javob. Namunali promptda bir-ikki m
 
 ## Level Marketing tajribasi: prompt brifdan boshlanadi
 
-Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend va 50 dan ortiq loyiha tajribamiz bor. Har bir ish bizda brif va boshlang‘ich nuqtani aniqlashdan boshlanadi: kim xaridor, nima sotilyapti, qaysi va’da mumkin. Promptda ham shu savollarga javob bo‘lishi kerak, shuning uchun maslahatimiz — brifni bir sahifaga yozib, promptga ko‘chiring.
+Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend va 200 dan ortiq loyiha tajribamiz bor. Har bir ish bizda brif va boshlang‘ich nuqtani aniqlashdan boshlanadi: kim xaridor, nima sotilyapti, qaysi va’da mumkin. Promptda ham shu savollarga javob bo‘lishi kerak, shuning uchun maslahatimiz — brifni bir sahifaga yozib, promptga ko‘chiring.
 
 Biz o‘zimizning 3 000 ga yaqin reklama videomizni taqqoslab, ilk soniyalar muhimligini kuzatganmiz. Shu sabab ssenariy so‘raganda «birinchi 3 soniyada nima ko‘rinadi» degan bandni qo‘shing. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid ta’limda $1,59, mebelda $4,39: bir xil prompt ikki sohada ikki xil natija beradi, shuning uchun sinov va o‘lchov majburiy.
 

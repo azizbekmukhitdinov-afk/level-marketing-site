@@ -46,7 +46,7 @@ Illustrative: a retail shop sells 40 million soums a month, cost of goods 30 mil
 
 ## From Level Marketing's experience: channel and ad cost
 
-Level Marketing is a marketing agency in Tashkent: more than 50 projects in 3 years and over 30 brands that trust us. Across our ad accounts, tool and electronics stores brought about 30,000 lead-form leads at an average of $0.39. By audience, a tool store paid $0.68 per lead targeting Tashkent only and $0.45 country-wide. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent: more than 200 projects in 3 years and over 30 brands that trust us. Across our ad accounts, tool and electronics stores brought about 30,000 lead-form leads at an average of $0.39. By audience, a tool store paid $0.68 per lead targeting Tashkent only and $0.45 country-wide. These are advertising figures, not sales.
 
 The practical point: if you can deliver, do not limit ads to your own city and test the regions. State delivery price and time for each area, or a cheap lead will not become a sale. We can review your trade channel and advertising in a [free audit](/en/request/).
 

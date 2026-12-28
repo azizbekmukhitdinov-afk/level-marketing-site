@@ -99,7 +99,7 @@ Qoida: chaqiriq "izohga so‘z yozing" emas, ariza formasiga havola bo‘lsin. R
 
 ## Level Marketing tajribasi: montaj dasturi emas, birinchi 3 soniya hal qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarganmiz. Jamoamizda target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarganmiz. Jamoamizda target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor.
 
 Biz o‘zimizning taxminan 3 000 ta reklama videosini matnga o‘girib, hook rate (kim videoni to‘xtatmay o‘tib ketmadi), hold rate (kim oxirigacha ko‘rdi) va lead narxini solishtirganmiz. Hook va video uzunligi bo‘yicha qoidalarimiz shu tahlildan chiqqan. Amaliy xulosa: video natijasi dasturdan emas, kirish jumlasi va ritmdan kelib chiqadi. Filmora, CapCut yoki DaVinci o‘rtasidagi farq ikkinchi darajali.
 

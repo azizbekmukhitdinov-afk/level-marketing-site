@@ -73,7 +73,7 @@ How to build a hook is in [10 Reels hooks: how to hold attention in the first 3 
 
 ## From Level Marketing's experience: venues that take bookings, like a wedding hall
 
-We are a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. We have worked with 10+ restaurant, food and hotel businesses, so the logic of a place that people book is familiar to us. We do not quote a lead cost for wedding halls: we have no reliable average, and a rough number would push you into a wrong plan.
+We are a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta ad accounts. We have worked with 10+ restaurant, food and hotel businesses, so the logic of a place that people book is familiar to us. We do not quote a lead cost for wedding halls: we have no reliable average, and a rough number would push you into a wrong plan.
 
 What from our practice matters for a hall:
 

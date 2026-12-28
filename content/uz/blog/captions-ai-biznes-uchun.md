@@ -72,7 +72,7 @@ Ssenariyni ekrandan o‘qisangiz, ko‘z pastga tushadi. Ko‘z kontakti funksiy
 
 ## Level Marketing tajribasi: subtitr sifati — reklama ko‘rsatkichi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend, 50 dan ortiq loyiha. Biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib chiqqanmiz: shu ish tufayli subtitr va transkript sifati bizga abstrakt emas, kundalik mashq. Matnga o‘girib chiqqan videolarni hook, ushlab turish va lid narxi bo‘yicha solishtirib, hook va video uzunligi qoidalarimizni yozganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend, 200 dan ortiq loyiha. Biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib chiqqanmiz: shu ish tufayli subtitr va transkript sifati bizga abstrakt emas, kundalik mashq. Matnga o‘girib chiqqan videolarni hook, ushlab turish va lid narxi bo‘yicha solishtirib, hook va video uzunligi qoidalarimizni yozganmiz.
 
 Shundan amaliy xulosa: subtitrni ham xuddi reklama matni kabi ko‘rib chiqing. Noto‘g‘ri yozilgan narx yoki telefon raqami lidni yo‘qotadi. Shuning uchun subtitrni tekshirishni alohida qadam qiling: biz Reels’ni 48 soat ichida chiqaramiz, lekin tezlik tekshiruvni o‘tkazib yuborish uchun sabab emas.
 

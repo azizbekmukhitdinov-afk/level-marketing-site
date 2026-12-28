@@ -52,7 +52,7 @@ Vosita ikkilamchi. Jadval, vazifa trekeri (Trello, Asana, Jira kabi) va umumiy h
 
 ## Level Marketing tajribasi: jarayonning olti bosqichi
 
-Level Marketing Toshkentdagi 3 yillik agentlik bo‘lib, jamoada 25 dan ortiq mutaxassis ishlaydi va 50 dan ortiq loyiha qilingan. Ishimiz olti bosqichda boradi: brif va «A nuqta», strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va «B nuqta».
+Level Marketing Toshkentdagi 3 yillik agentlik bo‘lib, jamoada 25 dan ortiq mutaxassis ishlaydi va 200 dan ortiq loyiha qilingan. Ishimiz olti bosqichda boradi: brif va «A nuqta», strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va «B nuqta».
 
 Bunday bosqichlar loyiha menejeri uchun yaxshi andoza: har birida nima tayyor bo‘lishi va kim tasdiqlashi aniq yoziladi. Birinchi mashqingizda ham boshlang‘ich holatni o‘lchang, aks holda oxirida nima o‘zgarganini ko‘rsatib bo‘lmaydi. Ikkinchi maslahat: rejani va haqiqatni yonma-yon ustunda yuriting, shunda kechikish erta seziladi. Marketing loyihangiz rejasini tashqi ko‘z bilan ko‘rsatmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 

@@ -62,7 +62,7 @@ Do not mix up cost and markup; our guide on [how to calculate cost price](/en/bl
 
 ## From Level Marketing's experience: from estimate to enquiry
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind us. In construction and renovation the estimate is often the first step of a sale: a person submits an enquiry from an ad, asks for a measurement and then waits for a price.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind us. In construction and renovation the estimate is often the first step of a sale: a person submits an enquiry from an ad, asks for a measurement and then waits for a price.
 
 Across our ad accounts, the average lead-form cost is about $2.02 in real estate and construction and $4.39 in furniture and interiors, where interior design is the most expensive part. These are advertising figures, not sales. The practical lesson is that every enquiry costs money, so do not leave it waiting. Our habit is to answer a lead within 30 minutes, and the AI assistant in our CRM reminds the team about leads without a call.
 

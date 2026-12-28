@@ -66,7 +66,7 @@ Qoplama rangini haqiqiy ko‘rsatish uchun filtr ishlatmang: mijoz keyin boshqa 
 
 ## Level Marketing tajribasi: hook va davomiylik qanday tanlanadi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 25 dan ortiq mutaxassis (target, SMM, video, analitika) 30 dan ortiq brend va 50 dan ortiq loyiha bilan ishlagan, boshqargan reklama byudjeti 700 000 dollardan oshgan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 25 dan ortiq mutaxassis (target, SMM, video, analitika) 30 dan ortiq brend va 200 dan ortiq loyiha bilan ishlagan, boshqargan reklama byudjeti 700 000 dollardan oshgan.
 
 Biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, ushlab turish (hold rate) va lid narxini solishtirdik. Hook va davomiylik qoidalarimiz shu ishdan chiqqan. Usta uchun amaliy xulosa shunday: har bir Reelsda faqat bitta fikr bo‘lsin, eng kuchli kadr (tayyor qo‘l yoki qoplama olish) birinchi soniyalarda tursin, uzun tushuntirishni 2–3 ta qisqa videoga bo‘ling. Davomiylik haqida batafsil — [Reels davomiyligi](/blog/reels-davomiyligi/) maqolasida.
 

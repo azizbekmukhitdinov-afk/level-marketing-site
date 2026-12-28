@@ -85,7 +85,7 @@ Muddat o‘tib ketgan bo‘lsa, ariza raqami bilan 1242 ga qo‘ng‘iroq qiling
 
 ## Level Marketing tajribasi: arizani ham lid kabi kuzating
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Davlat xizmatlari bo‘yicha vositachi emasmiz, lekin «so‘rov yuborildi va unutildi» degan holat reklama arizalarida ham, idora arizalarida ham bir xil ko‘rinadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Davlat xizmatlari bo‘yicha vositachi emasmiz, lekin «so‘rov yuborildi va unutildi» degan holat reklama arizalarida ham, idora arizalarida ham bir xil ko‘rinadi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lead-forma reklamalari, 2026-yil noyabrgacha) ta’limda bitta ariza $1,59 turadi, klinikalarda $0,49, ko‘chmas mulk va qurilishda $2,02. Bular reklama raqamlari, sotuv emas. Bir ariza uchun pul to‘langan bo‘lsa, uni nazoratsiz qoldirish qimmatga tushadi.
 

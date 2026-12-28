@@ -55,7 +55,7 @@ The benefit shows up in three places. A new employee understands the work faster
 
 ## From Level Marketing's experience: where a diagram saves money
 
-We are Level Marketing, a Tashkent agency that is three years old, with more than 50 projects behind us. In marketing, the first thing worth drawing is the route of a lead from an ad. It usually has two participants: the team running ads and the sales team receiving enquiries. In BPMN terms that is two lanes, and the handover between them is the fragile spot.
+We are Level Marketing, a Tashkent agency that is three years old, with more than 200 projects behind us. In marketing, the first thing worth drawing is the route of a lead from an ad. It usually has two participants: the team running ads and the sales team receiving enquiries. In BPMN terms that is two lanes, and the handover between them is the fragile spot.
 
 Lead cost varies sharply by niche. Across our ad accounts, the average lead-form lead costs $1.59 in education, $4.39 in furniture and interiors, and $1.89 in B2B and production. These are advertising figures, not sales. Every unanswered lead is money spent for nothing, so we advise adding a timer event such as “no reply within 30 minutes” to the diagram.
 

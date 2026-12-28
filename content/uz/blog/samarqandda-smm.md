@@ -68,7 +68,7 @@ Samarqandda o‘zbek va tojik tilida so‘zlashuvchilar bor, sayyohlar esa ko‘
 
 ## Level Marketing tajribasi: jarayon va natijaga bog‘liq ishlash
 
-Biz — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va 30 dan ortiq brend. Turizm sohasida 5 ta loyiha bilan ishlaganmiz. Quyida biz shahar haqida emas, SMM jarayonimiz haqida gapiramiz.
+Biz — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va 30 dan ortiq brend. Turizm sohasida 5 ta loyiha bilan ishlaganmiz. Quyida biz shahar haqida emas, SMM jarayonimiz haqida gapiramiz.
 
 Bizda SMM 6 bosqichdan o‘tadi: brif va “A nuqta” → strategiya (reja va fakt) → kontent → ishga tushirish → optimallashtirish → hisobot va “B nuqta”. Bu tartib mijozga “nima uchun pul to‘layapman” savoliga aniq javob beradi. Samarqand kabi shaharda undan ikki narsa kerak.
 

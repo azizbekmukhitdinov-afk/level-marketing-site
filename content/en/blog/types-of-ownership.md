@@ -57,7 +57,7 @@ The last row is often missed. Check whose name the domain, ad account and social
 
 ## From Level Marketing's experience: who owns digital assets
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists, over 50 projects and more than 700,000 dollars of managed ad budgets. We do not give legal services, but in marketing too ownership should be settled early: whose are the ad account, page, videos and customer list?
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists, over 200 projects and more than 700,000 dollars of managed ad budgets. We do not give legal services, but in marketing too ownership should be settled early: whose are the ad account, page, videos and customer list?
 
 Our advice: open all access in the company owner's name and give specialists only a role. Write in the contract where video and design files are stored. We produce Reels in 48 hours and recommend agreeing in advance how materials are handed over. We present the monthly report in the client's office, which is a good moment to check the access list. If an account sits in someone else's name, their departure can take the ad history, audiences and payment settings with them. So record who holds each access before starting work together, and update it the day an employee leaves. We can review your accounts and pages in a [free audit](/en/request/).
 

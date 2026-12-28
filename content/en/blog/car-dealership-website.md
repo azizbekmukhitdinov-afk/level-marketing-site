@@ -74,7 +74,7 @@ After the button, show a page saying «Thank you, a manager will write within 30
 
 ## From Level Marketing's experience: what a dealership site does after the ad
 
-Level Marketing is a Tashkent marketing agency, 3 years old, with 25+ specialists and more than 50 projects; over $700,000 of Meta ad budgets have been managed. A reliable general lead cost for dealerships does not exist, so we do not invent one.
+Level Marketing is a Tashkent marketing agency, 3 years old, with 25+ specialists and more than 200 projects; over $700,000 of Meta ad budgets have been managed. A reliable general lead cost for dealerships does not exist, so we do not invent one.
 
 We can state general rules. First: a buyer waits for an answer after submitting a form, so replying to a lead within 30 minutes is part of our process. Second: we transcribed about 3,000 of our own ad videos and compared hold rate and lead cost; the practical conclusion is that a page, like a video, must make a clear promise in the first seconds. Third: our process has six steps — brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B; we think of a site as part of the strategy, not as decoration.
 

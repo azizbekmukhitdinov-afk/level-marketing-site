@@ -43,7 +43,7 @@ The look depends on the query and the page type.
 
 ## From Level Marketing's experience: the first words decide
 
-We are a marketing agency in Tashkent, three years old, with a founder who has worked in marketing for six years, and more than 50 projects behind us. A search result and a video ad are different formats, yet in both the person decides within seconds whether it concerns them.
+We are a marketing agency in Tashkent, three years old, with a founder who has worked in marketing for six years, and more than 200 projects behind us. A search result and a video ad are different formats, yet in both the person decides within seconds whether it concerns them.
 
 To learn what keeps viewers, we transcribed around 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our opening rules come from that work. For search results, our advice is similar: put what the person asked for at the start of the title and description, and leave company history for later. Then deliver that promise immediately on the page, or the visitor will go back.
 

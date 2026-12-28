@@ -66,7 +66,7 @@ Ask the developer for a report: which door was found and how it was closed. "We 
 
 ## From Level Marketing's experience: know who holds each login in advance
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects. We start a project with a brief and a starting point, and preparing for a hack needs a starting point too. Our advice: while everything works, make one sheet listing the domain, hosting, admin panel, analytics and ad account, each with its owner, the responsible person and the date the password was last changed.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects. We start a project with a brief and a starting point, and preparing for a hack needs a starting point too. Our advice: while everything works, make one sheet listing the domain, hosting, admin panel, analytics and ad account, each with its owner, the responsible person and the date the password was last changed.
 
 During an incident that sheet saves hours. Second tip: give a contractor a separate user rather than a shared password, and delete it afterwards. Third: if ads point to the site, agree in advance who can pause them. To review the path from site to enquiry you can [request a free audit](/en/request/); it is a marketing audit, not a technical security assessment.
 

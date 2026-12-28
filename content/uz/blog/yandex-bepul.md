@@ -69,7 +69,7 @@ Ro‘yxatdan o‘tmagan bo‘lsangiz: [Yandex akkaunt va pochta ochish](/blog/ya
 
 ## Level Marketing tajribasi: «bepul» mijozni ham hisoblang
 
-Level Marketing — Toshkentdagi marketing agentligi; loyihalarimiz soni 50 dan ortiq. Reklama kabinetlarimiz bo‘yicha ta’lim yo‘nalishida o‘rtacha lid-forma arizasi 1,59 dollar, va bepul birinchi qadam (sinov dars, master-klass) lidlarni bir necha marta arzonlashtiradi.
+Level Marketing — Toshkentdagi marketing agentligi; loyihalarimiz soni 200 dan ortiq. Reklama kabinetlarimiz bo‘yicha ta’lim yo‘nalishida o‘rtacha lid-forma arizasi 1,59 dollar, va bepul birinchi qadam (sinov dars, master-klass) lidlarni bir necha marta arzonlashtiradi.
 
 Amaliy maslahat: bepul taklifni biznesda ishlatsangiz, uning tannarxini va keyingi qadamini yozib qo‘ying. O‘yin xizmatlari ham shu tartibda ishlaydi: kirish tekin, qo‘shimcha qulaylik pullik. Sizda ham mijoz nega pul to‘lashi aniq bo‘lsin. Bepul qadamdan keyin kim qo‘ng‘iroq qilishi va qaysi muddatda bog‘lanishi oldindan yozilsa, arizalar yo‘qolmaydi. Reklamangizdagi bepul taklifni birga ko‘rib chiqamiz: [bepul auditga yoziling](/ariza/).
 

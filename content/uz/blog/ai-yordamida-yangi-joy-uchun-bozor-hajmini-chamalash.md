@@ -62,7 +62,7 @@ So‘ng sig‘imni tekshiring: 3 xona × kuniga 4 vaqt × 2 kun guruhi × 12 o�
 
 ## Level Marketing tajribasi: talabni reklamada tekshirish
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha bajarilgan. Reklama kabinetlarimizdan bir narsani aniq ko‘rdik: hudud tanlovi lid narxiga ta’sir qiladi. Ta’lim sohasida Toshkentda o‘rtacha lid narxi 1,27 dollar, viloyatlarda 2,13 dollar; ko‘chmas mulkda esa butun mamlakat bo‘yicha 1,29, viloyatlarda 2,75 dollar. Bu Meta lid formasi ko‘rsatkichlari, sotuv emas va bozor hajmi emas.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyiha bajarilgan. Reklama kabinetlarimizdan bir narsani aniq ko‘rdik: hudud tanlovi lid narxiga ta’sir qiladi. Ta’lim sohasida Toshkentda o‘rtacha lid narxi 1,27 dollar, viloyatlarda 2,13 dollar; ko‘chmas mulkda esa butun mamlakat bo‘yicha 1,29, viloyatlarda 2,75 dollar. Bu Meta lid formasi ko‘rsatkichlari, sotuv emas va bozor hajmi emas.
 
 Maslahatimiz: joyni ijaraga olishdan oldin kichik radiusli sinov reklamasi bilan qiziqishni o‘lchang. Sinov natijasi talab isboti emas, lekin taklifga qiziqish belgisi bo‘ladi. Ta’limda bepul sinov darsi kabi birinchi qadam lidni bir necha barobar arzonlashtiradi, shuning uchun sinovda haqiqiy sotib olish niyatini alohida tekshiring. Ochilish rejangizni birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

@@ -54,7 +54,7 @@ Qo‘ng‘iroqda tarmoqni avtomatik tanlash yoqilganini, yo‘naltirish va «Bez
 
 ## Level Marketing tajribasi: sotuv raqami jim qolganda
 
-Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha bilan ishlaganmiz. Reklamadan kelgan arizaga 30 daqiqa ichida javob berishni ish tartibimiz qilganmiz, CRM’imizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan arizani eslatadi. Aloqasi uzilgan sotuv raqami bu tartibni buzadi: pul reklamaga ketadi, odam esa javob kutib qoladi.
+Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha bilan ishlaganmiz. Reklamadan kelgan arizaga 30 daqiqa ichida javob berishni ish tartibimiz qilganmiz, CRM’imizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan arizani eslatadi. Aloqasi uzilgan sotuv raqami bu tartibni buzadi: pul reklamaga ketadi, odam esa javob kutib qoladi.
 
 Maslahatimiz: e’londagi raqamga har ertalab boshqa operator telefonidan sinov qo‘ng‘irog‘i qiling va javob bermasa, xodimga zaxira raqam tayinlang. Reklama formasida telefondan tashqari Telegram yozish imkonini ham qoldiring. Arizalar qayerda yo‘qolayotganini ko‘rib berishimiz uchun [bepul auditga yoziling](/ariza/).
 

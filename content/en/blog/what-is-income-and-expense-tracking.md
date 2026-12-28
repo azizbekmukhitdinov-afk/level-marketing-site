@@ -61,7 +61,7 @@ The record shows money moving, while profit is the difference between the value 
 
 ## From Level Marketing's experience: advertising on its own line
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects. We work in six steps: point A, a plan-versus-actual strategy, content, launch, optimisation and a point B report. We present the monthly report in person at the client's office.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects. We work in six steps: point A, a plan-versus-actual strategy, content, launch, optimisation and a point B report. We present the monthly report in person at the client's office.
 
 Do not hide advertising under "other". Across our ad accounts, the average lead-form lead costs 4.39 dollars in furniture and interior and 0.49 in clinics and medicine, so niches differ enormously. These are lead prices, not sales. Our advice: each month write ad spend next to the number of leads and sales, so you can see which part of your payments comes back as money. You can discuss it in a [free audit](/en/request/).
 

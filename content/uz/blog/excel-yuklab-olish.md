@@ -68,7 +68,7 @@ Bir necha xodim bir faylni tahrirlasa, faylni bulutda bitta nusxada yuriting: «
 
 ## Level Marketing tajribasi: lidlar jadvali dasturdan muhimroq
 
-Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend, 50 dan ortiq loyiha. Har oylik hisobotni mijoz ofisida shaxsan taqdim etamiz, lidga esa 30 daqiqa ichida javob beramiz.
+Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend, 200 dan ortiq loyiha. Har oylik hisobotni mijoz ofisida shaxsan taqdim etamiz, lidga esa 30 daqiqa ichida javob beramiz.
 
 Kichik biznesga maslahat: Excel’ni o‘rnatgach, birinchi jadvalni «lidlar» uchun oching. Ustunlar: sana, ism, telefon, qaysi reklamadan keldi, javob vaqti, natija. Shu olti ustun qaysi reklama sotuvga yaqin odam olib kelayotganini ko‘rsatadi, chiroyli grafik esa keyin kelsin. Jadvalni faylda yuritsangiz, mijoz raqamlari bor hujjatni ochiq havola bilan tarqatmang va kirish huquqini xodim ketganda yoping.
 

@@ -46,7 +46,7 @@ If you are hired formally, remote work is regulated separately by the [Labour Co
 
 ## From Level Marketing's experience: reply speed decides the lead
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We reply to a lead within 30 minutes, and in our CRM an AI assistant checks call quality and reminds the team about leads without a call.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. We reply to a lead within 30 minutes, and in our CRM an AI assistant checks call quality and reminds the team about leads without a call.
 
 For an operator we advise checking every unanswered chat at the end of the shift and noting the next action date. For a business owner: prepare the operator, the queue and the reply deadline before ads start. We can review the process in a [free audit](/en/request/).
 

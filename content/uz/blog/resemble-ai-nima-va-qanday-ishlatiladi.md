@@ -51,7 +51,7 @@ Har qanday holatda ovoz egasidan yozma rozilik oling.
 
 ## Level Marketing tajribasi: qo‘ng‘iroq va ovozga ishonch
 
-Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyiha qilganmiz. CRM tizimimizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadigan AI-yordamchi bor. Reklamada lidga 30 daqiqa ichida javob berish — bizning standartimiz.
+Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyiha qilganmiz. CRM tizimimizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadigan AI-yordamchi bor. Reklamada lidga 30 daqiqa ichida javob berish — bizning standartimiz.
 
 Sun’iy ovoz davrida maslahatimiz: pul yoki parol haqidagi har qanday ovozli so‘rovni ikkinchi kanal orqali tasdiqlang. Kompaniyada bitta qoida yozib qo‘ying: rahbar ovozli xabar bilan to‘lov so‘rasa, buxgalter saqlangan raqamga o‘zi qo‘ng‘iroq qiladi. Bu qoida hech qanday dasturga bog‘liq emas va bepul. Reklamangiz va mijoz so‘rovlariga javob berish tartibini ko‘rib chiqishni istasangiz, [bepul auditga yoziling](/ariza/).
 

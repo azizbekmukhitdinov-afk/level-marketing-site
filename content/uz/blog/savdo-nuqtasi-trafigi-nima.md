@@ -52,7 +52,7 @@ Kirgan mijozni 30 soniyada salomlang, savol bilan ehtiyojini bilib oling, mahsul
 
 ## Level Marketing tajribasi: reklama va do‘kon
 
-Level Marketing Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis bilan ishlaymiz, 50 dan ortiq loyihada qatnashganmiz. Reklama kabinetlarimiz bo‘yicha parda va uy tekstili uchun lid formasidagi ariza Toshkentda o‘rtacha 0,81 dollar, asbob-uskuna do‘konida esa Toshkent auditoriyasi 0,68, butun mamlakat 0,45 dollar bo‘lgan. Bu reklama ko‘rsatkichlari, sotuv emas.
+Level Marketing Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis bilan ishlaymiz, 200 dan ortiq loyihada qatnashganmiz. Reklama kabinetlarimiz bo‘yicha parda va uy tekstili uchun lid formasidagi ariza Toshkentda o‘rtacha 0,81 dollar, asbob-uskuna do‘konida esa Toshkent auditoriyasi 0,68, butun mamlakat 0,45 dollar bo‘lgan. Bu reklama ko‘rsatkichlari, sotuv emas.
 
 Shahar do‘koni uchun arzon mamlakat bo‘ylab ariza har doim ham foydali emas: odam kela olishi kerak. Shu sabab reklama hududini do‘kon joylashuviga moslashni va kelgan mijozdan «bizni qayerdan bildingiz?» deb so‘rashni maslahat beramiz. Reklama do‘konga odam olib kelayotganini tekshirish uchun [bepul auditga yoziling](/ariza/).
 

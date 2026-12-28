@@ -52,7 +52,7 @@ Har bir platformada o‘z shartlari bor. YouTube’da jonli efirni birinchi mart
 
 ## Level Marketing tajribasi: efirdan keyingi lidlar ham tayyor bo‘lsin
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoamizda 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha qilingan. Ishimizda lidga 30 daqiqa ichida javob berish qoidasi mavjud. Jonli efirdan keyin ham savollar ketma-ket keladi, shuning uchun efirga tayyorgarlikda kim izoh va xabarlarga javob berishini belgilashni maslahat beramiz. Javob beradigan odam yozilgan ism, telefon va savolni bitta jadvalga kiritsin, shunda ertasi kuni hech kim unutilmaydi.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoamizda 25 dan ortiq mutaxassis bor, 200 dan ortiq loyiha qilingan. Ishimizda lidga 30 daqiqa ichida javob berish qoidasi mavjud. Jonli efirdan keyin ham savollar ketma-ket keladi, shuning uchun efirga tayyorgarlikda kim izoh va xabarlarga javob berishini belgilashni maslahat beramiz. Javob beradigan odam yozilgan ism, telefon va savolni bitta jadvalga kiritsin, shunda ertasi kuni hech kim unutilmaydi.
 
 Tavsiya: yordamchiga savollar ro‘yxati va narxnoma bering, efir oxirida bitta aniq harakatni ayting, masalan xabarga «efir» deb yozish emas, forma to‘ldirish yoki qo‘ng‘iroq. Efirni reklama bilan qo‘llab-quvvatlamoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/). Efir orqali sotish haqida [Jonli efir orqali sotuv: Instagram va TikTok’da live savdo](/blog/jonli-efir-sotuv/) maqolasida yozilgan.
 

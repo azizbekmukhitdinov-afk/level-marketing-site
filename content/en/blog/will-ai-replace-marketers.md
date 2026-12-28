@@ -96,7 +96,7 @@ More examples: [how to write prompts](/en/blog/how-to-write-prompts/).
 
 ## From Level Marketing's experience: where AI fits in marketing and where people do
 
-Level Marketing is a marketing agency in Tashkent, working for 3 years. We have more than 25 specialists (ads, SMM, video, analytics), have done more than 50 projects and managed over $700,000 in ad budgets in Meta ad accounts. From that experience we have our own answer to "will AI replace a marketer".
+Level Marketing is a marketing agency in Tashkent, working for 3 years. We have more than 25 specialists (ads, SMM, video, analytics), have done more than 200 projects and managed over $700,000 in ad budgets in Meta ad accounts. From that experience we have our own answer to "will AI replace a marketer".
 
 Our process has 6 steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. Where there is most repetitive, checkable work, meaning text drafts and report assembly, AI brings speed. But strategy and budget decisions are made by a person, because accountability for the result sits with them.
 

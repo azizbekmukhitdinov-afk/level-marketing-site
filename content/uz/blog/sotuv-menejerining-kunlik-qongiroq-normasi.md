@@ -68,7 +68,7 @@ Yangi ariza kelsa, blokdan qat’i nazar birinchi navbatda shunga javob beriladi
 
 ## Level Marketing tajribasi: normadan oldin lid sifati
 
-Level Marketing — Toshkentdagi marketing agentligi. Portfelimizda 50 dan ortiq loyiha, lidga 30 daqiqa ichida javob berish bizda ish qoidasi. O‘z CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
+Level Marketing — Toshkentdagi marketing agentligi. Portfelimizda 200 dan ortiq loyiha, lidga 30 daqiqa ichida javob berish bizda ish qoidasi. O‘z CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
 
 Sotuv bo‘limiga maslahatimiz: faqat urinishlar sonini sanamang. Reklama kabinetlarimiz bo‘yicha ta’lim sohasida bitta lid o‘rtacha $1,59, klinikalarda $0,49 turadi (reklama raqamlari). Lid arzon bo‘lsa ham, unga kech yoki yomon qo‘ng‘iroq qilinsa, pul behuda ketadi. Shu sababli norma bilan birga «qo‘ng‘iroqsiz lid qolmadi» ko‘rsatkichini kuzating. Arizalar manbasini CRM’da belgilang: shunda qaysi reklama suhbatga, qaysisi faqat javobsiz urinishga olib kelayotgani ko‘rinadi. Sotuv va reklama orasidagi bog‘lanishni birga tekshirish uchun [bepul auditga yoziling](/ariza/).
 

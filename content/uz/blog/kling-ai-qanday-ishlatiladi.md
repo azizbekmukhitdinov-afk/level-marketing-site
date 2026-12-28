@@ -75,7 +75,7 @@ Bittasi bajarilmasa, klipni reklamaga qo‘ymang. Ko‘proq namuna kerak bo‘ls
 
 ## Level Marketing tajribasi: generatordan oldin qaror, keyin sinov
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Reels’ni 48 soatda tayyorlaymiz, o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Shundan kelib chiqqan hook va video uzunligi qoidalarimiz AI klipga ham bir xil tegishli.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Reels’ni 48 soatda tayyorlaymiz, o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Shundan kelib chiqqan hook va video uzunligi qoidalarimiz AI klipga ham bir xil tegishli.
 
 Ish tartibi bo‘yicha maslahatimiz uchta savoldan boshlanadi. Birinchisi: klip nimani isbotlashi kerak — mahsulot ko‘rinishinimi, hajminimi yoki ishlatilishinimi? Javob bo‘lmasa, rejim tanlanmaydi. Ikkinchisi: birinchi 2 soniyada ko‘rinadigan narsa taklif bilan bog‘liqmi? Chiroyli tuman yoki aylanma harakat o‘zi savol tug‘dirmaydi. Uchinchisi: klipdan keyin odam nima qiladi — lid shakli, qo‘ng‘iroq yoki profil?
 

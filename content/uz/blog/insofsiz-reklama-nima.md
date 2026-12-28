@@ -60,7 +60,7 @@ Javoblardan biri «yo‘q» bo‘lsa, matnni tuzatib, keyin ishga tushiring.
 
 ## Level Marketing tajribasi: ko‘p klik emas, aniq va’da
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yillik ish davomida 50 dan ortiq loyiha qildik va Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqardik. Reklama kabinetlarimiz bo‘yicha tibbiyot va klinikalar yo‘nalishida lead-forma lidining o‘rtacha narxi $0.49, stomatologiyada esa ma’lumot kam bo‘lsa-da $1.71.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yillik ish davomida 200 dan ortiq loyiha qildik va Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqardik. Reklama kabinetlarimiz bo‘yicha tibbiyot va klinikalar yo‘nalishida lead-forma lidining o‘rtacha narxi $0.49, stomatologiyada esa ma’lumot kam bo‘lsa-da $1.71.
 
 Arzon ariza bo‘lsa, va’dani bo‘rttirishga vasvasa tug‘iladi, ayniqsa tibbiyot kabi nozik sohada. Maslahatimiz: matndagi har bir va’dani menejer telefonda ham aynan takrorlay oladimi, shuni tekshiring; takrorlay olmasa, uni reklamadan olib tashlang. Bu raqamlar reklama arizalariniki, sotuv emas. Kreativlaringizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/). Yana bir amaliy qadam: tasdiqlangan va’dalar ro‘yxatini bitta hujjatda saqlang va yangi kreativ yozayotgan odam faqat shu ro‘yxatdan foydalansin. Narx yoki muddat o‘zgarsa, avval ro‘yxatni, keyin ishlab turgan e’lonlarni yangilang.
 

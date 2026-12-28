@@ -86,7 +86,7 @@ Ruscha subtitrda ham narx, nom va jargon xato qilinadi. Qoida bir xil: raqam, no
 
 ## Level Marketing tajribasi: videoni matnga o‘girganda nimani ko‘ramiz
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 50 dan ortiq loyiha, 30 dan ortiq brend va Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet bizning tajribamiz asosi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 200 dan ortiq loyiha, 30 dan ortiq brend va Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet bizning tajribamiz asosi.
 
 Subtitr bilan bevosita bog‘liq bir ish: biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib chiqdik va ularni hook rate, hold rate va lead narxi bo‘yicha solishtirdik. Hook va rolik uzunligi haqidagi qoidalarimiz shu tahlildan chiqqan. Bundan o‘quvchi uchun ikki xulosa:
 

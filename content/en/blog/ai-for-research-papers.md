@@ -62,7 +62,7 @@ Prompts 4–6 share one rule: "do not add anything new". That line turns AI from
 
 ## From Level Marketing's experience: the rule of relying on data
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. In the experts and personal brand niche we have 5+ projects, so the "expert article" topic is close to us.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. In the experts and personal brand niche we have 5+ projects, so the "expert article" topic is close to us.
 
 One more number: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead. A practical rule follows from that work: a conclusion must rest on measured data, not on feeling. A research paper works the same way: under every claim there should be a source you have seen yourself, or data you collected.
 

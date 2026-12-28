@@ -62,7 +62,7 @@ Xulosa: klip arzon emas, agar 3 urinishdan 1 tasi yaroqli bo‘lsa. Urinishlar s
 
 ## Level Marketing tajribasi: do‘kon reklamasi va AI klip
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30+ brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Reels’ni 48 soatda tayyorlaymiz va lidga 30 daqiqa ichida javob beramiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30+ brend, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Reels’ni 48 soatda tayyorlaymiz va lidga 30 daqiqa ichida javob beramiz.
 
 Reklama videosi bo‘yicha qoidalarimiz o‘z tahlilimizdan: biz 3 000 ga yaqin o‘z reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik. Do‘kon uchun AI klip haqida bundan uch xulosa. Birinchi: klip — materiya, reklama emas; birinchi soniyalardagi taklif va hook sizning qo‘lingizda. Ikkinchi: klipni bitta mahsulot va kichik byudjetda sinab, tomoshabin qayerda ketishiga qarab qaror qiling. Uchinchi: reklama muvaffaqiyatini lid narxi bilan emas, sotuv bo‘limi lidlarni qanday qayta ishlashi bilan baholang: lid hali bitim emas.
 

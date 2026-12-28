@@ -96,7 +96,7 @@ Shaxsiy kalitlar nizoda ham foydali: har bir hujjat kim tomonidan imzolanganini 
 
 ## Level Marketing tajribasi: kirish huquqini rolga qarab bering
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyiha bajarganmiz. Xizmat ko‘rsatish bizneslari bilan ishlash tajribamiz ham bor.
+Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyiha bajarganmiz. Xizmat ko‘rsatish bizneslari bilan ishlash tajribamiz ham bor.
 
 Marketingda ham ERIdagiga o‘xshash muammo uchraydi: reklama kabineti, Instagram va CRM paroli bitta odamning telefonida turadi. Xodim ta’tilga chiqsa yoki ishdan ketsa, lidlar javobsiz qoladi. Bizning ichki tartibimizda lidga 30 daqiqa ichida javob berish qoidasi bor, CRM’imizdagi AI yordamchi esa qo‘ng‘iroq qilinmagan lidlar haqida jamoaga eslatadi.
 

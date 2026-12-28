@@ -50,7 +50,7 @@ Yuklab olmasdan **Descript for web** ishlaydi: yordam markazi Chrome, Edge va Op
 
 ## Level Marketing tajribasi: matn orqali montaj qachon foydali
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 50 dan ortiq loyiha. O‘z reklama videolarimizdan 3 000 ga yaqinini matnga aylantirib, hook rate, hold rate va lid narxi bilan solishtirganmiz, Reels’ni esa 48 soatda tayyorlaymiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 200 dan ortiq loyiha. O‘z reklama videolarimizdan 3 000 ga yaqinini matnga aylantirib, hook rate, hold rate va lid narxi bilan solishtirganmiz, Reels’ni esa 48 soatda tayyorlaymiz.
 
 Maslahat: intervyu yoki ekspert nutqida avval matnni o‘qib, bo‘sh joylarni belgilang. Lekin o‘zbekcha videoda Descript transkripsiyasi tasdiqlanmagan, shuning uchun bitta 2–3 daqiqalik namunada tekshiring. Bepul eksportdagi suv belgisi mijozga topshirish uchun mos emas, buni narx hisobiga kiriting. Bepul limitni bitta aniq vazifaga sarflang: masalan, bitta intervyuni boshidan oxirigacha sinab, natija mijozga yaraydimi, o‘zingiz baholang. Video ishlab chiqarish jarayonini birga ko‘rib chiqish uchun [bepul auditga ariza](/ariza/) qoldiring.
 

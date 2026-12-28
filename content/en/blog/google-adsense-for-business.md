@@ -72,7 +72,7 @@ So for 72,000 soums of income you risk losing 600,000 soums. Also, at this traff
 
 ## From Level Marketing's experience: what a visitor costs and what it brings
 
-Level Marketing is a marketing agency in Tashkent: 3 years, more than 50 projects, over $700,000 of ad budgets. We buy visitors and leads, so we know what a visit costs. Average lead cost across our Meta ad accounts (ad numbers, not sales):
+Level Marketing is a marketing agency in Tashkent: 3 years, more than 200 projects, over $700,000 of ad budgets. We buy visitors and leads, so we know what a visit costs. Average lead cost across our Meta ad accounts (ad numbers, not sales):
 
 | Niche | Average lead cost |
 |---|---|

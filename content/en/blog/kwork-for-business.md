@@ -108,7 +108,7 @@ Do not press "accept" until every point is ticked: after the click the money goe
 
 ## From Level Marketing's experience: which task goes to whom
 
-More than 50 projects and over $700,000 of Meta ad budgets managed show that the size of a task should match the type of provider. We turn Reels around in 48 hours and answer a lead within 30 minutes — that is normal for agency work, while a small freelance order should not be expected to move that fast.
+More than 200 projects and over $700,000 of Meta ad budgets managed show that the size of a task should match the type of provider. We turn Reels around in 48 hours and answer a lead within 30 minutes — that is normal for agency work, while a small freelance order should not be expected to move that fast.
 
 A practical rule: for each task ask "what do I lose if they get it wrong". A typo in a logo or a banner of the wrong size quietly eats ad budget. So give a kwork a small, independent, easily replaceable job, and give anything that affects ad results to a responsible provider.
 

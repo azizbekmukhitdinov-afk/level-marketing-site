@@ -59,7 +59,7 @@ Skoring — ma’lumotlarga ball beradigan avtomatik model, anderrayting esa yak
 
 ## Level Marketing tajribasi: arizani baholash ham kichik anderrayting
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha tajribasi bor. Sotuvda ham anderraytingga o‘xshash savol turadi: qaysi arizaga menejer vaqtini birinchi bo‘lib berish kerak.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha tajribasi bor. Sotuvda ham anderraytingga o‘xshash savol turadi: qaysi arizaga menejer vaqtini birinchi bo‘lib berish kerak.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha B2B va ishlab chiqarish loyihalarida lid narxi 1,89 dollar, ko‘chmas mulk va qurilishda 2,02 dollar. Bu arizaning narxi, sotuv emas: arzon lid saralanmasa, menejer vaqti behuda ketadi. Shu sabab arizaga 30 daqiqa ichida javob berishni standart qilganmiz, o‘z CRM tizimimizdagi AI yordamchi esa sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi.
 

@@ -57,7 +57,7 @@ Register the application and get a receipt mark. Use a lawyer for a court claim.
 
 ## From Level Marketing's experience: catch disputes early
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, with more than 25 specialists and over 50 projects. We present results in person at the client's office every month. So our advice: if the team also has regular one-to-one talks, discontent rarely reaches the application stage.
+Level Marketing is a marketing agency in Tashkent: 3 years old, with more than 25 specialists and over 200 projects. We present results in person at the client's office every month. So our advice: if the team also has regular one-to-one talks, discontent rarely reaches the application stage.
 
 After each talk write down the agreements on pay, bonus criteria and dates rather than leaving them spoken. We can review your team and sales process in a free audit: [send a request](/en/request/). Build your legal position with a lawyer. Managers may find [handling team conflicts](/en/blog/handling-team-conflicts/) helpful.
 

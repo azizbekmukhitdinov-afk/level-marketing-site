@@ -43,7 +43,7 @@ A sudden change in followers or likes may come from inauthentic activity, as an 
 
 ## From Level Marketing's experience: enquiries, not follows
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. For growth we advise advertising and content that bring enquiries rather than mass following.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. For growth we advise advertising and content that bring enquiries rather than mass following.
 
 For comparison, across our ad accounts the average lead-form lead costs $0.39 in electronics and tool stores, $1.59 in education and $4.39 in furniture and interior. That route can be measured, while manual following takes time and can lead to restrictions. So write weekly enquiries, not daily follows, into your growth plan and judge results by that figure, because it is the one that means something to a business. To check whether your ads and profile are ready, [request a free audit](/en/request/). The audit is free.
 

@@ -113,7 +113,7 @@ Ikki bazani bog‘lash kerak bo‘lsa, **Relation** ustuni bor: masalan «Vazifa
 
 ## Level Marketing tajribasi: baza jarayon yozilgandan keyin foyda beradi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Loyihani olti bosqichda yuritamiz: brif va boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot. Oylik hisobotni mijozning ofisida shaxsan taqdim etamiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Loyihani olti bosqichda yuritamiz: brif va boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot. Oylik hisobotni mijozning ofisida shaxsan taqdim etamiz.
 
 Shu tartibdan chiqadigan maslahatimiz: Notion’ni ochishdan oldin qog‘ozga ishingiz bosqichlarini yozing. Har bir bosqich «Holat» ustunining bitta qiymati bo‘ladi. Bosqich aniq bo‘lmasa, doskadagi kartochkalar «jarayonda» ustunida yig‘ilib qoladi va hech kim nima kutayotganini bilmaydi.
 

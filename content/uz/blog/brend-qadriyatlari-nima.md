@@ -58,7 +58,7 @@ Toshkentdagi kichik ustaxona uchta qadriyat tanladi: «muddat», «ochiq narx»,
 
 ## Level Marketing tajribasi: va’da va jarayon mos kelsin
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yillik faoliyatimizda 50 dan ortiq loyiha qildik. Ish tartibimizda arizaga 30 daqiqada javob berish bor, oylik hisobotni mijozning ofisida shaxsan taqdim etamiz va mutaxassis bonusi mijoz shartnomani yangilashiga bog‘liq. O‘z CRM tizimimizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yillik faoliyatimizda 200 dan ortiq loyiha qildik. Ish tartibimizda arizaga 30 daqiqada javob berish bor, oylik hisobotni mijozning ofisida shaxsan taqdim etamiz va mutaxassis bonusi mijoz shartnomani yangilashiga bog‘liq. O‘z CRM tizimimizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
 
 Bu yerdan sizga amaliy xulosa: qadriyatni yozsangiz, uni o‘lchaydigan bitta jarayon ham qo‘ying. «Tezmiz» degan gap CRM’da javob vaqti yozilmasa, bo‘sh va’da bo‘lib qoladi. Reklama va ichki jarayonni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/). Kichik jamoada bu jarayon oddiy jadval bo‘lishi mumkin: kim, qachon javob berdi va natija nima bo‘ldi. Muhimi — yozuvni muntazam yuritish va haftada bir marta o‘qib chiqish.
 

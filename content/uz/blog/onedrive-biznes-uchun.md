@@ -77,7 +77,7 @@ Hisob: 100 − 44 = 56 GB bo‘sh. Agar yiliga yana 12 GB qo‘shilsa, 56 / 12 �
 
 ## Level Marketing tajribasi: Excel hisobotlari va fayllarni tartibda saqlash
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri bozordamiz; 50 dan ortiq loyiha va 30 dan ortiq brend bilan ishlaganmiz. Bunday hajmda fayl tartibsizligi pulga aylanadi: lid jadvali bir necha nusxada tarqalsa, kim kimga qo‘ng‘iroq qilgani noma’lum bo‘lib qoladi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri bozordamiz; 200 dan ortiq loyiha va 30 dan ortiq brend bilan ishlaganmiz. Bunday hajmda fayl tartibsizligi pulga aylanadi: lid jadvali bir necha nusxada tarqalsa, kim kimga qo‘ng‘iroq qilgani noma’lum bo‘lib qoladi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha, lead-form reklamasida lid narxi ta’limda taxminan 1,59 dollar, tibbiyotda 0,49 dollar, B2B va ishlab chiqarishda 1,89 dollar. Bu sotuv emas, reklama raqami; ammo shu narxdagi har bir lid jadvalda yo‘qolsa, byudjet behuda ketadi. Amaliy qoida: lidlar uchun bitta umumiy fayl, bitta egasi, bitta tahrirlash joyi, kimdir jadvalni o‘z kompyuteriga nusxalab ketmasin.
 

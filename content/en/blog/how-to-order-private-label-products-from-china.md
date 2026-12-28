@@ -69,7 +69,7 @@ Label information must meet market requirements; ask a specialist whether certif
 
 ## From Level Marketing's experience: a brand without sales is only a logo
 
-Level Marketing is a marketing agency in Tashkent: 3 years, more than 25 specialists, over 50 projects and more than 700,000 dollars of budget in Meta accounts. The price of an enquiry depends heavily on geography: in furniture our accounts show about $2 for Tashkent and about $0.4 in the regions; for courses $1.58 for Tashkent and $0.55 nationwide.
+Level Marketing is a marketing agency in Tashkent: 3 years, more than 25 specialists, over 200 projects and more than 700,000 dollars of budget in Meta accounts. The price of an enquiry depends heavily on geography: in furniture our accounts show about $2 for Tashkent and about $0.4 in the regions; for courses $1.58 for Tashkent and $0.55 nationwide.
 
 We advise a new brand to test which region and offer work on a small batch first. Record units sold, returns and reviews in the first month. We go through the monthly report with the client in person at their office so decisions rest on numbers. Film a short video from the sample already. Change one thing per test: region, offer or video, so you know what produced the result.
 

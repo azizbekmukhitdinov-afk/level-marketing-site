@@ -51,7 +51,7 @@ Bir idishga o‘zgaruvchi xarajat: suv va tozalash 1 000, qopqoq va yorliq 1 000
 
 ## Level Marketing tajribasi: obunachi mijozni yig‘ish
 
-Level Marketing Toshkentdagi marketing agentligi, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqargan va 50 dan ortiq loyihada ishlagan. Suv yetkazish bo‘yicha alohida o‘rtacha lid narximiz yo‘q. Yaqin mos yo‘nalish, ishlab chiqarish va B2B, reklama kabinetlarimizda o‘rtacha 1,89 dollarlik lid bergan: hududlarda 1,33, Toshkentda 2,18 dollar. Bu murojaat narxi, obuna emas: har yangi mijozning manzili, oylik idish soni va qaytgan idishlarini bitta ro‘yxatda yuriting.
+Level Marketing Toshkentdagi marketing agentligi, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqargan va 200 dan ortiq loyihada ishlagan. Suv yetkazish bo‘yicha alohida o‘rtacha lid narximiz yo‘q. Yaqin mos yo‘nalish, ishlab chiqarish va B2B, reklama kabinetlarimizda o‘rtacha 1,89 dollarlik lid bergan: hududlarda 1,33, Toshkentda 2,18 dollar. Bu murojaat narxi, obuna emas: har yangi mijozning manzili, oylik idish soni va qaytgan idishlarini bitta ro‘yxatda yuriting.
 
 Suv biznesida pul birinchi buyurtmadan emas, takrorlanishdan keladi. Tavsiyamiz: reklamani yetkazib berish mumkin bo‘lgan mahallalar bilan cheklang, ofis va oilalarga alohida xabar yozing, birinchi buyurtmadan so‘ng keyingi yetkazish sanasini eslatib boring. Ariza kelsa, 30 daqiqada javob bering — bu bizning ish tartibimiz. Boshlashdan oldin [bepul auditga yozilib](/ariza/) kanallarni birga tanlash mumkin.
 

@@ -54,7 +54,7 @@ The gap is 5 percentage points. Make sure the groups were split at random and th
 
 ## From Level Marketing's experience: a quick reply is personal attention
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 50 projects. Our way of working includes replying to a lead within 30 minutes. An AI assistant in our own CRM checks the quality of sales calls and reminds the team about leads with no call.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 200 projects. Our way of working includes replying to a lead within 30 minutes. An AI assistant in our own CRM checks the quality of sales calls and reminds the team about leads with no call.
 
 Our advice: before any clever algorithm, sort out the basics of who wrote, what they asked and who replies when. A customer who never has to explain twice already feels looked after. To review your advertising and lead handling together, [request a free audit](/en/request/). Record the outcome of every conversation in one place, so a colleague can see what the customer asked and shape the next message. Once a week review questions that were left unanswered.
 

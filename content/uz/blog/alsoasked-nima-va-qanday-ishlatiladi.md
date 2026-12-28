@@ -53,7 +53,7 @@ Savolni so‘zma-so‘z ko‘chirish shart emas: ma’nosini saqlab, o‘zbekcha
 
 ## Level Marketing tajribasi: savol sahifaga yo‘naltiradi
 
-Level Marketing — Toshkentdagi marketing agentligi, bizga 30 dan ortiq brend ishonadi va 50 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi mebel va interyerda 4,39 dollar, interyer dizayni eng qimmat yo‘nalish; tayyor mebel va matraslar esa 0,2–3 dollar oralig‘ida. Direktga xabar yig‘ish taxminan 1,2 dollardan tushadi. Bular reklama raqamlari.
+Level Marketing — Toshkentdagi marketing agentligi, bizga 30 dan ortiq brend ishonadi va 200 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi mebel va interyerda 4,39 dollar, interyer dizayni eng qimmat yo‘nalish; tayyor mebel va matraslar esa 0,2–3 dollar oralig‘ida. Direktga xabar yig‘ish taxminan 1,2 dollardan tushadi. Bular reklama raqamlari.
 
 Qimmat lidli sohada har bir savolga oldindan javob berish alohida ahamiyatga ega: odam narx, muddat va material haqida sahifadan bilib olsa, so‘rovi aniqroq bo‘ladi. Maslahatimiz: daraxtdan uchta eng og‘riqli savolni oling va ularni reklama kreativida hamda sahifaning yuqorisida javoblang. Sizning sahifangiz shu savollarga javob beradimi — [bepul auditda ko‘rib chiqamiz](/ariza/).
 

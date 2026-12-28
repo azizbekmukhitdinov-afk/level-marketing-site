@@ -48,7 +48,7 @@ Generate the picture without words and ask for space: "top third empty and even"
 
 ## From Level Marketing's experience: a defect eats trust
 
-Level Marketing is a marketing agency in Tashkent with over 50 projects delivered and more than $700,000 of budgets managed in Meta accounts. We produce Reels in 48 hours and report results monthly.
+Level Marketing is a marketing agency in Tashkent with over 200 projects delivered and more than $700,000 of budgets managed in Meta accounts. We produce Reels in 48 hours and report results monthly.
 
 Our advice: a second person, not the author, checks every ad image. Look at it on a phone and zoomed in: if viewers notice a strange hand or a misspelt word first, they will not read your offer. Never leave a price, phone number or promotion date to lettering drawn by a model. To review your creatives together, [request a free audit](/en/request/).
 

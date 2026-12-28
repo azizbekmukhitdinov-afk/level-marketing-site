@@ -47,7 +47,7 @@ The second request is longer, but length is not the point: it has a reader, a fe
 
 ## From Level Marketing's experience: specifics matter in ads
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind us. Our work starts with a brief, the "point A", and only then moves to strategy and content. The same order suits a prompt: describe the situation first, ask for text second.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind us. Our work starts with a brief, the "point A", and only then moves to strategy and content. The same order suits a prompt: describe the situation first, ask for text second.
 
 Our figures differ sharply by niche. Across our ad accounts the average cost of a lead is $4.39 in furniture and interiors and $0.49 in clinics. These are advertising figures, not sales. The practical conclusion is that advice written "for any business" may not suit yours, so always state the sector, the city and the offer in your request. We can go through your advertising offer together in a [free audit](/en/request/).
 

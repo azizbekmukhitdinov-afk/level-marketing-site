@@ -67,7 +67,7 @@ Rule: in every scenario the first column should be a unique ID, otherwise the ap
 
 ## From Level Marketing's experience: field orders and leads in one sheet
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, 30+ brands and more than 50 projects. Across our Meta ad accounts, the average lead-form lead in B2B and production costs about $1.89 ($1.33 in the regions, $2.18 in Tashkent). In B2B a lead is not cheap, so none can be lost.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, 30+ brands and more than 200 projects. Across our Meta ad accounts, the average lead-form lead in B2B and production costs about $1.89 ($1.33 in the regions, $2.18 in Tashkent). In B2B a lead is not cheap, so none can be lost.
 
 That is where AppSheet has a role. If an order taken in the field by a sales rep and a lead from an ad land in one sheet, the manager sees who is stuck and where. Our rule is to reply to a lead within 30 minutes, so add "time received" and "time of first reply" columns and highlight in red any row where the gap exceeds 30 minutes.
 

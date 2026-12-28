@@ -83,7 +83,7 @@ Muddat kuni kalendarga kamida bir haftalik zaxira bilan yozilsin, chunki tekshir
 
 ## Level Marketing tajribasi: reklama hisobi kimning nomida ekani
 
-Level Marketing — Toshkentdagi marketing agentlik: 3 yillik ish, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Loyihalarimizning olti bosqichida birinchisi brif va boshlang‘ich nuqtani aniqlash. Google verifikatsiyasiga tegishli amaliy maslahatimiz aynan shu bosqichga joylashadi: e’lon matnidan oldin hisob egasi, to‘lov profili, biznes hujjati va sohaga oid ruxsatnomalar kimda turganini yozib qo‘ying.
+Level Marketing — Toshkentdagi marketing agentlik: 3 yillik ish, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Loyihalarimizning olti bosqichida birinchisi brif va boshlang‘ich nuqtani aniqlash. Google verifikatsiyasiga tegishli amaliy maslahatimiz aynan shu bosqichga joylashadi: e’lon matnidan oldin hisob egasi, to‘lov profili, biznes hujjati va sohaga oid ruxsatnomalar kimda turganini yozib qo‘ying.
 
 Agentlik yoki frilanser bilan ishlasangiz, hujjatlarni chatda tarqatmang, mas’ul xodim kabinetda o‘zi yuklasin. Oylik hisobotda esa nafaqat ariza narxi, balki hisobga kelgan bildirishnomalar ham ko‘rilsin: muddatli talab e’tiborsiz qolsa, yaxshi ishlayotgan kampaniya ham to‘xtaydi. Bu tartib bir marta yoziladi va keyingi kampaniyalarda ham ishlaydi: yangi xodim kelsa, kirish huquqi va hujjatlar qayerdaligini qidirib yurmaydi. Har chorakda ro‘yxatni ko‘zdan kechirib, ketgan xodimlarning huquqini olib tashlang. Boshlang‘ich holatni birga ko‘rib chiqish uchun [bepul auditga yozing](/ariza/).
 

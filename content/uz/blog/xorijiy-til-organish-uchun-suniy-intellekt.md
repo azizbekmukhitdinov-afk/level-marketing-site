@@ -73,7 +73,7 @@ Natijani o‘lchash: 30-kun oxirida 3 daqiqalik o‘zingiz gapirgan ovoz yozuvin
 
 ## Level Marketing tajribasi: o‘quv markazi uchun raqamlar
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq reklama byudjeti. Ta’lim sohasida (maktablar, o‘quv markazlari, kurslar, murabbiylar) portfelimizda 25 dan ortiq loyiha bor.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq reklama byudjeti. Ta’lim sohasida (maktablar, o‘quv markazlari, kurslar, murabbiylar) portfelimizda 25 dan ortiq loyiha bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lid-forma reklamasi, 2026-yil noyabrgacha):
 

@@ -83,7 +83,7 @@ Sonidan tashqari odam turi muhim. Do‘koningiz bolalar kiyimi sotsa, ofis xodim
 
 ## Level Marketing tajribasi: hudud va auditoriya
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, portfelida 50 dan ortiq loyiha. Reklama kabinetlarimiz bo‘yicha ko‘p nishada faqat Toshkent auditoriyasi butun mamlakat bo‘yicha auditoriyadan qimmatroq chiqadi: masalan, asbob do‘konida lid 0,68 dollar o‘rniga mamlakat bo‘yicha 0,45 dollar; mebelda Toshkentda taxminan 2 dollar, viloyatlarda 0,4 dollar. Tibbiyot bundan mustasno.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, portfelida 200 dan ortiq loyiha. Reklama kabinetlarimiz bo‘yicha ko‘p nishada faqat Toshkent auditoriyasi butun mamlakat bo‘yicha auditoriyadan qimmatroq chiqadi: masalan, asbob do‘konida lid 0,68 dollar o‘rniga mamlakat bo‘yicha 0,45 dollar; mebelda Toshkentda taxminan 2 dollar, viloyatlarda 0,4 dollar. Tibbiyot bundan mustasno.
 
 Do‘kon uchun xulosa: jismoniy oqim atrofdagi mahallaga bog‘liq, reklama esa kengroq auditoriyani olib kelishi mumkin. Ochilishdan oldin ikkisini birga rejalang — [bepul audit](/ariza/)da buni ko‘rib chiqamiz.
 

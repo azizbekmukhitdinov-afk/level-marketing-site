@@ -38,7 +38,7 @@ Prepare the words before the picture. Tell a chat assistant about the product, t
 
 ## From Level Marketing's experience: the caption is part of the creative
 
-We are Level Marketing, a three-year-old agency in Tashkent that has worked on more than 50 projects. Our Meta ad accounts show that lead cost differs greatly by niche: on average $1.59 in education and about $4.39 in furniture and interiors. A banner rule borrowed from another field may not work for you.
+We are Level Marketing, a three-year-old agency in Tashkent that has worked on more than 200 projects. Our Meta ad accounts show that lead cost differs greatly by niche: on average $1.59 in education and about $4.39 in furniture and interiors. A banner rule borrowed from another field may not work for you.
 
 Test captions like this: one background and three headlines, one about the problem, one with a concrete offer and one phrased as a question. Change only the text and keep everything else, so you know what worked. Judge enquiries not just by number but by how many turn into buyers. If your banners bring no enquiries and you cannot see why, [request a free audit](/en/request/).
 

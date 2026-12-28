@@ -44,7 +44,7 @@ E’tibor bering: tushum foyda emas. Har bir yo‘nalishning marjasini [rentabel
 
 ## Level Marketing tajribasi: byudjet kvadratga qarab bo‘linadi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, biz 50 dan ortiq loyiha qilganmiz va portfelimizda mebel va uy jihozlari bo‘yicha 20 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha shu sohada o‘rtacha lid narxi taxminan $4,39, lekin ichida katta farq bor: interyer dizayni eng qimmat, tayyor mebel va matraslar $0,2–3 oralig‘ida. Bu sotuv emas, reklama ko‘rsatkichi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, biz 200 dan ortiq loyiha qilganmiz va portfelimizda mebel va uy jihozlari bo‘yicha 20 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha shu sohada o‘rtacha lid narxi taxminan $4,39, lekin ichida katta farq bor: interyer dizayni eng qimmat, tayyor mebel va matraslar $0,2–3 oralig‘ida. Bu sotuv emas, reklama ko‘rsatkichi.
 
 Bundan maslahat: bitta umumiy byudjet o‘rniga har bir kvadrat mahsulotiga alohida e’lon va alohida hisobot oching. «Savol belgisi»ga oldindan sinov chegarasi qo‘ying, «sog‘in sigir» reklamasini esa sababsiz o‘chirib qo‘ymang. Lidlar CRM’da mahsulot bo‘yicha belgilansa, keyin qaysi yo‘nalish pul keltirayotganini ko‘rasiz.
 

@@ -56,7 +56,7 @@ Stavka bilan birga nima kirishini va nima kirmasligini ayting: yuklash-tushirish
 
 ## Level Marketing tajribasi: B2B arizalar
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz. Portfelimizda B2B va ishlab chiqarishga oid 10 dan ortiq biznes bor. Reklama kabinetlarimiz bo‘yicha bu guruhda lid-forma orqali o‘rtacha lid narxi $1,89: Toshkentda $2,18, viloyatlarda $1,33. Logistika uchun alohida raqam emas va sotuvni bildirmaydi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qilganmiz. Portfelimizda B2B va ishlab chiqarishga oid 10 dan ortiq biznes bor. Reklama kabinetlarimiz bo‘yicha bu guruhda lid-forma orqali o‘rtacha lid narxi $1,89: Toshkentda $2,18, viloyatlarda $1,33. Logistika uchun alohida raqam emas va sotuvni bildirmaydi.
 
 B2B nuansi: forma to‘ldirishdan ko‘ra qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi, chunki yuk egasi shoshilganda darhol gaplashmoqchi. Arizaga 30 daqiqa ichida javob bering va qaysi e’londan kelganini yozib qo‘ying. Reklama va skriptni birga tahlil qilish uchun [bepul auditga yozing](/ariza/).
 

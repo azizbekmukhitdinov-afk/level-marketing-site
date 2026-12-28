@@ -76,7 +76,7 @@ Har bir javobni avval oddiy so‘z bilan yozib oling, keyin yuristdan uni qonung
 
 ## Level Marketing tajribasi: hujjat bilan reklama bir tilda gapirsin
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyihada qatnashganmiz. Yangi mijoz bilan ishni 6 bosqichli jarayondan boshlaymiz: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimizatsiya va hisobot. Portfelimizda yuridik, buxgalteriya va biznes xizmatlari bo‘yicha 5 dan ortiq loyiha ham bor.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyihada qatnashganmiz. Yangi mijoz bilan ishni 6 bosqichli jarayondan boshlaymiz: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimizatsiya va hisobot. Portfelimizda yuridik, buxgalteriya va biznes xizmatlari bo‘yicha 5 dan ortiq loyiha ham bor.
 
 Ustav tuzayotgan tadbirkorga amaliy maslahatimiz: firma nomini tanlashdan oldin u reklamada, domenda va ijtimoiy tarmoqda qanday o‘qilishini tekshiring. Rasmiy nom va brend nomi boshqa bo‘lishi mumkin, lekin chek, shartnoma va e’londagi nomlar orasidagi bog‘liqlik mijozga tushunarli bo‘lsin. Faoliyat predmetini ham keyinchalik qo‘shmoqchi bo‘lgan xizmatlarni hisobga olib yozing. Reklama boshlashdan oldin biznesingizni bepul tekshirtirmoqchi bo‘lsangiz, [ariza qoldiring](/ariza/).
 

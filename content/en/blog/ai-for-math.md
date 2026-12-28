@@ -74,7 +74,7 @@ General rules for honest studying: [AI for students: honest studying, prompts an
 
 ## From Level Marketing's experience: working with numbers
 
-We are Level Marketing, a Tashkent marketing agency: in 3 years, more than 50 projects, 25+ specialists and over $700,000 of ad budgets managed in Meta accounts. In advertising every decision rests on simple arithmetic: cost per lead = spend / number of leads. It is a fraction, and a mistake in it costs budget.
+We are Level Marketing, a Tashkent marketing agency: in 3 years, more than 200 projects, 25+ specialists and over $700,000 of ad budgets managed in Meta accounts. In advertising every decision rests on simple arithmetic: cost per lead = spend / number of leads. It is a fraction, and a mistake in it costs budget.
 
 Across our Meta ad accounts (lead-form ads), the average cost per lead differs sharply between niches; these are ad numbers, not sales:
 

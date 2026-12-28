@@ -87,7 +87,7 @@ Egasi kanalga o‘zi faqat dastlabki 200 kishini qo‘sha oladi. Undan keyin kan
 
 ## Level Marketing tajribasi: kanalni arizaga bog‘lash
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Telegram kanali bizning ishda alohida orol emas: u reklama, kontent va sotuv bo‘limi orasidagi bo‘g‘in. Shu sababli kanal ochilishidan oldin uchta savolga javob yozishni tavsiya qilamiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Telegram kanali bizning ishda alohida orol emas: u reklama, kontent va sotuv bo‘limi orasidagi bo‘g‘in. Shu sababli kanal ochilishidan oldin uchta savolga javob yozishni tavsiya qilamiz.
 
 **Birinchi: ariza qayerga tushadi?** Postdagi havola shaxsiy akkauntga, botga yoki formaga olib borsin, lekin bittasi asosiy bo‘lsin. Bizda lidga 30 daqiqa ichida javob berish qoidasi bor. Buni kanalga ham qo‘llang: tavsifda «yozing» deb turib, kechqurun javob bermaslik yangi obunachini yo‘qotadi.
 

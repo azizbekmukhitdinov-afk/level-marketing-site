@@ -107,7 +107,7 @@ Bu yerda o‘yin odamni qiziqtiradi, forma esa [lid](/blog/lid-nima/) olib kelad
 
 ## Level Marketing tajribasi: ta’lim reklamasida bepul birinchi qadam
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjetini boshqargan jamoamiz bor. Ta’lim yo‘nalishi portfoliomizda eng katta: o‘quv markazlari, maktablar, kurslar, trenerlar bo‘yicha 25 dan ortiq loyiha.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 200 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjetini boshqargan jamoamiz bor. Ta’lim yo‘nalishi portfoliomizda eng katta: o‘quv markazlari, maktablar, kurslar, trenerlar bo‘yicha 25 dan ortiq loyiha.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lead-forma reklamalari, 2026-yil noyabrgacha) ta’limda bir lid taxminan 1,59 dollar: Toshkentda 1,27, viloyatlarda 2,13 dollar. Til markazlarida odatda 2–4 dollar oralig‘i uchraydi. Bular reklama raqamlari, sotuv emas.
 

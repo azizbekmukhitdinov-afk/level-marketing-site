@@ -48,7 +48,7 @@ If the history holds valuable text, take a copy first: [How to export your data 
 
 ## From Level Marketing's experience: keeping work chats in order
 
-We are a marketing agency in Tashkent with 25+ specialists and more than 50 projects behind us. With many projects running, it is easy to carry one client's price or offer into another conversation, so we advise any team using AI to follow a simple routine.
+We are a marketing agency in Tashkent with 25+ specialists and more than 200 projects behind us. With many projects running, it is easy to carry one client's price or offer into another conversation, so we advise any team using AI to follow a simple routine.
 
 Name chats as “client — task — month”. Archive finished work instead of wiping it, because the original draft helps when you prepare a report. We present our monthly report in person at the client's office, and at such a meeting it helps to show plan and result side by side. Conversations where you pasted phone numbers or parts of a client list should be deleted as soon as the task is done.
 

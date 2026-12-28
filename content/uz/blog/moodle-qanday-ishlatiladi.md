@@ -94,7 +94,7 @@ Savol g‘oyalarini tayyorlashda [test tuzish uchun sun’iy intellekt](/blog/te
 
 ## Level Marketing tajribasi: kursni ko‘rgan emas, bajargan odam muhim
 
-Level Marketing Toshkentda 3 yildan buyon marketing bilan shug‘ullanadi; portfelimizda 50 dan ortiq loyiha bor. Ta’lim yo‘nalishida 25 dan ortiq loyiha bor: maktablar, o‘quv markazlari, kurslar va trenerlar.
+Level Marketing Toshkentda 3 yildan buyon marketing bilan shug‘ullanadi; portfelimizda 200 dan ortiq loyiha bor. Ta’lim yo‘nalishida 25 dan ortiq loyiha bor: maktablar, o‘quv markazlari, kurslar va trenerlar.
 
 Reklama kabinetlarimiz bo‘yicha (lid-forma reklamalari, 2026-yil noyabrigacha) o‘rtacha raqamlar:
 

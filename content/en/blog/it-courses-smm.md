@@ -78,7 +78,7 @@ Choice rule: under 30 students, the owner or a freelancer; several directions an
 
 ## From Level Marketing's experience: what our education numbers say
 
-We are a marketing agency in Tashkent with 25+ specialists and more than 50 projects, and we have managed over $700,000 of Meta ad budgets. In education (schools, learning centres, courses, trainers) we have 25+ projects. The numbers below are averages across our ad accounts for lead-form ads; they are ad numbers, not sales.
+We are a marketing agency in Tashkent with 25+ specialists and more than 200 projects, and we have managed over $700,000 of Meta ad budgets. In education (schools, learning centres, courses, trainers) we have 25+ projects. The numbers below are averages across our ad accounts for lead-form ads; they are ad numbers, not sales.
 
 | Metric | Value |
 |---|---|

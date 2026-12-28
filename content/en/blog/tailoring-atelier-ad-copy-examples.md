@@ -131,7 +131,7 @@ On OLX and Telegram people often look for the price; on Instagram they look at t
 
 ## From Level Marketing's experience: rules for copy and hooks
 
-Level Marketing is an agency in Tashkent, 3 years old, with more than 25 specialists, more than 30 brands and more than 50 projects. In clothing, kids goods and jewellery we have more than 5 projects; we have no separate figure for ateliers.
+Level Marketing is an agency in Tashkent, 3 years old, with more than 25 specialists, more than 30 brands and more than 200 projects. In clothing, kids goods and jewellery we have more than 5 projects; we have no separate figure for ateliers.
 
 What we rely on when writing ad copy:
 

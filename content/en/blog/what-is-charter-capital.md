@@ -51,7 +51,7 @@ The fund can be increased or reduced by a general meeting decision, a charter am
 
 ## From Level Marketing's experience: the company is open, where do clients come from
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and more than 50 projects. The charter fund and registration are only the start; the next question is where clients will come from.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and more than 200 projects. The charter fund and registration are only the start; the next question is where clients will come from.
 
 We work in six steps: brief and starting point, a plan-versus-actual strategy, content, launch, optimisation and a final report. We have experience with 5+ projects in legal, accounting and business services, but we have no reliable lead price for that niche, so we do not promise a number.
 

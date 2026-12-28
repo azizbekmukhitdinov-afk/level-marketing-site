@@ -98,7 +98,7 @@ Reja uchun [Yangi xodim adaptatsiyasi: 1-kun, 1-hafta va 1-oy rejasi](/blog/yang
 
 ## Level Marketing tajribasi: ko‘rsatma yaxshi bo‘lsa, javob tez bo‘ladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, 700 000 dollardan ortiq reklama byudjeti. Bizda lidga 30 daqiqa ichida javob berish qoidasi bor, Reels esa 48 soatda tayyor bo‘ladi. Bunday tezlik qoidalar yozib qo‘yilgandagina mumkin; yordamchining ko‘rsatmasi ham xuddi shunday, u odamni har safar noldan boshlashdan qutqaradi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, 700 000 dollardan ortiq reklama byudjeti. Bizda lidga 30 daqiqa ichida javob berish qoidasi bor, Reels esa 48 soatda tayyor bo‘ladi. Bunday tezlik qoidalar yozib qo‘yilgandagina mumkin; yordamchining ko‘rsatmasi ham xuddi shunday, u odamni har safar noldan boshlashdan qutqaradi.
 
 Maxsus ko‘rsatmali yordamchi ham xuddi shu g‘oyaga xizmat qiladi. Biz o‘z reklama videolarimizdan 3000 ga yaqinini matnga aylantirib, hook va ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirganmiz. Shundan bitta xulosa: yaxshi natija «yaxshi ijodkor»dan emas, takrorlanadigan qoidadan keladi. Qoida esa aynan ko‘rsatma shaklida yoziladi.
 

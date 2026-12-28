@@ -50,7 +50,7 @@ Your sales format answers the question faster than a specification sheet.
 
 ## From Level Marketing's experience: demand before capacity
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects behind it. Our portfolio includes over 10 businesses in restaurants, food and hotels. We have no reliable average lead cost for this niche, so we do not quote one.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects behind it. Our portfolio includes over 10 businesses in restaurants, food and hotels. We have no reliable average lead cost for this niche, so we do not quote one.
 
 Our advice is to test demand before buying the oven. Ask nearby shops, canteens and offices how much they order each week, publish a pre-order post on social media and count the replies. A general rule we follow is to answer every enquiry within 30 minutes, because a wholesale buyer will not wait. If you plan to collect orders through ads, [book a free audit](/en/request/) and we will look at the audience and the offer together.
 

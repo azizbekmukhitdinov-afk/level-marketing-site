@@ -63,7 +63,7 @@ Ask whether profit per order exceeds 83,600 soums. Figures are illustrative; two
 
 ## From Level Marketing's experience: start small and measure
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects. We work in 6 steps: brief and point A, strategy, content, launch, optimisation, report and point B.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 200 projects. We work in 6 steps: brief and point A, strategy, content, launch, optimisation, report and point B.
 
 The same order helps with nano creators. Before starting record point A: orders or messages per week now. Run a small wave and compare with that number. A separate code for each creator tells you whom to keep next time. With permission, a good video can go on your own page. We can discuss your plan in a [free audit](/en/request/).
 

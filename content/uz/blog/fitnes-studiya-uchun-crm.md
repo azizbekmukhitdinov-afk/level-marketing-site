@@ -58,7 +58,7 @@ Har bir guruhga jadvalda o‘rinlar soni va kutish ro‘yxatini belgilang. Mijoz
 
 ## Level Marketing tajribasi: eslatmasiz lid qolmasin
 
-Level Marketing — Toshkentdagi marketing agentlik, 25 dan ortiq mutaxassisimiz bor va 50 dan ortiq loyihada ishlaganmiz. O‘zimizning CRM’da sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroq qilinmagan lidlarni eslatadigan AI yordamchi bor. Fitnes studiyasi uchun xulosa oddiy: tizim faqat ma’lumot saqlamasin, har kuni «kimga bog‘lanish kerak» ro‘yxatini bersin. Ikkinchi maslahat — CRM’ga manba maydonini majburiy qiling: shunda qaysi reklama sinovga olib kelganini ko‘rasiz va byudjetni shunga qarab taqsimlaysiz. Javob tezligi uchun 30 daqiqalik maqsad qo‘ying. Reklama va CRM bog‘lanishini tekshirib olmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
+Level Marketing — Toshkentdagi marketing agentlik, 25 dan ortiq mutaxassisimiz bor va 200 dan ortiq loyihada ishlaganmiz. O‘zimizning CRM’da sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroq qilinmagan lidlarni eslatadigan AI yordamchi bor. Fitnes studiyasi uchun xulosa oddiy: tizim faqat ma’lumot saqlamasin, har kuni «kimga bog‘lanish kerak» ro‘yxatini bersin. Ikkinchi maslahat — CRM’ga manba maydonini majburiy qiling: shunda qaysi reklama sinovga olib kelganini ko‘rasiz va byudjetni shunga qarab taqsimlaysiz. Javob tezligi uchun 30 daqiqalik maqsad qo‘ying. Reklama va CRM bog‘lanishini tekshirib olmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 
 Ishimiz olti bosqichda ketadi — brifdan hisobotgacha; fitnes studiyasi hisobotida ham arizadan tashrifgacha va uzaytirishgacha bo‘lgan yo‘l ko‘rinib tursin, shunda qaysi bosqichda pul yo‘qolayotgani aniq bo‘ladi.
 

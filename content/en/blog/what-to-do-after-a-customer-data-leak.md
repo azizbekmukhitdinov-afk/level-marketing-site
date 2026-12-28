@@ -44,7 +44,7 @@ The [Law on Cybersecurity](https://lex.uz/uz/docs/5960604) says cybersecurity su
 
 ## From Level Marketing's experience: a lead is already personal data
 
-Level Marketing is a marketing agency in Tashkent. Across our ad accounts, lead forms have brought about 92,000 leads in education and about 132,000 in medicine. These are ad figures, not sales. Behind each lead there is a real person's name and phone number. Having worked on more than 50 projects, we advise treating the lead database as seriously as the ad budget.
+Level Marketing is a marketing agency in Tashkent. Across our ad accounts, lead forms have brought about 92,000 leads in education and about 132,000 in medicine. These are ad figures, not sales. Behind each lead there is a real person's name and phone number. Having worked on more than 200 projects, we advise treating the lead database as seriously as the ad budget.
 
 In practice: ask in the form only for what you need to call back; collect leads in one system instead of forwarding them to managers' personal chats; review who has access once a month. If you would like us to trace a lead's route from the ad to the sales call, [request a free audit](/en/request/).
 

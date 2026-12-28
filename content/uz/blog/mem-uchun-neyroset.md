@@ -103,7 +103,7 @@ Soatiga 40 000 so‘m deb olsak, qo‘lda ish ≈ 267 000 so‘m, AI bilan ≈ 9
 
 ## Level Marketing tajribasi: mem va kontent o‘lchovi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Mem ham kontent, shuning uchun unga reklamadagi qoida amal qiladi: avval o‘lchov, keyin ko‘paytirish.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Mem ham kontent, shuning uchun unga reklamadagi qoida amal qiladi: avval o‘lchov, keyin ko‘paytirish.
 
 Biz taxminan 3 000 ta o‘z reklama videomizni matnga o‘girib, hook va ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirganmiz. Amaliy xulosa memga ham tegadi: birinchi soniya yoki birinchi qator hamma narsani hal qiladi, shuning uchun yozuvni mem rasmining yuqorisiga qo‘ying va uni bir qarashda o‘qiladigan qiling.
 

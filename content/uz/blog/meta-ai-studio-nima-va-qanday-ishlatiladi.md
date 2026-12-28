@@ -58,7 +58,7 @@ Yigirmata haqiqiy savol tayyorlang: narx, mavjudlik, kafolat, qaytarish, shikoya
 
 ## Level Marketing tajribasi: tez javob va nazorat
 
-Level Marketing — Toshkentdagi marketing agentlik: 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyihada ishlaganmiz. O‘z CRM tizimimizda AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi. Lidga 30 daqiqa ichida javob berishni qoida qilganmiz. Ta’lim yo‘nalishida reklama kabinetlarimizda lid-forma so‘rovining o‘rtacha narxi taxminan 1,59 dollar, tibbiyotda 0,49 dollar — bu reklama raqami, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentlik: 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyihada ishlaganmiz. O‘z CRM tizimimizda AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi. Lidga 30 daqiqa ichida javob berishni qoida qilganmiz. Ta’lim yo‘nalishida reklama kabinetlarimizda lid-forma so‘rovining o‘rtacha narxi taxminan 1,59 dollar, tibbiyotda 0,49 dollar — bu reklama raqami, sotuv emas.
 
 Avtomatlashtirishni joriy qilishdan oldin bir hafta xabarlarni qo‘lda toifalarga ajrating: narx, manzil, shikoyat, hamkorlik. Qaysi toifa ko‘p bo‘lsa, shablonni o‘shandan boshlang. Shunda bot taxmin bilan emas, haqiqiy savollar bilan quriladi.
 

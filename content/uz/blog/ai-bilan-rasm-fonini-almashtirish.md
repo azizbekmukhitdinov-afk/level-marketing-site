@@ -53,7 +53,7 @@ Shartli misol. Kirish: Chilonzordagi qandolatchi tortni oshxona stolida, orqasid
 
 ## Level Marketing tajribasi: chiroyli fon yetarlimi
 
-Level Marketing — Toshkentdagi marketing agentlik, 25 dan ortiq mutaxassisdan iborat jamoa; 50 dan ko‘p loyiha qilganmiz va Meta kabinetlarida 700 000 dollardan ko‘proq reklama byudjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha mebel va interyor nishasida o‘rtacha lid taxminan 4,39 dollar; tayyor mebel va matraslarda 0,2 dan 3 dollargacha o‘zgaradi, interyer dizayni esa eng qimmati. Bu reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentlik, 25 dan ortiq mutaxassisdan iborat jamoa; 200 dan ko‘p loyiha qilganmiz va Meta kabinetlarida 700 000 dollardan ko‘proq reklama byudjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha mebel va interyor nishasida o‘rtacha lid taxminan 4,39 dollar; tayyor mebel va matraslarda 0,2 dan 3 dollargacha o‘zgaradi, interyer dizayni esa eng qimmati. Bu reklama raqamlari, sotuv emas.
 
 Maslahatimiz: fonni almashtirib bo‘lgach, rasmni «chiroyli chiqdi» deb emas, ariza keltirishiga qarab baholang. Bitta mahsulotning ikki variantini — oq fonli va interyerdagi holatini — bir xil matn va auditoriya bilan sinang. Mebel kabi o‘lchami muhim mahsulotda yonida tanish buyum yoki haqiqiy xona qolsa, xaridor hajmni tushunadi. Reklamangizdagi suratlarni birga ko‘rib chiqishimizni istasangiz, [bepul auditga ariza qoldiring](/ariza/). Sinov natijasini sana bilan yozib boring.
 

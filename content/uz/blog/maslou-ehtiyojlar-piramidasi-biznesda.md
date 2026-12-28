@@ -50,7 +50,7 @@ Bu yerda eng tez ta’sir qiladigan qadam maoshni oshirish emas, jadvalni barqar
 
 ## Level Marketing tajribasi: e’tirof va barqarorlik tizimda
 
-Level Marketing — Toshkentdagi 3 yillik agentlik, 25 dan ortiq mutaxassis va 50 dan ko‘p loyiha. Bizda mutaxassisning bonusi mijoz hamkorlikni davom ettirishiga bog‘langan: bu yerda pul (asos bosqich) va natija uchun e’tirof (hurmat) bir joyda uchrashadi. Oylik hisobot mijoz ofisida shaxsan taqdim etilgani uchun mutaxassis ishining natijasi odamga aytiladi, faylda qolib ketmaydi.
+Level Marketing — Toshkentdagi 3 yillik agentlik, 25 dan ortiq mutaxassis va 200 dan ko‘p loyiha. Bizda mutaxassisning bonusi mijoz hamkorlikni davom ettirishiga bog‘langan: bu yerda pul (asos bosqich) va natija uchun e’tirof (hurmat) bir joyda uchrashadi. Oylik hisobot mijoz ofisida shaxsan taqdim etilgani uchun mutaxassis ishining natijasi odamga aytiladi, faylda qolib ketmaydi.
 
 Bu bizning tartibimiz, har bir biznesga tayyor retsept emas. Maslahatimiz: bonus mezonini oldindan yozma tushuntiring va faqat sotuv sonini emas, mijoz qaytishini ham hisobga oling. Jamoa va marketingni birga tartibga solishni xohlasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

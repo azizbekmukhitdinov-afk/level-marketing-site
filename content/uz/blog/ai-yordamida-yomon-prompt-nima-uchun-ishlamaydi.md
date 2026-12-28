@@ -47,7 +47,7 @@ Ikkinchi so‘rov uzunroq, ammo farqi uzunlikda emas: unda o‘quvchi, qo‘rquv
 
 ## Level Marketing tajribasi: aniqlik reklamada qanday seziladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qilganmiz. Ishimiz brifdan, ya’ni «A nuqtasi»dan boshlanadi: strategiya va kontent shundan keyin keladi. Promptga ham shu tartib mos: avval vaziyatni yozing, keyin matn so‘rang.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 200 dan ortiq loyiha qilganmiz. Ishimiz brifdan, ya’ni «A nuqtasi»dan boshlanadi: strategiya va kontent shundan keyin keladi. Promptga ham shu tartib mos: avval vaziyatni yozing, keyin matn so‘rang.
 
 Agentligimizda har oy natija mijoz ofisida shaxsan taqdim etiladi va mutaxassislar mukofoti mijoz hamkorlikni davom ettirishiga bog‘liq. Shuning uchun matn chiroyli ko‘rinishi emas, ariza olib kelishi muhim. Promptga ham shu savolni qo‘ying: bu matndan keyin o‘quvchi nima qiladi?
 

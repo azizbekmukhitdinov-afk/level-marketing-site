@@ -85,7 +85,7 @@ A copyable prompt for the AI script tool or for any chat assistant, to prepare s
 
 ## From Level Marketing's experience: subtitles, speed and the first seconds
 
-We are a marketing agency in Tashkent with 25+ specialists in targeting, SMM, video and analytics. We have run more than 50 projects and managed more than $700,000 of ad budgets across our Meta ad accounts, and we produce Reels within 48 hours of a brief.
+We are a marketing agency in Tashkent with 25+ specialists in targeting, SMM, video and analytics. We have run more than 200 projects and managed more than $700,000 of ad budgets across our Meta ad accounts, and we produce Reels within 48 hours of a brief.
 
 Two things we learned from video work apply directly to a subtitle tool. First, we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. That is why we recommend writing the first words of a video as text before filming and never treating subtitles as an afterthought: they repeat the hook for people who watch without sound. Second, a tool that makes subtitles in two minutes saves nothing if nobody reads them, so check the first line on a phone screen, not only on a laptop.
 

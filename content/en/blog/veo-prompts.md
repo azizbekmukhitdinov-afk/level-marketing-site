@@ -74,7 +74,7 @@ Replace the words in brackets with your own. Each prompt ends with what a human 
 
 ## From Level Marketing's experience: what works in video ads
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. We produce Reels in 48 hours and answer a lead within 30 minutes.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta ad accounts. We produce Reels in 48 hours and answer a lead within 30 minutes.
 
 Our main practical conclusion about video rests on measurement: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, and our rules for the first second and video length grew out of that. Hence the advice: treat a Veo clip as **raw material**, not as a finished ad: a human writes the hook, the offer and the call to action, and the model supplies the shot. Before a clip goes into ads, it is worth testing on a small budget and deciding by the numbers.
 

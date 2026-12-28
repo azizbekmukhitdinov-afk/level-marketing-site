@@ -42,7 +42,7 @@ A sales manager wants help with a client thread: remove the name, phone and orde
 
 ## From Level Marketing's experience: do you need the names at all
 
-Level Marketing is a marketing agency in Tashkent; we have run more than 50 projects and managed more than $700,000 of ad budgets in Meta accounts. Leads are the most sensitive thing advertising produces, because people trusted their name and phone number to your business, not to a third-party chat. So we advise asking whether those fields are needed for the task. Usually they are not: writing a reply to "it is too expensive" requires no phone number.
+Level Marketing is a marketing agency in Tashkent; we have run more than 200 projects and managed more than $700,000 of ad budgets in Meta accounts. Leads are the most sensitive thing advertising produces, because people trusted their name and phone number to your business, not to a third-party chat. So we advise asking whether those fields are needed for the task. Usually they are not: writing a reply to "it is too expensive" requires no phone number.
 
 Replace names with "Customer A", delete columns before uploading a file and put this into a short team rule that every new employee reads on day one.
 

@@ -89,7 +89,7 @@ The investor will ask where this money takes you, so state the timeline and meas
 
 ## From Level Marketing's experience: backing the marketing slide with numbers
 
-Level Marketing is a Tashkent agency that has worked on more than 50 projects and managed over $700,000 of Meta ad budget. Lead cost in our accounts varies widely by niche: $1.59 in education, $0.49 in medicine and $2.02 in real estate. These are ad figures, not sales, and they do not predict your project.
+Level Marketing is a Tashkent agency that has worked on more than 200 projects and managed over $700,000 of Meta ad budget. Lead cost in our accounts varies widely by niche: $1.59 in education, $0.49 in medicine and $2.02 in real estate. These are ad figures, not sales, and they do not predict your project.
 
 Instead of writing “we will run ads”, we advise a small test and showing your own lead cost and the share of leads that become purchases. One real test persuades an investor more than ten assumptions. Before the test, write down what you will measure: cost per lead, leads that spoke to a manager and real purchases. Add the channel the leads came from to the slide, so the plan looks grounded. We can plan it at a [free audit](/en/request/).
 

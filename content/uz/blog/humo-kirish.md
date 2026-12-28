@@ -54,7 +54,7 @@ Vaqt muhim. Tartib quyidagicha:
 
 ## Level Marketing tajribasi: to‘lov kanali ham sotuvning qismi
 
-Level Marketing — Toshkentdagi marketing agentligi; jamoada 25 dan ortiq mutaxassis, 50 dan ko‘p loyiha. Reklama kelgan mijoz narx so‘rab, to‘lovgacha yetib bormasligi mumkin, shuning uchun to‘lov bosqichini ham o‘ylash kerak.
+Level Marketing — Toshkentdagi marketing agentligi; jamoada 25 dan ortiq mutaxassis, 200 dan ko‘p loyiha. Reklama kelgan mijoz narx so‘rab, to‘lovgacha yetib bormasligi mumkin, shuning uchun to‘lov bosqichini ham o‘ylash kerak.
 
 Amaliy qoida: mijozga bitta aniq yo‘lni ko‘rsating. Humo, Uzcard yoki naqd — qaysi usulni qabul qilishingizni reklama matnida emas, menejerning javobida aniq ayting. Kartaga o‘tkazma so‘rasangiz, qabul qiluvchi ismini va summani oldindan yozib bering, mijoz shubhalanmasin. Biz arizaga 30 daqiqa ichida javob berish tartibida ishlaymiz va buni har qanday biznesga maslahat beramiz.
 

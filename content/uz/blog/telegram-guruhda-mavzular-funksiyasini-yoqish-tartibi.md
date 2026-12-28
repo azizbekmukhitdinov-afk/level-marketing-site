@@ -48,7 +48,7 @@ Mavzuni yaratish, nomini o‘zgartirish va yopish uchun mos huquq kerak. Huquqla
 
 ## Level Marketing tajribasi: savol o‘z joyini topsin
 
-Gap o‘z ishimizdan: Level Marketing — Toshkentdagi 3 yillik marketing agentligi; jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis ishlaydi, 50 dan ortiq loyihada qatnashganmiz.
+Gap o‘z ishimizdan: Level Marketing — Toshkentdagi 3 yillik marketing agentligi; jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis ishlaydi, 200 dan ortiq loyihada qatnashganmiz.
 
 Maslahatimiz: mavzularni mijoz savoli bo‘yicha tuzing, bo‘lim nomlari xodimlar tili bilan emas, a’zo tili bilan bo‘lsin. «Narx va buyurtma» mavzusi ajratilsa, sotuvchi savolni tez ko‘radi. Har mavzuga javob beruvchi bitta odam tayinlang: biz arizaga 30 daqiqa ichida javob berish tarafdorimiz. Oyda bir marta mavzularni ko‘rib, o‘lik bo‘limlarni yoping va takrorlanayotgan savollarni kontentga aylantiring — 6 bosqichli jarayonimizdagi optimallashtirish aynan shunday tekshiruvdan boshlanadi.
 

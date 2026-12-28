@@ -49,7 +49,7 @@ If you still disagree after the review, some decisions can be taken to the Overs
 
 ## From Level Marketing's experience: do not hang sales on one post
 
-We are a marketing agency in Tashkent, three years old, with more than 25 specialists and over 50 projects behind us. SMM, targeting and video work in one team, and we aim to answer enquiries within 30 minutes.
+We are a marketing agency in Tashkent, three years old, with more than 25 specialists and over 200 projects behind us. SMM, targeting and video work in one team, and we aim to answer enquiries within 30 minutes.
 
 What does a removed post teach a business? It is risky when all your customers depend on one publication on one platform. Our advice: keep original photos, video files and captions in your own folder, store client phone numbers in a CRM and run a Telegram channel alongside Instagram. While an appeal is pending, people can still reach you. If you want us to look at your content and ads, [book a free audit](/en/request/). Keep a list of the posts that bring the most enquiries, so you know what to replace first.
 

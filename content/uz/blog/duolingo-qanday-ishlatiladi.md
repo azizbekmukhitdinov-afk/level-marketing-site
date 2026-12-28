@@ -76,7 +76,7 @@ Diqqat: o‘chirilgan kursdagi natija qaytmaydi. «Progressni sbros qilish» ham
 
 ## Level Marketing tajribasi: kichik odat va natijani o‘lchash
 
-Biz Level Marketing’miz, Toshkentda 3 yildan beri ishlaymiz: jamoada 25 dan ortiq mutaxassis, ortimizda 50 dan ortiq loyiha. Ta’lim sohasida portfelimizda 25 dan ortiq loyiha bor, ularning ichida til maktablari ham. Meta reklama kabinetlarimiz bo‘yicha (lid-forma reklamalari, 2026-yil noyabrgacha) ta’limda bir arizaning o‘rtacha narxi $1,59, Toshkentda $1,27, viloyatlarda $2,13; til maktablarida ko‘pincha $2–4. Bu reklama raqamlari, sotuv emas.
+Biz Level Marketing’miz, Toshkentda 3 yildan beri ishlaymiz: jamoada 25 dan ortiq mutaxassis, ortimizda 200 dan ortiq loyiha. Ta’lim sohasida portfelimizda 25 dan ortiq loyiha bor, ularning ichida til maktablari ham. Meta reklama kabinetlarimiz bo‘yicha (lid-forma reklamalari, 2026-yil noyabrgacha) ta’limda bir arizaning o‘rtacha narxi $1,59, Toshkentda $1,27, viloyatlarda $2,13; til maktablarida ko‘pincha $2–4. Bu reklama raqamlari, sotuv emas.
 
 Bundan ikki turdagi odamga maslahat chiqadi.
 

@@ -44,7 +44,7 @@ Illustrative: a lunch costs 45,000 so‘m and ingredients 17,000, leaving 28,000
 
 ## From Level Marketing's experience: advertising specific hours
 
-Level Marketing is a marketing agency in Tashkent with over 25 specialists and more than 50 projects. We have worked with over 10 restaurant, food and hotel businesses, but have no reliable lead cost for this niche, so we give no figure. In general, in our accounts a Tashkent-only audience costs more than country-wide in most niches.
+Level Marketing is a marketing agency in Tashkent with over 25 specialists and more than 200 projects. We have worked with over 10 restaurant, food and hotel businesses, but have no reliable lead cost for this niche, so we give no figure. In general, in our accounts a Tashkent-only audience costs more than country-wide in most niches.
 
 Our advice to a restaurant: instead of "our food is great", write "Tuesday 12–3, lunch for [price], [address]" and show the ad only to people nearby. Reply within 30 minutes, because lunch is decided fast. We produce Reels in 48 hours so a new offer does not sit waiting. To check your plan, [request a free audit](/en/request/).
 

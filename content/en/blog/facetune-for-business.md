@@ -71,7 +71,7 @@ Choose by task, not by popularity. If the job is "make the photo brighter", Snap
 
 ## From Level Marketing's experience: trust photos and fast video
 
-We are a Tashkent marketing agency, 3 years in the market, with 25+ specialists in targeting, SMM, video and analytics, and more than 50 projects. Experts and personal brands are one of the niches we know best: we have worked with 5+ such projects, and you can read the public case at [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/).
+We are a Tashkent marketing agency, 3 years in the market, with 25+ specialists in targeting, SMM, video and analytics, and more than 200 projects. Experts and personal brands are one of the niches we know best: we have worked with 5+ such projects, and you can read the public case at [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/).
 
 What we learned about faces on camera is practical, not cosmetic:
 

@@ -41,7 +41,7 @@ If a customer pays for a 12,000,000 soum purchase at 1,000,000 a month, the sell
 
 ## From Level Marketing's experience: ad money today, return later
 
-Money has a time dimension in marketing as well. Ad spend leaves today while a customer may pay weeks later. We are a marketing agency in Tashkent, three years old with more than 50 projects. Across our ad accounts the average lead cost is $1.89 in B2B and manufacturing and $2.02 in real estate; this is the price of an enquiry, not of a sale.
+Money has a time dimension in marketing as well. Ad spend leaves today while a customer may pay weeks later. We are a marketing agency in Tashkent, three years old with more than 200 projects. Across our ad accounts the average lead cost is $1.89 in B2B and manufacturing and $2.02 in real estate; this is the price of an enquiry, not of a sale.
 
 We advise recording for each channel not only lead cost but the days until the money returns: a fast-returning channel can be better for cash even if it looks dearer. A [free audit](/en/request/) can help analyse it.
 

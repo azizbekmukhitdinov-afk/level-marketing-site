@@ -50,7 +50,7 @@ Here the AI only simplifies the text you give it. The rule and the rate come fro
 
 ## From Level Marketing's experience: accounting and business services
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: more than 50 projects and over $700 000 of Meta ad budgets. In legal, accounting and other business services we have worked with more than 5 projects. We do not quote numbers for this niche, only experience.
+Level Marketing is a marketing agency in Tashkent, 3 years old: more than 200 projects and over $700 000 of Meta ad budgets. In legal, accounting and other business services we have worked with more than 5 projects. We do not quote numbers for this niche, only experience.
 
 A practical rule from that: an accounting service is sold not as a service but as peace of mind, so the client must feel there will be no surprises in the filings. Showing order in your internal processes is therefore marketing too: a firm with a month-close checklist looks more reliable.
 

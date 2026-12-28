@@ -47,7 +47,7 @@ Input: "How much is a kitchen?" Facts: the price per metre is given after measur
 
 ## From Level Marketing's experience: calls and leads
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. We also work to a 30-minute reply to a lead.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. We also work to a 30-minute reply to a lead.
 
 The practical lesson is to start with control. A system answering "who has not been answered?" and "which call ended without a next step?" is often more useful than a bot that writes nice texts. Treat an AI score as a reason to talk, not a verdict. To see together where leads are lost, [request a free audit](/en/request/).
 

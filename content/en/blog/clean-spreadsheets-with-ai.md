@@ -77,7 +77,7 @@ You do not always need AI. Google Sheets has Data → Data cleanup for removing 
 
 ## From Level Marketing's experience: a clean base keeps leads
 
-We are a marketing agency in Tashkent with more than 25 specialists (ads, SMM, video, analytics) and over 50 projects behind us. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call. Reminders like that only work with an orderly database: if one person is stored with two different numbers, their history splits in two.
+We are a marketing agency in Tashkent with more than 25 specialists (ads, SMM, video, analytics) and over 200 projects behind us. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call. Reminders like that only work with an orderly database: if one person is stored with two different numbers, their history splits in two.
 
 Our advice: write down one phone format as a team rule and check it when a lead arrives. Convert numbers from ad forms into the same shape so enquiries are not counted twice.
 

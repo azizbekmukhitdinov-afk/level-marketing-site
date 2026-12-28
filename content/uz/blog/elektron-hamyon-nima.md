@@ -45,7 +45,7 @@ Komissiya shartnomaga bog‘liq. Shartli misol: komissiya 1 foiz bo‘lsa, 8 000
 
 ## Level Marketing tajribasi: to‘lov oson bo‘lsa, ariza sotuvga yaqinlashadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha, jamoada 25 dan ortiq mutaxassis. Reklama bizga ariza olib keladi, lekin odam to‘lashga qiynalsa, ariza yo‘qolishi mumkin. Shuning uchun maslahatimiz: avans uchun havola yoki QR kodni oldindan tayyorlab qo‘ying va menejer uni suhbat paytida yubora olsin.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 200 dan ortiq loyiha, jamoada 25 dan ortiq mutaxassis. Reklama bizga ariza olib keladi, lekin odam to‘lashga qiynalsa, ariza yo‘qolishi mumkin. Shuning uchun maslahatimiz: avans uchun havola yoki QR kodni oldindan tayyorlab qo‘ying va menejer uni suhbat paytida yubora olsin.
 
 Ta’lim yo‘nalishida kabinetlarimizdagi o‘rtacha ariza narxi $1,59, bepul sinov darsi kabi birinchi qadam esa arizani bir necha baravar arzonlashtiradi. Bepul qadamdan keyin to‘lovga o‘tish ham sodda bo‘lsin. Arizaga 30 daqiqa ichida javob berishga harakat qiling. Sotuv yo‘lingizdagi to‘siqlarni birga ko‘rish uchun [bepul auditga yoziling](/ariza/). Menejerlar uchun to‘lov havolasi va qisqa tushuntirish matnini bitta joyda saqlang.
 

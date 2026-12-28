@@ -56,7 +56,7 @@ What an agent is and where it is risky: [AI agents for business](/en/blog/ai-age
 
 ## From Level Marketing's experience: what a task system solves
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (target, SMM, video, analytics), 30+ brands, more than 50 projects.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (target, SMM, video, analytics), 30+ brands, more than 200 projects.
 
 Whether to add AI to a task manager is a question for a team that tracks dozens of items a day. In our experience AI does not cure chaos, it only speeds a process up. The process has to exist first: we work with a client in 6 steps, brief and "point A", strategy (plan vs actual), content, launch, optimisation, report and "point B". Each step has a task and an owner.
 

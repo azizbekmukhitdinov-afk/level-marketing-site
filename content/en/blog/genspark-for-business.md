@@ -57,7 +57,7 @@ Rule: run 3–5 tasks on Free first and write down the consumption, then pick a 
 
 ## From Level Marketing's experience: how we check an agent's output
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts.
 
 We are curious about AI agents but do not trust them blindly. Our work with a client has 6 steps: brief and "point A", strategy (plan vs actual), content, launch, optimisation, report and "point B". A tool like Genspark fits at most step one (research) and the content draft; the numbers for strategy and the report are taken by a person from the ad account.
 

@@ -57,7 +57,7 @@ This is not a bank offer. The table helps you ask the right questions: what is t
 
 ## From Level Marketing's experience: turning a finance term into plain language
 
-Level Marketing is a marketing agency in Tashkent: three years on the market, more than 50 projects and over 25 specialists. Our clients have included more than five companies in legal, accounting and business services. Islamic finance products are new to many people, so our advice is to open an ad with a situation, not with the term. Instead of "we offer murabaha", say "the bank buys the equipment, you pay for it in instalments, and the markup is known in advance".
+Level Marketing is a marketing agency in Tashkent: three years on the market, more than 200 projects and over 25 specialists. Our clients have included more than five companies in legal, accounting and business services. Islamic finance products are new to many people, so our advice is to open an ad with a situation, not with the term. Instead of "we offer murabaha", say "the bank buys the equipment, you pay for it in instalments, and the markup is known in advance".
 
 Do not use religious feelings as a pressure tool, and do not promise compliance that nobody has confirmed. Give every product one simple table: what the client receives, what they pay and when ownership passes. Managers should have written answers to common questions, and every enquiry deserves a reply within 30 minutes. We can review your ads and landing page in a [free audit](/en/request/).
 

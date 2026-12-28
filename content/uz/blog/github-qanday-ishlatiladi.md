@@ -122,7 +122,7 @@ Parol, token va `.env` fayllarini repozitoriyga qo‘shmang. Ularni `.gitignore`
 
 ## Level Marketing tajribasi: kod topshirilganda nimani yozib olamiz
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyihani bajardik. Reklama kampaniyasi qanchalik yaxshi bo‘lmasin, ariza keladigan sahifa ishlamasa, byudjet behuda ketadi. Shuning uchun sayt yoki bot buyurtma qilayotgan tadbirkorga maslahatimiz: kodni «dasturchida» emas, biznes nazoratidagi joyda saqlang.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyihani bajardik. Reklama kampaniyasi qanchalik yaxshi bo‘lmasin, ariza keladigan sahifa ishlamasa, byudjet behuda ketadi. Shuning uchun sayt yoki bot buyurtma qilayotgan tadbirkorga maslahatimiz: kodni «dasturchida» emas, biznes nazoratidagi joyda saqlang.
 
 Amalda to‘rt savolni shartnomadan oldin yozib qo‘ying:
 

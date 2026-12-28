@@ -62,7 +62,7 @@ O‘z holatingizni hisoblash uchun uchta son oling: oyiga nechta uchrashuv bor, 
 
 ## Level Marketing tajribasi: suhbat yozuvi sotuvga qanday ta’sir qiladi
 
-Level Marketing uch yildan beri Toshkentda ishlaydigan marketing agentligi: 30 dan ortiq brend bizga ishongan, 50 dan ortiq loyiha qilganmiz, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz.
+Level Marketing uch yildan beri Toshkentda ishlaydigan marketing agentligi: 30 dan ortiq brend bizga ishongan, 200 dan ortiq loyiha qilganmiz, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz.
 
 Sotuv suhbatlari bo‘yicha amaliy tajribamiz:
 

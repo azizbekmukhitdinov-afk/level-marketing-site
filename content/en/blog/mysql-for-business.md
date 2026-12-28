@@ -92,7 +92,7 @@ Rules: run only `SELECT` queries; check the result against a number you already 
 
 ## From Level Marketing's experience: why the database decides the quality of leads
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists. We have managed more than $700,000 of ad budgets across 50+ projects, and every one of them ends the same way: a lead from an ad lands in a table, and what happens to that row decides whether the budget paid off.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists. We have managed more than $700,000 of ad budgets across 200+ projects, and every one of them ends the same way: a lead from an ad lands in a table, and what happens to that row decides whether the budget paid off.
 
 That is why a lead deserves a reply within 30 minutes, and why our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. A reminder like that is possible only when each lead is a clean row with a status. For you the practical conclusions are these:
 

@@ -54,7 +54,7 @@ Belgini 32 piksel kvadratda ko‘ring: profil rasmida shunday ko‘rinadi. Oq-qo
 
 ## Level Marketing tajribasi: logotip — faqat boshlanishi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qilganmiz. Reklama kabinetlarimiz bo‘yicha ta’lim va mebel kabi turli nishalarda lid narxi sezilarli farq qiladi: ta’limda o‘rtacha 1,59 dollar, mebel va interyerda 4,39 dollar (Meta lid-formalari). Bu reklama ko‘rsatkichi, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 200 dan ortiq loyiha qilganmiz. Reklama kabinetlarimiz bo‘yicha ta’lim va mebel kabi turli nishalarda lid narxi sezilarli farq qiladi: ta’limda o‘rtacha 1,59 dollar, mebel va interyerda 4,39 dollar (Meta lid-formalari). Bu reklama ko‘rsatkichi, sotuv emas.
 
 Maslahatimiz: logotipga oylar sarflamang — mijoz sizni taklif, narx va javob tezligi bo‘yicha ham baholaydi. Avval ko‘rinadigan va o‘qiladigan belgi qiling, keyin reklama va sahifada sinang. Brend va reklamani birga ko‘rish uchun [bepul auditga ariza](/ariza/) qoldiring.
 

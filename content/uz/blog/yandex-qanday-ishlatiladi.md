@@ -103,7 +103,7 @@ Yo‘lovchi ilovasi bilan haydovchilik boshqa narsa. Haydovchi va kuryerlar Yand
 
 ## Level Marketing tajribasi: xaritadagi qidiruv ham sotuv eshigi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Biz reklamaning o‘zi bilan emas, odam reklamani ko‘rgach nima qilishi bilan ham shug‘ullanamiz, chunki mijoz sizni ko‘pincha yana bir marta qidiruvdan tekshiradi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Biz reklamaning o‘zi bilan emas, odam reklamani ko‘rgach nima qilishi bilan ham shug‘ullanamiz, chunki mijoz sizni ko‘pincha yana bir marta qidiruvdan tekshiradi.
 
 Amaliy maslahatimiz: Yandex va Google xaritalaridagi kartochkangizni oyda bir marta o‘zingiz qidiruvdan tekshiring. To‘rtta savol: nom Instagram’dagi bilan bir xilmi, telefon javob beradimi, ish vaqti to‘g‘rimi, oxirgi sharhga javob yozilganmi. Kartochkadagi raqamni xodimning shaxsiy telefoniga bog‘lamang va qo‘ng‘iroqqa javob berish tartibini kelishib qo‘ying. Bizning o‘z ish qoidamiz: lidga 30 daqiqa ichida javob berish; CRM’imizdagi AI yordamchi qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
 

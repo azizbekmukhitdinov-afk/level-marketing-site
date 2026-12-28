@@ -103,7 +103,7 @@ Kompyuterda tezlashtiradigan yorliqlar ([rasmiy ro‘yxat](https://support.atlas
 
 ## Level Marketing tajribasi: ustunlarni ish bosqichlaridan tuzing
 
-Level Marketing agentligida (Toshkent, 3 yil) target, SMM, video va analitika bo‘yicha 25 dan ortiq odam ishlaydi, ortimizda 50 dan ortiq loyiha. Ishimiz 6 qadamdan iborat: brif (boshlang‘ich nuqta), strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Kanban doskasini shu mantiq bilan qurishni maslahat beramiz: ustun — bo‘lim yoki odam nomi emas, ishning navbatdagi holati.
+Level Marketing agentligida (Toshkent, 3 yil) target, SMM, video va analitika bo‘yicha 25 dan ortiq odam ishlaydi, ortimizda 200 dan ortiq loyiha. Ishimiz 6 qadamdan iborat: brif (boshlang‘ich nuqta), strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Kanban doskasini shu mantiq bilan qurishni maslahat beramiz: ustun — bo‘lim yoki odam nomi emas, ishning navbatdagi holati.
 
 Marketing ishlari uchun shunday boshlash mumkin:
 

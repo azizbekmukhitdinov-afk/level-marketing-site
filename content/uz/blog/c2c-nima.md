@@ -61,7 +61,7 @@ Bitta keraksiz buyumni sotish — xususiy savdo. Tovarni sotib olib, muntazam qa
 
 ## Level Marketing tajribasi: e’londan sahifaga o‘tganda nima o‘zgaradi
 
-Level Marketing Toshkentdagi 3 yillik marketing agentligi, Telegramda onlayn kurslar auditoriyasini yig‘ish kabi loyihalarda ham ishlaganmiz va portfelimizda 50 dan ortiq loyiha bor. Uy sharoitida boshlagan sotuvchi ko‘pincha bitta savolga duch keladi: e’lon bilan kelgan odam bir marta oladi, sahifa esa qayta keladi.
+Level Marketing Toshkentdagi 3 yillik marketing agentligi, Telegramda onlayn kurslar auditoriyasini yig‘ish kabi loyihalarda ham ishlaganmiz va portfelimizda 200 dan ortiq loyiha bor. Uy sharoitida boshlagan sotuvchi ko‘pincha bitta savolga duch keladi: e’lon bilan kelgan odam bir marta oladi, sahifa esa qayta keladi.
 
 Maslahatimiz: C2C dan kichik brendga o‘tayotganda avval uch narsani yig‘ing — sifatli surat, takrorlanadigan javoblar va mijozlar ro‘yxati. Reklamani shundan keyin qo‘shing; biz lidga 30 daqiqa ichida javob berish qoidasiga amal qilamiz, sizga ham sekin javob berish o‘rniga avtomatik salom va ish vaqtini yozishni tavsiya qilamiz. Telegramda auditoriya yig‘ish namunasi [onlayn kurslar keysida](/blog/keys-onlayn-kurs-telegram-auditoriya/). Sahifangizni [bepul auditda](/ariza/) ko‘rib beramiz.
 

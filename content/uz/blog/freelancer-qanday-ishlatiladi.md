@@ -116,7 +116,7 @@ Buyurtmachi uchun esa eslatma: rasmiy [FAQ](https://www.freelancer.com/faq/topic
 
 ## Level Marketing tajribasi: ijrochi yollaganda nimaga qaraymiz
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Frilanserga buyurtma berasizmi yoki o‘zingiz buyurtma olasizmi, muammo ko‘pincha bitta joyda boshlanadi: vazifa «chiroyli qilib bering» darajasida qoladi.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Frilanserga buyurtma berasizmi yoki o‘zingiz buyurtma olasizmi, muammo ko‘pincha bitta joyda boshlanadi: vazifa «chiroyli qilib bering» darajasida qoladi.
 
 Jarayonimiz brif va boshlang‘ich nuqtadan boshlanadi, keyin reja, ish, ishga tushirish, yaxshilash va hisobot keladi. Birjada ham shu tartib ishlaydi. Taklif yuborishdan oldin uch narsani so‘rang: natija nima bilan o‘lchanadi, qaysi materiallar tayyor, kim va qachon tasdiqlaydi.
 

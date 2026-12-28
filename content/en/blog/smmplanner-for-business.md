@@ -63,7 +63,7 @@ Cost (illustrative): the Starter plan covers 3 accounts. Billed yearly, 660 ₽ 
 
 ## From Level Marketing's experience: what the post sells matters more than the schedule
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (target, SMM, video, analytics), 30+ brands trust us, more than 50 projects and over $700,000 of ad budgets managed.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (target, SMM, video, analytics), 30+ brands trust us, more than 200 projects and over $700,000 of ad budgets managed.
 
 A calendar does not decide what goes into the feed, so three rules from practice:
 

@@ -51,7 +51,7 @@ Figures come from [Unity's pricing page](https://unity.com/products/pricing-upda
 
 ## From Level Marketing's experience: when a game helps advertising
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 50 projects behind it. A game or 3D showroom does not bring customers by itself: someone has to reach it first and then leave a request.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 200 projects behind it. A game or 3D showroom does not bring customers by itself: someone has to reach it first and then leave a request.
 
 In education, lead-form leads across our ad accounts average USD 1.59, and USD 1.27 in Tashkent; a free first step such as a trial lesson makes leads several times cheaper. A training centre teaching Unity can apply this: instead of selling the whole course at once, offer one free class called "build your first game". Reply to every enquiry within 30 minutes so interest does not fade.
 

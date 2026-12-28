@@ -52,7 +52,7 @@ Interfeys tili inglizcha; o‘zbek tilini qo‘llab-quvvatlashi haqida rasmiy ma
 
 ## Level Marketing tajribasi: ilova yasashdan oldin A nuqtasini yozing
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $700 000 dan ortiq reklama byudjeti bor. Reklama bilan ishlaganda bir narsani ko‘p ko‘ramiz: vosita emas, jarayon ishlamaydi.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 200 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $700 000 dan ortiq reklama byudjeti bor. Reklama bilan ishlaganda bir narsani ko‘p ko‘ramiz: vosita emas, jarayon ishlamaydi.
 
 Reklama loyihasini biz 6 qadamda yuritamiz: brif va A nuqtasi, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqtasi. Xuddi shu mantiq ichki ilovaga to‘g‘ri keladi. Ilova yasashdan oldin A nuqtasini raqam bilan yozing: «hozir ombor qoldig‘ini tekshirish kuniga 40 daqiqa oladi» yoki «tashrif natijalari 3 kunda kechikadi». B nuqtasi bo‘lmasa, ilova chiroyli, lekin foydasiz bo‘ladi.
 

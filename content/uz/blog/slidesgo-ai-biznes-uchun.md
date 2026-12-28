@@ -54,7 +54,7 @@ Oddiy qoida: shablon dizayni Slidesgo’dan, matn esa sizdan. Dizayn tilga bog�
 
 ## Level Marketing tajribasi: taqdimot dizayni va savdo
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Har oy mijozga hisobotni ofisida shaxsan taqdim etamiz, shuning uchun taqdimot materiali biz uchun ish quroli.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Har oy mijozga hisobotni ofisida shaxsan taqdim etamiz, shuning uchun taqdimot materiali biz uchun ish quroli.
 
 Bizning qoidalarimiz:
 

@@ -48,7 +48,7 @@ Qonunning 9-moddasi ayrim holatlarni majburiy qiladi: masalan, bir kreditorga to
 
 ## Level Marketing tajribasi: sotuv pasayishini vaqtida ko‘rish
 
-Ko‘p korxonada pul muammosi reklamadan emas, kuzatuv yo‘qligidan boshlanadi: lid keladi, javob berilmaydi, mijoz ketadi. Level Marketing — Toshkent marketing agentligi; 50 dan ortiq loyiha tajribamiz bor. Bizning CRM’da AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlar haqida jamoaga eslatadi. Bu bankrotlikni hal qiladigan vosita emas, ammo sotuv yo‘qolayotgan joyni tez ko‘rsatadi.
+Ko‘p korxonada pul muammosi reklamadan emas, kuzatuv yo‘qligidan boshlanadi: lid keladi, javob berilmaydi, mijoz ketadi. Level Marketing — Toshkent marketing agentligi; 200 dan ortiq loyiha tajribamiz bor. Bizning CRM’da AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlar haqida jamoaga eslatadi. Bu bankrotlikni hal qiladigan vosita emas, ammo sotuv yo‘qolayotgan joyni tez ko‘rsatadi.
 
 Tadbirkorga maslahat: har hafta uchta raqamni bir varaqda yuriting — yangi lidlar soni, javob berilmaganlari va 30 kun ichida kutilayotgan to‘lovlar. Reklama bo‘yicha oylik hisobotda ham reja bilan haqiqatni yonma-yon qo‘ying. Sotuv zanjirini ko‘rib berishimiz uchun [bepul auditga ariza qoldiring](/ariza/).
 

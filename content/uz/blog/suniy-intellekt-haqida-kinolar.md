@@ -59,7 +59,7 @@ Kino AI’ni dramatik qilish uchun soddalashtiradi. Tadbirkor bu xatolarni bilsa
 
 ## Level Marketing tajribasi: filmdagi qo‘rquv va ish stolidagi AI
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqargan jamoa. Biz AI haqida kinolar emas, raqamlar bilan gaplashamiz, shuning uchun kinodagi «mashina hamma narsani hal qiladi» tasviriga amaliyotdan javob beramiz.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqargan jamoa. Biz AI haqida kinolar emas, raqamlar bilan gaplashamiz, shuning uchun kinodagi «mashina hamma narsani hal qiladi» tasviriga amaliyotdan javob beramiz.
 
 Birinchi dalil: biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girdik va ularning e’tibor ushlab qolishi (hook rate, hold rate) hamda lid narxini solishtirdik. Birinchi jumla va video davomiyligi haqidagi qoidalarimiz shundan chiqqan. Qoida: AI katta hajmni o‘qiydi, lekin «bu natijadan nima qilamiz» degan qarorni siz qabul qilasiz.
 

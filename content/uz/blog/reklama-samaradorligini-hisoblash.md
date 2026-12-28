@@ -70,7 +70,7 @@ Quyidagi ustunlarni Google Sheets yoki oddiy jadvalga ko‘chiring: sana, kanal,
 
 ## Level Marketing tajribasi: hisobni CRM bilan yopish
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi; 50 dan ortiq loyiha va oylik hisobotni mijoz ofisida topshirish tartibimiz bor. Ishimiz brif, strategiya, kontent, ishga tushirish, optimallashtirish va yakuniy hisobot bosqichlaridan iborat: hisobotda reja bilan haqiqiy natija yonma-yon turadi.
+Level Marketing Toshkentda 3 yildan beri ishlaydi; 200 dan ortiq loyiha va oylik hisobotni mijoz ofisida topshirish tartibimiz bor. Ishimiz brif, strategiya, kontent, ishga tushirish, optimallashtirish va yakuniy hisobot bosqichlaridan iborat: hisobotda reja bilan haqiqiy natija yonma-yon turadi.
 
 Maslahatimiz: kabinetdagi arizalar bilan CRM’dagi sotuvni bir jadvalda birlashtiring, aks holda arzon lekin yaroqsiz ariza «yaxshi» ko‘rinadi. O‘z CRM tizimimizda qo‘ng‘iroq qilinmagan arizalar jamoaga eslatiladi. Arizaga 30 daqiqa ichida javob berishga harakat qiling. Kabinetlarimizda o‘rtacha ariza narxi elektron va asbob do‘konlarida 0,39 dollar, mebelda 4,39 dollar atrofida — samaradorlikni sohadan tashqarida baholab bo‘lmaydi. Hisobingizni [bepul auditda](/ariza/) tekshiramiz.
 

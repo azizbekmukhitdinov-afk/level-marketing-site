@@ -79,7 +79,7 @@ To‘y mavsumi, mijoz oqimi va tavsiyalar haqida batafsil [to‘y fotografi mark
 
 ## Level Marketing tajribasi: kontent-reja natijaga qanday bog‘lanadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 50 dan ortiq loyiha, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika). Kontent bilan ishlash tajribamizdan fotograf uchun to‘rtta qoida chiqadi.
+Level Marketing — Toshkentdagi marketing agentligi: 200 dan ortiq loyiha, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika). Kontent bilan ishlash tajribamizdan fotograf uchun to‘rtta qoida chiqadi.
 
 Birinchi: Reels ishlab chiqarishda tezlik muhim. Bizda Reels 48 soat ichida tayyorlanadi; bunday tezlik uchun mavzu oldindan ma’lum bo‘lishi kerak, syomka kuni esa g‘oya qidirilmasligi lozim. Fotografga ham shu mos: haftada bir marta mavzularni yozib qo‘ying, syomka kuni esa faqat kadrni oling.
 

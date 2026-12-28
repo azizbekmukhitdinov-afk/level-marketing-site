@@ -65,7 +65,7 @@ Takeaway: do not draw the label clean straight away. Make 3 quick sketches and l
 
 ## From Level Marketing's experience: how a pretty picture connects to a sale
 
-Level Marketing is a marketing agency in Tashkent: 3 years in the market, 30+ brands trust us, and we have delivered more than 50 projects. Our work follows 6 steps: brief and "point A", strategy (plan versus actual), content, launch, optimisation and a report, that is "point B".
+Level Marketing is a marketing agency in Tashkent: 3 years in the market, 30+ brands trust us, and we have delivered more than 200 projects. Our work follows 6 steps: brief and "point A", strategy (plan versus actual), content, launch, optimisation and a report, that is "point B".
 
 An illustration belongs to the content step of this chain, but it should start after the brief and the strategy. The rule that follows: first write down who the picture is for and what action it calls for, and only then draw.
 

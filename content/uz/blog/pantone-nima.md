@@ -62,7 +62,7 @@ Spot bo‘yoq qo‘shimcha tayyorgarlik talab qiladi, shuning uchun kichik tiraj
 
 ## Level Marketing tajribasi: rang ekran va bosmada bir xilmi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, bizga 30 dan ortiq brend ishonadi va portfelimizda 50 dan ortiq loyiha bor. Ishimiz olti bosqichdan iborat: brif, strategiya, kontent, ishga tushirish, optimizatsiya va hisobot.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, bizga 30 dan ortiq brend ishonadi va portfelimizda 200 dan ortiq loyiha bor. Ishimiz olti bosqichdan iborat: brif, strategiya, kontent, ishga tushirish, optimizatsiya va hisobot.
 
 Maslahatimiz: brend ranglarini birinchi bosqichda, ya’ni brifdayoq so‘rang va yozib qo‘ying. Mijozda faqat rasmdagi logotip bo‘lib, kodlari bo‘lmasa, har bir ijrochi rangni ko‘z bilan tanlaydi va oylar davomida farq yig‘iladi. Reklama va ijtimoiy tarmoqlar ekranda, ya’ni RGB yoki HEX da ishlaydi; qadoq va vitrina esa bosmada. Ikkalasining qiymatlari bitta hujjatda turishi kerak. Yangi pudratchi qo‘shilganda unga logotip bilan birga shu hujjatni yuboring: rang haqidagi savollar va qayta bosishlar ancha kamayadi. Tiraj buyurtmasidan oldin shu hujjatni yana bir ko‘zdan kechirish ham foydali odat.
 

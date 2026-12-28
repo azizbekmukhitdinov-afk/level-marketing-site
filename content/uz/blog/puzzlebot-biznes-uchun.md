@@ -73,7 +73,7 @@ Ma’lumotni CRM’ga qanday uzatish: [Telegram va CRM integratsiyasi](/blog/tel
 
 ## Level Marketing tajribasi: o‘quv markaz uchun bot lid narxini emas, javob tezligini tuzatadi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Bot haqida gap ketganda, biz avvalo lid tezligini hisobga olamiz: bizda lidga javob 30 daqiqa ichida berilishi qoida.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Bot haqida gap ketganda, biz avvalo lid tezligini hisobga olamiz: bizda lidga javob 30 daqiqa ichida berilishi qoida.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari, 2026-yil noyabrgacha) ta’lim sohasida 25 dan ortiq loyiha, taxminan $146 000 sarf va taxminan 92 000 lid bor. Bu reklama raqamlari, sotuv emas.
 

@@ -56,7 +56,7 @@ According to the [my.gov.uz service](https://my.gov.uz/uz/service/58), registeri
 
 ## From Level Marketing's experience: capital follows the plan
 
-Level Marketing is a Tashkent marketing agency, three years old, with more than 25 specialists, over 50 projects and more than 30 brands. We have worked with more than 5 businesses in legal, accounting and business services. We start with a brief and point A, build a plan-versus-actual strategy and finish with a point B report.
+Level Marketing is a Tashkent marketing agency, three years old, with more than 25 specialists, over 200 projects and more than 30 brands. We have worked with more than 5 businesses in legal, accounting and business services. We start with a brief and point A, build a plan-versus-actual strategy and finish with a point B report.
 
 Advice: before raising capital, show in a plan-versus-actual table what the money is for, advertising budget included. When participants see figures as they vote, there are fewer arguments later. To go through ad spending, [request a free audit](/en/request/).
 

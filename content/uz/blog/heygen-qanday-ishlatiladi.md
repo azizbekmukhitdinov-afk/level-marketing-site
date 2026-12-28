@@ -85,7 +85,7 @@ Narxni ssenariyga yozmang: u o‘zgarsa, butun videoni qayta yasaysiz.
 
 ## Level Marketing tajribasi: avatardan oldin birinchi 3 soniya
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; jamoada 25 dan ortiq mutaxassis bor, 50 dan ko‘p loyiha qilganmiz. Reklama videolarini tayyorlashda bizga eng ko‘p dars bergan narsa o‘z arxivimiz bo‘ldi: taxminan 3 000 ta reklama rolikni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; jamoada 25 dan ortiq mutaxassis bor, 200 dan ko‘p loyiha qilganmiz. Reklama videolarini tayyorlashda bizga eng ko‘p dars bergan narsa o‘z arxivimiz bo‘ldi: taxminan 3 000 ta reklama rolikni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz.
 
 Shundan kelib chiqib, HeyGen bilan ishlaydigan tadbirkorga maslahatimiz bunday. Birinchi sahnada brend nomi yoki salomlashish emas, mijozning muammosi turishi kerak. Avatar qanchalik tabiiy bo‘lmasin, zerikarli boshlanishni qutqarmaydi. Shuning uchun avval bitta matnning ikki xil kirish qismini yasang va reklamada solishtiring — bir xil auditoriya, bir xil byudjet bilan.
 

@@ -50,7 +50,7 @@ Ijara va boshqa doimiy xarajat oyiga 12 000 000 so‘m bo‘lsa, zararsizlik uch
 
 ## Level Marketing tajribasi: ota-onalar reklamasi
 
-Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis bilan 50 dan ziyod loyihada ishlagan. Ta’lim yo‘nalishidagi reklama kabinetlarimiz bo‘yicha lid-forma arizasi o‘rtacha $1,59 ga tushgan, Toshkentda $1,27, viloyatlarda $2,13. Bu raqamlarga kurslar va o‘quv markazlari kiradi, raqs studiyasi uchun aniq ko‘rsatkich emas.
+Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis bilan 200 dan ziyod loyihada ishlagan. Ta’lim yo‘nalishidagi reklama kabinetlarimiz bo‘yicha lid-forma arizasi o‘rtacha $1,59 ga tushgan, Toshkentda $1,27, viloyatlarda $2,13. Bu raqamlarga kurslar va o‘quv markazlari kiradi, raqs studiyasi uchun aniq ko‘rsatkich emas.
 
 Bizning kuzatuvimizda bepul birinchi qadam — sinov darsi yoki master-klass — arizani bir necha barobar arzonlashtiradi. Shuning uchun «oylik abonement» o‘rniga «bepul ochiq dars, shanba 11:00» deb e’lon qiling. Reklama ota-onaga qaratilsin: bola nima o‘rganadi, kim o‘rgatadi, dars qachon va uyga qancha yaqin. Arizaga 30 daqiqada javob bering. Studiyangiz rejasini birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

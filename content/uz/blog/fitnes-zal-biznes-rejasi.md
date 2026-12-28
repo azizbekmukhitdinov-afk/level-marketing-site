@@ -55,7 +55,7 @@ Zararsizlik: har a’zodan soliqdan keyin 346 500 so‘m qoladi, demak 156 a’z
 
 ## Level Marketing tajribasi: geografiya va birinchi javob
 
-Level Marketing — Toshkentdagi 3 yillik agentlik; 50 dan ortiq loyiha va 700 ming dollardan ko‘proq reklama byudjetini boshqarganmiz. Sport zali uchun o‘rtacha ariza narximiz yo‘q, shuning uchun rejaga chetdan raqam qo‘ymang. Ko‘p nishalarda kabinetlarimiz bo‘yicha faqat Toshkentga qaratilgan auditoriya butun mamlakatga qaraganda qimmatroq chiqadi, lekin zal a’zosi yaqin atrofdan keladi: radiusni tor oling va natijani o‘zingiz solishtiring. Yana ikkita qoidamiz: arizaga 30 daqiqa ichida javob berish va video hook’larini sinash — 3 000 ga yaqin o‘z reklama videolarimizni tahlil qilganmiz, ulardan hook va davomiylik qoidalarini oldik. Rejaga har oy 2–3 xil video sinovini yozib qo‘ying. Ochilishgacha sotuv rejangizni ko‘rib chiqishni istasangiz, [bepul audit so‘rang](/ariza/).
+Level Marketing — Toshkentdagi 3 yillik agentlik; 200 dan ortiq loyiha va 700 ming dollardan ko‘proq reklama byudjetini boshqarganmiz. Sport zali uchun o‘rtacha ariza narximiz yo‘q, shuning uchun rejaga chetdan raqam qo‘ymang. Ko‘p nishalarda kabinetlarimiz bo‘yicha faqat Toshkentga qaratilgan auditoriya butun mamlakatga qaraganda qimmatroq chiqadi, lekin zal a’zosi yaqin atrofdan keladi: radiusni tor oling va natijani o‘zingiz solishtiring. Yana ikkita qoidamiz: arizaga 30 daqiqa ichida javob berish va video hook’larini sinash — 3 000 ga yaqin o‘z reklama videolarimizni tahlil qilganmiz, ulardan hook va davomiylik qoidalarini oldik. Rejaga har oy 2–3 xil video sinovini yozib qo‘ying. Ochilishgacha sotuv rejangizni ko‘rib chiqishni istasangiz, [bepul audit so‘rang](/ariza/).
 
 ## Ochilishgacha abonement sotish
 

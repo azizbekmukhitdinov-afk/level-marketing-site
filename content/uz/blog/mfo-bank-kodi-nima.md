@@ -70,7 +70,7 @@ To‘lov bank tekshiruvida to‘xtashi, qaytarilishi yoki kechikishi mumkin. Pul
 
 ## Level Marketing tajribasi: rekvizit ham mijozga xizmat qismi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyihada qatnashganmiz. Ariza kelgandan to‘lovgacha bo‘lgan yo‘lni qisqa qilish reklamaning davomi, deb hisoblaymiz. Mijoz «rekvizit yuboring» desa, menejer uni yarim kun qidirmasligi kerak.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 200 dan ortiq loyihada qatnashganmiz. Ariza kelgandan to‘lovgacha bo‘lgan yo‘lni qisqa qilish reklamaning davomi, deb hisoblaymiz. Mijoz «rekvizit yuboring» desa, menejer uni yarim kun qidirmasligi kerak.
 
 Maslahatimiz: rekvizit varag‘i, taklif va narx ro‘yxati bitta umumiy papkada tursin, yangi arizaga esa 30 daqiqa ichida javob bering — bu o‘zimiz rioya qiladigan qoida. Kabinetlarimizda ishlab chiqarish va B2B yo‘nalishida bitta reklama arizasi o‘rtacha $1,89 turadi; javobsiz qolgan har bir ariza shu pulni behuda qiladi. Arizadan to‘lovgacha zanjiringizni tekshirmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/). Hisob yuborilgan sanani mijoz kartochkasiga yozing: to‘lov kechiksa, kim va qachon eslatishi kerakligi aniq bo‘ladi.
 

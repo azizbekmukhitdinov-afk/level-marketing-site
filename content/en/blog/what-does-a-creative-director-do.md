@@ -49,7 +49,7 @@ Now check: can you make 10 videos, 5 posts and one promotion from it? If yes, it
 An [art director](/en/blog/what-does-a-art-director-do/) owns the visuals, a creative director the whole creative meaning. In a small team one person does both.
 
 ## From Level Marketing's experience: testing an idea with lead cost
-Our marketing agency in Tashkent is three years old, more than 30 brands trust us and we have worked on over 50 projects. We transcribed about 3,000 of our own ad videos and compared which openings held attention and what a lead cost. So we advise creative directors to release one idea with at least three hooks: from the problem, from the result and from the price. Guessing the winner in advance is hard, and the ad account shows it. In education campaigns our average lead cost has been around $1.59, and a free first step made leads several times cheaper; that is the price of a form, not of a sale. To see how your idea performs with real offers, [book a free audit](/en/request/).
+Our marketing agency in Tashkent is three years old, more than 30 brands trust us and we have worked on over 200 projects. We transcribed about 3,000 of our own ad videos and compared which openings held attention and what a lead cost. So we advise creative directors to release one idea with at least three hooks: from the problem, from the result and from the price. Guessing the winner in advance is hard, and the ad account shows it. In education campaigns our average lead cost has been around $1.59, and a free first step made leads several times cheaper; that is the price of a form, not of a sale. To see how your idea performs with real offers, [book a free audit](/en/request/).
 
 ## Skills needed
 

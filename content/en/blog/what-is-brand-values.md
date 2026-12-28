@@ -52,7 +52,7 @@ A small workshop in Tashkent chooses "deadline", "open price" and "clean work". 
 
 ## From Level Marketing's experience: promise and process must match
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects in three years. Our way of working includes replying to a lead within 30 minutes and presenting the monthly report in person at the client's office, and a specialist's bonus depends on the client renewing. An AI assistant in our own CRM checks the quality of sales calls and reminds the team about leads with no call.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects in three years. Our way of working includes replying to a lead within 30 minutes and presenting the monthly report in person at the client's office, and a specialist's bonus depends on the client renewing. An AI assistant in our own CRM checks the quality of sales calls and reminds the team about leads with no call.
 
 The practical lesson: when you write a value, set up the process that measures it. "We are fast" is an empty promise if reply time is not recorded. To look at your advertising and processes together, [request a free audit](/en/request/). In a small team this can be a simple sheet showing who replied, when and with what result; what matters is keeping it and reading it weekly.
 

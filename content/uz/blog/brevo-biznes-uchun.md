@@ -85,7 +85,7 @@ Shartli misol (hisob uchun, haqiqiy natija emas). Baza — 2 000 kontakt, bepul 
 
 ## Level Marketing tajribasi: ta’lim markazi uchun baza va xatning o‘rni
 
-Ta’lim markazi uchun email — arizadan keyingi ikkinchi qatlam; birinchisi reklama va tezkor javob. Level Marketing — Toshkentdagi agentlik: 3 yil, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha, Meta kabinetlarida 700 000 $ dan ortiq byudjet.
+Ta’lim markazi uchun email — arizadan keyingi ikkinchi qatlam; birinchisi reklama va tezkor javob. Level Marketing — Toshkentdagi agentlik: 3 yil, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha, Meta kabinetlarida 700 000 $ dan ortiq byudjet.
 
 Ta’lim nishasi bo‘yicha reklama kabinetlarimizdagi o‘rtacha ko‘rsatkichlar (Meta lid-forma reklamalari; bu reklama raqamlari, sotuv emas): o‘rtacha lid narxi 1,59 $, Toshkentda 1,27 $, viloyatlarda 2,13 $; til maktablarida odatda 2–4 $.
 

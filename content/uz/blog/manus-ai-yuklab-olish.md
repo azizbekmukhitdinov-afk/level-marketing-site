@@ -68,7 +68,7 @@ Manus nima ish qila olishi va natijani qanday tekshirish kerakligi [Manus AI nim
 
 ## Level Marketing tajribasi: agentga vazifani qanday berish kerak
 
-Level Marketing Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Biz o‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirib o‘rganganmiz. Undan chiqqan oddiy xulosa: tahlil avval o‘lchanadigan savoldan boshlanadi.
+Level Marketing Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Biz o‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirib o‘rganganmiz. Undan chiqqan oddiy xulosa: tahlil avval o‘lchanadigan savoldan boshlanadi.
 
 Agentga ham shunday maslahat beramiz: «bozorni o‘rgan» emas, «8 ta raqobatchi, narx so‘mda, har biriga havola, topilmasa «topilmadi»» deb yozing. Birinchi sinov uchun mijozlar bazasini emas, ochiq ma’lumotni bering va natijani odam tekshirsin. Reklama va arizalar oqimingizni birga ko‘rib chiqmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

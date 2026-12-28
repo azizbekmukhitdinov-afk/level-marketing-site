@@ -76,7 +76,7 @@ The sum is 400,000 − 310,000 − 20,000 − 60,000 = 10,000 soums. If the cust
 
 ## From Level Marketing's experience: make repeat sales visible
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects; we have managed more than $700,000 of budgets in Meta accounts. We quote no average lead cost for pet food.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects; we have managed more than $700,000 of budgets in Meta accounts. We quote no average lead cost for pet food.
 
 A tip from general practice: do not close the ad calculation at the first order. Record each customer's first purchase date and channel and see how many days pass before the second. Our CRM has an assistant that reminds the team about leads with no call; a small shop can do the same with a table and a weekly call list. Aim to answer questions within 30 minutes, because owners often need food urgently.
 

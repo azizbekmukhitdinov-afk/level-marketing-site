@@ -51,7 +51,7 @@ Shakllarni chuqurroq solishtirish uchun [YaTT yoki MChJ](/blog/yatt-yoki-mchj/),
 
 ## Level Marketing tajribasi: tadbirkorlik turiga qarab mijoz topish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyihada ishlaganmiz. Nishalar bo‘yicha raqamlarimiz farqli, shuning uchun bitta reklama resepti hammaga yaramaydi. Reklama kabinetlarimiz bo‘yicha Meta lid formalarida o‘rtacha lid narxi klinika va tibbiyotda $0,49, ta’limda $1,59, B2B va ishlab chiqarishda $1,89, mebel va interyerda $4,39. Bu reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyihada ishlaganmiz. Nishalar bo‘yicha raqamlarimiz farqli, shuning uchun bitta reklama resepti hammaga yaramaydi. Reklama kabinetlarimiz bo‘yicha Meta lid formalarida o‘rtacha lid narxi klinika va tibbiyotda $0,49, ta’limda $1,59, B2B va ishlab chiqarishda $1,89, mebel va interyerda $4,39. Bu reklama raqamlari, sotuv emas.
 
 Maslahatimiz: ishlab chiqarish va B2B’da forma o‘rniga qo‘ng‘iroq tugmasini sinab ko‘ring — bunday sohada u ko‘pincha yaxshiroq ishlaydi. Ta’limda bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha barobar arzonlashtiradi. Savdoda muddatli to‘lov taklifi lid narxini pasaytirishi mumkin. Byudjetni oshirishdan oldin arizaga kim va qancha vaqtda javob berishini kelishib oling: biz lidga 30 daqiqa ichida javob beramiz va sizga ham cho‘zmaslikni maslahat beramiz. O‘z turingizga mos kanalni [bepul auditda](/ariza/) birga ko‘rib chiqamiz.
 

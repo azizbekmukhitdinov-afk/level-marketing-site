@@ -85,7 +85,7 @@ AI’ga nimani bermaslik kerak: shartnomaning to‘liq matni mijoz nomi, STIR, h
 
 ## Level Marketing tajribasi: yuridik xizmat va ishonch
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25+ mutaxassisimiz bor, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Yuridik, buxgalteriya va biznes xizmatlari sohasida 5 dan ortiq mijoz bilan ishlaganmiz, lekin bu nishada ishonchli lid narxi raqamini keltirmaymiz: ma’lumot yetarli emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25+ mutaxassisimiz bor, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Yuridik, buxgalteriya va biznes xizmatlari sohasida 5 dan ortiq mijoz bilan ishlaganmiz, lekin bu nishada ishonchli lid narxi raqamini keltirmaymiz: ma’lumot yetarli emas.
 
 Shu tajribadan amaliy kuzatuv, bu o‘lchangan statistika emas: yurist yoki yuridik firma xizmatida mijoz arzonlikni emas, ishonchni tanlaydi. Shuning uchun «AI bilan 3 baravar arzon» degan va’da bu yerda ziyon beradi: mijoz xatoning narxini biladi. Ishonch odamning yuzi, tushuntirish va aniq javob bilan quriladi. Yuristlar va shifokorlar uchun shaxsiy brend bo‘yicha ochiq keyslar: [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/). Yurist uchun mijoz topish tizimi: [Yuridik xizmatlar marketingi: yurist uchun ishonch tizimi](/blog/yuridik-xizmatlar-marketing/).
 

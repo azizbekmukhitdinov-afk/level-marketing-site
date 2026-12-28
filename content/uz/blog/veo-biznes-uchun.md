@@ -61,7 +61,7 @@ Taqqoslash uchun, Reels uchun suratga olish xarajati odam, joy va montajga bog�
 
 ## Level Marketing tajribasi: AI video va reklama natijasi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 30+ brend, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Reels’ni 48 soatda tayyorlaymiz va lidga 30 daqiqa ichida javob beramiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 30+ brend, 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Reels’ni 48 soatda tayyorlaymiz va lidga 30 daqiqa ichida javob beramiz.
 
 Biz 3 000 ga yaqin o‘z reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirgan edik. Qoidalarimiz shundan: birinchi soniyalardagi taklif — sahnaning chiroyidan muhimroq. Shuning uchun Omni kabi vositani biz «reklama» emas, «material» deb ko‘ramiz: hook matnini, narx va chaqiruvni inson yozadi, Omni esa B-roll klip yoki fon sahna beradi. Klip reklamaga chiqishidan oldin kichik byudjetda hook va hold bo‘yicha tekshiriladi, qaror shu raqamga qarab olinadi. Mutaxassislarimizning bonusi mijoz hamkorlikni davom ettirishiga bog‘liq, shuning uchun chiroyli video emas, natija muhim.
 

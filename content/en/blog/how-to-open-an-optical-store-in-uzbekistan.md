@@ -49,7 +49,7 @@ Free adjustment, lens cleaning and a case as a gift bring people back. Write the
 
 ## From Level Marketing's experience: attracting customers through testing and repeat visits
 
-Level Marketing is a marketing agency in Tashkent with three years of work, more than 30 brands and 50 projects. We have over 15 medical and clinic projects, and across our ad accounts the average lead cost for clinics is 0.49 US dollars. That is no promise for an optical store, because clinics sell something else.
+Level Marketing is a marketing agency in Tashkent with three years of work, more than 30 brands and 200 projects. We have over 15 medical and clinic projects, and across our ad accounts the average lead cost for clinics is 0.49 US dollars. That is no promise for an optical store, because clinics sell something else.
 
 Our advice: show convenience as well as discounts, such as how measuring works, how many days glasses take and whether adjustment is free. In a short video try frames on different face shapes. We aim to make Reels within 48 hours. Answer questions within 30 minutes. Remind customers when an order is ready and ask consent to remind them about an eye test a year later.
 

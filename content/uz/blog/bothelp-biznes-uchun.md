@@ -74,7 +74,7 @@ CRM bilan bog‘lash (qaysi CRM’lar bilan integratsiya borligini rasmiy saytda
 
 ## Level Marketing tajribasi: voronka reklamadan boshlanadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha, 700 000 dollardan ortiq reklama byudjeti, 25 dan ortiq mutaxassis. Chatbot konstruktori qaysi bo‘lishidan qat’i nazar, bot faqat reklama keltirgan lidni qayta ishlaydi. Boshlang‘ich nuqtani tekshirish tartibi aniq: lid narxi qancha, lidga qancha vaqtda javob beriladi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 200 dan ortiq loyiha, 700 000 dollardan ortiq reklama byudjeti, 25 dan ortiq mutaxassis. Chatbot konstruktori qaysi bo‘lishidan qat’i nazar, bot faqat reklama keltirgan lidni qayta ishlaydi. Boshlang‘ich nuqtani tekshirish tartibi aniq: lid narxi qancha, lidga qancha vaqtda javob beriladi.
 
 Bizning kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari, 2026-yil noyabrgacha):
 

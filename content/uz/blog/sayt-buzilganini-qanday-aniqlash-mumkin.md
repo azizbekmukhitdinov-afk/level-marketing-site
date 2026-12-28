@@ -68,7 +68,7 @@ Dasturchidan hisobot so‘rang: qaysi eshik topildi va qanday yopildi. “Tozala
 
 ## Level Marketing tajribasi: kirishlar kimda ekanini oldindan biling
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, portfelimizda 50 dan ortiq loyiha bor. Loyihani brif va boshlang‘ich nuqtadan boshlaymiz; buzilishga tayyorgarlikda ham boshlang‘ich nuqta kerak. Maslahatimiz: hozir, hammasi joyida turganda, bitta jadval tuzing — domen, xosting, boshqaruv paneli, analitika va reklama kabineti: har birining egasi, mas’ul xodim va oxirgi parol almashtirilgan sana.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, portfelimizda 200 dan ortiq loyiha bor. Loyihani brif va boshlang‘ich nuqtadan boshlaymiz; buzilishga tayyorgarlikda ham boshlang‘ich nuqta kerak. Maslahatimiz: hozir, hammasi joyida turganda, bitta jadval tuzing — domen, xosting, boshqaruv paneli, analitika va reklama kabineti: har birining egasi, mas’ul xodim va oxirgi parol almashtirilgan sana.
 
 Hodisa paytida bu jadval soatlab vaqtni tejaydi. Ikkinchi maslahat: pudratchiga umumiy parol emas, alohida foydalanuvchi bering va ish tugagach o‘chiring. Uchinchisi: sayt orqali reklama ketayotgan bo‘lsa, kim uni to‘xtata olishini oldindan kelishib qo‘ying. Saytdan arizagacha bo‘lgan yo‘lni ko‘rib chiqish uchun [bepul audit so‘rashingiz](/ariza/) mumkin; bu texnik xavfsizlik ekspertizasi emas, marketing auditi.
 

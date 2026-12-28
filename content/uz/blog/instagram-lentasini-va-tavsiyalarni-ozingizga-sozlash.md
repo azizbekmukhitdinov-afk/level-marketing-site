@@ -47,7 +47,7 @@ Masalan, mebel ustasi bir necha kun kulgili video ko‘rib yursa, lentada dizayn
 
 ## Level Marketing tajribasi: lentani raqobat tahlili uchun ham sozlang
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha. O‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook va davomiylik bo‘yicha qoidalar chiqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 200 dan ortiq loyiha. O‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook va davomiylik bo‘yicha qoidalar chiqarganmiz.
 
 Shu ishdan maslahat: ish akkaunti va shaxsiy akkauntni ajrating. Ish akkauntida sohadagi sifatli manbalarni «Favorites» ga qo‘shing, keraksiz mavzuga «Not interested» bosing, shunda lenta sizga g‘oya beradigan joyga aylanadi. Lekin boshqalarning videosini ko‘chirmang: tuzilishni o‘rganing, so‘zni o‘zingiz yozing. Lentadan olgan kuzatuvni haftada bir marta jadvalga yozib boring. Yozuvda uch narsani belgilang: videoning birinchi gapi, davomiyligi va izohlarda nima so‘ralgani. Bir oyda shu yozuvlardan keyingi kontent-reja uchun tayyor savollar to‘plamini olasiz. Sahifangiz bo‘yicha tashqi fikr kerak bo‘lsa, [bepul auditga yoziling](/ariza/).
 

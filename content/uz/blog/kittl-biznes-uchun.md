@@ -64,7 +64,7 @@ Tanlash qoidasi: asosiy ish ijtimoiy tarmoq kreativi bo‘lsa Canva yetadi; etik
 
 ## Level Marketing tajribasi: dizayn brend va reklama bilan qanday bog‘lanadi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Dizayn vositasi (Kittl, Canva yoki dizayner) natijani o‘zi bermaydi: etiketka reklamada ham, peshtaxtada ham ishlaydigan qatordagi bitta halqa.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Dizayn vositasi (Kittl, Canva yoki dizayner) natijani o‘zi bermaydi: etiketka reklamada ham, peshtaxtada ham ishlaydigan qatordagi bitta halqa.
 
 Bizning 6 bosqichli jarayonimiz brifdan (A nuqta) boshlanadi, keyin strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish va hisobot (B nuqta) keladi. Etiketka yoki merch buyurtma qiladigan egaga shu tartibni tavsiya qilamiz: avval kimga sotilishi va qayerda ko‘rinishi aniq bo‘ladi, keyin dizayn ochiladi. Dizayn tayyor bo‘lgach, uni reklamada ham sinash kerak: o‘zimizning 3 000 ga yaqin reklama videomizni yozib chiqib, hook va ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirganmiz. Etiketka uchun amaliy maslahat: mahsulotning bosh yozuvi birinchi soniyalarda o‘qilishi kerak, etiketkada ham, kadrda ham.
 

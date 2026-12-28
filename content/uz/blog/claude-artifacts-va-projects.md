@@ -97,7 +97,7 @@ Shartli misol: menejer Telegram’dagi mijoz xabarini loyihaga tashlaydi va 20 s
 
 ## Level Marketing tajribasi: kalkulyator va yordamchi qachon pul beradi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri bozorda, 25 dan ortiq mutaxassis ishlaydi, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. AI bilan ish bizda ham kundalik: o‘z CRM’imizda AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi, shuningdek 3000 ga yaqin o‘z reklama videomizni yozib olib, hook va ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri bozorda, 25 dan ortiq mutaxassis ishlaydi, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. AI bilan ish bizda ham kundalik: o‘z CRM’imizda AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi, shuningdek 3000 ga yaqin o‘z reklama videomizni yozib olib, hook va ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirganmiz.
 
 Shundan olingan amaliy qoida: asbob mijoz yo‘lini qisqartirsagina foyda beradi. Muddatli to‘lov kalkulyatori shu yo‘lga misol. Reklama kabinetlarimiz bo‘yicha o‘rtacha, elektronika va asbob-uskuna do‘konlarida muddatli to‘lov taklifi bo‘lganda lid narxi 0,16–0,47 dollar oralig‘ida bo‘ladi, umumiy o‘rtacha esa taxminan 0,39 dollar. Ya’ni «oyiga qancha to‘layman?» degan savolga sahifada darhol javob bo‘lsa, odam ariza qoldirishga tayyor bo‘ladi. Shu mantiqni iComfort do‘koni misolida ko‘rishingiz mumkin: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/).
 

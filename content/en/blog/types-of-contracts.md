@@ -40,7 +40,7 @@ Under an employment contract a person follows internal rules and works on an ong
 
 ## From Level Marketing's experience: write the result into a service contract
 
-We are a marketing agency in Tashkent trusted by more than 30 brands, with over 50 projects behind us. Our process has six steps: brief, strategy (plan versus actual), content, launch, optimisation and report. The monthly report is presented in person at the client's office. When ordering marketing, we advise writing down not "we run ads" but what exactly is delivered, by when and how the result is measured. Put the ad budget, service fee and ownership of accounts in separate clauses. Before choosing a contractor you can check your situation with a [free audit](/en/request/).
+We are a marketing agency in Tashkent trusted by more than 30 brands, with over 200 projects behind us. Our process has six steps: brief, strategy (plan versus actual), content, launch, optimisation and report. The monthly report is presented in person at the client's office. When ordering marketing, we advise writing down not "we run ads" but what exactly is delivered, by when and how the result is measured. Put the ad budget, service fee and ownership of accounts in separate clauses. Before choosing a contractor you can check your situation with a [free audit](/en/request/).
 
 If a service contract names no metric, at the end of the month each side reads the result differently: one counts views, another leads, a third sales. Agree the metric before signing.
 

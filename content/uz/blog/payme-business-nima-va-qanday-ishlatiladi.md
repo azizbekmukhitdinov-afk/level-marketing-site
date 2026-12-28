@@ -54,7 +54,7 @@ Payme bilan bir qatorda Click ham kerak bo‘lsa, [Click va Payme ulash](/blog/c
 
 ## Level Marketing tajribasi: to‘lov qulayligi reklamaning davomi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yillik ish davomida 50 dan ortiq loyihada qatnashganmiz va Meta reklama kabinetlarida 700 ming dollardan ortiq byudjetni boshqarganmiz. Reklama mijozni yozishgacha olib keladi, sotuv esa to‘lov bilan yopiladi. Shuning uchun maslahatimiz: to‘lov havolasini sotuvchi suhbat ichida bir daqiqada yubora olsin.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yillik ish davomida 200 dan ortiq loyihada qatnashganmiz va Meta reklama kabinetlarida 700 ming dollardan ortiq byudjetni boshqarganmiz. Reklama mijozni yozishgacha olib keladi, sotuv esa to‘lov bilan yopiladi. Shuning uchun maslahatimiz: to‘lov havolasini sotuvchi suhbat ichida bir daqiqada yubora olsin.
 
 Kabinetlarimiz bo‘yicha texnika va asbob-uskuna do‘konlarida o‘rtacha lid narxi taxminan 0,39 dollar, bo‘lib to‘lash taklifi bo‘lganda esa 0,16–0,47 dollar oralig‘ida bo‘lgan. Bu reklama raqamlari, sotuv emas, lekin to‘lov shartlari odamning murojaatiga ta’sir qilishini ko‘rsatadi. Bizda lidga 30 daqiqa ichida javob berish qoidasi ham bor: tez javob va tayyor havola birga ishlaydi. Reklama va sotuv zanjiringizni tekshirib olmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 

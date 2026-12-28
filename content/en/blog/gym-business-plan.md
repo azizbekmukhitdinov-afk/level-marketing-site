@@ -55,7 +55,7 @@ Break-even: each member leaves 346,500 so‘m after tax, so you need 156. Invest
 
 ## From Level Marketing's experience: radius and first reply
 
-Level Marketing is a three-year-old Tashkent agency with more than 50 projects and over $700,000 of managed ad budgets. We have no average lead cost for gyms, so do not put a borrowed figure in your plan. In our accounts a Tashkent-only audience costs more than country-wide in many niches, but a gym member comes from nearby streets: keep the radius small and compare for yourself. Two more of our rules: reply to a lead within 30 minutes and test how videos open. We studied about 3,000 of our own ad videos and built our rules on hooks and length from that. Plan two or three different videos every month. To have us look at your pre-sales plan, [request a free audit](/en/request/).
+Level Marketing is a three-year-old Tashkent agency with more than 200 projects and over $700,000 of managed ad budgets. We have no average lead cost for gyms, so do not put a borrowed figure in your plan. In our accounts a Tashkent-only audience costs more than country-wide in many niches, but a gym member comes from nearby streets: keep the radius small and compare for yourself. Two more of our rules: reply to a lead within 30 minutes and test how videos open. We studied about 3,000 of our own ad videos and built our rules on hooks and length from that. Plan two or three different videos every month. To have us look at your pre-sales plan, [request a free audit](/en/request/).
 
 ## Selling memberships before opening
 

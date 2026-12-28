@@ -55,7 +55,7 @@ Kirish: «Mebel narxi qancha?» Faktlar: oshxona mebeli metri narxi o‘lchovdan
 
 ## Level Marketing tajribasi: qo‘ng‘iroq va lid nazorati
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz. O‘z CRM tizimimizda sun’iy intellekt yordamchisi bor: u sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatadi. Shuningdek arizaga 30 daqiqa ichida javob berish qoidasiga amal qilamiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qilganmiz. O‘z CRM tizimimizda sun’iy intellekt yordamchisi bor: u sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatadi. Shuningdek arizaga 30 daqiqa ichida javob berish qoidasiga amal qilamiz.
 
 Bundan amaliy saboq: AI’ni avval nazorat uchun ishlating. «Kim javobsiz qoldi?» va «qaysi suhbatda keyingi qadam kelishilmadi?» degan ikki savolga javob beradigan tizim ko‘pincha chiroyli matn yozadigan botdan foydaliroq. Menejer AI bahosini hukm sifatida emas, suhbat uchun sabab sifatida qabul qilsin. Lid qayerda yo‘qolayotganini birga ko‘rish uchun [bepul auditga yozing](/ariza/).
 

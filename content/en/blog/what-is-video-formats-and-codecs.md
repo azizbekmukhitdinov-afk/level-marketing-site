@@ -45,7 +45,7 @@ Illustrative example: a 30-second clip at 10 Mbit/s takes 10 × 30 : 8 = 37.5 MB
 
 ## From Level Marketing's experience: write export settings down once
 
-Level Marketing is a three-year-old marketing agency in Tashkent; our 25-plus specialists include videographers, targeting and SMM people, and the portfolio holds more than 50 projects. A video passes from one person to another and then into an ad account, and when the format was never agreed, time disappears exactly at those handovers.
+Level Marketing is a three-year-old marketing agency in Tashkent; our 25-plus specialists include videographers, targeting and SMM people, and the portfolio holds more than 200 projects. A video passes from one person to another and then into an ad account, and when the format was never agreed, time disappears exactly at those handovers.
 
 We advise creating an “export passport” for the team: format, codec, size, frame rate and a file name pattern such as “client_product_9x16_v2.mp4”. Keep the originals in a separate folder, because re-editing from a compressed file degrades the picture. If you want to review your ad creative and what it delivers, [request a free audit](/en/request/).
 

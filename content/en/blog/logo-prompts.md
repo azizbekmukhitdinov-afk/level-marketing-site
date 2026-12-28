@@ -103,7 +103,7 @@ Important: check that the shape and letters of the logo have not drifted during 
 
 ## From Level Marketing's experience: logo and brand
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, more than 50 projects and more than $700 000 of ad budgets managed. We see how brand and advertising connect every day.
+Level Marketing is a marketing agency in Tashkent: 3 years old, more than 200 projects and more than $700 000 of ad budgets managed. We see how brand and advertising connect every day.
 
 First: a logo is for recognition, but what drives the flow of enquiries is the offer and the content, not the logo. That is why we start work with a brand from the brief and point A, not from the logo: it is the first step of our 6-step process.
 

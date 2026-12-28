@@ -56,7 +56,7 @@ If customers cancel often, a deposit lowers your risk, but if you are at fault y
 
 ## From Level Marketing's experience: write agreements down
 
-Level Marketing is a marketing agency in Tashkent; more than 30 brands trust us and we have delivered over 50 projects. We do not give legal advice, and in advertising work our process is this: we record the brief and starting point, show plan versus actual in the strategy and present the monthly report at the client's office.
+Level Marketing is a marketing agency in Tashkent; more than 30 brands trust us and we have delivered over 200 projects. We do not give legal advice, and in advertising work our process is this: we record the brief and starting point, show plan versus actual in the strategy and present the monthly report at the client's office.
 
 Our suggestion to owners is this: if you take an advance or a deposit, say so openly in the ad and in the first messages. A customer who learns the rule before paying has less reason to argue. If you want us to look at how to fit your terms into ads and scripts, [request a free audit](/en/request/).
 

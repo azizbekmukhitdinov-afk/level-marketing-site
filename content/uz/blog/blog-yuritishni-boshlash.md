@@ -75,7 +75,7 @@ Birinchi uch oyda to‘rtta raqamni yozib boring: chiqarilgan postlar soni, o‘
 
 ## Level Marketing tajribasi: blog egasining yuzi
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, 25 dan ortiq mutaxassisi va 50 dan ortiq loyihasi bor. Portfelimizda 5 dan ortiq ekspert va shaxsiy brend loyihasi bor; shunday ishlardan biri [shaxsiy brend keysida](/blog/keys-shaxsiy-brend/) ko‘rsatilgan. Biz boshlovchilarga shuni maslahat beramiz: avval bitta o‘quvchi muammosiga bitta aniq javob bering va uni sodda tilda ayting.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, 25 dan ortiq mutaxassisi va 200 dan ortiq loyihasi bor. Portfelimizda 5 dan ortiq ekspert va shaxsiy brend loyihasi bor; shunday ishlardan biri [shaxsiy brend keysida](/blog/keys-shaxsiy-brend/) ko‘rsatilgan. Biz boshlovchilarga shuni maslahat beramiz: avval bitta o‘quvchi muammosiga bitta aniq javob bering va uni sodda tilda ayting.
 
 Reklama videolarimizni o‘rganishda boshlanishdagi ushlab qolishni ariza narxi bilan solishtirganmiz. Video blog yuritsangiz, ham shu tamoyil: kirish so‘zini qisqartiring, savolni birinchi soniyada ayting. Ekspert blogingizni mijoz manbaiga aylantirish yo‘lini [bepul auditda](/ariza/) ko‘ramiz.
 

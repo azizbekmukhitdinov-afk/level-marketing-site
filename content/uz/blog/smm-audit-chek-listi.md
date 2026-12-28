@@ -75,7 +75,7 @@ Bitta bo‘lim juda past bo‘lsa, umumiy balldan qat’i nazar, o‘sha yerdan 
 
 ## Level Marketing tajribasi: ariza keldi — kim javob berdi
 
-Level Marketing — Toshkentdagi marketing agentlik: 30 dan ortiq brend bizga ishongan, 50 dan ortiq loyiha. Bizda arizaga 30 daqiqa ichida javob berish qoidasi bor, CRM’imizdagi AI yordamchi esa savdo qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlar haqida eslatadi. Shuning uchun auditda 21–26-bandlarni faqat profil egasidan so‘rab emas, haqiqiy suhbatlardan o‘qib baholashni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentlik: 30 dan ortiq brend bizga ishongan, 200 dan ortiq loyiha. Bizda arizaga 30 daqiqa ichida javob berish qoidasi bor, CRM’imizdagi AI yordamchi esa savdo qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlar haqida eslatadi. Shuning uchun auditda 21–26-bandlarni faqat profil egasidan so‘rab emas, haqiqiy suhbatlardan o‘qib baholashni maslahat beramiz.
 
 Reklama byudjeti ham nishaga bog‘liq: kabinetlarimiz bo‘yicha o‘quv markazlari va kurslarda lid-forma arizasi o‘rtacha 1,59 dollar, mebelda 4,39 dollar. Shu sabab auditda reklama xarajatini o‘z nishangiz va oldingi oy bilan taqqoslang. Akkauntingizni tashqi ko‘z bilan tekshirishimizni istasangiz, [bepul audit so‘rang](/ariza/).
 

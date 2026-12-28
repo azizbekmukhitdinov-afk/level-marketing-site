@@ -87,7 +87,7 @@ Reels muqovasi to‘rda chiroyli ko‘rinishi uchun [Reels muqovasi: profil to�
 
 ## Level Marketing tajribasi: to‘yxona va umumiy ovqatlanish profili
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini yuritganmiz. Restoran, ovqatlanish va mehmonxona yo‘nalishidagi 10 dan ortiq biznes bilan ishlaganmiz. Bu soha uchun aniq lid narxi raqamini keltirmaymiz: ishonchli ma’lumot to‘plamaganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini yuritganmiz. Restoran, ovqatlanish va mehmonxona yo‘nalishidagi 10 dan ortiq biznes bilan ishlaganmiz. Bu soha uchun aniq lid narxi raqamini keltirmaymiz: ishonchli ma’lumot to‘plamaganmiz.
 
 Shu tajribadan chiqqan qoidalar. Birinchisi: to‘yxona uchun profil — savdo jarayonining birinchi qadami, shuning uchun biz uni bitta maqsadga bog‘laymiz: zalni ko‘rishga yozilish. Ikkinchisi: har bir loyihada ish 6 bosqichdan o‘tadi — brif va «A nuqta», strategiya (reja va haqiqiy natija), kontent, ishga tushirish, optimizatsiya va hisobot («B nuqta»). Profilni sozlash shu zanjirdagi kontent va ishga tushirish bosqichiga to‘g‘ri keladi.
 

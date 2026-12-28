@@ -54,7 +54,7 @@ Check connected bots too: whoever gets a bot token can write in your name. Remov
 
 ## From Level Marketing's experience: who owns the channel
 
-Level Marketing is a Tashkent marketing agency, three years old, involved in more than 50 projects. For many businesses in Uzbekistan a Telegram channel or group is the main line to customers, which makes the owner's account a business asset.
+Level Marketing is a Tashkent marketing agency, three years old, involved in more than 200 projects. For many businesses in Uzbekistan a Telegram channel or group is the main line to customers, which makes the owner's account a business asset.
 
 Our advice: do not register the channel to an SMM specialist's personal number. The owner should be the director or a company number, and staff should be admins with only the rights they need. Ask every admin to enable two-step verification. If enquiries land in a bot or private messages, record them in a CRM too, so the customer list survives a lost account. To review the path from Telegram to enquiry, [request a free audit](/en/request/).
 

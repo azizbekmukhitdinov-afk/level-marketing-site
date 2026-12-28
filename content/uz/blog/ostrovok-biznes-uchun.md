@@ -87,7 +87,7 @@ Past mavsumda bo‘sh xona bo‘sh turgan xona: uning ertangi kuni sotilmaydi. S
 
 ## Level Marketing tajribasi: har bir kanal oldidan to‘g‘ri hisob
 
-Kanal haqida qaror qilishda bitta qoida ishlaydi: uni foiz bilan emas, hisob bilan baholang. Level Marketing — Toshkentdagi 3 yoshli agentlik, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Mehmonxona, restoran va ovqatlanish sohasida 10 dan ortiq biznes bilan ishlaganmiz, turizmda 5 ta loyiha bor.
+Kanal haqida qaror qilishda bitta qoida ishlaydi: uni foiz bilan emas, hisob bilan baholang. Level Marketing — Toshkentdagi 3 yoshli agentlik, 30 dan ortiq brend ishonadi, 200 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Mehmonxona, restoran va ovqatlanish sohasida 10 dan ortiq biznes bilan ishlaganmiz, turizmda 5 ta loyiha bor.
 
 Ishimizdagi 6 bosqichli jarayon (brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta) kanal qarori uchun ham mos:
 

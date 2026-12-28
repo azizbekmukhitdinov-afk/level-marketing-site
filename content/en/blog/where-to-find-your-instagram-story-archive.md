@@ -40,7 +40,7 @@ Once a story is open, the Options menu lets you save the photo or video to your 
 
 ## From Level Marketing's experience: the archive as raw material
 
-Level Marketing is a marketing agency in Tashkent. We have worked for three years, more than 30 brands trust us and we have delivered more than 50 projects. We produce Reels in 48 hours, so finding source footage quickly is a practical matter for us.
+Level Marketing is a marketing agency in Tashkent. We have worked for three years, more than 30 brands trust us and we have delivered more than 200 projects. We produce Reels in 48 hours, so finding source footage quickly is a practical matter for us.
 
 Our advice is to treat the archive as material to rework, not as a cupboard. Once a month, scroll through it and set aside three kinds of stories: those that drew many replies, those that show your process, and those where you answered price questions. Add them to Highlights or use them as the base for a new video. If you want us to look at your profile the way a customer does, [request a free audit](/en/request/). Note where each found story could be reused.
 

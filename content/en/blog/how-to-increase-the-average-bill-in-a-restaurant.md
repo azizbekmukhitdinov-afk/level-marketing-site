@@ -38,7 +38,7 @@ Business lunches, family sets and dinner for two speed up choosing. Price a set 
 
 ## From Level Marketing's experience: bringing guests in
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects. Our portfolio includes over 10 businesses in restaurants, food and hotels. We have no reliable average lead cost for this niche, so we do not quote one and promise no particular growth in the bill.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects. Our portfolio includes over 10 businesses in restaurants, food and hotels. We have no reliable average lead cost for this niche, so we do not quote one and promise no particular growth in the bill.
 
 Our advice: show the dish and its price in ads, not only the interior, and make the first seconds of a video appetising. Our Reels are produced in 48 hours, so a seasonal dish goes out in time. Make a separate offer for quiet hours and answer direct messages within 30 minutes. To review the gap between ads and the dining room, [request a free audit](/en/request/).
 

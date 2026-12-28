@@ -42,7 +42,7 @@ Namuna olib yurib ko‘ring: tagi yopishganmi, choki tekismi, o‘lcham jadvali 
 
 ## Level Marketing tajribasi: o‘lcham savoliga javob
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 30 dan ortiq brend va 50 dan ortiq loyiha. Kiyim, bolalar mahsulotlari va zargarlik sohasida 5 dan ortiq biznes bilan ishlaganmiz; poyabzal bo‘yicha alohida e’lon qiladigan o‘rtacha lid narximiz yo‘q.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 30 dan ortiq brend va 200 dan ortiq loyiha. Kiyim, bolalar mahsulotlari va zargarlik sohasida 5 dan ortiq biznes bilan ishlaganmiz; poyabzal bo‘yicha alohida e’lon qiladigan o‘rtacha lid narximiz yo‘q.
 
 Maslahatimiz: poyabzal reklamasida eng ko‘p savol «o‘lcham bormi?» bo‘ladi, shuning uchun e’londa mavjud o‘lcham va narxni yozing. Oyoqda ko‘rsatilgan qisqa video suratdan ko‘proq tushuntiradi. Biz Reelsni 48 soat ichida tayyorlashga o‘rganganmiz, mavsum boshlanganda bu muhim. Direktdagi savolga 30 daqiqada javob bering, aks holda xaridor boshqa do‘kondan o‘lcham qidiradi. Qaysi o‘lchamni so‘rab «yo‘q» javobi olganlarini yozib boring — bu keyingi buyurtmani aniq qiladi.
 

@@ -46,7 +46,7 @@ Qarorni his-tuyg‘u bilan emas, oldindan yozilgan mezon bilan qabul qiling. Har
 
 ## Level Marketing tajribasi: yo‘nalishni raqam bilan tekshirish
 
-Level Marketing — Toshkentdagi marketing agentligi, ishimizda 50 dan ortiq loyiha bo‘lgan. Pivot oldidan beriladigan savol bizga reklama orqali tanish: yangi segment yoki taklif haqiqatan qiziqtiryaptimi? Meta reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar shuni ko‘rsatadiki, bitta mahsulot auditoriyaga qarab ancha boshqacha narxda lid beradi: kurslarda Toshkent auditoriyasi $1.58, butun mamlakat $0.55 atrofida; B2B va ishlab chiqarishda esa viloyatlar $1.33, Toshkent $2.18.
+Level Marketing — Toshkentdagi marketing agentligi, ishimizda 200 dan ortiq loyiha bo‘lgan. Pivot oldidan beriladigan savol bizga reklama orqali tanish: yangi segment yoki taklif haqiqatan qiziqtiryaptimi? Meta reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar shuni ko‘rsatadiki, bitta mahsulot auditoriyaga qarab ancha boshqacha narxda lid beradi: kurslarda Toshkent auditoriyasi $1.58, butun mamlakat $0.55 atrofida; B2B va ishlab chiqarishda esa viloyatlar $1.33, Toshkent $2.18.
 
 Shuning uchun maslahatimiz: mahsulotni buzishdan oldin auditoriya va taklifni alohida sinang. Ta’limda bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha barobar arzonlashtirishini ko‘rganmiz — ba’zan muammo mahsulotda emas, kirish eshigida bo‘ladi. Ishimiz 6 bosqichdan iborat: boshlang‘ich holat, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot; pivot qarori aynan optimallashtirishdan keyingi raqamlarga tayanishi kerak. Yangi yo‘nalishni sinashdan oldin [bepul audit](/ariza/) so‘rashingiz mumkin.
 

@@ -60,7 +60,7 @@ Give prices in so'm and in clear packages. Illustrative example, a learning cent
 
 ## From Level Marketing's experience: the profile continues the ad
 
-Level Marketing is a three-year-old marketing agency in Tashkent: more than 30 brands trust us and we have run over 50 projects. We work in six steps: brief, strategy, content, launch, optimisation and report. The profile is an important link in that chain, because someone arriving from an ad looks at the bio and Highlights first.
+Level Marketing is a three-year-old marketing agency in Tashkent: more than 30 brands trust us and we have run over 200 projects. We work in six steps: brief, strategy, content, launch, optimisation and report. The profile is an important link in that chain, because someone arriving from an ad looks at the bio and Highlights first.
 
 In our Meta lead-form accounts enquiry cost depends on niche: clinics average $0.49, education $1.59 and furniture and interiors $4.39. That is the cost of an enquiry, not of a sale. Each one is paid for, so the profile should not leave questions unanswered.
 

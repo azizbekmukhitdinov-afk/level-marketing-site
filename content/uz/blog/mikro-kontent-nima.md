@@ -68,7 +68,7 @@ Qisqa videolarni qiziqarli ta’lim shaklida qilish mumkin: [Edutainment nima: o
 
 ## Level Marketing tajribasi: kichik bo‘laklarni o‘lchash
 
-Biz Toshkentdagi agentlikmiz: 3 yillik tajriba, 50 dan ortiq loyiha, 25 dan ortiq mutaxassis. Reels’larni 48 soatda tayyorlaymiz, shuning uchun qisqa formatlarni tez chiqarib sinash bizda odatiy ish.
+Biz Toshkentdagi agentlikmiz: 3 yillik tajriba, 200 dan ortiq loyiha, 25 dan ortiq mutaxassis. Reels’larni 48 soatda tayyorlaymiz, shuning uchun qisqa formatlarni tez chiqarib sinash bizda odatiy ish.
 
 Reklama videolari bo‘yicha qoidalarimiz o‘zimizning taxminan 3 000 ta videomizni transkripsiya qilib, hook rate, hold rate va ariza narxini solishtirishdan chiqqan. Shundan kelib chiqib maslahatimiz: har bir qisqa bo‘lakni alohida baholang. Bitta mavzuni 2–3 xil kirish jumlasi bilan chiqaring va qaysi biri oxirigacha ko‘rilganini yozib boring.
 

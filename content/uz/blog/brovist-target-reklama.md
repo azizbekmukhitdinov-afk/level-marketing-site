@@ -76,7 +76,7 @@ Meta reklama standartlarida shaxsiy xususiyatlar, sog‘liq va tashqi ko‘rinis
 
 ## Level Marketing tajribasi: kalendarga bog‘liq xizmatlar va tezlik
 
-Toshkentdagi Level Marketing agentligi 3 yildan beri ishlaydi. 30 dan ortiq brend bizga ishonadi, 25 dan ortiq mutaxassis ishlaydi, 50 dan ortiq loyiha bajarilgan, Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan.
+Toshkentdagi Level Marketing agentligi 3 yildan beri ishlaydi. 30 dan ortiq brend bizga ishonadi, 25 dan ortiq mutaxassis ishlaydi, 200 dan ortiq loyiha bajarilgan, Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan.
 
 Brovist xizmati kalendarga bog‘liq, shuning uchun reklamani haftalar bo‘yicha rejalang. Bizning jarayonimiz oltita qadamdan iborat: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Brovist uchun A nuqta — haftadagi bo‘sh soatlar, B nuqta — shu soatlarning nechasi band bo‘lgani.
 

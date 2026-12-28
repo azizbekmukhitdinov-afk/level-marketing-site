@@ -79,7 +79,7 @@ For contractors and building companies: [AI in construction: estimates, site rep
 
 ## From Level Marketing's experience: lead cost in renovation and construction
 
-We are a marketing agency in Tashkent: three years in business, more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. For a renovation company or interior studio, AI cuts time spent, but it does not create the flow of enquiries.
+We are a marketing agency in Tashkent: three years in business, more than 200 projects and more than $700,000 of ad budgets managed in Meta accounts. For a renovation company or interior studio, AI cuts time spent, but it does not create the flow of enquiries.
 
 Average lead cost across our ad accounts (Meta lead-form ads; these are advertising numbers, not sales):
 

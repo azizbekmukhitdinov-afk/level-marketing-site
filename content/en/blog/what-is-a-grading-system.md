@@ -56,7 +56,7 @@ If someone's pay is below the band, plan a gradual increase. If it is above, do 
 
 ## From Level Marketing's experience: rewards linked to results
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists in targeted ads, social media, video and analytics, and over 50 completed projects. When several professions work together, each one's results are measured differently.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists in targeted ads, social media, video and analytics, and over 200 completed projects. When several professions work together, each one's results are measured differently.
 
 One concrete rule we apply: a specialist's bonus depends on the client continuing the work. It does not replace grades, but it shows what variable pay can reward: value for the customer rather than the number of tasks ticked off.
 

@@ -68,7 +68,7 @@ Keep a short list: condition, number of owners, repainted parts, viewing time an
 
 ## From Level Marketing's experience: a channel beyond listings
 
-Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over 50 projects. We do not have a car-sales average lead cost that we can publish, so we do not invent one. The closest public case is organic content for a premium car detailing studio: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/).
+Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over 200 projects. We do not have a car-sales average lead cost that we can publish, so we do not invent one. The closest public case is organic content for a premium car detailing studio: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/).
 
 Our advice: listings catch ready buyers, while Instagram and Telegram build trust in a showroom. Tag calls by channel and reply within 30 minutes, the window we keep for our own leads. To review your advertising mix, ask for a [free audit](/en/request/). Dealerships can also read [Car dealership marketing: a plan from interest to test drive and sale](/en/blog/marketing-a-car-dealership/).
 

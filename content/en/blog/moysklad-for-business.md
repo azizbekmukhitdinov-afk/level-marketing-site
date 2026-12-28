@@ -55,7 +55,7 @@ To work with customers, documents need a counterparty card: phone, purchase date
 
 ## From Level Marketing's experience: stock accounting and ads in B2B and wholesale
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects, and we have managed over $700,000 of ad budgets in Meta accounts. We have 10+ B2B and production projects: across our ad accounts the average lead cost is $1.89 (about $37,000 spent and roughly 20,000 leads), $1.33 in the regions and $2.18 in Tashkent. In electronics and tools stores it is $0.39. These are ad numbers, not sales.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 200 projects, and we have managed over $700,000 of ad budgets in Meta accounts. We have 10+ B2B and production projects: across our ad accounts the average lead cost is $1.89 (about $37,000 spent and roughly 20,000 leads), $1.33 in the regions and $2.18 in Tashkent. In electronics and tools stores it is $0.39. These are ad numbers, not sales.
 
 A working rule for B2B: a wholesale buyer more often calls than fills in a form, so a call button can work better than a form. But if the manager who picks up does not know the stock, the lead is lost. Make stock and the price list open on the manager's phone: the customer asks, the answer is "in stock, this price, delivery tomorrow". We insist on replying to a lead within 30 minutes, but speed only matters with correct stock data.
 

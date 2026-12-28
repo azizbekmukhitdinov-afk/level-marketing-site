@@ -93,7 +93,7 @@ Promptni yaxshilash uchun — [prompt yozish qoidalari](/blog/prompt-yozish-qoid
 
 ## Level Marketing tajribasi: jamoa va natijaga bog‘liq tizim
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik) bor, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik) bor, 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet boshqarilgan.
 
 HR nuqtai nazaridan eng foydali bilganimiz — baho jarayonga emas, natijaga bog‘liq bo‘lishi kerak. Mutaxassislarimizning bonusi mijoz shartnomani yangilashiga bog‘liq; hisobotni esa har oy mijozning ofisida shaxsan taqdim etamiz. Bu xodimga ham, mijozga ham «nima o‘lchanyapti» degan savolni tushunarli qiladi. Xodimlar KPI’sini tuzishda ham shu mantiq: ko‘rsatkich xodim ta’sir qila oladigan narsaga bog‘lanadi — [xodimlar uchun KPI tizimi](/blog/xodimlar-kpi-tizimi/).
 

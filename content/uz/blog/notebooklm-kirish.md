@@ -44,7 +44,7 @@ Gemini Notebook’da ochgan daftarlaringiz Gemini ilovasining menyusida ham ko�
 
 ## Level Marketing tajribasi: daftar ochishdan oldin
 
-Level Marketing — Toshkentdagi 3 yillik agentlik, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. AI bilan ishlashda bizning maslahatimiz: avval manbani tartibga keltiring, keyin yuklang. Narxlar ro‘yxati eskirgan yoki ikki xil reglament bo‘lsa, javob ham chalkash chiqadi.
+Level Marketing — Toshkentdagi 3 yillik agentlik, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. AI bilan ishlashda bizning maslahatimiz: avval manbani tartibga keltiring, keyin yuklang. Narxlar ro‘yxati eskirgan yoki ikki xil reglament bo‘lsa, javob ham chalkash chiqadi.
 
 Jamoa uchun kirishni bunday tashkil qilish mumkin: bitta ish hisobi daftar egasi bo‘lsin, xodimlarga parol emas, «Share» orqali ruxsat bering. Har daftarga mas’ul odam va oxirgi yangilanish sanasini yozib qo‘ying. Mijozlarning pasport, telefon va to‘lov ma’lumotlarini yuklamang.
 

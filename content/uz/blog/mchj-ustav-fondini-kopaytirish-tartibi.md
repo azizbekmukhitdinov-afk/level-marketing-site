@@ -56,7 +56,7 @@ Ikkinchi holatda B ulushi kamayadi. Qaroringizni shu hisobni ko‘rib qabul qili
 
 ## Level Marketing tajribasi: kapital reja bilan bog‘lanadi
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 30 dan ortiq brend. Huquqiy, buxgalteriya va biznes xizmatlari sohasidagi 5 dan ortiq biznes bilan ishlaganmiz. Ishimiz brif va A nuqtadan boshlanadi, keyin reja-fakt ko‘rinishidagi strategiya tuziladi, yakunda B nuqta hisoboti beriladi.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va 30 dan ortiq brend. Huquqiy, buxgalteriya va biznes xizmatlari sohasidagi 5 dan ortiq biznes bilan ishlaganmiz. Ishimiz brif va A nuqtadan boshlanadi, keyin reja-fakt ko‘rinishidagi strategiya tuziladi, yakunda B nuqta hisoboti beriladi.
 
 Maslahat: kapitalni oshirishdan oldin pul nimaga sarflanishini, jumladan reklama byudjetini ham, reja-fakt jadvalida ko‘rsating. Ishtirokchilar qaror qabul qilganda raqam ko‘rinsa, keyin bahs kamayadi. Reklama xarajatlarini ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

@@ -54,7 +54,7 @@ The conclusion: fix the order sheet, name a branch lead and train the operator b
 
 ## From Level Marketing's experience: which elements marketing depends on
 
-We are a marketing agency in Tashkent, three years old, with more than 25 specialists and over 50 projects behind us. Questions in the spirit of 7S are worth asking before any ad goes live. Our own process has six steps: brief and point A, strategy with plan and actual, content, launch, optimisation, then a report and point B.
+We are a marketing agency in Tashkent, three years old, with more than 25 specialists and over 200 projects behind us. Questions in the spirit of 7S are worth asking before any ad goes live. Our own process has six steps: brief and point A, strategy with plan and actual, content, launch, optimisation, then a report and point B.
 
 Two practical tips for the "systems" and "style" rows: aim to reply to every lead within 30 minutes, and compare actual results with the plan in one sheet each month. We present the monthly report in person at the client's office, and our specialists' bonus depends on the client renewing. That is a small example of how an incentive system steers behaviour.
 

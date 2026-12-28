@@ -46,7 +46,7 @@ Bu tavsiya emas, sinov tartibi: qaysi biri sizda yaxshi ishlashini natija ko‘r
 
 ## Level Marketing tajribasi: obuna emas, vazifa
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha. Jamoada har kimning ishi boshqa: target mutaxassisi, montajchi va sotuv menejeriga bitta eng qimmat tarif berish shart emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha. Jamoada har kimning ishi boshqa: target mutaxassisi, montajchi va sotuv menejeriga bitta eng qimmat tarif berish shart emas.
 
 Maslahatimiz: rolni yozing, har rolga bitta asosiy vazifa bering va tejalgan soatni hisoblang. Reels’imiz 48 soatda tayyor bo‘lishi odatimiz — bunda tezlikni jarayon beradi, vosita esa yordamchi. O‘z jarayoningizda qaysi qadamda vaqt yo‘qolayotganini ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

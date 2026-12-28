@@ -75,7 +75,7 @@ The Desktop Editors alone cover letters, tables and presentations on a laptop, w
 
 ## From Level Marketing's experience: B2B data and what to protect
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and over $700 000 of managed ad budgets. B2B and production is a niche we know: we have worked with 10+ projects there, and across our Meta lead-form ads it averages about $1.89 per lead, from roughly $37 000 of spend and 20 000 leads. By region: $1.33 outside Tashkent against $2.18 in the capital. These are ad numbers from our own accounts, not sales.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects and over $700 000 of managed ad budgets. B2B and production is a niche we know: we have worked with 10+ projects there, and across our Meta lead-form ads it averages about $1.89 per lead, from roughly $37 000 of spend and 20 000 leads. By region: $1.33 outside Tashkent against $2.18 in the capital. These are ad numbers from our own accounts, not sales.
 
 What follows for a B2B owner: a lead list is the asset you protect. A call button often works better than a form for B2B, so phone numbers arrive from several channels, and they must end up in one place with limited access, not in a dozen personal spreadsheets. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call; whichever tool you choose, give the lead list one owner and one location.
 

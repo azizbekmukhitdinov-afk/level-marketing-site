@@ -59,7 +59,7 @@ These videos get saved and sent to friends. This is where people see you as a sp
 
 ## From Level Marketing's experience: why an honest result earns trust
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (target, SMM, video, analytics), 30+ brands and more than 50 projects. We transcribed about 3,000 of our own ad videos and compared hook hold, completion and lead cost. Our rules about hooks and video length come from that analysis.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (target, SMM, video, analytics), 30+ brands and more than 200 projects. We transcribed about 3,000 of our own ad videos and compared hook hold, completion and lead cost. Our rules about hooks and video length come from that analysis.
 
 Four practical tips for a make-up artist. First: show the result or the process in the first second and keep the introduction off screen. Second: repeat one format ("one face, two looks"): the audience learns it. Third: show an honest result, a natural face and light without a heavy filter. The client later sees her real face, so a filtered video leads to disappointment after booking. Fourth: end on a booking form.
 

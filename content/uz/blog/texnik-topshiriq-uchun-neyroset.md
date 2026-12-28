@@ -99,7 +99,7 @@ Kvadrat qavslarni o‘zingiznikiga almashtiring. Parol, shartnoma raqami va mijo
 
 ## Level Marketing tajribasi: TZ — bu «A nuqta» va qabul qilish sharti
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqargan; 30 dan ortiq brend bizga ishonadi. Ishimiz olti qadamdan iborat: brif (A nuqta) → strategiya (reja va fakt) → kontent → ishga tushirish → optimallashtirish → hisobot (B nuqta).
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqargan; 30 dan ortiq brend bizga ishonadi. Ishimiz olti qadamdan iborat: brif (A nuqta) → strategiya (reja va fakt) → kontent → ishga tushirish → optimallashtirish → hisobot (B nuqta).
 
 Bu ketma-ketlikdan TZ yozuvchi uchun amaliy qoida chiqadi: har qanday topshiriq ikki nuqtani aniq belgilashi kerak.
 

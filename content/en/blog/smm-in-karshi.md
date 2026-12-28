@@ -56,7 +56,7 @@ The main risk of remote work is generic content. To avoid it, the team needs fiv
 
 ## From Level Marketing's experience: small cities seen from outside
 
-We are a marketing agency from Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta accounts. We do not break our figures down by city, so what follows is our general experience with regions, not with this city.
+We are a marketing agency from Tashkent: 3 years in business, 25+ specialists, more than 200 projects and over $700,000 of ad budgets in Meta accounts. We do not break our figures down by city, so what follows is our general experience with regions, not with this city.
 
 Across our ad accounts (lead-form ads), the averages look like this:
 

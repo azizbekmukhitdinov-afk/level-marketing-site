@@ -40,7 +40,7 @@ O‘zbekistonning «Reklama to‘g‘risida»gi qonuni 18-moddasiga ko‘ra, rek
 
 ## Level Marketing tajribasi: mazmun birinchi soniyadan ushlashi kerak
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ko‘p loyiha. Nativ material ham, lentadagi video ham bitta sinovdan o‘tadi: odam davom ettirishni xohlaydimi. Shuning uchun biz o‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz — boshlanish va uzunlik bo‘yicha qoidalarimiz shundan chiqqan.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ko‘p loyiha. Nativ material ham, lentadagi video ham bitta sinovdan o‘tadi: odam davom ettirishni xohlaydimi. Shuning uchun biz o‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz — boshlanish va uzunlik bo‘yicha qoidalarimiz shundan chiqqan.
 
 Ta’lim yo‘nalishida reklama kabinetlarimiz bo‘yicha lid-formadagi o‘rtacha lid narxi 1,59 dollar, bepul birinchi qadam (sinov darsi, master-klass) esa lidni bir necha barobar arzonlashtiradi. Nativ materialda ham shu mantiqni maslahat beramiz: oxirida «sotib oling» emas, kichik va bepul qadam taklif qiling. Onlayn kurs uchun auditoriya yig‘ish bo‘yicha ishimizni [ochiq keysimizda](/blog/keys-onlayn-kurs-telegram-auditoriya/) ko‘rishingiz mumkin.
 

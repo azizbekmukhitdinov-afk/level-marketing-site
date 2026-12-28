@@ -38,7 +38,7 @@ Illustrative example: a kitchen furniture maker posts new work and a price examp
 
 ## From Level Marketing's experience: it is one chain
 
-We are a three-year-old Tashkent agency with more than 25 specialists and over 50 projects. The AI assistant in our CRM checks call quality and reminds the team about leads with no call.
+We are a three-year-old Tashkent agency with more than 25 specialists and over 200 projects. The AI assistant in our CRM checks call quality and reminds the team about leads with no call.
 
 Our practical rule is to reply to a lead within 30 minutes. Across our ad accounts the average lead costs $1.59 in education and $1.89 in B2B and production (advertising figures, not sales). For B2B a call button often works better than a form, so marketing is built around how easy selling is. A [free audit](/en/request/) helps find the gap between the two parts.
 

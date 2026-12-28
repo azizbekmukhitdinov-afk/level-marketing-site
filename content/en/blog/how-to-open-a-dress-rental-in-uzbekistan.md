@@ -48,7 +48,7 @@ Rent, wages and taxes are not included: the whole collection has to cover them t
 
 ## From Level Marketing's experience: showing rental dresses in ads
 
-Level Marketing is a marketing agency in Tashkent, three years old. Among more than 50 projects are over five businesses in clothing, children's goods and jewellery. We have no reliable average lead cost for clothing, so we will not invent one.
+Level Marketing is a marketing agency in Tashkent, three years old. Among more than 200 projects are over five businesses in clothing, children's goods and jewellery. We have no reliable average lead cost for clothing, so we will not invent one.
 
 Our practical advice follows. We studied about 3,000 of our own ad videos, comparing opening hooks, viewer retention and lead cost, and we therefore suggest opening a video with the dress in motion, not with a logo. Use one video for one dress or one occasion, such as a wedding guest look or a graduation. State the price, sizes and deposit openly; otherwise your direct messages fill with "how much?" and few people reach a fitting. Reply fast: our target is 30 minutes, because a client with a close date will not wait. Keep videos of booked items online and add free dates or a similar model in the caption.
 

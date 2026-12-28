@@ -92,7 +92,7 @@ Bu xato ko‘p uchraydi. Odam Xitoydan kiyim olib kelib, o‘zi surat olib bermo
 
 ## Level Marketing tajribasi: faoliyat turi tanlangach, mijoz qancha turadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qildik. YaTT ochayotgan odam ko‘pincha band raqamini uzoq o‘ylaydi, mijoz qayerdan kelishini esa keyinga qoldiradi. Holbuki ikkinchi savol pulingizga ko‘proq ta’sir qiladi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qildik. YaTT ochayotgan odam ko‘pincha band raqamini uzoq o‘ylaydi, mijoz qayerdan kelishini esa keyinga qoldiradi. Holbuki ikkinchi savol pulingizga ko‘proq ta’sir qiladi.
 
 Meta’dagi lid-forma reklamalari bo‘yicha o‘z reklama kabinetlarimizdagi o‘rtacha ko‘rsatkichlar:
 

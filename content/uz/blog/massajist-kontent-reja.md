@@ -78,7 +78,7 @@ Mijoz rasmi, sharhi va videosini faqat yozma yoki chatdagi ruxsat bilan joylang:
 
 ## Level Marketing tajribasi: reja ortida nima turishi kerak
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 25 dan ortiq mutaxassis ishlaydi, 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyihada 700 000 dollardan ko‘p reklama byudjetini boshqarganmiz. Kontent bo‘yicha amaliy xulosalarimiz massajistga ham to‘g‘ri keladi.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 25 dan ortiq mutaxassis ishlaydi, 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyihada 700 000 dollardan ko‘p reklama byudjetini boshqarganmiz. Kontent bo‘yicha amaliy xulosalarimiz massajistga ham to‘g‘ri keladi.
 
 Biz o‘z reklama kanallarimizdagi taxminan 3 000 ta videoni matnga aylantirib, ushlab turish, hook va lid narxini solishtirganmiz — hook va davomiylik qoidalarimiz shu yerdan chiqqan. Massajist uchun amaliy xulosa shunday:
 

@@ -43,7 +43,7 @@ Set the bitrate well under your measured upload speed to leave headroom. Use CBR
 
 ## From Level Marketing's experience: a stream should lead somewhere
 
-Level Marketing has worked in Tashkent for three years, with more than 25 specialists and over 50 projects. Our work runs in six steps: brief, strategy, content, launch, optimisation and report. Planning a broadcast the same way keeps the setup time from being wasted.
+Level Marketing has worked in Tashkent for three years, with more than 25 specialists and over 200 projects. Our work runs in six steps: brief, strategy, content, launch, optimisation and report. Planning a broadcast the same way keeps the setup time from being wasted.
 
 Our advice: before touching OBS, write down why you are streaming. For example, a 30-minute lesson ending with a request form. That tells you which address and text to show on screen. We work to a rule of replying to a lead within 30 minutes, so message the people who asked questions soon after you finish. To link streams with advertising, [request a free audit](/en/request/). Selling live is covered in [Live selling: selling via live streams on Instagram and TikTok](/en/blog/live-selling/).
 

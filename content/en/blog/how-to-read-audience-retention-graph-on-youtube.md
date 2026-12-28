@@ -42,7 +42,7 @@ A single video is not yet a pattern. Test the same change on two or three videos
 
 ## From Level Marketing's experience: the graph is an editing guide
 
-Level Marketing is a marketing agency in Tashkent. In three years we have completed over 50 projects with more than 25 specialists. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, which is where our rules for openings and length come from.
+Level Marketing is a marketing agency in Tashkent. In three years we have completed over 200 projects with more than 25 specialists. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, which is where our rules for openings and length come from.
 
 A practical tip: after opening the graph, look at the first seconds, then find the first big dip and write down what was being said at that moment. If the same thing repeats across videos, such as a long greeting, a logo or a repetition, remove it from the next script. Do not draw conclusions from one video. Write what you find as a short rule, such as “say the price before second ten”, and test it on the next three videos. If it does not work, cross it out. To look together at where your ad video loses viewers, [book a free audit](/en/request/).
 

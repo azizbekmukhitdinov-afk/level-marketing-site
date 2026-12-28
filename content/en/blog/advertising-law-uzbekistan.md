@@ -111,7 +111,7 @@ The first two points hardly touch an ordinary shop or clinic. The third one matt
 
 ## From Level Marketing's experience: where a creative meets the law
 
-Level Marketing is a marketing agency in Tashkent. We have been working for three years, have run more than 50 projects and have managed over $700,000 of ad budgets in Meta ad accounts. Our work has six steps: brief, strategy, content, launch, optimisation and report. The place to check a creative against the law is between content and launch, before it is uploaded to the ad account. Fixing it later costs more: a running ad has to be stopped and redrawn.
+Level Marketing is a marketing agency in Tashkent. We have been working for three years, have run more than 200 projects and have managed over $700,000 of ad budgets in Meta ad accounts. Our work has six steps: brief, strategy, content, launch, optimisation and report. The place to check a creative against the law is between content and launch, before it is uploaded to the ad account. Fixing it later costs more: a running ad has to be stopped and redrawn.
 
 In our experience, the legal requirements come up most often in three niches. The figures below are the average cost per lead across our ad accounts (Meta lead forms). They are ad numbers, not sales.
 

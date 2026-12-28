@@ -98,7 +98,7 @@ That is roughly 35–40 hours a month. Shooting in a batch is covered in [conten
 
 ## From Level Marketing's experience: what we see in restaurant content
 
-Level Marketing is a 3-year-old marketing agency in Tashkent. We have 25+ specialists (ads, SMM, video, analytics), more than 50 projects behind us and over $700 000 of ad budgets managed in Meta accounts.
+Level Marketing is a 3-year-old marketing agency in Tashkent. We have 25+ specialists (ads, SMM, video, analytics), more than 200 projects behind us and over $700 000 of ad budgets managed in Meta accounts.
 
 We have worked with more than 10 restaurant, food and hotel businesses. We do not quote an average lead cost for this niche: a restaurant's real result is a taken table, not a form lead, so judging it by lead-form numbers would be misleading.
 

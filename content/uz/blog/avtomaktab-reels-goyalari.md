@@ -76,7 +76,7 @@ Videoda faqat real va joriy narxni ayting hamda sanasini qo‘ying; eskirgan nar
 
 ## Level Marketing tajribasi: ta’lim reklamasidagi raqamlar avtomaktab videosiga nima beradi
 
-Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yildan beri ishlaydi; 25 dan ortiq mutaxassis va 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Biz ta’lim loyihalari (25 dan ortiq) bilan ishlaganmiz va bu raqamlar avtomaktabga eng yaqin toifa sifatida foydali.
+Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yildan beri ishlaydi; 25 dan ortiq mutaxassis va 200 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Biz ta’lim loyihalari (25 dan ortiq) bilan ishlaganmiz va bu raqamlar avtomaktabga eng yaqin toifa sifatida foydali.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamasida:
 

@@ -49,7 +49,7 @@ Eng muhim qator — eski tartibni to‘xtatish sanasi. Ikki tizim parallel yursa
 
 ## Level Marketing tajribasi: o‘zgarishni raqam bilan boshlash
 
-Level Marketing — Toshkentdagi agentlik: 3 yil, 25 dan ortiq mutaxassis va 50 dan ko‘p loyiha. O‘z CRM’imizda qo‘ng‘iroqlar sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan lidlarni eslatadigan AI yordamchi bor. Yangi vosita o‘z-o‘zidan odatni o‘zgartirmaydi, shuning uchun eslatmadan kim va qachon foydalanishini oldindan kelishib olishni maslahat beramiz.
+Level Marketing — Toshkentdagi agentlik: 3 yil, 25 dan ortiq mutaxassis va 200 dan ko‘p loyiha. O‘z CRM’imizda qo‘ng‘iroqlar sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan lidlarni eslatadigan AI yordamchi bor. Yangi vosita o‘z-o‘zidan odatni o‘zgartirmaydi, shuning uchun eslatmadan kim va qachon foydalanishini oldindan kelishib olishni maslahat beramiz.
 
 O‘zgarishni boshlashda dalil kerak. Reklama kabinetlarimiz bo‘yicha lid-forma lidi ko‘chmas mulkda o‘rtacha 2,02 dollar, mebel va interyerda 4,39 dollar. Javobsiz qolgan har bir ariza — to‘langan pul; shu hisobni jamoaga ko‘rsatsangiz, shoshilinchlik hissi mavhum emas, aniq bo‘ladi. Bu reklama raqamlari, sotuv emas.
 

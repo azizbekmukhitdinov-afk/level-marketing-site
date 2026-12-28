@@ -66,7 +66,7 @@ A shot is somebody else's work, and the designer who made it holds the rights. C
 
 ## From Level Marketing's experience: a brief is where design starts
 
-We are Level Marketing, a marketing agency in Tashkent with more than 50 projects and 30+ brands behind us. Our own process has six steps, and the first one is the brief and the client's point A: where the business is now and where it needs to be. Everything else (strategy, content, launch, optimisation, report) is built on that first answer, so a design brief written with the same logic saves everyone time.
+We are Level Marketing, a marketing agency in Tashkent with more than 200 projects and 30+ brands behind us. Our own process has six steps, and the first one is the brief and the client's point A: where the business is now and where it needs to be. Everything else (strategy, content, launch, optimisation, report) is built on that first answer, so a design brief written with the same logic saves everyone time.
 
 What this means for a reference collection. References answer "how should it look", but a brief must also answer "for whom" and "to achieve what". Write the goal of the design as a number or an action: calls per week, form submissions, a shelf of the product in a recognisable box. Across our Meta ad accounts a lead from a lead-form ad costs about $1.59 in education, $0.49 in medicine, $4.39 in furniture and interior, $2.02 in real estate and construction. These are ad numbers, not sales, but they show why design for an ad landing page and design for a showroom are different tasks with different budgets.
 

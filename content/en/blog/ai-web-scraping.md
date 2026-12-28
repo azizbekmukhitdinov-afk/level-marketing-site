@@ -87,7 +87,7 @@ How to phrase tasks precisely is covered in [How to write prompts: role, context
 
 ## From Level Marketing's experience: competitor prices and B2B leads
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, 50+ projects and more than $700,000 of ad budgets managed in Meta accounts. Below are the numbers closest to the topic of data collection and the rules that follow from them.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, 200+ projects and more than $700,000 of ad budgets managed in Meta accounts. Below are the numbers closest to the topic of data collection and the rules that follow from them.
 
 Across our ad accounts (lead-form ads, all periods to November 2026) the average lead cost in the B2B and production niche is $1.89: $2.18 in Tashkent and $1.33 in the regions. Two rules follow:
 

@@ -50,7 +50,7 @@ A precise request leaves less room for guessing. Adjust the details to your prod
 
 ## From Level Marketing's experience: from translation to a selling card
 
-Level Marketing is a marketing agency in Tashkent; 30+ brands trust us and we have run more than 50 projects. Across our ad accounts, the average lead-form cost for electronics and tool stores is $0.39, and with instalments it ranges from $0.16 to $0.47. For B2B and production it averages $1.89. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent; 30+ brands trust us and we have run more than 200 projects. Across our ad accounts, the average lead-form cost for electronics and tool stores is $0.39, and with instalments it ranges from $0.16 to $0.47. For B2B and production it averages $1.89. These are advertising figures, not sales.
 
 Our practical advice is simple: prepare answers about power, size and warranty in advance. If those details were copied from a Chinese document with an error, the ad works but the sales person answers wrongly. We recommend approving a single specification table for both the advert and the sales team. For wholesale buyers, a call button often works better than a form. The [TEH power tools case](/en/blog/case-teh-power-tools/) comes from this kind of business. You can send your product card and ads for a [free audit](/en/request/).
 

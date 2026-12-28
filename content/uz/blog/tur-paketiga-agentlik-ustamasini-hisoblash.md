@@ -55,7 +55,7 @@ Mijozga narxni aniq bering: nimalar kirgan, nimalar alohida (viza, yo‘l solig�
 
 ## Level Marketing tajribasi: turizm arizasi va javob tezligi
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yil ichida 50 dan ortiq loyiha qildik. Turizm yo‘nalishida 5 ta biznes bilan ishlaganmiz; bu nishada ishonchli o‘rtacha lid narxini e’lon qilmaymiz. Umumiy maslahat: e’londa yo‘nalish, sana va narx chegarasini yozing, ariza kelganda esa 30 daqiqa ichida javob bering — mijoz odatda bir vaqtning o‘zida bir nechta agentlikka yozadi.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yil ichida 200 dan ortiq loyiha qildik. Turizm yo‘nalishida 5 ta biznes bilan ishlaganmiz; bu nishada ishonchli o‘rtacha lid narxini e’lon qilmaymiz. Umumiy maslahat: e’londa yo‘nalish, sana va narx chegarasini yozing, ariza kelganda esa 30 daqiqa ichida javob bering — mijoz odatda bir vaqtning o‘zida bir nechta agentlikka yozadi.
 
 Ariza qayerdan kelganini yozib borish ustama qoplaydigan kanalni ko‘rsatadi. Reklama va ariza yo‘lini birga ko‘rish uchun [bepul audit](/ariza/)ga yoziling.
 

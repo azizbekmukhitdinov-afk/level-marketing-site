@@ -92,7 +92,7 @@ Nomzodlar uchun: ish vaqti, shartlar, savollarga javob; nomzod anketasini yig‘
 
 ## Level Marketing tajribasi: bot yaxshi, lekin lidga javob tezligi muhimroq
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 30+ brend, 50+ loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Biz mijozlarga agent yoki bot haqida maslahat berganda, avval jarayonni so‘raymiz, keyin vositani.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 30+ brend, 200+ loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Biz mijozlarga agent yoki bot haqida maslahat berganda, avval jarayonni so‘raymiz, keyin vositani.
 
 Bizning amaliy qoidalarimiz:
 

@@ -95,7 +95,7 @@ In this example the ad cost per new student is ≈ 190,000 soums, less than one 
 
 ## From Level Marketing's experience: small budgets in education
 
-Level Marketing is a marketing agency in Tashkent: 25+ specialists, 50+ projects, more than $700,000 of ad budgets managed in Meta accounts. In education we have worked on 25+ projects: schools, learning centres, courses and trainers.
+Level Marketing is a marketing agency in Tashkent: 25+ specialists, 200+ projects, more than $700,000 of ad budgets managed in Meta accounts. In education we have worked on 25+ projects: schools, learning centres, courses and trainers.
 
 Across our ad accounts, a lead-form lead in education costs about $1.59 on average (an ad number, not a sales number). In Tashkent the average is $1.27, in the regions $2.13. Two takeaways for a tutor: leads are cheaper in the city centre, and in the regions there are fewer competitors, so a higher price per lead is not always a minus.
 

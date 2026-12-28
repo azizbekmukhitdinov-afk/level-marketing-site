@@ -82,7 +82,7 @@ Conclusion: on time saved alone the Lyro plan does not pay: $63 buys about $5 of
 
 ## From Level Marketing's experience: chat and reply speed
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, 30+ brands and more than 50 projects, with over $700,000 of Meta ad budgets managed. The numbers are ad numbers, not sales: averages across our ad accounts.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, 30+ brands and more than 200 projects, with over $700,000 of Meta ad budgets managed. The numbers are ad numbers, not sales: averages across our ad accounts.
 
 In furniture and home goods a lead-form lead averages $4.39, while a message into Direct costs about $1.2. In electronics and tools stores a lead is $0.39, and with instalments $0.16–0.47. Takeaway for chat: every message is a person you already paid for in advertising. Leaving a furniture customer's chat unanswered loses $1–4, so a fast reply matters there. In a category with cheap leads, paying $0.63 for each conversation may make less sense.
 

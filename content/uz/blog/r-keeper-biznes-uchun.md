@@ -65,7 +65,7 @@ Shartli misol: bitta filial uchun yillik smeta — litsenziya va jihoz bir marta
 
 ## Level Marketing tajribasi: reklamani kassa ma’lumotlariga bog‘lash
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha olib bordik va Meta reklama kabinetlarida $700 000 dan ortiq reklama byudjetini boshqardik. Loyihalarimiz orasida 10 dan ortiq restoran, kafe, oziq-ovqat biznesi va mehmonxona bor. Bu nisha bo‘yicha ishonchli o‘rtacha lid narxi yo‘q, shuning uchun raqam keltirmaymiz: restoranga ariza emas, to‘lgan stol muhim.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha olib bordik va Meta reklama kabinetlarida $700 000 dan ortiq reklama byudjetini boshqardik. Loyihalarimiz orasida 10 dan ortiq restoran, kafe, oziq-ovqat biznesi va mehmonxona bor. Bu nisha bo‘yicha ishonchli o‘rtacha lid narxi yo‘q, shuning uchun raqam keltirmaymiz: restoranga ariza emas, to‘lgan stol muhim.
 
 r_keeper bor egasi uchun amaliyotimizdan nima kelib chiqadi:
 

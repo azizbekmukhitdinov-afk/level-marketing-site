@@ -42,7 +42,7 @@ Robot doim «operatorga ulang» so‘rovini tushunishi va odamga o‘tkazishi sh
 
 ## Level Marketing tajribasi: avval skript, keyin robot
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, 50 dan ortiq loyiha yuritganmiz. CRM tizimimizdagi sun’iy intellekt yordamchisi sotuv qo‘ng‘iroqlari sifatini tekshiradi va e’tiborsiz qolgan lidlarni eslatadi. Ta’lim yo‘nalishida reklama kabinetlarimiz bo‘yicha o‘rtacha lid 1,59 dollar, Toshkentda 1,27 dollar, viloyatlarda 2,13 dollar: har bir javobsiz yoki chalkash suhbat shu pulni isrof qiladi. Shuning uchun maslahatimiz — robotdan oldin yaxshi ishlayotgan operator suhbatlarini yozib oling, savol va javoblarni skriptga aylantiring va robotni faqat shu skript doirasida sinang. Reklama va qo‘ng‘iroqni qayta ishlashni [bepul auditda](/ariza/) ko‘rib chiqamiz.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, 200 dan ortiq loyiha yuritganmiz. CRM tizimimizdagi sun’iy intellekt yordamchisi sotuv qo‘ng‘iroqlari sifatini tekshiradi va e’tiborsiz qolgan lidlarni eslatadi. Ta’lim yo‘nalishida reklama kabinetlarimiz bo‘yicha o‘rtacha lid 1,59 dollar, Toshkentda 1,27 dollar, viloyatlarda 2,13 dollar: har bir javobsiz yoki chalkash suhbat shu pulni isrof qiladi. Shuning uchun maslahatimiz — robotdan oldin yaxshi ishlayotgan operator suhbatlarini yozib oling, savol va javoblarni skriptga aylantiring va robotni faqat shu skript doirasida sinang. Reklama va qo‘ng‘iroqni qayta ishlashni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 
 Sinov natijasini sotuvchilar bilan birga tinglang: ular mijozning ohangidagi norozilikni jadvaldan ko‘ra tezroq sezadi.
 

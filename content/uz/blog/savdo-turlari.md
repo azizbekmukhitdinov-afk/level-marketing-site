@@ -46,7 +46,7 @@ Shartli misol: chakana do‘kon oyiga 40 mln so‘mlik tovar sotadi, tannarx 30 
 
 ## Level Marketing tajribasi: kanal tanlash va reklama narxi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yilda 50 dan ortiq loyiha va 30 dan ortiq brend ishonchi. Reklama kabinetlarimiz bo‘yicha asbob va elektronika do‘konlarida taxminan 30 000 ta lid-forma arizasi o‘rtacha 0,39 dollardan tushgan. Auditoriya bo‘yicha: asbob do‘konida faqat Toshkentga reklama 0,68 dollar, butun mamlakatga 0,45 dollar. Bu reklama ko‘rsatkichlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yilda 200 dan ortiq loyiha va 30 dan ortiq brend ishonchi. Reklama kabinetlarimiz bo‘yicha asbob va elektronika do‘konlarida taxminan 30 000 ta lid-forma arizasi o‘rtacha 0,39 dollardan tushgan. Auditoriya bo‘yicha: asbob do‘konida faqat Toshkentga reklama 0,68 dollar, butun mamlakatga 0,45 dollar. Bu reklama ko‘rsatkichlari, sotuv emas.
 
 Amaliy xulosa: yetkazib bera olsangiz, reklamani faqat o‘z shahringiz bilan cheklamang, viloyatlarni ham sinang. Lekin har hududda yetkazish narxi va muddatini e’londa yozing, aks holda arzon ariza sotuvga aylanmaydi. Savdo kanali va reklamani birga [bepul audit](/ariza/)da ko‘rib chiqamiz. Har bir hudud bo‘yicha arizalarni alohida belgilab, qaysi viloyatdan haqiqiy buyurtma kelayotganini solishtiring.
 

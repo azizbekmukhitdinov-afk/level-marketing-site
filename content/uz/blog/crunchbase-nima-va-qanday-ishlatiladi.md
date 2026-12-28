@@ -50,7 +50,7 @@ Ikkinchi tasdiqsiz raqamni taqdimotga qo‘ymang: investor buni tekshiradi. Pitc
 
 ## Level Marketing tajribasi: raqobatchini reklamadan ham o‘qing
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Crunchbase sizga kim pul olganini aytadi, lekin mahalliy mijoz nimaga javob berayotganini ko‘rsatmaydi. Biz 3 000 ga yaqin o‘z reklama videomizni o‘rganib, ilgak va video uzunligi bo‘yicha qoidalar chiqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Crunchbase sizga kim pul olganini aytadi, lekin mahalliy mijoz nimaga javob berayotganini ko‘rsatmaydi. Biz 3 000 ga yaqin o‘z reklama videomizni o‘rganib, ilgak va video uzunligi bo‘yicha qoidalar chiqarganmiz.
 
 Raqamlar sohaga qarab keskin farq qiladi: reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda lid o‘rtacha 1,89 dollar, klinikalarda 0,49 dollar. Shuning uchun raqobatchini o‘rganganda ikkita manbani birga oching: kompaniya bazasi va uning reklamalari, keyin o‘z taklifingizni kichik byudjetda sinang. O‘z nishangizdagi boshlang‘ich nuqtani [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

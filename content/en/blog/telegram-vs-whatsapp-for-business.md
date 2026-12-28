@@ -32,7 +32,7 @@ Count instead of guessing. For one week record every new enquiry: Telegram, What
 
 ## From Level Marketing's experience: speed matters more than the channel
 
-We are a three-year-old Tashkent agency with more than 25 specialists and over 50 projects. Our rule is to reply to a lead within 30 minutes, and the AI assistant in our CRM reminds the team about leads with no call.
+We are a three-year-old Tashkent agency with more than 25 specialists and over 200 projects. Our rule is to reply to a lead within 30 minutes, and the AI assistant in our CRM reminds the team about leads with no call.
 
 Across our ad accounts a direct message in furniture and interiors costs about $1.2, while the average lead-form lead there is $4.39. These are advertising figures, not sales. The lesson: even a cheap message is money lost if nobody answers. Whichever messenger you choose, name the person responsible and a reply deadline. For a Telegram audience example in online courses see this [case](/en/blog/case-online-courses-telegram-audience/). To have your ads reviewed, [request a free audit](/en/request/).
 

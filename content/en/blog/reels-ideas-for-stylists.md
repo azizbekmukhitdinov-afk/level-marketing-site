@@ -61,7 +61,7 @@ These videos get saved: people return to them before going to a shop. New audien
 
 ## From Level Marketing's experience: why one format works in Reels
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (target, SMM, video, analytics), 30+ brands and more than 50 projects. We transcribed about 3,000 of our own ad videos and compared hook hold, completion and lead cost. Our rules about hooks and video length come from that analysis.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (target, SMM, video, analytics), 30+ brands and more than 200 projects. We transcribed about 3,000 of our own ad videos and compared hook hold, completion and lead cost. Our rules about hooks and video length come from that analysis.
 
 Three practical tips for a stylist. First: show a result or a question in the first seconds and keep the introduction off screen. Second: repeat one format ("one item, three looks") ten times: the audience recognises it and you shoot fast. Third: let the final step lead not to another video but to a form, because watching is not yet buying a service.
 

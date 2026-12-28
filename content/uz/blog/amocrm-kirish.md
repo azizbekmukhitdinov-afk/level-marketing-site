@@ -56,7 +56,7 @@ Hali akkaunt bo‘lmasa, amocrm.ru’da sinov muddatini boshlash mumkin: sahifad
 
 ## Level Marketing tajribasi: kirgandan keyin nimani tekshirish kerak
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qildik. Reklamadan keyin eng ko‘p pul arizaga ishlov berishda yo‘qoladi, shuning uchun CRM’ga kirish ochilgani yetarli emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qildik. Reklamadan keyin eng ko‘p pul arizaga ishlov berishda yo‘qoladi, shuning uchun CRM’ga kirish ochilgani yetarli emas.
 
 Har kuni ertalab uchta narsaga qarang: qo‘ng‘iroq qilinmagan yangi arizalar, muddati o‘tgan vazifalar va reklamadan CRM’ga tushmagan lidlar. Javob uchun aniq chegara qo‘ying — bizda bu 30 daqiqa. O‘z CRM’imizda qo‘ng‘iroqsiz qolgan lidlarni eslatib turadigan AI yordamchi bor; siz oddiy filtr va vazifa bilan ham boshlashingiz mumkin. Reklama va CRM orasidagi uzilishni tekshirish uchun [lid formani CRM’ga ulash](/blog/lid-formani-crmga-ulash/) maqolasi yordam beradi, sotuv jarayonini ko‘rib chiqishimizni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

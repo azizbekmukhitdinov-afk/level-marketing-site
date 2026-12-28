@@ -50,7 +50,7 @@ If rent and other fixed costs are 12,000,000 soum a month, you need at least fiv
 
 ## From Level Marketing's experience: advertising to parents
 
-Level Marketing is a Tashkent agency with more than 25 specialists and over 50 projects. Across our ad accounts in education, a lead-form enquiry averages $1.59: $1.27 in Tashkent and $2.13 in the regions. These figures come from courses and learning centres and are not a benchmark for dance studios.
+Level Marketing is a Tashkent agency with more than 25 specialists and over 200 projects. Across our ad accounts in education, a lead-form enquiry averages $1.59: $1.27 in Tashkent and $2.13 in the regions. These figures come from courses and learning centres and are not a benchmark for dance studios.
 
 In our observation a free first step, such as a trial lesson or master class, makes enquiries several times cheaper. So instead of "monthly pass", advertise "free open lesson, Saturday 11:00". Speak to the parent: what the child will learn, who teaches, when classes are held and how close it is to home. Reply within 30 minutes. To discuss a plan for your studio, [request a free audit](/en/request/).
 

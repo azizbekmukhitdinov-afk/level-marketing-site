@@ -66,7 +66,7 @@ Shartli misol: do‘konda yangi sotuvchi ishga keldi. Dushanba kuni daftarga nar
 
 ## Level Marketing tajribasi: bepul daftar qaysi ishga yetadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Biznesda bepul AI vositasi ko‘pincha sotuv bo‘limini o‘qitishda foydali bo‘ladi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Biznesda bepul AI vositasi ko‘pincha sotuv bo‘limini o‘qitishda foydali bo‘ladi.
 
 Maslahatimiz:
 

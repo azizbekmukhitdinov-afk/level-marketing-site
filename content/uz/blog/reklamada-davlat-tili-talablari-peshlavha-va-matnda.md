@@ -45,7 +45,7 @@ Dizaynerga topshiriqqa shu jadvalni qo‘shing: bosmadan keyin tuzatish qimmatro
 
 ## Level Marketing tajribasi: matnni til bo‘yicha oldindan rejalash
 
-Level Marketing Toshkentdagi marketing agentligi bo‘lib, 3 yildan beri ishlaydi, jamoada 25 dan ortiq mutaxassis bor va 50 dan ortiq loyiha qilganmiz. Ish jarayonimiz olti bosqichdan iborat: brief, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Til masalasini kontent bosqichida hal qilishni maslahat beramiz, chunki tayyor maketga ikkinchi tilni «tiqishtirish» odatda harflarni mayda qiladi.
+Level Marketing Toshkentdagi marketing agentligi bo‘lib, 3 yildan beri ishlaydi, jamoada 25 dan ortiq mutaxassis bor va 200 dan ortiq loyiha qilganmiz. Ish jarayonimiz olti bosqichdan iborat: brief, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Til masalasini kontent bosqichida hal qilishni maslahat beramiz, chunki tayyor maketga ikkinchi tilni «tiqishtirish» odatda harflarni mayda qiladi.
 
 Amaliy tartib: avval o‘zbekcha sarlavha yoziladi, keyin tarjima, undan so‘ng maket. Instagram va Telegram uchun ham o‘zbekcha variantni asosiy qilib tayyorlash xavfsizroq. Reklamangiz matni va maketini bepul auditda birga ko‘rib chiqishimiz mumkin: [ariza qoldiring](/ariza/). Huquqiy xulosa kerak bo‘lsa, yuristga murojaat qiling.
 

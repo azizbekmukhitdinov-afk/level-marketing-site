@@ -58,7 +58,7 @@ Bir so‘rovda bitta harakat yoki bitta sahifa so‘rang. «Hammasini birdan» d
 
 ## Level Marketing tajribasi: sahifadan ariza kelyaptimi
 
-Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyiha qilganmiz. AI yasagan sahifa bir kechada tayyor bo‘lishi mumkin, lekin sahifaning vazifasi — ariza olib kelish. Shuning uchun uni e’lon qilishdan oldin formani telefondan o‘zingiz to‘ldirib, ariza qayerga tushganini ko‘rishni maslahat beramiz. Biz mijoz arizasiga 30 daqiqa ichida javob berishni maqsad qilamiz, shu bois xabarnoma kimga borishini ham belgilang.
+Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyiha qilganmiz. AI yasagan sahifa bir kechada tayyor bo‘lishi mumkin, lekin sahifaning vazifasi — ariza olib kelish. Shuning uchun uni e’lon qilishdan oldin formani telefondan o‘zingiz to‘ldirib, ariza qayerga tushganini ko‘rishni maslahat beramiz. Biz mijoz arizasiga 30 daqiqa ichida javob berishni maqsad qilamiz, shu bois xabarnoma kimga borishini ham belgilang.
 
 Reklama qilishni rejalashtirsangiz, avval kichik byudjetda sinang. Ma’lumot uchun: hisoblarimiz bo‘yicha B2B va ishlab chiqarishda lid formasining o‘rtacha narxi $1,89; bu reklama ko‘rsatkichi, sotuv emas va sizda boshqacha bo‘lishi mumkin. Video uchun ham xuddi shunday: avval ikki variantni solishtiring.
 

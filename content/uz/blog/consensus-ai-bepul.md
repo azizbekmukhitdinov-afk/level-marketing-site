@@ -54,7 +54,7 @@ Rasmiy tavsifda Pro uchun talabalarga **12 oy davomida 40% chegirma** ko‘rsati
 
 ## Level Marketing tajribasi: da’voni reklamadan oldin tekshiring
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 50 dan ortiq loyiha. Reklama kabinetlarimiz bo‘yicha klinika va tibbiyotda lid-forma arizasining o‘rtacha narxi $0,49 (bu reklama raqami, sotuv emas). Ariza arzon bo‘lganda va’dani oshirib yuborish oson, shuning uchun sog‘liq haqidagi har bir da’voni e’lon qilishdan oldin tekshirishni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 200 dan ortiq loyiha. Reklama kabinetlarimiz bo‘yicha klinika va tibbiyotda lid-forma arizasining o‘rtacha narxi $0,49 (bu reklama raqami, sotuv emas). Ariza arzon bo‘lganda va’dani oshirib yuborish oson, shuning uchun sog‘liq haqidagi har bir da’voni e’lon qilishdan oldin tekshirishni maslahat beramiz.
 
 Bepul tarif buning uchun yetarli boshlanish: bitta postda odatda ikki-uchta da’vo bo‘ladi. Da’vo tasdiqlanmasa, matnni yumshating yoki olib tashlang. Tasdiqlanganini ham shifokor ko‘rib chiqsin. Reklama matnlari va hisobingizni birga ko‘rib chiqish uchun [bepul auditga ariza](/ariza/) qoldiring.
 

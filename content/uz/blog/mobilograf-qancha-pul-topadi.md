@@ -41,7 +41,7 @@ Vazifalar va test topshirig‘i: [Mobilograf kim: vazifalari, test topshiriq va 
 
 ## Level Marketing tajribasi: ko‘proq ko‘rish emas, ishlaydigan rolik
 
-Level Marketing Toshkentdagi marketing agentligi: jamoada video mutaxassislari ham bor, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Reels 48 soatda tayyorlanadi; o‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook, ushlab turish va ariza narxini solishtirganmiz.
+Level Marketing Toshkentdagi marketing agentligi: jamoada video mutaxassislari ham bor, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Reels 48 soatda tayyorlanadi; o‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook, ushlab turish va ariza narxini solishtirganmiz.
 
 Mobilografga maslahat: mijozga faqat rolik emas, hook variantlari va o‘lchov taklif qiling — shunda narx bahsi «nechta video» dan «nima natija beradi» ga o‘tadi. Lekin sotuv va’da qilmang: u taklif va sotuv bo‘limiga ham bog‘liq. Video rejasi uchun [bepul audit so‘rang](/ariza/).
 

@@ -72,7 +72,7 @@ Shu o‘zgarishdan keyin CTR 3% ga chiqsa, 120 ko‘rinishda 3,6 ta bosish bo‘
 
 ## Level Marketing tajribasi: SEO natijasini lid narxi bilan o‘lchash
 
-Level Marketing Toshkentdagi marketing agentligi: uch yildan beri ishlaymiz, 25+ mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyihamiz bor, $700 000 dan ortiq reklama byudjetini boshqarganmiz. Bu raqamlar Meta reklama kabinetlarimizga tegishli; quyida reklamadan SEO’ni baholashga yordam beradigan narsani olamiz.
+Level Marketing Toshkentdagi marketing agentligi: uch yildan beri ishlaymiz, 25+ mutaxassis, 30 dan ortiq brend va 200 dan ortiq loyihamiz bor, $700 000 dan ortiq reklama byudjetini boshqarganmiz. Bu raqamlar Meta reklama kabinetlarimizga tegishli; quyida reklamadan SEO’ni baholashga yordam beradigan narsani olamiz.
 
 Reklamadan bir foydali qoida olib o‘tish mumkin: SEO’ni “trafik” bilan emas, lid narxi bilan baholang. Reklama kabinetlarimiz bo‘yicha lid-forma lidining o‘rtacha narxi sohaga qarab farq qiladi:
 

@@ -77,7 +77,7 @@ Ba’zi ishlar uchun AI shart emas. Google Sheets’da «Data → Data cleanup»
 
 ## Level Marketing tajribasi: toza baza lidni saqlaydi
 
-Biz — Toshkentdagi marketing agentlikmiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor va 50 dan ortiq loyiha qilganmiz. O‘z CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi. Bunday eslatma ishlashi uchun baza tartibli bo‘lishi kerak: bitta odam ikki xil telefon bilan yozilsa, uning tarixi ikkiga bo‘linadi.
+Biz — Toshkentdagi marketing agentlikmiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor va 200 dan ortiq loyiha qilganmiz. O‘z CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi. Bunday eslatma ishlashi uchun baza tartibli bo‘lishi kerak: bitta odam ikki xil telefon bilan yozilsa, uning tarixi ikkiga bo‘linadi.
 
 Maslahatimiz: telefon ustuni uchun yagona shaklni jamoaga yozma qoida qiling, lid kirishi bilan tekshiring. Reklama formasidan kelgan raqamlarni ham shu shaklga o‘tkazing, shunda hisobotdagi lid soni ikki marta sanalmaydi.
 

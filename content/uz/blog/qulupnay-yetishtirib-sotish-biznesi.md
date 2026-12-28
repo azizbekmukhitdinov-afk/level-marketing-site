@@ -65,7 +65,7 @@ Oxirgi holatda terish va qadoq xarajati ham kamayadi (1 000 kg: 12 000 000 so‘
 
 ## Level Marketing tajribasi: hosilni tez sotish
 
-Level Marketing Toshkentdagi marketing agentligi, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqargan, 50 dan ortiq loyiha qilgan. Meva va sabzavot bo‘yicha o‘rtacha lid narximiz yo‘q; ishlab chiqarish va B2B yo‘nalishida reklama kabinetlarimiz bo‘yicha lid o‘rtacha 1,89 dollar, hududlarda 1,33 dollar. Amaliy qoida: har buyurtmachining kilogrammi, kuni va manzilini bitta jadvalga yozing va terishdan bir kun oldin tasdiqlab oling — shunda meva idishda qolib ketmaydi.
+Level Marketing Toshkentdagi marketing agentligi, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqargan, 200 dan ortiq loyiha qilgan. Meva va sabzavot bo‘yicha o‘rtacha lid narximiz yo‘q; ishlab chiqarish va B2B yo‘nalishida reklama kabinetlarimiz bo‘yicha lid o‘rtacha 1,89 dollar, hududlarda 1,33 dollar. Amaliy qoida: har buyurtmachining kilogrammi, kuni va manzilini bitta jadvalga yozing va terishdan bir kun oldin tasdiqlab oling — shunda meva idishda qolib ketmaydi.
 
 Qulupnay bir-ikki kunda buziladi, shu sababli mijozni hosildan oldin yig‘ish kerak. Maslahatimiz: mavsumdan bir oy oldin Telegram kanal yoki guruh oching, daladan qisqa videolar joylang, oldindan buyurtma qabul qiling va yetkazish kunlarini belgilang. Kafe va shirinlikxonalarga namuna olib boring. Rejani [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

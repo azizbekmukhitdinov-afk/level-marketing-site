@@ -59,7 +59,7 @@ Nomni tanlashdan oldin u Instagram va Telegram’da ham band emasligini tekshiri
 
 ## Level Marketing tajribasi: nom o‘zgarsa, iz qolsin
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi. Portfelimizda 50 dan ortiq loyiha bor, jamoada 25 dan ortiq mutaxassis ishlaydi, ishni brif va A nuqtadan boshlaymiz.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi. Portfelimizda 200 dan ortiq loyiha bor, jamoada 25 dan ortiq mutaxassis ishlaydi, ishni brif va A nuqtadan boshlaymiz.
 
 Rebrending paytida maslahatimiz: nomni alohida, sahifani alohida o‘zgartirmang. Bir kunlik reja tuzing — sahifa nomi, username, muqova, Instagram bio, Telegram, Google’dagi biznes profili va reklama matnlari. Obunachilarga oldindan post qo‘ying: «Endi biz shunday nomlanamiz». Aks holda mijoz o‘zi yozgan sahifani tanimay qoladi va eski nom bo‘yicha qidiradi. Faol reklama bo‘lsa, o‘zgarishdan keyin e’lonlarni ko‘rib chiqing.
 

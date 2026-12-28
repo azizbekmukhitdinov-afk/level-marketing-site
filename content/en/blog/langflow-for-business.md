@@ -59,7 +59,7 @@ For staff: upload rules, scripts and instructions, and the bot answers questions
 
 ## From Level Marketing's experience: measure a bot like an ad campaign, from point A to point B
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects. Our working order has 6 steps: brief and point A → strategy (plan versus actual) → content → launch → optimisation → report and point B. It fits a Langflow project too.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 200 projects. Our working order has 6 steps: brief and point A → strategy (plan versus actual) → content → launch → optimisation → report and point B. It fits a Langflow project too.
 
 Step one: what must the bot change? For example, point A is «a reply to a lead in 2 hours», point B is «in 30 minutes». Our own rule is to answer a client within 30 minutes, so for a bot that number becomes the yardstick. Without a goal even a beautiful flow is useless.
 

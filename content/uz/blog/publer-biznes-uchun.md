@@ -88,7 +88,7 @@ Har ustunni to‘ldirishdan oldin tibbiy va’da va aniq natija yozmang; bu soha
 
 ## Level Marketing tajribasi: ommaviy reja va javob nazorati
 
-30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha bajarilgan; Toshkentdagi agentligimiz 3 yoshda va asoschi Aziz Muxitdinov marketingda 6 yildan beri ishlaydi. Shuncha loyihadan chiqqan asosiy xulosa: nashrlar rejasi — ishning boshlanishi, tugashi emas.
+30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha bajarilgan; Toshkentdagi agentligimiz 3 yoshda va asoschi Aziz Muxitdinov marketingda 6 yildan beri ishlaydi. Shuncha loyihadan chiqqan asosiy xulosa: nashrlar rejasi — ishning boshlanishi, tugashi emas.
 
 Bizning jarayonimiz 6 qadamdan iborat: brif va A nuqtasi, reja va haqiqatni solishtiradigan strategiya, kontent, ishga tushirish, optimallashtirish va hisobot (B nuqtasi). Kontent bosqichida bir oy uchun jadval tuzish eng qulay ishdir; shuning uchun Publer kabi vositaning ommaviy yuklashi aynan shu bosqichni tezlashtiradi. Ammo jadvalda har qator uchun bitta savol bo‘lsin: bu post kimga va qaysi harakatga chaqiradi? Harakatsiz post — faqat ko‘rinish.
 

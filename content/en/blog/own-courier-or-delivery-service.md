@@ -55,7 +55,7 @@ The cheapest option is not always best. If a customer is waiting for flowers, me
 
 ## From Level Marketing's experience: delivery changes the cost of a customer
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects. Across our ad accounts an electronics or tool store lead averages $0.39, and with instalments it ranges from $0.16 to $0.47. Cheap leads can bring many orders, so estimate courier capacity before launching ads.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects. Across our ad accounts an electronics or tool store lead averages $0.39, and with instalments it ranges from $0.16 to $0.47. Cheap leads can bring many orders, so estimate courier capacity before launching ads.
 
 Our advice is to look at delivery and advertising costs in one table. If they are counted separately, it is easy to miss where profit goes. A "free delivery" line in an ad is paid from your margin. Our work with an electronics store is in the [iComfort case](/en/blog/case-icomfort/). We can review advertising and logistics together in a [free audit](/en/request/).
 

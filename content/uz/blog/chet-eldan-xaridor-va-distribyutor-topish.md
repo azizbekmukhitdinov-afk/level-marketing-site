@@ -66,7 +66,7 @@ Har mezonga 1–5 ball bering va eng yuqori uchtasi bilan ishlang.
 
 ## Level Marketing tajribasi: so‘rovni yo‘qotmang
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Ishlab chiqarish va B2B bo‘yicha 10 dan ortiq loyihamiz bor. Meta kabinetlarimizda bu yo‘nalishda o‘rtacha lid narxi 1,89 dollar, viloyatlarda 1,33, Toshkentda 2,18; bu ichki bozor uchun, chet elga tatbiq etilmaydi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Ishlab chiqarish va B2B bo‘yicha 10 dan ortiq loyihamiz bor. Meta kabinetlarimizda bu yo‘nalishda o‘rtacha lid narxi 1,89 dollar, viloyatlarda 1,33, Toshkentda 2,18; bu ichki bozor uchun, chet elga tatbiq etilmaydi.
 
 Maslahatimiz: xorijdan kelgan so‘rovlar uchun bitta mas’ul odam va bitta jadval yoki CRM ajrating, javobni 30 daqiqa qoidasiga yaqinlashtiring (vaqt farqini hisobga olib ertalab birinchi ishda). Biz CRM ichida qo‘ng‘iroqsiz qolgan lidni eslatuvchi AI yordamchidan foydalanamiz. B2B’da qo‘ng‘iroq tugmasi formadan yaxshiroq ishlashi mumkin. Reklama va katalog rejasini [bepul auditda](/ariza/) ko‘rib chiqamiz. B2B mijoz qidirishning umumiy usullari: [B2B mijoz qidirish: kompaniyalarni topishning 9 kanali](/blog/b2b-mijoz-qidirish/).
 

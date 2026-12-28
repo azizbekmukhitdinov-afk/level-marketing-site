@@ -34,7 +34,7 @@ Where a product's qualities depend on its place of origin, its name can be prote
 
 ## From Level Marketing's experience: test audiences separately
 
-Level Marketing is a 3-year-old Tashkent agency with more than 50 projects, including 5 in tourism. Who sees a message about a place matters a great deal.
+Level Marketing is a 3-year-old Tashkent agency with more than 200 projects, including 5 in tourism. Who sees a message about a place matters a great deal.
 
 In lead-form data from our Meta ad accounts, a Tashkent-only audience costs more than a country-wide one in most niches, with medicine the exception. For courses, a lead is $1.58 in Tashkent and $0.55 nationwide. That is no benchmark for a district or tour business, but it suggests running capital and regional audiences as separate campaigns and comparing quality. A cheap lead is not yet a guest who arrives.
 

@@ -40,7 +40,7 @@ Article 18 of Uzbekistan's Law "On Advertising" says that advertising, whatever 
 
 ## From Level Marketing's experience: holding attention beats disguise
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects behind us. A native article and a video in the feed face the same test: does the person want to continue? We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, and our rules for openings and length come from that work.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects behind us. A native article and a video in the feed face the same test: does the person want to continue? We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, and our rules for openings and length come from that work.
 
 A second point from our ad accounts: in education the average lead-form lead costs $1.59, and a free first step such as a trial lesson or master class makes enquiries several times cheaper. So our advice is to end a native piece with a small free action instead of a hard sales pitch. You can see how we built an audience for an online course in [this public case](/en/blog/case-online-courses-telegram-audience/).
 

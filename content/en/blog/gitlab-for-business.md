@@ -72,7 +72,7 @@ For an owner the platform matters less than who owns the account. If a developer
 
 ## From Level Marketing's experience: acceptance by facts
 
-Level Marketing is a marketing agency in Tashkent; we have 25+ specialists (targeting, SMM, video, analytics) and 50+ projects behind us. Accepting a technical project works like accepting marketing work: instead of the word "done" you need a verifiable result.
+Level Marketing is a marketing agency in Tashkent; we have 25+ specialists (targeting, SMM, video, analytics) and 200+ projects behind us. Accepting a technical project works like accepting marketing work: instead of the word "done" you need a verifiable result.
 
 What our facts mean for a client:
 

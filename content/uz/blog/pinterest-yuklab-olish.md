@@ -70,7 +70,7 @@ Qidiruv so‘zlarini inglizcha ham sinab ko‘ring, natijalar ko‘pincha kengro
 
 ## Level Marketing tajribasi: rasm topildi, endi uni ishlatish huquqi
 
-Level Marketing — Toshkentda 3 yildan beri reklama va kontent bilan ishlaydigan agentlik, loyihalarimiz 50 dan oshgan. Reklama uchun rasm tanlashda bizning maslahatimiz oddiy: Pinterest’ni g‘oya va kayfiyat taxtasi sifatida ishlating, boshqa odamning rasmini reklamaga qo‘ymang. Pinni saqlash sizga mualliflik huquqini bermaydi.
+Level Marketing — Toshkentda 3 yildan beri reklama va kontent bilan ishlaydigan agentlik, loyihalarimiz 200 dan oshgan. Reklama uchun rasm tanlashda bizning maslahatimiz oddiy: Pinterest’ni g‘oya va kayfiyat taxtasi sifatida ishlating, boshqa odamning rasmini reklamaga qo‘ymang. Pinni saqlash sizga mualliflik huquqini bermaydi.
 
 Amaliy tartib: 10–15 ta namunani yig‘ing, ularda nima takrorlanayotganini yozing (rakurs, rang, matn joyi), keyin o‘z mahsulotingizni shu tamoyilda suratga oling. Haqiqiy mahsulot fotosi mijozga nima olishini ko‘rsatadi, chiroyli begona rasm esa yo‘q. Reklama rasmlari yoki arizalar bo‘yicha savol bo‘lsa, [bepul auditga yoziling](/ariza/).
 

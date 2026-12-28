@@ -75,7 +75,7 @@ Javobni ishonib qabul qilmang: raqamlarni analitika bo‘limi bilan solishtiring
 
 ## Level Marketing tajribasi: do‘kon AI’si trafikni almashtirmaydi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet. Onlayn do‘konlar bilan ishlaganimizda bir narsani qayta-qayta ko‘ramiz: tavsif sifati sotuvning bir qismi, qolgani — do‘konga kelayotgan odam va unga qancha tez javob berilishi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet. Onlayn do‘konlar bilan ishlaganimizda bir narsani qayta-qayta ko‘ramiz: tavsif sifati sotuvning bir qismi, qolgani — do‘konga kelayotgan odam va unga qancha tez javob berilishi.
 
 Do‘konlarga yaqin nishalarda reklama kabinetlarimizdagi o‘rtacha ko‘rsatkichlar (lid-forma reklamasi, 2026-yil noyabrgacha; sotuv emas, reklama raqamlari):
 

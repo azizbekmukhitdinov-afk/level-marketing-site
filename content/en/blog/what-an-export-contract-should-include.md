@@ -67,7 +67,7 @@ Under a letter of credit the bank compares documents word for word: if the goods
 
 ## From Level Marketing's experience: how a foreign buyer reaches a contract
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, more than 50 projects and over 700,000 dollars in managed ad budgets. We have worked with more than 10 B2B and manufacturing projects, and in our accounts the average lead-form enquiry in this niche costs $1.89.
+Level Marketing is a marketing agency in Tashkent: 3 years old, more than 200 projects and over 700,000 dollars in managed ad budgets. We have worked with more than 10 B2B and manufacturing projects, and in our accounts the average lead-form enquiry in this niche costs $1.89.
 
 That figure concerns a local audience and promises nothing about foreign buyers. The order, however, is useful: a wholesaler asks questions first and the contract comes later. So we advise stating minimum volume, delivery term, payment method and production time already in the commercial offer. Then negotiations do not start twice.
 

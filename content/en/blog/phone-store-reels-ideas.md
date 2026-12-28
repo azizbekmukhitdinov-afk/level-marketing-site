@@ -91,7 +91,7 @@ You can shoot 8–10 Reels in a day. For how, see [shooting Reels on a phone](/e
 
 ## From Level Marketing's experience: video and ads for electronics stores
 
-We are a 3-year-old marketing agency in Tashkent: 25+ specialists, 30+ brands, more than 50 projects and over $700,000 of ad budgets managed in Meta. In electronics and tools stores we have more than 5 projects. Across our ad accounts the average cost per lead-form lead in this niche is about $0.39; with an instalment offer it stays between $0.16 and $0.47. These are ad numbers, not sales.
+We are a 3-year-old marketing agency in Tashkent: 25+ specialists, 30+ brands, more than 200 projects and over $700,000 of ad budgets managed in Meta. In electronics and tools stores we have more than 5 projects. Across our ad accounts the average cost per lead-form lead in this niche is about $0.39; with an instalment offer it stays between $0.16 and $0.47. These are ad numbers, not sales.
 
 | Metric (lead form, Meta, our accounts) | Value |
 |---|---|

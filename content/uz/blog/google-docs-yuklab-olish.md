@@ -76,7 +76,7 @@ Android’da Google Play’da profil belgisi → ilovalar va qurilmani boshqaris
 
 ## Level Marketing tajribasi: jamoada hujjat qayerda turadi
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha qilganmiz. Ishimiz olti bosqichdan o‘tadi: brif, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. Zanjirning boshida brif turadi, shuning uchun biznes egasiga maslahatimiz — Docs’ni o‘rnatgach, birinchi hujjatni brif qilib oching:
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyiha qilganmiz. Ishimiz olti bosqichdan o‘tadi: brif, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. Zanjirning boshida brif turadi, shuning uchun biznes egasiga maslahatimiz — Docs’ni o‘rnatgach, birinchi hujjatni brif qilib oching:
 
 - hozirgi holat: oyiga nechta lid va sotuv;
 - uch oydan keyingi aniq maqsad;

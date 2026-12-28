@@ -61,7 +61,7 @@ An important warning: deleting an account outright deletes the employee's Drive 
 
 ## From Level Marketing's experience: files belong to the company, not to a person
 
-Level Marketing is an agency in Tashkent: 25+ specialists (target, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets in Meta accounts. In a team of this size the main risk is files and permissions left in an employee's personal account.
+Level Marketing is an agency in Tashkent: 25+ specialists (target, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets in Meta accounts. In a team of this size the main risk is files and permissions left in an employee's personal account.
 
 We build work with a client in 6 steps: brief and "point A", strategy (plan versus actual), content, launch, optimisation, report and "point B". The output of each step is a document or a table, and these should live under the company account in a shared folder. A specialist's bonus depends on the client renewing, so a client's history has to survive a change of employee. A practical rule for you: one shared folder per client or project, owned by the company account, not a personal one; staff access by role; once a year an admin reviews who has which rights.
 

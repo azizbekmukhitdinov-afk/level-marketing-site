@@ -57,7 +57,7 @@ Fill it in together; where the employee's rating differs from yours, the convers
 
 ## From Level Marketing's experience: tasks with clear limits
 
-Level Marketing has worked in Tashkent for 3 years with more than 25 specialists and over 50 projects. Some limits are the same for every level: reply to a lead within 30 minutes, Reels in 48 hours, a monthly report presented in person at the client's office. That suits a situational approach, because the deadline stays fixed and only the amount of help changes.
+Level Marketing has worked in Tashkent for 3 years with more than 25 specialists and over 200 projects. Some limits are the same for every level: reply to a lead within 30 minutes, Reels in 48 hours, a monthly report presented in person at the client's office. That suits a situational approach, because the deadline stays fixed and only the amount of help changes.
 
 We advise giving a newcomer a sample reply and checkpoints rather than just the deadline, while an experienced person needs only the result. We studied about 3,000 of our own ad videos and drew our rules for hooks and length from those figures; a written rule helps a new videographer get through the S1 stage faster.
 

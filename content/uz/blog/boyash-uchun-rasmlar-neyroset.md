@@ -122,7 +122,7 @@ Bosma xarajat (shartli): 200 nusxa × 5 sahifa × 300 so‘m = 300 000 so‘m. E
 
 ## Level Marketing tajribasi: bo‘yama va ta’lim reklamasi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Ta’lim sohasida 25 dan ortiq loyihamiz bor: maktablar, o‘quv markazlari, kurslar. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid formasi narxini ko‘rsatamiz (bu reklama raqamlari, savdo emas):
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Ta’lim sohasida 25 dan ortiq loyihamiz bor: maktablar, o‘quv markazlari, kurslar. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid formasi narxini ko‘rsatamiz (bu reklama raqamlari, savdo emas):
 
 | Ko‘rsatkich | Ta’lim, Meta lid-forma reklamasi |
 |---|---|

@@ -42,7 +42,7 @@ Take samples and wear them: does the sole hold, are seams straight, is the size 
 
 ## From Level Marketing's experience: answering the size question
 
-Level Marketing is a marketing agency in Tashkent with three years of work, more than 30 brands and over 50 projects. We have worked with more than five clothing, children's goods and jewellery businesses, and we have no separate average lead cost for shoes.
+Level Marketing is a marketing agency in Tashkent with three years of work, more than 30 brands and over 200 projects. We have worked with more than five clothing, children's goods and jewellery businesses, and we have no separate average lead cost for shoes.
 
 Our advice: the most common question in shoe ads is "do you have my size?", so state available sizes and price up front. A short video of the shoe on a foot explains more than a photo. We aim to make Reels within 48 hours, which matters at the start of a season. Answer messages within 30 minutes or the buyer looks for the size elsewhere. Record sizes people asked for and could not get, so the next order is more accurate.
 

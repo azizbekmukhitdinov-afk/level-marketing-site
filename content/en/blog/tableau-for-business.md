@@ -55,7 +55,7 @@ Some AI functions are in higher editions (Tableau+) and are off by default. Befo
 
 ## From Level Marketing's experience: which numbers belong in the dashboard
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, more than 50 projects, over $700,000 of ad budgets managed in Meta ad accounts. We present a monthly report to the client in person at their office, so we know well which numbers a report needs.
+Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, more than 200 projects, over $700,000 of ad budgets managed in Meta ad accounts. We present a monthly report to the client in person at their office, so we know well which numbers a report needs.
 
 Rule one: put spend, number of leads and cost per lead (CPL) in the dashboard together, not separately. Across our ad accounts the average lead cost depends strongly on the niche (lead-form ads, all periods to November 2026):
 

@@ -36,7 +36,7 @@ A three-field example for a curtain salon (illustrative example): the heading â€
 
 ## From Level Marketing's experience: the work starts after submit
 
-We are a marketing agency in Tashkent, trusted by more than 30 brands, with over 50 projects behind us. Our standard is to reply to a lead within 30 minutes, and our CRM has an AI assistant that reminds the team about leads that have had no call. A short form pays off only with that discipline; if nobody follows up, collected numbers go cold.
+We are a marketing agency in Tashkent, trusted by more than 30 brands, with over 200 projects behind us. Our standard is to reply to a lead within 30 minutes, and our CRM has an AI assistant that reminds the team about leads that have had no call. A short form pays off only with that discipline; if nobody follows up, collected numbers go cold.
 
 There is a price reference too. Across our ad accounts, the average cost of a Meta lead-form lead is $1.59 in education and $4.39 in furniture and interiors. Those are numbers for forms inside ads, not for a form on your site, but they show that every lost enquiry costs money.
 

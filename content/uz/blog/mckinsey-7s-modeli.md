@@ -54,7 +54,7 @@ Xulosa: filialni ochishdan oldin buyurtma jadvali, mas’ul shaxs va operator ta
 
 ## Level Marketing tajribasi: marketing qaysi elementlarga tayanadi
 
-Biz Toshkentdagi 3 yillik marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis, 50 dan ko‘p loyiha qilganmiz. 7S ruhidagi savollarni reklamadan oldin berish foydali. Ishimiz olti bosqichdan iborat bo‘lib, A nuqta tahlili va brifdan boshlanadi, keyin reja va fakt bilan strategiya, kontent, ishga tushirish, optimizatsiya va B nuqta hisoboti keladi.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis, 200 dan ko‘p loyiha qilganmiz. 7S ruhidagi savollarni reklamadan oldin berish foydali. Ishimiz olti bosqichdan iborat bo‘lib, A nuqta tahlili va brifdan boshlanadi, keyin reja va fakt bilan strategiya, kontent, ishga tushirish, optimizatsiya va B nuqta hisoboti keladi.
 
 Tizim va uslub elementlariga oid ikki qoida: arizaga 30 daqiqa ichida javob berishni maqsad qiling va oylik natijani jadvalda reja bilan solishtiring. Biz oylik hisobotni mijoz ofisida yuzma-yuz topshiramiz, mutaxassislar bonusi esa mijozning hamkorlikni davom ettirishiga bog‘langan — bu rag‘bat tizimi xulqni qanday yo‘naltirishiga misol.
 

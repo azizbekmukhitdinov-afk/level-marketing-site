@@ -87,7 +87,7 @@ Suv belgisisiz yuklash faqat obunachilarda. [Yordam sahifasiga](https://pixverse
 
 ## Level Marketing tajribasi: AI klipni reklamaga qo‘yishdan oldin
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil ishlaymiz, 25 dan ortiq mutaxassisimiz va 50 dan ortiq loyihamiz bor, Meta kabinetlarida $700 000 dan ortiq byudjet boshqarganmiz. Video bizda alohida yo‘nalish: Reels’ni 48 soatda tayyorlaymiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil ishlaymiz, 25 dan ortiq mutaxassisimiz va 200 dan ortiq loyihamiz bor, Meta kabinetlarida $700 000 dan ortiq byudjet boshqarganmiz. Video bizda alohida yo‘nalish: Reels’ni 48 soatda tayyorlaymiz.
 
 O‘zimizning taxminan 3 000 ta reklama videomizni matnga aylantirib, hook, ushlab turish va lid narxini solishtirganmiz. Shundan AI video bilan ishlaydigan tadbirkorga uch maslahat:
 

@@ -90,7 +90,7 @@ The weakest points are webinar attendance and the purchase. A free first step (w
 
 ## From Level Marketing's experience: leads for courses and learning centres
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects, more than $700,000 of ad budgets managed in Meta accounts. These are advertising numbers, not sales.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 200 projects, more than $700,000 of ad budgets managed in Meta accounts. These are advertising numbers, not sales.
 
 Our portfolio has 25+ projects in education (schools, learning centres, courses, trainers). Across our ad accounts for Meta lead-form ads: about $146,000 of spend, about 92,000 leads, an average lead cost of $1.59 ($1.27 in Tashkent, $2.13 in the regions). For courses a Tashkent-only audience costs more than the whole country: $1.58 versus $0.55.
 

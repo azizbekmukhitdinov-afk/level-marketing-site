@@ -71,7 +71,7 @@ Illustrative example, not a real calculation: 300 leads are exported from the ac
 
 ## From Level Marketing's experience: a clean list protects reply speed
 
-Level Marketing is a marketing agency in Tashkent: 3 years of work, more than 50 projects, and 30+ brands trust us. Replying to an ad lead within 30 minutes is our rule. That speed breaks on the line where the number or name is damaged: a wrongly written number cannot be called.
+Level Marketing is a marketing agency in Tashkent: 3 years of work, more than 200 projects, and 30+ brands trust us. Replying to an ad lead within 30 minutes is our rule. That speed breaks on the line where the number or name is damaged: a wrongly written number cannot be called.
 
 The rule that follows: check the leads file as soon as you get it rather than putting it off. A minimal checklist:
 

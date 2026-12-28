@@ -35,7 +35,7 @@ Uzbekistan is not a member of the Eurasian Economic Union, so there is export cl
 
 ## From Level Marketing's experience: a marketplace is a separate channel
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects. Across our ad accounts a B2B and manufacturing lead averages $1.89, with $2.18 in Tashkent and $1.33 in the regions. For a manufacturer a marketplace is a separate channel rather than a replacement for wholesale: it has its own stock, packaging and logistics, which should be counted separately.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects. Across our ad accounts a B2B and manufacturing lead averages $1.89, with $2.18 in Tashkent and $1.33 in the regions. For a manufacturer a marketplace is a separate channel rather than a replacement for wholesale: it has its own stock, packaging and logistics, which should be counted separately.
 
 Our advice is to start with a small batch, watch how fast it sells and only then raise volume. The [TEH power tools case](/en/blog/case-teh-power-tools/) shows a wholesale business moving online with advertising. Do not lose sight of your customers in Uzbekistan. We can look at your ads alongside the marketplace in a [free audit](/en/request/).
 

@@ -44,7 +44,7 @@ Chegirmadan boshqa variantlar:
 
 ## Level Marketing tajribasi: reklama sababni davolamaydi
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, 50 dan ortiq loyihada qatnashgan va reklama kabinetlarida 700 ming dollardan ortiq byudjetni boshqargan. Elektronika va asbob do‘konlarida bizning kabinetlarimiz bo‘yicha o‘rtacha bitta lid-forma arizasi $0,39, mebel va uy buyumlarida esa $4,39 turadi. Bu ariza narxi, sotuv emas.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, 200 dan ortiq loyihada qatnashgan va reklama kabinetlarida 700 ming dollardan ortiq byudjetni boshqargan. Elektronika va asbob do‘konlarida bizning kabinetlarimiz bo‘yicha o‘rtacha bitta lid-forma arizasi $0,39, mebel va uy buyumlarida esa $4,39 turadi. Bu ariza narxi, sotuv emas.
 
 Bu farq shuni ko‘rsatadi: bir xil usul har tovarga mos kelmaydi. Sotilmayotgan mahsulotga byudjet qo‘shishdan oldin avval yozishmalardagi e’tirozlarni yig‘ishni maslahat beramiz. Reklama ko‘proq odam olib keladi, lekin narx yoki taklifdagi kamchilik o‘z joyida qoladi.
 

@@ -44,7 +44,7 @@ Aniq narx va obuna paketlari davlat va hajmga qarab farq qiladi, shuning uchun 2
 
 ## Level Marketing tajribasi: ishonch beradigan surat
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, asoschimizning marketingdagi tajribasi 6 yil, 50 dan ortiq loyihada qatnashganmiz. Zargarlik kabi yo‘nalishlarda surat juda muhim: xaridor detalni ko‘rmasa, ishonmaydi. Bu sohadagi ochiq keysimiz: [Chorsu Gold Center keysi](/blog/keys-chorsu-gold-center/).
+Level Marketing Toshkentda 3 yildan beri ishlaydi, asoschimizning marketingdagi tajribasi 6 yil, 200 dan ortiq loyihada qatnashganmiz. Zargarlik kabi yo‘nalishlarda surat juda muhim: xaridor detalni ko‘rmasa, ishonmaydi. Bu sohadagi ochiq keysimiz: [Chorsu Gold Center keysi](/blog/keys-chorsu-gold-center/).
 
 Maslahatimiz: stok surat bilan mahsulotni almashtirmang. O‘z mahsulotingizni suratga oling, stokni esa kayfiyat va fon uchun qoldiring. Oylik hisobotni biz mijoz ofisida yuzma-yuz taqdim etamiz va unda ham qaysi materiallar ariza olib kelganini ko‘rib chiqish foydali. Buni o‘zingizda ham joriy qiling: har bannerning suratini va natijasini yozing.
 

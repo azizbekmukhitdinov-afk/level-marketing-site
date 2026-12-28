@@ -36,7 +36,7 @@ Shu qonunning 17-moddasi bo‘yicha da’vo yozma shaklda bo‘ladi va quyidagil
 
 ## Level Marketing tajribasi: nizo mijozga ta’sir qilmasligi uchun
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentlik; 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyihada qatnashganmiz. Sifatsiz partiya faqat yetkazib beruvchi bilan emas, mijozlar bilan ham masala: reklamada va’da qilingan tovar kelmay qolishi mumkin. Shu sabab bizning maslahatimiz — nuqsonli partiya aniqlangan kuni e’lonlarni ko‘zdan kechiring va omborda yo‘q modelni to‘xtating. Oylik hisobotda biz natijani reja va haqiqiy ko‘rsatkich bilan solishtiramiz; siz ham reklama va zaxirani bir jadvalda ko‘ring.
+Level Marketing — Toshkentdagi 3 yillik marketing agentlik; 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyihada qatnashganmiz. Sifatsiz partiya faqat yetkazib beruvchi bilan emas, mijozlar bilan ham masala: reklamada va’da qilingan tovar kelmay qolishi mumkin. Shu sabab bizning maslahatimiz — nuqsonli partiya aniqlangan kuni e’lonlarni ko‘zdan kechiring va omborda yo‘q modelni to‘xtating. Oylik hisobotda biz natijani reja va haqiqiy ko‘rsatkich bilan solishtiramiz; siz ham reklama va zaxirani bir jadvalda ko‘ring.
 
 Ikkinchi maslahat — kutayotgan mijozlarga o‘zingiz birinchi xabar bering. O‘zimizda murojaatga 30 daqiqada javob berish me’yorini ushlaymiz, shikoyatda ham bunday tezlik ishonchni saqlaydi. Aniq muddat ayta olmasangiz, qachon yozishingizni ayting va so‘zingizda turing. Ombor va reklama rejasini bog‘lash uchun [bepul auditga yoziling](/ariza/).
 

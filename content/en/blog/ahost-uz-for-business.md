@@ -92,7 +92,7 @@ Further reading: before choosing hosting read [domain and hosting basics](/en/bl
 
 ## From Level Marketing's experience: hosting and the ad budget
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; we have run more than 50 projects and managed more than $700,000 in ad budgets. When ads lead to a website, hosting becomes part of the ad money: if the site does not open, every paid click is lost.
+Level Marketing is a marketing agency in Tashkent, 3 years old; we have run more than 200 projects and managed more than $700,000 in ad budgets. When ads lead to a website, hosting becomes part of the ad money: if the site does not open, every paid click is lost.
 
 Average lead cost across our ad accounts (lead-form ads):
 

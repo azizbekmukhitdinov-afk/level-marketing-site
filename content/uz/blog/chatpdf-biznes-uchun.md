@@ -56,7 +56,7 @@ Shartli misol: 60 betlik yetkazib berish shartnomasi. Mutaxassis uni diqqat bila
 
 ## Level Marketing tajribasi: AI o‘qiydi, odam hal qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 30 dan ortiq brend ishonadi, 50 dan ortiq loyihani yuritganmiz. Hujjat bilan ishlashdagi bizning amaliy qoidamiz oddiy: sun’iy intellekt tezlashtiradi, qarorni odam qabul qiladi. Shu tamoyil bizning o‘z ishimizda ham ko‘rinadi: CRM tizimimizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlar haqida eslatadi, lekin mijoz bilan gaplashish va kelishuvga erishish odamning ishi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 30 dan ortiq brend ishonadi, 200 dan ortiq loyihani yuritganmiz. Hujjat bilan ishlashdagi bizning amaliy qoidamiz oddiy: sun’iy intellekt tezlashtiradi, qarorni odam qabul qiladi. Shu tamoyil bizning o‘z ishimizda ham ko‘rinadi: CRM tizimimizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlar haqida eslatadi, lekin mijoz bilan gaplashish va kelishuvga erishish odamning ishi.
 
 Xuddi shu qoida hujjatga ham tegishli: shartnomada muddat nima, kim javobgar, natija qanday o‘lchanadi — mana shu savollarni ChatPDF kabi vosita uzun matndan tez topib beradi. Lekin hujjatdagi har bir raqam va sana bo‘yicha asl sahifani o‘zingiz ochib ko‘rishingiz kerak.
 

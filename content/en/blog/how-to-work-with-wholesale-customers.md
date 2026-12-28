@@ -60,7 +60,7 @@ The better a dealer sells your goods, the more they order. Provide photos and de
 
 ## From Level Marketing's experience: B2B enquiries
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects behind it. Across our ad accounts, a lead-form lead in B2B and production averaged $1.89 (all periods to November 2026; an enquiry, not a sale): $1.33 in the regions and $2.18 in Tashkent.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects behind it. Across our ad accounts, a lead-form lead in B2B and production averaged $1.89 (all periods to November 2026; an enquiry, not a sale): $1.33 in the regions and $2.18 in Tashkent.
 
 For a wholesaler, test separate advertising for the regions, compare forms with a call button and decide in advance who receives each enquiry. Our own target for replying to a lead is half an hour. A tools wholesale example is in [TEH case: a power tools wholesaler goes online — 18,661 enquiries at $0.51 each](/en/blog/case-teh-power-tools/). To review your channel, [request a free audit](/en/request/).
 

@@ -93,7 +93,7 @@ Rasmiy materiallarda domen ro‘yxatdan o‘tkazish uchun tasdiqlangan sun’iy 
 
 ## Level Marketing tajribasi: domen hisobi va reklama yo‘li
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25+ mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25+ mutaxassis, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan.
 
 Reklamada sayt manzili butun zanjirning boshi: ariza sahifasi, piksel va hisobotlar shu domenga bog‘lanadi. Amaliy qoida: domen hisobini mijoz kompaniyasi nomida oching, pudratchiga faqat kerakli huquqlarni bering. Shunda reklama to‘xtamaydi, pudratchi almashsa ham sayt va ma’lumotlar joyida qoladi.
 

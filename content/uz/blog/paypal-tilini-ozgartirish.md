@@ -68,7 +68,7 @@ Do‘konda to‘lov paytida chiqadigan PayPal oynasi tili alohida: uni ko‘pinc
 
 ## Level Marketing tajribasi: mijoz tilida aniq ko‘rsatma
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil ichida 50 dan ortiq loyihada ishlaganmiz, jamoada 25 dan ortiq mutaxassis bor. Xizmatga kelgan arizaga 30 daqiqa ichida javob berish qoidamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil ichida 200 dan ortiq loyihada ishlaganmiz, jamoada 25 dan ortiq mutaxassis bor. Xizmatga kelgan arizaga 30 daqiqa ichida javob berish qoidamiz bor.
 
 To‘lov oynasining tili ham shunday mayda narsa: mijoz tushunmagan tugmada to‘lovni tashlab ketishi mumkin. Do‘koningizda chet el to‘lovi bo‘lsa, reklamadan oldin telefonda o‘zingiz xaridor kabi butun yo‘lni o‘ting: tovar, narx, to‘lov oynasi, tasdiq. Qaysi bosqichda til almashib ketishini yozib oling va shu joyga o‘zbek yoki rus tilida qisqa izoh qo‘ying. Bitta skrinshotli yo‘riqnoma ko‘pincha yetadi.
 

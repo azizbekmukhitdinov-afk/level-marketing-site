@@ -39,7 +39,7 @@ Qonun sotuvchidan aniq majburiyatlar talab qiladi: tovar va xizmat haqida to‘l
 
 ## Level Marketing tajribasi: iste’molchi ovozini eshitish
 
-Level Marketing — 3 yillik Toshkent agentligi, 50 dan ortiq loyiha bilan ishlaganmiz. Iste’molchini tushunish uchun faqat demografiya yetmaydi: uning savoli va shubhasi ham kerak. Biz o‘zimizning qariyb 3 000 ta reklama videomizni matnga aylantirib, birinchi soniyalar ushlab qolishini, tomosha davomiyligini va lid narxini solishtirdik; qisqa boshlanish va video uzunligi bo‘yicha qoidalarimiz shundan chiqqan.
+Level Marketing — 3 yillik Toshkent agentligi, 200 dan ortiq loyiha bilan ishlaganmiz. Iste’molchini tushunish uchun faqat demografiya yetmaydi: uning savoli va shubhasi ham kerak. Biz o‘zimizning qariyb 3 000 ta reklama videomizni matnga aylantirib, birinchi soniyalar ushlab qolishini, tomosha davomiyligini va lid narxini solishtirdik; qisqa boshlanish va video uzunligi bo‘yicha qoidalarimiz shundan chiqqan.
 
 Sotuvda ham iste’molchiga tezlik muhim: biz lidga 30 daqiqa ichida javob berishga intilamiz, CRMimizdagi AI yordamchi qo‘ng‘iroqsiz qolgan lidlarni eslatadi. Bu yordamchi sotuv qo‘ng‘iroqlari sifatini ham tekshiradi. Sizga maslahatimiz: xaridorlarning eng ko‘p so‘raydigan o‘nta savolini yozib oling va ularni reklama, sayt va menejer javoblariga kiriting. Qaysi savollar javobsiz qolayotganini ko‘rish uchun [bepul audit buyurtma qiling](/ariza/).
 

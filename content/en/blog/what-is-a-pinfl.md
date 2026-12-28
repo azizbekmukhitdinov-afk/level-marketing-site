@@ -64,7 +64,7 @@ When an employee leaves, close their access to shared folders and apps the same 
 
 ## From Level Marketing's experience: extra form fields cost you leads
 
-Level Marketing is a marketing agency in Tashkent: three years old, more than 50 projects and over 25 specialists. Our practical advice on ad forms is not to ask for a PINFL or other personal numbers at first contact. The person does not know your service yet, and such a field looks risky.
+Level Marketing is a marketing agency in Tashkent: three years old, more than 200 projects and over 25 specialists. Our practical advice on ad forms is not to ask for a PINFL or other personal numbers at first contact. The person does not know your service yet, and such a field looks risky.
 
 A name, a phone number and one qualifying question are enough to start. Documents come later, when the contract is prepared, through a protected channel. In education the average lead-form cost in our ad accounts is $1.59, and $1.27 in Tashkent. Affordable enquiries arrive in volume, but they lose value if nobody answers within 30 minutes. If you want us to look at your form, [book a free audit](/en/request/). If you collect personal data, state the reason in one sentence under the form: openness builds trust.
 

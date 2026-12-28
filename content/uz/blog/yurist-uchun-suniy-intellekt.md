@@ -74,7 +74,7 @@ Prompt namunasi: *«Sen shartnomalarni ko‘rib chiqayotgan yurist yordamchisisa
 
 ## Level Marketing tajribasi: yuristlar uchun ishonch va AI
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Yuridik, buxgalteriya va biznes xizmatlari sohasida 5 dan ortiq loyiha bilan ishlaganmiz; bu soha uchun ishonchli lid narxi raqamini keltirmaymiz, chunki ma’lumotimiz yetarli emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Yuridik, buxgalteriya va biznes xizmatlari sohasida 5 dan ortiq loyiha bilan ishlaganmiz; bu soha uchun ishonchli lid narxi raqamini keltirmaymiz, chunki ma’lumotimiz yetarli emas.
 
 Tajribadan uchta xulosa. Birinchisi: yurist mijozni birinchi navbatda ishonch orqali tanlaydi, shuning uchun AI yozgan umumiy matn emas, aniq ish tajribasi va ismi ko‘rinib turgan kontent ishlaydi. Bu yo‘nalishdagi ishimiz: [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/). Ikkinchisi: biz o‘zimiz taxminan 3 000 ta reklama videomizni matnga o‘tkazib, ilk soniyadagi ushlab turish va lid narxini solishtirganmiz. Qoidalarimiz taassurotdan emas, raqamlardan chiqqan. Yurist uchun ham tamoyil shu: xulosa tekshirilgan manbaga tayanadi. Uchinchisi: bizning CRM’imizda AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi; qaror baribir menejerda qoladi.
 

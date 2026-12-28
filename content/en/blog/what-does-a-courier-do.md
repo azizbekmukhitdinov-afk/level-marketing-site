@@ -50,7 +50,7 @@ Illustrative example: a courier costs 4,500,000 soum a month and delivers 330 or
 
 ## From Level Marketing's experience: the advert and the doorstep are one chain
 
-Level Marketing is a three-year-old Tashkent marketing agency with more than 50 projects and over $700,000 of Meta ad budgets managed. People count the cost of a lead, yet an order lost at delivery was paid from the same budget.
+Level Marketing is a three-year-old Tashkent marketing agency with more than 200 projects and over $700,000 of Meta ad budgets managed. People count the cost of a lead, yet an order lost at delivery was paid from the same budget.
 
 Our advice: record a reason for every return, such as price, lateness, wrong address or change of mind. Feed those reasons into ad copy and the sales script. If buyers learn the delivery fee only at the door, state it in the advert. We suggest applying the rule of replying within 30 minutes to order confirmation too. A [free audit](/en/request/) helps review the sales path together.
 

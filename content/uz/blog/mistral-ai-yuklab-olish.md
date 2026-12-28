@@ -60,7 +60,7 @@ Bepul rejaning chegaralari [Mistral AI bepulmi](/blog/mistral-ai-bepul/) maqolas
 
 ## Level Marketing tajribasi: ilovani ishga qo‘yishdan oldin qoida
 
-Level Marketing Toshkentdagi 3 yoshli marketing agentligi: 50 dan ortiq loyiha va 25 dan ortiq mutaxassis. Jamoaga yangi AI ilovasi kirganda, avval bir sahifalik qoida yozishni maslahat beramiz. Kim o‘rnatadi, qaysi hisob bilan kiradi, chatga nima kiritilmaydi: mijoz telefon raqamlari, shartnoma, parol va ichki narxlar. Keyin bitta aniq vazifada bir hafta sinang, masalan o‘zbek va rus tilidagi 10 ta mijoz savoliga javob qoralamasi. Javobni odam tekshirib yuborsin. Bizning CRM’da AI yordamchi qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi, lekin qaror odamda qoladi. Reklamadan kelgan arizalarga javob berish jarayonini birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
+Level Marketing Toshkentdagi 3 yoshli marketing agentligi: 200 dan ortiq loyiha va 25 dan ortiq mutaxassis. Jamoaga yangi AI ilovasi kirganda, avval bir sahifalik qoida yozishni maslahat beramiz. Kim o‘rnatadi, qaysi hisob bilan kiradi, chatga nima kiritilmaydi: mijoz telefon raqamlari, shartnoma, parol va ichki narxlar. Keyin bitta aniq vazifada bir hafta sinang, masalan o‘zbek va rus tilidagi 10 ta mijoz savoliga javob qoralamasi. Javobni odam tekshirib yuborsin. Bizning CRM’da AI yordamchi qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi, lekin qaror odamda qoladi. Reklamadan kelgan arizalarga javob berish jarayonini birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 
 ## Muammo, sabab, yechim
 

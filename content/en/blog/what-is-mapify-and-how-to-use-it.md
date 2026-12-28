@@ -45,7 +45,7 @@ The service appears to take international cards, but we found no official statem
 
 ## From Level Marketing's experience: a map should lead to a decision
 
-We are a marketing agency in Tashkent with more than 25 specialists and over 50 projects. Our process has six steps: brief and point A, strategy, content, launch, optimisation, report. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads nobody has called.
+We are a marketing agency in Tashkent with more than 25 specialists and over 200 projects. Our process has six steps: brief and point A, strategy, content, launch, optimisation, report. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads nobody has called.
 
 The advice is to build a map for the next action rather than a pretty picture. Upload a client brief, regroup the branches into audience, offer, objections and channels, and write an owner next to each. Check every AI fact in the source. If you need help putting your marketing plan in order, [book a free audit](/en/request/).
 

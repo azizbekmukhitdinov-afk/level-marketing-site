@@ -95,7 +95,7 @@ Xizmat nomidagi oy va shartnomadagi ro‘yxat bir xil bo‘lsa, mijoz buxgalteri
 
 ## Level Marketing tajribasi: hujjat B2B mijoz yo‘lining oxirgi bosqichi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyihada ishlaganmiz. EHF sotuvni yopadigan hujjat, lekin undan oldin mijozning arizasi, qo‘ng‘irog‘i va shartnomasi turadi. B2B loyihalarda shu zanjirni uzmaslik muhim.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyihada ishlaganmiz. EHF sotuvni yopadigan hujjat, lekin undan oldin mijozning arizasi, qo‘ng‘irog‘i va shartnomasi turadi. B2B loyihalarda shu zanjirni uzmaslik muhim.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha B2B va ishlab chiqarish nishasida lid narxi taxminan 1,89 dollar: Toshkentda 2,18, viloyatlarda 1,33. Bu reklama ko‘rsatkichi, sotuv emas. Amaliy xulosa: ulgurji yoki korporativ mijoz qidirayotgan bo‘lsangiz, faqat Toshkentga tayanmang, B2B’da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi.
 

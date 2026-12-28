@@ -80,7 +80,7 @@ Suhbat oxirida: 5 ta asosiy xato, to‘g‘ri variant, har biri uchun bir qator 
 
 ## Level Marketing tajribasi: o‘quv markazlari bilan ishlash va AI
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti (Meta kabinetlarimiz bo‘yicha). Ta’lim portfelimizda 25 dan ortiq loyiha bor: maktablar, o‘quv markazlari, kurslar, trenerlar.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 25 dan ortiq mutaxassis, 30 dan ortiq brend, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti (Meta kabinetlarimiz bo‘yicha). Ta’lim portfelimizda 25 dan ortiq loyiha bor: maktablar, o‘quv markazlari, kurslar, trenerlar.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha raqamlar (Meta lid-forma reklamalari, 2026-yil noyabrgacha):
 

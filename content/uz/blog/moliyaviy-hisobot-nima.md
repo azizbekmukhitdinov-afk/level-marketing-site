@@ -64,7 +64,7 @@ Bu nisbatlar sohaga qarab farqlanadi; «yaxshi qiymat» uchun yagona me’yor yo
 
 ## Level Marketing tajribasi: reja va haqiqatni taqqoslash
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi; 50 dan ortiq loyiha qilganmiz. Ishimiz olti bosqichdan iborat: brif va A nuqta, strategiya (reja bilan haqiqat), kontent, ishga tushirish, optimallashtirish va B nuqta hisoboti. Moliyaviy hisobotga o‘xshab, marketingda ham boshlang‘ich holat yozilmasa, o‘sishni o‘lchab bo‘lmaydi.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi; 200 dan ortiq loyiha qilganmiz. Ishimiz olti bosqichdan iborat: brif va A nuqta, strategiya (reja bilan haqiqat), kontent, ishga tushirish, optimallashtirish va B nuqta hisoboti. Moliyaviy hisobotga o‘xshab, marketingda ham boshlang‘ich holat yozilmasa, o‘sishni o‘lchab bo‘lmaydi.
 
 Ta’lim sohasida reklama kabinetlarimiz bo‘yicha lid-forma narxi o‘rtacha $1,59: Toshkentda $1,27, viloyatlarda $2,13. Bu reklama xarajati ko‘rsatkichi, daromad emas. Shuning uchun reklama pulini moliyaviy natijalar hisobotidagi xarajatlar ichida alohida ko‘ring, arizalarni esa sotuvlar bilan taqqoslang. Har oy ofisda hisobot taqdim etamiz va shunga o‘xshash intizomni sizga ham tavsiya qilamiz. Raqamlaringizni reklama tomonidan ko‘rib chiqish uchun [bepul audit so‘rang](/ariza/).
 

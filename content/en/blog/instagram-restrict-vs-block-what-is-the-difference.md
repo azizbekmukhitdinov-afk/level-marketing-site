@@ -47,7 +47,7 @@ Blocking is the harder step: threats and abuse, fraud links, a fake profile usin
 
 ## From Level Marketing's experience: a customer is not a spammer
 
-We are Level Marketing, a Tashkent agency: 25+ specialists and more than 50 projects behind us. In advertising work we treat answering a lead within 30 minutes as a standard. Our advice follows: do not block an angry customer straight away.
+We are Level Marketing, a Tashkent agency: 25+ specialists and more than 200 projects behind us. In advertising work we treat answering a lead within 30 minutes as a standard. Our advice follows: do not block an angry customer straight away.
 
 An unhappy buyer often wants a solution. Across our ad accounts the average lead-form lead costs $0.49 in clinics and medicine and $1.71 in dentistry (dentistry data are thin), so money stands behind every enquiry. Answer openly and calmly first, then settle it in Direct, and keep blocking for threats and deception. Writing down in advance who replies and how fast means an unhappy customer is not left waiting in silence. To check where enquiries are lost, [request a free audit](/en/request/).
 

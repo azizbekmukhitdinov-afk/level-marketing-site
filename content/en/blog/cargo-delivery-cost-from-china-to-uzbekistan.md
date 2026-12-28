@@ -52,7 +52,7 @@ The lowest rate does not always give the lowest total: extra fees and no insuran
 
 ## From Level Marketing's experience: sell while goods travel
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects. Across our ad accounts, electronics and tool stores average $0.39 per lead-form enquiry, ranging from $0.16 to $0.47 with an instalment offer. This is the price of an advertising enquiry, not a sale.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects. Across our ad accounts, electronics and tool stores average $0.39 per lead-form enquiry, ranging from $0.16 to $0.47 with an instalment offer. This is the price of an advertising enquiry, not a sale.
 
 Do not spend on advertising without knowing cost: unit cost first, then the lowest selling price.
 

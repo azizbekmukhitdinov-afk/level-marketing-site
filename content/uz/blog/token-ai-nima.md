@@ -44,7 +44,7 @@ Jadvalga o‘z raqamlaringizni qo‘ying. Obuna va API farqi hamda yashirin xara
 
 ## Level Marketing tajribasi: tokendan oldin vazifani sanang
 
-Level Marketing — Toshkentdagi marketing agentligi, jamoamizda 25 dan ortiq mutaxassis ishlaydi, 50 dan ortiq loyiha qilganmiz. CRM tizimimizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va javobsiz qolgan lidlarni eslatadigan AI-yordamchi bor. Bundan olgan umumiy maslahatimiz: xarajatni «model qancha turadi» deb emas, «bitta bajarilgan ish qancha turadi» deb o‘lchang.
+Level Marketing — Toshkentdagi marketing agentligi, jamoamizda 25 dan ortiq mutaxassis ishlaydi, 200 dan ortiq loyiha qilganmiz. CRM tizimimizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va javobsiz qolgan lidlarni eslatadigan AI-yordamchi bor. Bundan olgan umumiy maslahatimiz: xarajatni «model qancha turadi» deb emas, «bitta bajarilgan ish qancha turadi» deb o‘lchang.
 
 Masalan, javob beriladigan har bir murojaatga token narxi bir necha so‘m bo‘lishi mumkin, lekin o‘sha murojaatni reklama orqali olib kelish ancha qimmat. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda $1,59, B2B va ishlab chiqarishda $1,89. Demak, tokenni tejab javob sifatini pasaytirish ko‘pincha foydasiz: yo‘qotilgan lid tejalgan tokendan qimmatroq. Avval javob to‘g‘riligini tekshiring, keyin ko‘rsatmani qisqartiring.
 

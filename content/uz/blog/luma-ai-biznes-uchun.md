@@ -65,7 +65,7 @@ Katalogdagi tayyor foto bir necha soniyaga jonlanadi. Bu usulni [fotodan video](
 
 ## Level Marketing tajribasi: AI kadr va haqiqiy video o‘rtasidagi chegara
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq boshqarilgan byudjet. Videoga kelsak, biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook ko‘rsatkichi, ko‘rishni oxirigacha ushlab turish va lid narxini solishtirganmiz; hook va video uzunligi qoidalarimiz shundan chiqqan.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq boshqarilgan byudjet. Videoga kelsak, biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook ko‘rsatkichi, ko‘rishni oxirigacha ushlab turish va lid narxini solishtirganmiz; hook va video uzunligi qoidalarimiz shundan chiqqan.
 
 Shu tajribadan Luma kabi vositalarga bizning amaliy qoidamiz: AI kadr ssenariyni to‘ldiradi, lekin o‘rnini bosmaydi. Mahsulot, ustaxona, odamlar haqiqiy kadrda bo‘lishi kerak; AI esa o‘tish, fon va vizual hook uchun.
 

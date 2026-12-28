@@ -109,7 +109,7 @@ Profilga kirgan odam birinchi 9 ta postni ko‘radi. Ular tasodifiy bo‘lmaslig
 
 ## Level Marketing tajribasi: ekspert profili bilan ishlash
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassisimiz va 50 dan ortiq loyihamiz bor. Shaxsiy brend va ekspertlar bilan 5 dan ortiq loyihada ishlaganmiz; ulardan shifokor va yuristlarning ochiq keysi saytimizda bor: [shaxsiy brend keyslari](/blog/keys-shaxsiy-brend/).
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassisimiz va 200 dan ortiq loyihamiz bor. Shaxsiy brend va ekspertlar bilan 5 dan ortiq loyihada ishlaganmiz; ulardan shifokor va yuristlarning ochiq keysi saytimizda bor: [shaxsiy brend keyslari](/blog/keys-shaxsiy-brend/).
 
 Ko‘p loyihada kuzatganimiz: reklama yoki Reels’dan kelgan odam birinchi profilga kiradi, shuning uchun profil qancha tayyor bo‘lsa, reklamaga ketgan pul shuncha kam yo‘qoladi. 6 bosqichli jarayonimizning birinchi qadami — brif va «A nuqta», ya’ni hozirgi holatni halol ko‘rish. Kosmetolog uchun «A nuqta»ga profil, javob tezligi va yozilish yo‘li ham kiradi — reklamadan oldin shularni ko‘rib chiqishni maslahat beramiz.
 

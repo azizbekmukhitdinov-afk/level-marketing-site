@@ -65,7 +65,7 @@ Qadalgan postda uchta narsa bo‘lsin: kim siz, kimga mos va keyingi qadam (havo
 
 ## Level Marketing tajribasi: ta’lim kanalida birinchi qadam
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Ta’lim sohasida 25+ loyiha bilan ishlaganmiz, shuning uchun repetitor kabi kichik o‘qituvchilarning muammosi bizga tanish.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Ta’lim sohasida 25+ loyiha bilan ishlaganmiz, shuning uchun repetitor kabi kichik o‘qituvchilarning muammosi bizga tanish.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid forma reklamalari, 2026-yil noyabrgacha) ta’lim sohasida lid narxi taxminan 1,59 dollar: Toshkentda 1,27, viloyatlarda 2,13 dollar. Bular reklama raqamlari, sotuv emas.
 

@@ -70,7 +70,7 @@ Kartaning to‘liq raqami, PIN, CVV va SMS-kodni yozmang. Chek rasmini va ilovad
 
 ## Level Marketing tajribasi: to‘lov o‘tmasa, mijoz ketadi
 
-Toshkentdagi Level Marketing agentligida 3 yil ichida 50 dan ko‘p loyiha qildik. Reklama mijozni to‘lov qadamigacha olib kelsa ham, terminal ishlamasa, xarid yo‘qoladi.
+Toshkentdagi Level Marketing agentligida 3 yil ichida 200 dan ko‘p loyiha qildik. Reklama mijozni to‘lov qadamigacha olib kelsa ham, terminal ishlamasa, xarid yo‘qoladi.
 
 Maslahat: kassada ikkinchi yo‘lni oldindan tayyorlang: boshqa terminal, QR yoki to‘lov havolasi, naqd. Sotuvchiga bitta tayyor jumla bering: «Karta hozir o‘tmayapti, mana havola». Onlayn buyurtmada to‘lov kelmagan mijozga o‘zingiz yozing. Biz arizaga 30 daqiqa ichida javob berishni ish tartibimiz qilganmiz, to‘lov to‘xtaganda ham shunday tez bo‘ling. To‘lov usullari: [kartadan to‘lov qabul qilish](/blog/kartadan-tolov-qabul-qilish/). Sotuv yo‘lini birga tekshirish uchun [bepul auditga ariza](/ariza/) qoldiring.
 

@@ -49,7 +49,7 @@ Ro‘yxatdan tanlash va oldindan yozilgan mamlakat kodi telefonda yozishni kamay
 
 ## Level Marketing tajribasi: forma yuborilgandan keyin ish boshlanadi
 
-Biz Toshkentdagi marketing agentlikmiz, 30 dan ortiq brend ishonadi va 50 dan ortiq loyiha qilganmiz. Ish standartimiz — lidga 30 daqiqa ichida javob berish. CRM tizimimizda sun’iy intellekt yordamchisi bor: u qo‘ng‘iroq qilinmagan lidlar haqida jamoaga eslatadi. Qisqa forma faqat shu shartda foydali: tez bog‘lanadigan odam bo‘lmasa, yig‘ilgan raqamlar sovib qoladi.
+Biz Toshkentdagi marketing agentlikmiz, 30 dan ortiq brend ishonadi va 200 dan ortiq loyiha qilganmiz. Ish standartimiz — lidga 30 daqiqa ichida javob berish. CRM tizimimizda sun’iy intellekt yordamchisi bor: u qo‘ng‘iroq qilinmagan lidlar haqida jamoaga eslatadi. Qisqa forma faqat shu shartda foydali: tez bog‘lanadigan odam bo‘lmasa, yig‘ilgan raqamlar sovib qoladi.
 
 Narx bo‘yicha mo‘ljal ham bor: Meta lead-formalarida kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda 1,59 dollar, mebel va interyerda 4,39 dollar. Bu reklama ichidagi forma raqamlari, saytingizdagi forma natijasi emas. Ammo har bir yo‘qotilgan ariza pul turishini ko‘rsatadi.
 

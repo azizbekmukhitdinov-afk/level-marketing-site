@@ -59,7 +59,7 @@ Misolda eng katta yo‘qotish uskunadan, demak birinchi navbatda shu yerga kuch 
 
 ## Level Marketing tajribasi: sifat reklamadan oldin keladi
 
-Level Marketing — Toshkentdagi marketing agentligi; 50 dan ortiq loyihada ishlaganmiz va portfelimizda B2B hamda ishlab chiqarish bo‘yicha 10 dan ortiq loyiha bor. Jamoamizda 25 dan ortiq mutaxassis ishlaydi. Reklama arizani olib keladi, lekin brak mahsulot shu mijozni qayta yo‘qotadi va salbiy fikr qoldiradi.
+Level Marketing — Toshkentdagi marketing agentligi; 200 dan ortiq loyihada ishlaganmiz va portfelimizda B2B hamda ishlab chiqarish bo‘yicha 10 dan ortiq loyiha bor. Jamoamizda 25 dan ortiq mutaxassis ishlaydi. Reklama arizani olib keladi, lekin brak mahsulot shu mijozni qayta yo‘qotadi va salbiy fikr qoldiradi.
 
 Kabinetlarimizda B2B va ishlab chiqarishda lid-formadagi o‘rtacha ariza narxi 1,89 dollar (viloyatlarda 1,33, Toshkentda 2,18). Bular ariza raqamlari, sotuv emas. Ammo har bir yo‘qolgan ulgurji mijoz shu arizalar uchun qilingan sarfni ham bekor qiladi. Ulgurji asboblar bo‘yicha [ochiq keys](/blog/keys-teh-elektr-asboblar/) bilan tanishing.
 

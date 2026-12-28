@@ -94,7 +94,7 @@ Without the licence, Sync only: $144 ≈ 1,800,000 soums. Sharing files through 
 
 ## From Level Marketing's experience: turning knowledge into working rules
 
-A notes app delivers nothing by itself: the value comes from the habit of filling it and using it. We are a marketing agency in Tashkent, 3 years old, with more than 50 projects and over $700,000 of ad budgets managed. From that experience here are three rules for a marketing knowledge base.
+A notes app delivers nothing by itself: the value comes from the habit of filling it and using it. We are a marketing agency in Tashkent, 3 years old, with more than 200 projects and over $700,000 of ad budgets managed. From that experience here are three rules for a marketing knowledge base.
 
 First: write a rule with a number. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; that is where our rules for video length and hooks come from. In a note write not an opinion but "observation + number": what you tested and what came out.
 

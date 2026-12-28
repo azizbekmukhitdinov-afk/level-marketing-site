@@ -77,7 +77,7 @@ Describe the task first. A sheet and a script cover one process; linking several
 
 ## From Level Marketing's experience: start with the enquiry path
 
-Level Marketing is a marketing agency in Tashkent with three years of work, over 30 brands and more than 50 projects. We have managed more than $700,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent with three years of work, over 30 brands and more than 200 projects. We have managed more than $700,000 of ad budgets in Meta accounts.
 
 For a business already advertising we advise the enquiry path as first candidate: form, CRM, alert, call. The reason is simple: each lead is already paid for. Across our accounts the average lead-form cost is $1.89 in B2B and production, $2.02 in real estate and $1.59 in education. Our standard is a reply within 30 minutes, and our CRM's AI assistant reminds the team about leads with no call.
 

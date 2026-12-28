@@ -57,7 +57,7 @@ Foyda va kassadagi pul ham bir narsa emas. Mijoz keyin to‘laydigan bo‘lsa, f
 
 ## Level Marketing tajribasi: arzon ariza foyda degani emas
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, 50 dan ortiq loyiha tajribasi bor. Reklama hisobotida biz tadbirkorlarga bir narsani eslatamiz: ariza soni va narxi — reklama ko‘rsatkichi, foyda esa sotuv va xarajatdan keyin paydo bo‘ladi.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, 200 dan ortiq loyiha tajribasi bor. Reklama hisobotida biz tadbirkorlarga bir narsani eslatamiz: ariza soni va narxi — reklama ko‘rsatkichi, foyda esa sotuv va xarajatdan keyin paydo bo‘ladi.
 
 Kabinetlarimizda klinika va tibbiyot yo‘nalishida lid-formadagi ariza o‘rtacha 0,49 dollar, ta’limda 1,59 dollar chiqqan. Bu raqamlar o‘zicha sizning foydangiz haqida hech narsa demaydi: xizmat narxi, tannarxi va menejer nechta arizani mijozga aylantirishi hal qiladi. O‘z CRM’imizdagi AI yordamchi qo‘ng‘iroqsiz qolgan arizalarni jamoaga eslatadi — chunki javobsiz ariza to‘g‘ridan-to‘g‘ri yo‘qotilgan tushum. Reklamadan foydagacha bo‘lgan yo‘lni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

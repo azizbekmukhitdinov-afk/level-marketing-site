@@ -60,7 +60,7 @@ Prompt: "The table holds season costs. Total them by field and cost type, and sh
 
 ## From Level Marketing's experience: selling produce and finding buyers
 
-We are a marketing agency in Tashkent: three years, more than 50 projects, more than $700,000 of ad budgets in Meta. Agriculture is not a separate niche in our portfolio, so we give no figures for it. But we have run 10+ projects for producers and B2B companies, and two lessons carry over.
+We are a marketing agency in Tashkent: three years, more than 200 projects, more than $700,000 of ad budgets in Meta. Agriculture is not a separate niche in our portfolio, so we give no figures for it. But we have run 10+ projects for producers and B2B companies, and two lessons carry over.
 
 First: across our ad accounts, in B2B and production a lead costs less in the regions ($1.33) than in Tashkent ($2.18). These are averages for lead-form ads, not sales. For a farmer the point is that you need not look for a buyer or partner only in the capital; the regions can be cheaper. Second: in B2B a "call" button often beats a form, because a buyer wants the price and volume at once.
 

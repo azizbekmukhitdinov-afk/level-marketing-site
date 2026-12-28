@@ -57,7 +57,7 @@ Shartli misol: buyurtma 50 000 000 so‘m, foyda ulushi 20%, ya’ni 10 000 000.
 
 ## Level Marketing tajribasi: kelishuvdan oldin kutilmani yozing
 
-Level Marketing Toshkentdagi 3 yillik marketing agentligi; 50 dan ortiq loyihada qatnashganmiz va 30 dan ortiq brend bizga ishonadi. Har oyda hisobot mijoz ofisida shaxsan taqdim etiladi, mutaxassislarimizning mukofoti esa mijoz hamkorlikni davom ettirishiga bog‘langan. Bu bizni “yutib chiqish” emas, bajariladigan kelishuv haqida o‘ylashga majbur qiladi.
+Level Marketing Toshkentdagi 3 yillik marketing agentligi; 200 dan ortiq loyihada qatnashganmiz va 30 dan ortiq brend bizga ishonadi. Har oyda hisobot mijoz ofisida shaxsan taqdim etiladi, mutaxassislarimizning mukofoti esa mijoz hamkorlikni davom ettirishiga bog‘langan. Bu bizni “yutib chiqish” emas, bajariladigan kelishuv haqida o‘ylashga majbur qiladi.
 
 Maslahatimiz: agentlik yoki yetkazib beruvchi bilan muzokarada natija, muddat, tekshirish usuli va to‘xtatish shartini oldindan yozing. Og‘zaki “yaxshi qilamiz” degani keyin ikki xil tushuniladi. Reklama shartlarini muhokama qilmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

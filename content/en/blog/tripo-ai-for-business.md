@@ -42,7 +42,7 @@ We found no official list on whether it works from Uzbekistan or whether a local
 
 ## From Level Marketing's experience: how a 3D visual affects lead cost in furniture and interiors
 
-We are a marketing agency in Tashkent: three years in business, 25+ specialists, over 50 projects and more than $700,000 of ad budgets in Meta accounts. Across our ad accounts (lead forms; ad metrics, not sales) furniture and interior leads are among the most expensive: $4.39 on average. Interior design is the priciest, ready furniture and mattresses fall in $0.2–3, and a message to Direct costs roughly $1.2.
+We are a marketing agency in Tashkent: three years in business, 25+ specialists, over 200 projects and more than $700,000 of ad budgets in Meta accounts. Across our ad accounts (lead forms; ad metrics, not sales) furniture and interior leads are among the most expensive: $4.39 on average. Interior design is the priciest, ready furniture and mattresses fall in $0.2–3, and a message to Direct costs roughly $1.2.
 
 | Niche | Average cost per lead |
 |---|---|

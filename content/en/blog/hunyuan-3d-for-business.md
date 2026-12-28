@@ -64,7 +64,7 @@ Rule: run the same 5 items through both services and compare the result together
 
 ## From Level Marketing's experience: 3D in furniture and product advertising
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists and more than 50 projects, and over $700,000 of ad budgets managed in Meta accounts. Our portfolio includes more than 20 furniture and interior projects.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists and more than 200 projects, and over $700,000 of ad budgets managed in Meta accounts. Our portfolio includes more than 20 furniture and interior projects.
 
 Across our ad accounts the average cost per lead (lead-form requests) in furniture and interior is $4.39, among the highest of our niches. Interior design is the most expensive, ready furniture and mattresses run $0.2-3, and a message to Direct costs about $1.2. Tashkent leads also cost more: about $2 versus $0.4 in the regions.
 

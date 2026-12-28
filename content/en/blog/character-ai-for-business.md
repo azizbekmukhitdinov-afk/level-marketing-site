@@ -86,7 +86,7 @@ Illustrative example (not a real client): a clinic gets 200 messages a day. Abou
 
 ## From Level Marketing's experience: not a character, but reply speed
 
-We are Level Marketing, a Tashkent agency that has been in the market for 3 years. Our team has 25+ specialists in targeting, SMM, video and analytics, and we have run more than 50 projects and over $700,000 of ad budgets in Meta ad accounts. The figures below are about advertising, not about sales.
+We are Level Marketing, a Tashkent agency that has been in the market for 3 years. Our team has 25+ specialists in targeting, SMM, video and analytics, and we have run more than 200 projects and over $700,000 of ad budgets in Meta ad accounts. The figures below are about advertising, not about sales.
 
 We answer the brand-voice question with advertising. We transcribed about 3,000 of our own ad videos and compared hook rate and hold rate: people stop not on an "interesting character" but where they find an answer to their problem in the first seconds. So even if you use a character, give it one job: a precise answer to the customer's question.
 

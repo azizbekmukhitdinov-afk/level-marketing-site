@@ -60,7 +60,7 @@ In an illustrative case, a shop's social media employee is restricted but the di
 
 ## From Level Marketing's experience: do not rely on one profile
 
-Level Marketing is a Tashkent agency with three years of work, more than 50 projects and over $700,000 in Meta ad budgets managed.
+Level Marketing is a Tashkent agency with three years of work, more than 200 projects and over $700,000 in Meta ad budgets managed.
 
 We advise settling a backup admin, two-factor authentication and Page ownership before launching ads. Do not keep leads only inside Facebook: each phone number should go into your own database. We aim to reply to a lead within 30 minutes, and with contacts in your hands a temporary platform limit does not cut the conversation.
 

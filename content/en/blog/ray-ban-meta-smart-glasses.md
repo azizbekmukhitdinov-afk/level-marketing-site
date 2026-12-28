@@ -87,7 +87,7 @@ Compare the glasses' price with this time: if your hour is expensive, they pay b
 
 ## From Level Marketing's experience: on video and Reels
 
-We are a marketing agency in Tashkent, working for 3 years: more than 50 projects and over $700,000 of ad budgets in Meta ad accounts. Among our 25+ specialists is a video team, and we produce Reels in 48 hours.
+We are a marketing agency in Tashkent, working for 3 years: more than 200 projects and over $700,000 of ad budgets in Meta ad accounts. Among our 25+ specialists is a video team, and we produce Reels in 48 hours.
 
 Our view of video came from one study: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules on hooks and length come from it. The practical conclusion for you: the tool (glasses or phone) is secondary; the first seconds and the offer are what matter. Even a good POV is not watched with a weak opening.
 

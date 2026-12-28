@@ -57,7 +57,7 @@ Jami 1 000 000 so‘m, shartli misol. Natija bir haftada emas, bir necha oy davo
 
 ## Level Marketing tajribasi: hikoyani ham o‘lchang
 
-Level Marketing — Toshkentdagi marketing agentligi; asoschimiz Aziz Mukhitdinov marketingda 6 yildan beri ishlaydi, agentlik esa 3 yoshda va 50 dan ortiq loyiha qilgan. Biz o‘zimizning 3 000 ga yaqin reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz; videoning boshlanishi va uzunligiga oid qoidalarimiz shundan chiqqan.
+Level Marketing — Toshkentdagi marketing agentligi; asoschimiz Aziz Mukhitdinov marketingda 6 yildan beri ishlaydi, agentlik esa 3 yoshda va 200 dan ortiq loyiha qilgan. Biz o‘zimizning 3 000 ga yaqin reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz; videoning boshlanishi va uzunligiga oid qoidalarimiz shundan chiqqan.
 
 Hissiy hikoya yaxshi niyat bilan ham uzun va zerikarli bo‘lishi mumkin. Maslahatimiz: hikoyani ham qisqa formatlarda sinang, birinchi soniyalarda nima ko‘rinayotganini tekshiring va qaysi variant oxirigacha ko‘rilganiga qarang. Shaxsiy brendga asoslangan yondashuvni [shaxsiy brend keyslari](/blog/keys-shaxsiy-brend/) sahifasida ko‘rish mumkin. Kontentingizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/). Mijoz o‘z so‘zi bilan aytgan voqea tayyor kontent mavzusi: ruxsat olib, uni qisqa videoga aylantirib ko‘ring.
 

@@ -56,7 +56,7 @@ A measuring tool, not AI, tells you the speed. Get a report from [GTmetrix](/en/
 
 ## From Level Marketing's experience: errors show up in the leads
 
-Level Marketing is a marketing agency in Tashkent with 30+ brands trusting us and more than 50 projects completed. In our own CRM an AI assistant reminds the team about leads that have had no call: a lead arriving from the site does not mean someone handled it.
+Level Marketing is a marketing agency in Tashkent with 30+ brands trusting us and more than 200 projects completed. In our own CRM an AI assistant reminds the team about leads that have had no call: a lead arriving from the site does not mean someone handled it.
 
 A practical tip: do not stop at the page, follow the lead to the end. In clinics and medicine our ad accounts show an average lead cost of $0.49, and when leads are plentiful one lost lead is easy to miss. Once a week send a test lead and check it reached the manager. We can trace the chain with you in a [free audit](/en/request/).
 

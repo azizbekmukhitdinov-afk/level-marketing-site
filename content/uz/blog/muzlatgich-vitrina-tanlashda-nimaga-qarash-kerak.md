@@ -45,7 +45,7 @@ Vitrinani quyosh tushadigan deraza, pech yoki radiator yoniga qo‘ymang. Orqasi
 
 ## Level Marketing tajribasi: sovitish jihozi va sotuv joyi
 
-Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz, 50 dan ortiq loyiha tajribasiga egamiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishidan 10 dan ortiq biznes bilan ishlaganmiz; bu soha uchun ishonchli o‘rtacha lid narxini bilmaymiz va raqam aytmaymiz.
+Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz, 200 dan ortiq loyiha tajribasiga egamiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishidan 10 dan ortiq biznes bilan ishlaganmiz; bu soha uchun ishonchli o‘rtacha lid narxini bilmaymiz va raqam aytmaymiz.
 
 Maslahat: vitrinadagi eng ko‘p sotiladigan mahsulotni mijoz ko‘zi balandligiga qo‘ying va reklama rasmlarida aynan o‘z vitrinangizni ko‘rsating, boshqa do‘konning chiroyli suratini emas. Yaqin atrofdagi mijozlarga mo‘ljallangan reklama qilmoqchi bo‘lsangiz, kelgan xabarga 30 daqiqa ichida javob berishni odat qiling. Rejani birga ko‘rish uchun [bepul auditga yoziling](/ariza/). Javondagi tartib bo‘yicha [Merchandayzing nima: javon, zonalar va kassa oldi qoidalari](/blog/merchandayzing-nima/) maqolasi ham foydali.
 

@@ -53,7 +53,7 @@ Faqat 18 yoshdan kattalar foydalanadi, mamlakat, til va teg tanlanadi, qayta joy
 
 ## Level Marketing tajribasi: auditoriya qayerda
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 30 dan ortiq brend va 50 dan ortiq loyiha. O‘zimizning 3 000 ga yaqin reklama videomizni o‘rganib chiqqanmiz va ilgak, ushlab qolish hamda lid narxini solishtirganmiz. Reels’larni 48 soatda tayyorlaymiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 30 dan ortiq brend va 200 dan ortiq loyiha. O‘zimizning 3 000 ga yaqin reklama videomizni o‘rganib chiqqanmiz va ilgak, ushlab qolish hamda lid narxini solishtirganmiz. Reels’larni 48 soatda tayyorlaymiz.
 
 Maslahatimiz: mahalliy mijoz uchun avval asosiy kanallaringizni ishlating, Tumblr’ni esa ijodiy ishingizning qo‘shimcha vitrinasi sifatida sinang. Bitta suratga olish kunidan olingan material bir necha platformaga mos qilib qayta ishlansa, qo‘shimcha kanal arzonga tushadi. Qaysi kanal sizga so‘rov olib kelayotganini birga aniqlash uchun [bepul auditga yoziling](/ariza/).
 

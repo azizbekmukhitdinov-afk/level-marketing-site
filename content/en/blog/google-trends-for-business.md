@@ -69,7 +69,7 @@ A calculation example (illustrative): with an annual ad budget of 24,000,000 sou
 
 ## From Level Marketing's experience: tying seasonality and region to an ad decision
 
-Level Marketing is a marketing agency in Tashkent. We have worked for 3 years with 25+ specialists, and across more than 50 projects for 30+ brands we have managed over 700,000 USD of budgets in Meta ad accounts. A Trends reading should be read together with advertising numbers.
+Level Marketing is a marketing agency in Tashkent. We have worked for 3 years with 25+ specialists, and across more than 200 projects for 30+ brands we have managed over 700,000 USD of budgets in Meta ad accounts. A Trends reading should be read together with advertising numbers.
 
 Average cost per lead across our ad accounts (Meta lead forms, up to November 2026) by niche:
 

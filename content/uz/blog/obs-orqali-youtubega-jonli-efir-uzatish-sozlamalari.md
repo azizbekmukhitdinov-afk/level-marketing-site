@@ -43,7 +43,7 @@ Upload tezligingizdan bitreytni ancha past tanlang, chunki bir qism zaxira kerak
 
 ## Level Marketing tajribasi: efirdan lidgacha
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoada 25 dan ortiq mutaxassis bor va 50 dan ortiq loyiha qilingan. Ishimiz olti qadamda ketadi: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Efir ham shu tartibda rejalashtirilsa, sozlamalarga sarflangan vaqt behuda ketmaydi.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoada 25 dan ortiq mutaxassis bor va 200 dan ortiq loyiha qilingan. Ishimiz olti qadamda ketadi: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Efir ham shu tartibda rejalashtirilsa, sozlamalarga sarflangan vaqt behuda ketmaydi.
 
 Maslahatimiz: OBS’ni sozlashdan oldin efir nima uchun kerakligini yozing. Masalan, 30 daqiqalik dars va oxirida ariza shakli. Shunda ekranga qaysi manzil, qaysi matn qo‘yilishi aniq bo‘ladi. Har bir sahnada ortiqcha bezak emas, tomoshabin qiladigan bitta harakat ko‘rinib tursin. Lidga 30 daqiqa ichida javob berish qoidasiga amal qiling: efir tugagach, savol qoldirgan odamga tez yozing. Reklama bilan bog‘lash uchun [bepul audit so‘rang](/ariza/). Efir orqali sotish haqida [Jonli efir orqali sotuv: Instagram va TikTok’da live savdo](/blog/jonli-efir-sotuv/) maqolasi bor.
 

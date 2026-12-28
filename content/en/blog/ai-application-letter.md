@@ -86,7 +86,7 @@ The number of leave days and the procedure depend on company rules and the law: 
 
 ## From Level Marketing's experience: HR templates matter as a team grows
 
-Written rules are useful even in a small team and necessary in a large one: Level Marketing has 25+ specialists (target, SMM, video, analytics), so a standard form for routine requests saves time. Level Marketing is a marketing agency in Tashkent, 3 years old, with 30+ brands and 50+ projects.
+Written rules are useful even in a small team and necessary in a large one: Level Marketing has 25+ specialists (target, SMM, video, analytics), so a standard form for routine requests saves time. Level Marketing is a marketing agency in Tashkent, 3 years old, with 30+ brands and 200+ projects.
 
 Two facts from practice and the rule that follows:
 

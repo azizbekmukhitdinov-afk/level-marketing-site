@@ -95,7 +95,7 @@ Rule: keep the font's licence and the date you obtained it in the project folder
 
 ## From Level Marketing's experience: a brand font starts with the brief
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, 30+ brands trust us, more than 50 projects delivered. A question about fonts is usually part of a question about the brand: until the brand voice is defined, even the most beautiful font will not help.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, 30+ brands trust us, more than 200 projects delivered. A question about fonts is usually part of a question about the brand: until the brand voice is defined, even the most beautiful font will not help.
 
 Our 6-step process (brief and point A, strategy, content, launch, optimisation, report and point B) applies to fonts too: the font is fixed at step one, once the brand voice is defined, not in the middle of the work. Three practical rules follow for you:
 

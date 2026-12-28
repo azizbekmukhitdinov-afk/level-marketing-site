@@ -53,7 +53,7 @@ Ko‘rinib turibdiki, narx va yozilish haqidagi post kanalning 10-kunidan keyin 
 
 ## Level Marketing tajribasi: psixolog va ekspertlar bilan ishlash
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz, 25+ mutaxassis (target, SMM, video, analitika) jamoamizda ishlaydi. Reklama kabinetlarimiz orqali $700 000 dan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qilganmiz, 25+ mutaxassis (target, SMM, video, analitika) jamoamizda ishlaydi. Reklama kabinetlarimiz orqali $700 000 dan ortiq byudjetni boshqarganmiz.
 
 Ekspertlar va shaxsiy brendlar bilan 5 dan ortiq loyihada ishlaganmiz, shu jumladan psixologlar uchun. Bu yo‘nalishda bizda ishonchli ariza narxi raqami yo‘q, shuning uchun uni yozmaymiz. Amaliyotdan boshqa narsa aniq: ekspert uchun hal qiluvchi narsa reklama emas, kontentning izchilligi va yuzning ko‘rinishi. Psixolog Telegram kanali bilan bog‘liq ishimizni [Psixolog kanaliga 15 kunda 30 000 obunachi](/blog/psixolog-kanaliga-15-kunda-30-ming-obunachi/) maqolasida qadamma-qadam yozganmiz, umumiy keyslar esa [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) va [Onlayn kurslar keysi: Telegram’da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/) sahifalarida.
 

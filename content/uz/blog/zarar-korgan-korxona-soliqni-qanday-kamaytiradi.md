@@ -68,7 +68,7 @@ Hujjatsiz zarar tekshiruvda tan olinmasligi mumkin. Qoldiq jadvalini har yili hi
 
 ## Level Marketing tajribasi: zarardan chiqish rejasi
 
-Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyihada qatnashganmiz. Zarar ko‘rgan biznes reklamani butunlay to‘xtatishga shoshiladi. Maslahatimiz: avval qaysi kanal mijoz keltirayotganini o‘lchang, keyin xarajatni qisqartiring. Ta’lim yo‘nalishida 25 dan ortiq loyihamizda o‘rtacha lid narxi 1,59 dollar — bu sizga kafolat emas, faqat taqqoslash nuqtasi. Har oylik hisobotni mijoz ofisida shaxsan taqdim etamiz, shunda qaysi xarajat ishlayotgani ko‘rinadi. Zararli yildan keyingi reklama rejasini birga ko‘rib chiqish uchun [bepul auditga](/ariza/) yozing.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 200 dan ortiq loyihada qatnashganmiz. Zarar ko‘rgan biznes reklamani butunlay to‘xtatishga shoshiladi. Maslahatimiz: avval qaysi kanal mijoz keltirayotganini o‘lchang, keyin xarajatni qisqartiring. Ta’lim yo‘nalishida 25 dan ortiq loyihamizda o‘rtacha lid narxi 1,59 dollar — bu sizga kafolat emas, faqat taqqoslash nuqtasi. Har oylik hisobotni mijoz ofisida shaxsan taqdim etamiz, shunda qaysi xarajat ishlayotgani ko‘rinadi. Zararli yildan keyingi reklama rejasini birga ko‘rib chiqish uchun [bepul auditga](/ariza/) yozing.
 
 Ishni olti bosqichda olib boramiz: boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Zarardan keyin birinchi bosqich ayniqsa muhim: oxirgi uch oyda har bir kanaldan nechta mijoz kelgani va u qancha turgani yozilmaguncha byudjetni kesish yoki oshirish taxminga aylanadi. Raqamlar yozilgach, qaror ancha tinch qabul qilinadi.
 

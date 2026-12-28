@@ -77,7 +77,7 @@ Telefon yo‘qolgan bo‘lsa, boshqa qurilmadan saytga kirib parolni almashtirin
 
 ## Level Marketing tajribasi: ilova kimning telefonida
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyiha bajarganmiz. Pul bilan bog‘liq ilovalar bo‘yicha maslahatimiz: Payoneer biznes egasi yoki pulni oluvchining o‘z telefonida tursin, yordamchi yoki frilanser telefonida emas.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyiha bajarganmiz. Pul bilan bog‘liq ilovalar bo‘yicha maslahatimiz: Payoneer biznes egasi yoki pulni oluvchining o‘z telefonida tursin, yordamchi yoki frilanser telefonida emas.
 
 Shartli misol: kichik jamoa to‘lovni bir xodimning telefonidagi ilovadan kuzatsa, u ishdan ketganda kod ham u bilan ketadi. Shuning uchun telefon almashtirish rejasi bo‘lsin: avval yangi raqamni hisobda tasdiqlang, keyin eskisini o‘chiring. Xalqaro mijoz bilan ishlayotgan bo‘lsangiz, to‘lov kanali va ariza kanalini alohida rejalashtiring: ilova pulni ko‘rsatadi, mijoz olib kelmaydi. Ariza qayerdan kelayotganini birga tekshirish uchun [bepul auditga yoziling](/ariza/).
 

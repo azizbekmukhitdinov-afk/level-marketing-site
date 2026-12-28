@@ -70,7 +70,7 @@ Bir dona taxminan 9 800 so‘m, kartochkadagi 7 250 so‘mdan sezilarli qimmat. 
 
 ## Level Marketing tajribasi: bepul ilova, lekin bepul bo‘lmagan sinov
 
-Level Marketing jamoasi Toshkentda 50 dan ortiq marketing loyihasini yuritgan. Import qiluvchi tadbirkorga maslahatimiz: 1688 bepul bo‘lgani uchun darhol ko‘p tovar qidirib yurmang, bitta mahsulotni tanlab, namunasini sinang.
+Level Marketing jamoasi Toshkentda 200 dan ortiq marketing loyihasini yuritgan. Import qiluvchi tadbirkorga maslahatimiz: 1688 bepul bo‘lgani uchun darhol ko‘p tovar qidirib yurmang, bitta mahsulotni tanlab, namunasini sinang.
 
 Namuna kelgach, suratga oling va kichik reklama sinovini o‘tkazing. Reklama kabinetlarimizda elektronika va asbob do‘konlari bo‘yicha lid-forma arizasi o‘rtacha $0,39: bu sotuv emas, sinov byudjetini chamalash uchun ko‘rsatkich. Arizaga 30 daqiqada javob beradigan odam oldindan tayin bo‘lsin, aks holda pul bekor ketadi. Partiyani faqat shundan keyin kattalashtiring: ariza kelmasa, arzon tovar ham omborda qoladi. Taklifingizni ko‘rib chiqishimiz uchun [bepul auditga ariza qoldiring](/ariza/).
 

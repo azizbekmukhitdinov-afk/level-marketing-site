@@ -49,7 +49,7 @@ That is 2,000,000 so‘m a month. If the oven turns out 10,000 items monthly, ea
 
 ## From Level Marketing's experience: the hidden cost in promotions
 
-Level Marketing is a 3-year-old marketing agency in Tashkent that has run more than 50 projects. We have worked with 10+ restaurant, food and hotel businesses, where ovens, refrigerators and furniture make up a noticeable part of costs.
+Level Marketing is a 3-year-old marketing agency in Tashkent that has run more than 200 projects. We have worked with 10+ restaurant, food and hotel businesses, where ovens, refrigerators and furniture make up a noticeable part of costs.
 
 This matters for marketing. If a promotional price is calculated from ingredients only, you discover late that the discount has eaten the profit. Our advice is to add rent, wages and equipment wear to the unit cost before designing an offer, and only then decide how much advertising it can carry. After launch, compare lead cost and sales with the plan month by month. If you would like to go through your offer together, [request a free audit](/en/request/).
 

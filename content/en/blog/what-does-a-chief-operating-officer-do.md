@@ -51,7 +51,7 @@ A COO watches few but important numbers: share of orders finished on time, rewor
 
 ## From Level Marketing's experience: lead handling is an operation
 
-Level Marketing has worked in Tashkent for three years: more than 25 specialists, 30+ brands and over 50 projects. Our process has six steps: brief and point A, strategy, content, launch, optimisation, and report with point B. We produce Reels in 48 hours and aim to answer a lead within 30 minutes.
+Level Marketing has worked in Tashkent for three years: more than 25 specialists, 30+ brands and over 200 projects. Our process has six steps: brief and point A, strategy, content, launch, optimisation, and report with point B. We produce Reels in 48 hours and aim to answer a lead within 30 minutes.
 
 Our advice to COOs is to draw the path of a lead as an ordinary process: who receives it, in which minute they call, when they call again if nobody answers and where the outcome is written. Losses often sit in that handover rather than in the ads. In our CRM an AI assistant checks call quality and reminds the team about leads with no call. We can look at your process in a [free audit](/en/request/).
 

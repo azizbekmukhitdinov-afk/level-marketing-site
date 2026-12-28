@@ -60,7 +60,7 @@ Bir xil summadagi aktivlar sifatda farq qiladi. 50 million debitorlikning hammas
 
 ## Level Marketing tajribasi: reklama rejasi balansga bog‘liq
 
-Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentligi; 50 dan ortiq loyihada ishlaganmiz, oylik hisobotni mijoz ofisida shaxsan topshiramiz. Jarayonimiz brifdan boshlanadi: avval A nuqta, ya’ni hozirgi holat yoziladi.
+Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentligi; 200 dan ortiq loyihada ishlaganmiz, oylik hisobotni mijoz ofisida shaxsan topshiramiz. Jarayonimiz brifdan boshlanadi: avval A nuqta, ya’ni hozirgi holat yoziladi.
 
 Reklama byudjetini rejalashtirishda shundan kelib chiqib maslahat beramiz: balansda zaxira katta bo‘lsa, kampaniyani avval omborda turgan tovarga qarating, yangi xaridga emas. Reklama kabinetlarimizda mebel va interyer bo‘yicha o‘rtacha lid narxi taxminan 4,39 dollar; bu raqam sotuv emas, shuning uchun byudjetni liddan sotuvgacha hisoblab, naqd pul zaxirangiz bilan solishtiring.
 

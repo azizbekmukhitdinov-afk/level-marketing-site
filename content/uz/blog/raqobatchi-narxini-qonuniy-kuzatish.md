@@ -61,7 +61,7 @@ To‘liq raqib tahlili uchun [Raqobatchilar jadvali namunasi: tayyor shablon va 
 
 ## Level Marketing tajribasi: narxni reklama bilan birga o‘qing
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyiha qildik. Reklama kabinetlarimiz bo‘yicha elektronika va asboblar do‘konlarida o‘rtacha lead-forma lidi $0.39; muddatli to‘lov taklifi bilan esa narx $0.16 dan $0.47 gacha o‘zgaradi. Asbob do‘konlarida Toshkent auditoriyasi $0.68, butun mamlakatniki $0.45.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyiha qildik. Reklama kabinetlarimiz bo‘yicha elektronika va asboblar do‘konlarida o‘rtacha lead-forma lidi $0.39; muddatli to‘lov taklifi bilan esa narx $0.16 dan $0.47 gacha o‘zgaradi. Asbob do‘konlarida Toshkent auditoriyasi $0.68, butun mamlakatniki $0.45.
 
 Bundan chiqadigan maslahat: raqobatchi arzonroq bo‘lsa, darhol narx tushirmang, avval shart va taklifni solishtiring: muddatli to‘lov, yetkazib berish, kafolat. Bu raqamlar reklama arizalariniki, sotuv natijasi emas. Taklifingizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/). Ko‘tara asbob savdosiga oid misol [TEH keysi](/blog/keys-teh-elektr-asboblar/) sahifasida. Jadvalga yana bir ustun qo‘shing: arzonroq narxni aytgan mijozga nima deb javob berasiz. Shunda sotuvchilar bir xil va shoshmasdan gapiradi.
 

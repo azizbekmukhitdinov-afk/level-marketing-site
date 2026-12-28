@@ -68,7 +68,7 @@ If advertising per order exceeds 30,000 so‘m, every copy loses money. A bundle
 
 ## From Level Marketing's experience: the author as a personal brand
 
-We are a marketing agency in Tashkent trusted by more than 30 brands, with over 50 projects behind us. With a book, trust in the author is often needed before interest in the volume itself, so the route resembles an expert's personal brand: a face, a voice, a repeating series. [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/) shows what that looks like.
+We are a marketing agency in Tashkent trusted by more than 30 brands, with over 200 projects behind us. With a book, trust in the author is often needed before interest in the volume itself, so the route resembles an expert's personal brand: a face, a voice, a repeating series. [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/) shows what that looks like.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. We suggest judging book videos by the same three measures, which helps to spot an excerpt people watch but do not buy from. Make 4–5 different openings from one book and give more budget to the strongest. For a free look at your plan, [send a request](/en/request/).
 

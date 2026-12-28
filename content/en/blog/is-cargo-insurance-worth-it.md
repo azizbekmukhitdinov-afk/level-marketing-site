@@ -79,7 +79,7 @@ A forwarder sometimes offers to add your cargo to its policy. Confirm in writing
 
 ## From Level Marketing's experience: turn risk into numbers
 
-Level Marketing is a marketing agency in Tashkent: 3 years of work, more than 25 specialists and over 700,000 dollars of ad budget in Meta accounts across more than 50 projects. In our accounts an average lead-form enquiry for electronics and tool sellers costs $0.39, and with an instalment offer it ranges from $0.16 to $0.47.
+Level Marketing is a marketing agency in Tashkent: 3 years of work, more than 25 specialists and over 700,000 dollars of ad budget in Meta accounts across more than 200 projects. In our accounts an average lead-form enquiry for electronics and tool sellers costs $0.39, and with an instalment offer it ranges from $0.16 to $0.47.
 
 Cheap enquiries lift demand fast, but they are useless with an empty warehouse, and if a batch is damaged in transit the ad money is lost as well. So we advise keeping the ad plan and the supply plan in one sheet: shipment value, arrival date, insurance and expected enquiries by then. The [iComfort case](/en/blog/case-icomfort/) shows an online sales path. We can review yours in a [free audit](/en/request/).
 

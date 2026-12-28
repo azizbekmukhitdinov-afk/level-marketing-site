@@ -57,7 +57,7 @@ Daromad olayotgan usta faoliyatini rasmiylashtirishi kerak. [Soliq qo‘mitasi m
 
 ## Level Marketing tajribasi: xizmat reklamasi va tez javob
 
-Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz. Ta’mirlash ustalari uchun alohida lid narxi ma’lumotimiz yo‘q, shuning uchun raqam bermaymiz va buyurtma va’da qilmaymiz.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 200 dan ortiq loyihada qatnashganmiz. Ta’mirlash ustalari uchun alohida lid narxi ma’lumotimiz yo‘q, shuning uchun raqam bermaymiz va buyurtma va’da qilmaymiz.
 
 Ustaga amaliy maslahatimiz: e’longa arizani 30 daqiqa ichida javobsiz qoldirmang, chunki mijoz suv oqayotganida boshqa ustaga ham yozadi. Ish joyida bo‘lsangiz, "kechqurun 18:00 da yozaman" degan avtomatik xabar qo‘ying. Reklama qilsangiz, hududni tor tanlang va ko‘rsatgan suratlar o‘zingizning ishingiz bo‘lsin. Xizmat reklamangizni rejalashtirish uchun [bepul auditga yoziling](/ariza/).
 

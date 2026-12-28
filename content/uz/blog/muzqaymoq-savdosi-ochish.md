@@ -39,7 +39,7 @@ Joyda ikki narsa muhim: issiq kunlarda to‘xtaydigan odam va salqin joy. Park, 
 
 ## Level Marketing tajribasi: mavsumiy mahsulotni reklama qilish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 30 dan ortiq brend va 50 dan ortiq loyiha bilan shug‘ullangan. Restoran, ovqat va mehmonxona sohasida 10 dan ortiq biznes bilan ishlaganmiz; bu yo‘nalishda ishonchli o‘rtacha lid narximiz yo‘q.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 30 dan ortiq brend va 200 dan ortiq loyiha bilan shug‘ullangan. Restoran, ovqat va mehmonxona sohasida 10 dan ortiq biznes bilan ishlaganmiz; bu yo‘nalishda ishonchli o‘rtacha lid narximiz yo‘q.
 
 Muzqaymoq impulsiv xarid, shuning uchun maslahatimiz — reklamani katta hududga emas, nuqta atrofiga yo‘naltirish va ob-havoga bog‘lash: issiq kunlarda Stories va qisqa videolarni ko‘paytiring. Yangi ta’mni Reelsda 48 soat ichida ko‘rsatishga o‘rganganmiz, shunda qiziqish so‘nmaydi. Savollarga 30 daqiqa ichida javob bering, ayniqsa tadbirga buyurtma so‘rovlarida. Natijani like bilan emas, nuqtaga kelgan odam bilan o‘lchang: e’londa maxsus so‘z yoki sovg‘a shartini qo‘yib, nechtasi aytganini sanang.
 

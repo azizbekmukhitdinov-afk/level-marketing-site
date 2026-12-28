@@ -56,7 +56,7 @@ That is 7,200 so‘m per square metre. Apply a coefficient for heavily soiled si
 
 ## From Level Marketing's experience: not losing enquiries
 
-We are a marketing agency in Tashkent with over 50 projects in three years and more than 25 specialists. We have no average cleaning lead cost we could honestly state, so we will not invent one.
+We are a marketing agency in Tashkent with over 200 projects in three years and more than 25 specialists. We have no average cleaning lead cost we could honestly state, so we will not invent one.
 
 Two habits of ours suit this business. We reply to a lead within 30 minutes: someone who needs cleaning writes to several firms and tends to choose the first useful answer. In our six-step process (brief, strategy, content, launch, optimisation, report), before-and-after photos become natural content, but never show a client’s home without permission. Start with a small budget and discuss it in a [free audit](/en/request/).
 

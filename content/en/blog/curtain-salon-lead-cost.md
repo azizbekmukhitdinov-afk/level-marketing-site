@@ -82,7 +82,7 @@ At an 8% rate and CPL up to 72,000 soums half the profit remains, and above 144,
 
 ## From Level Marketing's experience: lead cost for curtains and home textiles
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and more than $700,000 of ad budgets managed. The founder, Aziz Mukhitdinov, has worked in marketing for 6 years.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 200 projects and more than $700,000 of ad budgets managed. The founder, Aziz Mukhitdinov, has worked in marketing for 6 years.
 
 Our numbers for curtains and home textiles: roughly $600 of spend and about 500 leads in Meta lead-form ads. Across our ad accounts the average cost per lead is $1.17, and $0.81 in Tashkent. The sample is small, so treat it not as a promise or a plan for your salon but as a starting point to test against. In furniture and home goods we have 20+ projects, and requests that came as direct messages (DM) cost about $1.2 on average.
 

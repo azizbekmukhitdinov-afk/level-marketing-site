@@ -67,7 +67,7 @@ Platforms are good at supplying guest flow, but every guest who comes through yo
 
 ## From Level Marketing's experience: what a guest looks for in a profile
 
-Level Marketing is a marketing agency in Tashkent: 25+ specialists, more than 50 projects, over $700 000 of ad budgets in Meta accounts. We have worked with more than 10 restaurant, food and hotel businesses. For a hotel a "lead" most often means a booking request or a question in WhatsApp and Telegram, so the result depends largely on reply speed.
+Level Marketing is a marketing agency in Tashkent: 25+ specialists, more than 200 projects, over $700 000 of ad budgets in Meta accounts. We have worked with more than 10 restaurant, food and hotel businesses. For a hotel a "lead" most often means a booking request or a question in WhatsApp and Telegram, so the result depends largely on reply speed.
 
 Three practical rules for a hotel profile follow from this. First, reply speed. We answer an enquiry within 30 minutes: a guest usually asks several hotels for a price at once, and a fast reply is an advantage. So a line like "We reply within 30 minutes" in the bio, as long as you keep it, beats a room photo.
 

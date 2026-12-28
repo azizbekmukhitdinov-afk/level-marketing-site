@@ -76,7 +76,7 @@ Quyidagi raqamlar o‘ylab topilgan, tadqiqot emas. Ikkita ad set bir hafta ishl
 
 ## Level Marketing tajribasi: promptdan oldin raqam qayerdan keladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Shu kabinetlardan olingan o‘rtacha raqamlar (lid-forma reklamalari bo‘yicha, sotuv emas) promptga kerakli kontekstni beradi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 200 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Shu kabinetlardan olingan o‘rtacha raqamlar (lid-forma reklamalari bo‘yicha, sotuv emas) promptga kerakli kontekstni beradi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi nishaga qarab keskin farq qiladi:
 

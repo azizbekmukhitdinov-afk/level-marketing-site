@@ -51,7 +51,7 @@ Zarar 8 × 400 000 = 3 200 000 so‘m, ya’ni reklama oshirishdan oldin o‘lch
 
 ## Level Marketing tajribasi: avval nuqta A
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, 30 dan ortiq brend ishonchiga ega, 50 dan ortiq loyiha qildi. Asoschimiz Aziz Mukhitdinovning marketingdagi tajribasi 6 yil. Ish tartibimiz olti bosqich: brif va nuqta A, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va nuqta B.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, 30 dan ortiq brend ishonchiga ega, 200 dan ortiq loyiha qildi. Asoschimiz Aziz Mukhitdinovning marketingdagi tajribasi 6 yil. Ish tartibimiz olti bosqich: brif va nuqta A, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va nuqta B.
 
 Marketing masalasida konsultantga ham shunday yondashuvni maslahat qilamiz: boshlanish holatini raqamda yozmasdan turib tavsiyani baholab bo‘lmaydi. Mebel va interyer nishasida reklama kabinetlarimizda o‘rtacha lid narxi 4,39 dollar, ya’ni o‘rtacha nishalardan qimmatroq — bunday bozorda har bir lidni yo‘qotmaslik muhim. Marketing qismingizni ko‘rib chiqish uchun [bepul auditga](/ariza/) yoziling. Unda lid qayerdan kelayotgani, unga kim va qachon qo‘ng‘iroq qilayotgani hamda qaysi bosqichda to‘xtab qolayotganini birga tekshiramiz.
 

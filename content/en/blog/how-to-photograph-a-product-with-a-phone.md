@@ -46,7 +46,7 @@ Do not mix window light with a yellow lamp, or colours shift. Colour accuracy ma
 
 ## From Level Marketing's experience: photos serve the ad
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects. Across our ad accounts, furniture and interior leads average $4.39 (Meta lead forms), ready-made furniture and mattresses run from $0.2 to $3, and electronics and tool stores average $0.39. These are advertising numbers, not sales, and yours may differ.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects. Across our ad accounts, furniture and interior leads average $4.39 (Meta lead forms), ready-made furniture and mattresses run from $0.2 to $3, and electronics and tool stores average $0.39. These are advertising numbers, not sales, and yours may differ.
 
 Our advice: shoot to answer the buyer's question, not just to look pretty: size, material, what is inside. Prepare two or three different main photos of one product and test which brings more enquiries. To review ads and creatives together, [request a free audit](/en/request/).
 

@@ -88,7 +88,7 @@ Vaqt hisobi (shartli misol): hikoyani noldan yozish, fakt izlash bilan, taxminan
 
 ## Level Marketing tajribasi: hikoya A nuqtadan B nuqtaga yo‘l sifatida
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; asoschi Aziz Muxitdinov marketingda 6 yildan beri ishlaydi. Jamoamizda 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi, biz 50 dan ortiq loyiha qilganmiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; asoschi Aziz Muxitdinov marketingda 6 yildan beri ishlaydi. Jamoamizda 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi, biz 200 dan ortiq loyiha qilganmiz.
 
 Jarayonimiz «A nuqta»dan boshlanadi (brief: hozirgi holat) va «B nuqta»ga (hisobot: erishilgan natija) tugaydi. Bu aynan hikoya tuzilmasi: boshlang‘ich holat, to‘siq, qaror, natija. Bundan qoida: hikoyani yozishdan oldin A nuqtani (hozirgi holat, raqamlar) qog‘ozga tushiring. Faktsiz hikoya reklamaga aylanmaydi.
 

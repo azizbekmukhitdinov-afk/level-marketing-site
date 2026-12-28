@@ -50,7 +50,7 @@ An illustrative example; the name and details are invented.
 
 ## From Level Marketing's experience: speak in numbers
 
-Level Marketing is a Tashkent marketing agency, three years old, with more than 50 projects behind it. We check our own claims with numbers: the monthly report is presented in person at the client's office, and we transcribe our ad videos to compare how many people stay through the first seconds.
+Level Marketing is a Tashkent marketing agency, three years old, with more than 200 projects behind it. We check our own claims with numbers: the monthly report is presented in person at the client's office, and we transcribe our ad videos to compare how many people stay through the first seconds.
 
 Advice for candidates: instead of "I am creative", show one piece of work. In marketing, a portfolio link with three videos or posts and their outcomes says more than a long description. If you are a business owner deciding between hiring someone and using an agency, we can define the task together in a [free audit](/en/request/).
 

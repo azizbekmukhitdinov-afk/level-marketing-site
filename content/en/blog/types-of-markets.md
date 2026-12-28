@@ -37,7 +37,7 @@ Who buys determines how you sell. In a consumer market decisions are quick and c
 
 ## From Level Marketing's experience: the market type changes lead cost
 
-Level Marketing is a Tashkent marketing agency with more than 50 projects behind it. Across our ad accounts the average lead cost in B2B and manufacturing is about $1.89: $1.33 in the regions and $2.18 in Tashkent. For B2B a call button often works better than a form. For electronics and tool stores the average is about $0.39. These are advertising figures, not sales. Budgeting without identifying your market type is a mistake: B2B has fewer buyers and longer decisions, so plan for a sales team and follow-ups too. To discuss which channel suits your market, [request a free audit](/en/request/).
+Level Marketing is a Tashkent marketing agency with more than 200 projects behind it. Across our ad accounts the average lead cost in B2B and manufacturing is about $1.89: $1.33 in the regions and $2.18 in Tashkent. For B2B a call button often works better than a form. For electronics and tool stores the average is about $0.39. These are advertising figures, not sales. Budgeting without identifying your market type is a mistake: B2B has fewer buyers and longer decisions, so plan for a sales team and follow-ups too. To discuss which channel suits your market, [request a free audit](/en/request/).
 
 A practical rule: once you know the market type, pick one main channel and compare lead quality with actual sales. A cheap lead means little by itself, because a lead that never buys still costs money. Keep records in a CRM or a simple sheet and review them monthly.
 

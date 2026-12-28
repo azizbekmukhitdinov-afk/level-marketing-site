@@ -54,7 +54,7 @@ Natija: 0–1 — tegmang; 2–3 — restayling yoki repozitsiyalashni ko‘rib 
 
 ## Level Marketing tajribasi: avval raqam, keyin yangi logotip
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, asoschimiz Aziz Muxitdinovning marketingda 6 yillik tajribasi bor. Agentlik 50 dan ortiq loyihada qatnashgan va 700 000 dollardan ko‘p reklama byudjetini boshqargan. Bizning kabinetlarda ko‘p nishalarda faqat Toshkentga qaratilgan auditoriya butun mamlakatga qaraganda qimmatroq chiqadi (masalan, kurslarda 1,58 va 0,55 dollar lid). Ya’ni «reklama ishlamayapti» degan muammo har doim ham brendda emas: geografiya, taklif yoki video sabab bo‘lishi mumkin.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, asoschimiz Aziz Muxitdinovning marketingda 6 yillik tajribasi bor. Agentlik 200 dan ortiq loyihada qatnashgan va 700 000 dollardan ko‘p reklama byudjetini boshqargan. Bizning kabinetlarda ko‘p nishalarda faqat Toshkentga qaratilgan auditoriya butun mamlakatga qaraganda qimmatroq chiqadi (masalan, kurslarda 1,58 va 0,55 dollar lid). Ya’ni «reklama ishlamayapti» degan muammo har doim ham brendda emas: geografiya, taklif yoki video sabab bo‘lishi mumkin.
 
 Shu sababli rebrending haqida qaror qilishdan oldin hozirgi ko‘rsatkichlarni yozib olishni maslahat beramiz: brend nomi bo‘yicha qidiruv, ariza narxi, takroriy mijoz ulushi. Keyin o‘zgarishdan so‘ng solishtirasiz. Yana bir maslahat: bir vaqtning o‘zida logotip, taklif va reklamani o‘zgartirmang, aks holda natijaga nima ta’sir qilganini ajrata olmaysiz. Muammo brenddami yoki reklamadami — buni [bepul auditda](/ariza/) birga ko‘rishimiz mumkin.
 

@@ -40,7 +40,7 @@ A recurring service (subscription, membership, outsourced bookkeeping) gives pre
 
 ## From Level Marketing's experience: lead cost depends on the service
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, with more than 50 projects. Across our Meta ad accounts the average lead cost differs a lot by sector:
+Level Marketing is a marketing agency in Tashkent: 3 years old, with more than 200 projects. Across our Meta ad accounts the average lead cost differs a lot by sector:
 
 | Sector | Average cost per lead |
 |---|---|

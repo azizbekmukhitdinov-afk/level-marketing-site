@@ -41,7 +41,7 @@ Moz — sayt qidiruvdagi holatini o‘rganish uchun SEO vositalari to‘plami: k
 
 ## Level Marketing tajribasi: ko‘rsatkichdan ko‘ra natija
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, 30+ brend, 50 dan ortiq loyiha. Biz oylik hisobotni mijozning ofisida shaxsan ko‘rib chiqamiz, va eng foydali savol doim bitta: bu raqam qaysi qarorga olib keladi?
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, 30+ brend, 200 dan ortiq loyiha. Biz oylik hisobotni mijozning ofisida shaxsan ko‘rib chiqamiz, va eng foydali savol doim bitta: bu raqam qaysi qarorga olib keladi?
 
 Masalan, Meta reklama kabinetlarimizda o‘rtacha lid narxi B2B va ishlab chiqarishda 1,89 dollar, huquqiy va buxgalteriya xizmatlarida esa ishonchli o‘rtacha bera olmaymiz. SEO ko‘rsatkichlarida ham shunday: DA yoki boshqa ball o‘z-o‘zidan maqsad emas, ariza soni va sifati bilan bog‘langan sahifa ustuvor. Saytingiz va reklama kanallarini birga ko‘rib chiqishni istasangiz, [bepul audit so‘rang](/ariza/).
 

@@ -79,7 +79,7 @@ The wedding season, client flow and referrals are covered in [wedding photograph
 
 ## From Level Marketing's experience: how a content plan connects to results
 
-Level Marketing is a marketing agency in Tashkent: more than 50 projects, with more than 25 specialists on the team (target, SMM, video, analytics). Our work with content gives a photographer four rules.
+Level Marketing is a marketing agency in Tashkent: more than 200 projects, with more than 25 specialists on the team (target, SMM, video, analytics). Our work with content gives a photographer four rules.
 
 First: speed matters in Reels production. Our Reels are produced in 48 hours; for that speed the topic must be known in advance, and on shoot day nobody should be hunting for ideas. This suits a photographer too: write down topics once a week and, on shoot day, only shoot.
 

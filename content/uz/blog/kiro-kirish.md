@@ -40,7 +40,7 @@ Admin Kiro’ni boshqarsa, **Your organization** ni tanlang. AWS IAM Identity Ce
 
 ## Level Marketing tajribasi: kirish kimga tegishli
 
-Level Marketing — Toshkentdagi marketing agentligi, jamoada 25 dan ortiq mutaxassis bor, 50 dan ortiq loyihada qatnashganmiz. Sayt yoki kichik vositani dasturchiga buyurtma qilayotgan tadbirkorga bir amaliy maslahat beramiz: kirish masalasini ish boshlanishidan oldin kelishing.
+Level Marketing — Toshkentdagi marketing agentligi, jamoada 25 dan ortiq mutaxassis bor, 200 dan ortiq loyihada qatnashganmiz. Sayt yoki kichik vositani dasturchiga buyurtma qilayotgan tadbirkorga bir amaliy maslahat beramiz: kirish masalasini ish boshlanishidan oldin kelishing.
 
 Kimning GitHub yoki Google akkaunti bilan ishlanadi, kod qaysi repozitoriyda turadi, obunani kim to‘laydi. Hammasi dasturchining shaxsiy hisobida bo‘lsa, hamkorlik tugaganda loyihaga kira olmay qolishingiz mumkin. Kompaniya nomidan alohida GitHub hisobi oching, ikki bosqichli himoyani yoqing va parollarni agentga yozmang.
 

@@ -56,7 +56,7 @@ Muhim nozik jihat: yangi versiya tekshiruvdan o‘tguncha Direct eskisini ko‘r
 
 ## Level Marketing tajribasi: sahifa bilan birga tekshiring
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 50 dan ortiq loyihada ishlaganmiz. Rad etilgan e’lonni tuzatishda faqat matnni emas, butun yo‘lni ko‘rishni maslahat beramiz: e’lon, sahifa, forma va qo‘ng‘iroq.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 200 dan ortiq loyihada ishlaganmiz. Rad etilgan e’lonni tuzatishda faqat matnni emas, butun yo‘lni ko‘rishni maslahat beramiz: e’lon, sahifa, forma va qo‘ng‘iroq.
 
 Sahifadagi va’da e’londagidan farq qilsa, moderatsiyadan o‘tgan taqdirda ham odam aldanganini his qiladi. Bizning jarayonda strategiya va kontent ishga tushirishdan oldin keladi, shuning uchun narx, muddat va dalillarni matn yozishdan avval yig‘ib olish qulay. Klinika kabi ruxsat talab qiladigan sohalarda litsenziya nusxasini kampaniya ochishdan oldin tayyorlashni maslahat beramiz; portfelimizda 15 dan ortiq tibbiyot loyihasi bor.
 

@@ -88,7 +88,7 @@ Practical rule: calculate the worst case in advance. If a withdrawal method does
 
 ## From Level Marketing's experience: a client flow before you accept international payments
 
-We are a marketing agency in Tashkent: 3 years on the market, more than 25 specialists, more than 30 brands trust us and we have delivered more than 50 projects. A payment account solves the last step of a sale. Before it comes the client flow: to sell abroad, enquiries first have to arrive regularly.
+We are a marketing agency in Tashkent: 3 years on the market, more than 25 specialists, more than 30 brands trust us and we have delivered more than 200 projects. A payment account solves the last step of a sale. Before it comes the client flow: to sell abroad, enquiries first have to arrive regularly.
 
 Across our ad accounts, on average (lead-form ads; these are ad figures, not sales): in B2B and production a lead costs $1.89, $2.18 in Tashkent and $1.33 in the regions; in education $1.59. Two practical rules follow.
 

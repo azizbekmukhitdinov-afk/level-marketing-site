@@ -60,7 +60,7 @@ The free plan’s [default weekly thresholds](https://docs.wisprflow.ai/articles
 
 ## From Level Marketing's experience: a fast reply is half the sale
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists in targeting, SMM, video and analytics. In three years we have worked on over 50 projects. We keep a rule of replying to a lead within 30 minutes and present the monthly report at the client’s office.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists in targeting, SMM, video and analytics. In three years we have worked on over 200 projects. We keep a rule of replying to a lead within 30 minutes and present the monthly report at the client’s office.
 
 Dictation can save time exactly there: writing up a meeting at once or preparing a reply. In our ad accounts the average lead cost in medicine is $0.49, and where enquiries are many every minute counts. Our advice: before sending a dictated answer, check the price, date and name with your eyes, because a wrong price costs more than a saved minute.
 

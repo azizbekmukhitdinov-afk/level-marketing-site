@@ -43,7 +43,7 @@ Ikkinchi variantda uzunlik, o‘quvchi va mezon aniq. «Dunyodagi eng zo‘r eks
 
 ## Level Marketing tajribasi: rolni haqiqiy vazifadan oling
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor va 50 dan ortiq loyiha qilganmiz. Bu sohada har bir mutaxassis bitta materialga o‘z savoli bilan qaraydi, shuning uchun AI’ga rol berishda ham shu bo‘linishdan foydalanishni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor va 200 dan ortiq loyiha qilganmiz. Bu sohada har bir mutaxassis bitta materialga o‘z savoli bilan qaraydi, shuning uchun AI’ga rol berishda ham shu bo‘linishdan foydalanishni maslahat beramiz.
 
 Masalan, video ssenariy uchun avval «targetolog» rolida birinchi soniyalarni, keyin «videograf» rolida suratga olish mumkinligini tekshirtiring. Biz o‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Shundan amaliy xulosa: rol fikr berishi mumkin, lekin qaysi variant ishlashini faqat o‘z kabinetingizdagi raqamlar ko‘rsatadi.
 

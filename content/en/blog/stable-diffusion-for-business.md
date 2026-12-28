@@ -58,7 +58,7 @@ After download the model runs on your computer without internet, so regional lim
 
 ## From Level Marketing's experience: when AI on your own machine pays off
 
-Level Marketing is a marketing agency in Tashkent, 3 years old. We have 25+ specialists, 50+ projects and have managed more than $700,000 in Meta ad budgets.
+Level Marketing is a marketing agency in Tashkent, 3 years old. We have 25+ specialists, 200+ projects and have managed more than $700,000 in Meta ad budgets.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. That work taught us not to trust a "beautiful" creative without numbers. A local model makes sense for a team that needs hundreds of images a day, but for most small businesses the bottleneck is not the number of images, it is review and decision time.
 

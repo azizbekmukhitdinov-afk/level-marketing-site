@@ -75,7 +75,7 @@ After cost, calculate the selling price: for a 40% margin it should not be below
 
 ## From Level Marketing's experience: selling what you import from China
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. For product businesses we can say one thing: a cheap price on Taobao solves nothing; profit appears only after the sale.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. For product businesses we can say one thing: a cheap price on Taobao solves nothing; profit appears only after the sale.
 
 Averages across our ad accounts (ad numbers, not sales):
 

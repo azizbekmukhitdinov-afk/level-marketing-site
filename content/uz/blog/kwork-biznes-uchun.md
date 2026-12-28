@@ -146,7 +146,7 @@ Hammasi «ha» bo‘lmaguncha «qabul qilish» tugmasini bosmang: tugma bosilgac
 
 ## Level Marketing tajribasi: kichik ishni kim bajarishi kerak
 
-50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarish tajribasi shuni ko‘rsatadi: vazifaning hajmi bilan ijrochi turi mos kelishi kerak. Bizda Reels’ni 48 soat ichida tayyorlaymiz va arizaga 30 daqiqa ichida javob beramiz — shu tezlik agentlik ishi uchun norma, kichik frilans buyurtmasi uchun esa har doim ham kutilmaydi.
+200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarish tajribasi shuni ko‘rsatadi: vazifaning hajmi bilan ijrochi turi mos kelishi kerak. Bizda Reels’ni 48 soat ichida tayyorlaymiz va arizaga 30 daqiqa ichida javob beramiz — shu tezlik agentlik ishi uchun norma, kichik frilans buyurtmasi uchun esa har doim ham kutilmaydi.
 
 Amaliy qoida: har bir vazifa uchun «xato qilsam nima yo‘qotaman» deb so‘rang. Logotipdagi bitta harf xatosi yoki reklama bannerining noto‘g‘ri o‘lchami reklama byudjetini behuda sarflaydi. Shuning uchun kvorkka kichik, mustaqil va qaytarish oson ishni bering, reklama natijasiga ta’sir qiladigan muhim ishni esa mas’uliyatli ijrochiga topshiring.
 

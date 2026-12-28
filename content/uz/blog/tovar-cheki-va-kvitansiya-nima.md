@@ -41,7 +41,7 @@ Xaridor do‘kondan chiqayotganda qo‘lida fiskal chek va kerak bo‘lsa kafola
 
 ## Level Marketing tajribasi: do‘kon savdosida ishonch va qayta xarid
 
-Toshkentdagi Level Marketing agentligida 25 dan ortiq mutaxassis ishlaydi va 50 dan ortiq loyiha qilganmiz. Reklama odamni do‘konga olib keladi, lekin qayta kelishini hujjatdagi tartib va xizmat hal qiladi: xaridor nima olganini va kafolat muddatini aniq ko‘rsa, shikoyat kamayadi.
+Toshkentdagi Level Marketing agentligida 25 dan ortiq mutaxassis ishlaydi va 200 dan ortiq loyiha qilganmiz. Reklama odamni do‘konga olib keladi, lekin qayta kelishini hujjatdagi tartib va xizmat hal qiladi: xaridor nima olganini va kafolat muddatini aniq ko‘rsa, shikoyat kamayadi.
 
 Reklama kabinetlarimizda elektronika va asbob do‘konlari uchun lid o‘rtacha 0,39 dollar, bo‘lib to‘lash taklifi bo‘lsa 0,16–0,47 dollargacha pasaygan. Bu reklama raqamlari, sotuv emas. Demak do‘konda lid arzon bo‘lishi mumkin, qolgan ish esa sotuv nuqtasida. Maslahatimiz: chekdagi mijoz telefonini rozilik bilan yozib oling va kafolat tugashidan oldin eslatma yuboring.
 

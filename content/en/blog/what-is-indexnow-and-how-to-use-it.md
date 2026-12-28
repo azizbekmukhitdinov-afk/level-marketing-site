@@ -62,7 +62,7 @@ A new product, a price or stock change, a new article or a removed page are wort
 
 ## From Level Marketing's experience: speed along the whole chain
 
-Level Marketing is a marketing agency in Tashkent, working for three years with more than 50 projects behind us. Speed is part of how we work: we produce Reels in 48 hours and reply to a lead within 30 minutes.
+Level Marketing is a marketing agency in Tashkent, working for three years with more than 200 projects behind us. Speed is part of how we work: we produce Reels in 48 hours and reply to a lead within 30 minutes.
 
 We advise applying the same logic to a website: when a promotion or price changes, update the page at once and notify through IndexNow. Otherwise search may keep showing the old terms and the customer finds out on the phone. The protocol creates no sales by itself, though: the page needs a phone number, an enquiry form and a clear offer. We can trace how an enquiry travels through your site — [request a free audit](/en/request/).
 

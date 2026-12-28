@@ -57,7 +57,7 @@ Jami 126 000 000 so‘m; 10 foiz zaxira 12 600 000 so‘m, umumiy 138 600 000 so
 
 ## Level Marketing tajribasi: marketing loyihasining 6 bosqichi
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha amalga oshirganmiz va 3 yildan beri ishlaymiz. Bizning ish jarayonimiz 6 bosqich: brif va boshlang‘ich nuqta, reja va fakt asosidagi strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va yakuniy nuqta. Har qanday loyiha rejasida ham boshlang‘ich holatni yozib qo‘yish kerak: aks holda oxirida natijani solishtirib bo‘lmaydi.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyiha amalga oshirganmiz va 3 yildan beri ishlaymiz. Bizning ish jarayonimiz 6 bosqich: brif va boshlang‘ich nuqta, reja va fakt asosidagi strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va yakuniy nuqta. Har qanday loyiha rejasida ham boshlang‘ich holatni yozib qo‘yish kerak: aks holda oxirida natijani solishtirib bo‘lmaydi.
 
 Ochilish loyihasida marketing vazifasi oxirida qolmasin: reklama videolariga vaqt ajrating. Biz Reels’ni 48 soatda ishlab chiqaramiz, lekin suratga olish uchun joy va odam tayyor bo‘lishi kerak — bu bog‘liqlikni rejaga kiriting. Arizalarga kim 30 daqiqa ichida javob berishini ham mas’ul sifatida yozing.
 

@@ -56,7 +56,7 @@ Kompyuterda turgan har qanday shriftdan tijorat maqsadida foydalanish mumkin deg
 
 ## Level Marketing tajribasi: reklamada yozuv avval o‘qilishi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi; bizga 30 dan ortiq brend ishonadi va 50 dan ortiq loyihada qatnashganmiz. Reklama videolarimizdan taxminan 3 000 tasini transkripsiya qilib, boshida ushlab qolish va lid narxini solishtirganmiz.
+Level Marketing — Toshkentdagi marketing agentligi; bizga 30 dan ortiq brend ishonadi va 200 dan ortiq loyihada qatnashganmiz. Reklama videolarimizdan taxminan 3 000 tasini transkripsiya qilib, boshida ushlab qolish va lid narxini solishtirganmiz.
 
 Video uzunligi va birinchi kadr bo‘yicha qoidalarimiz aynan shu tahlildan kelib chiqadi. Shrift bo‘yicha maslahatimiz oddiy sinovga asoslanadi. Maketni telefonga yuboring, qo‘l uzatgan masofada ikki soniya qarang va nimani o‘qiganingizni ayting. Narx yoki taklif o‘qilmagan bo‘lsa, shriftni almashtirishdan oldin matnni qisqartiring va o‘lchamni oshiring. Ko‘pincha muammo oilada emas, bitta ekranga sig‘dirilgan ortiqcha so‘zlarda. Videodagi ekran matni uchun ham shu qoida: qisqa satr, fondan ajralib turadigan rang.
 

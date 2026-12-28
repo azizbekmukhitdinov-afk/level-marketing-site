@@ -63,7 +63,7 @@ No rent makes the table lighter, but set aside money separately for equipment re
 
 ## From Level Marketing's experience: a fast reply stands in for an office
 
-Level Marketing has worked in Tashkent for three years with more than 25 specialists, over 50 projects and more than $700,000 in ad budgets. One simple rule of ours serves a founder without an office well: we reply to an enquiry within 30 minutes. For someone with no sign and no room, speed of reply becomes the most visible sign of reliability.
+Level Marketing has worked in Tashkent for three years with more than 25 specialists, over 200 projects and more than $700,000 in ad budgets. One simple rule of ours serves a founder without an office well: we reply to an enquiry within 30 minutes. For someone with no sign and no room, speed of reply becomes the most visible sign of reliability.
 
 From practice too: our accounts have held more than five legal, accounting and business service projects, but we do not publish a reliable lead cost for them. So measure your own on a small budget, and write the goal, the person responsible and the review day on one sheet. To go through your launch plan together, [request a free audit](/en/request/).
 

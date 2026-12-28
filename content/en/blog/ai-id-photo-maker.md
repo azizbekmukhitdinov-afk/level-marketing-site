@@ -101,7 +101,7 @@ To look at the business more widely, read [Photo studio marketing: hourly rental
 
 ## From Level Marketing's experience: selling «document photos in 10 minutes»
 
-For a photo studio or copy centre the key number in document photos is how many minutes pass between a customer's enquiry and your first answer. Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and more than 50 projects behind us.
+For a photo studio or copy centre the key number in document photos is how many minutes pass between a customer's enquiry and your first answer. Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and more than 200 projects behind us.
 
 Our own rule is to reply to a lead within 30 minutes. A document photo is often urgent: when a deadline is close, people dislike waiting. So a promise like «document photo in 10 minutes» works only on one condition: the promise is true and the answer is fast.
 

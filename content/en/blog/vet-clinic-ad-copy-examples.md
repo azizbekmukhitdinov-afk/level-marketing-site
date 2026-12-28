@@ -66,7 +66,7 @@ Put one service in each text: a text about "vaccinations, neutering and grooming
 
 ## From Level Marketing's experience: copy and reply speed
 
-Level Marketing is a marketing agency in Tashkent: 25+ specialists (target, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets managed in Meta accounts. We give no separate cost per lead for veterinary: carrying numbers from human clinics over to animal clinics would be wrong.
+Level Marketing is a marketing agency in Tashkent: 25+ specialists (target, SMM, video, analytics), 200+ projects and more than $700,000 of ad budgets managed in Meta accounts. We give no separate cost per lead for veterinary: carrying numbers from human clinics over to animal clinics would be wrong.
 
 From our general experience, two takeaways for copy. First: the ad text brings the request, but the request is most often lost on reply speed. That is why we have a rule: we reply to a lead within 30 minutes. In a vet clinic this matters even more, because an urgent owner calls three clinics at once.
 

@@ -73,7 +73,7 @@ Choosing rule: want a simple chain and a quick start, try Make; want to compare 
 
 ## From Level Marketing's experience: lead routing and what a lead costs
 
-Level Marketing is an agency in Tashkent, three years in business: 25+ specialists, 30+ brands, more than 50 projects. We look at lead routing from the ad-numbers side: how much routing matters depends on what each lead costs.
+Level Marketing is an agency in Tashkent, three years in business: 25+ specialists, 30+ brands, more than 200 projects. We look at lead routing from the ad-numbers side: how much routing matters depends on what each lead costs.
 
 Average cost per lead across our ad accounts (Meta lead-form ads, up to November 2026):
 

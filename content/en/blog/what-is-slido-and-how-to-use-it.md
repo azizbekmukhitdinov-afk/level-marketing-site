@@ -55,7 +55,7 @@ Illustrative case: an 80-person business seminar in Tashkent. An opening poll on
 
 ## From Level Marketing's experience: turn an event into enquiries
 
-Level Marketing is a marketing agency in Tashkent with 3 years of work, more than 30 brands that trust us and over 50 projects. Across our Meta ad accounts a lead in education cost 1.59 dollars on average, and a free first step such as a master class makes leads several times cheaper. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent with 3 years of work, more than 30 brands that trust us and over 200 projects. Across our Meta ad accounts a lead in education cost 1.59 dollars on average, and a free first step such as a master class makes leads several times cheaper. These are advertising figures, not sales.
 
 If you host a seminar or webinar, read Slido answers for marketing too: the most upvoted questions are your next ad and content topics. Collect contacts only with consent through a separate form and reply fast; we answer leads within 30 minutes. To gather an audience for an event, [request a free audit](/en/request/). If a question repeats, pass the answer to the sales team too: tomorrow a customer will ask the same.
 

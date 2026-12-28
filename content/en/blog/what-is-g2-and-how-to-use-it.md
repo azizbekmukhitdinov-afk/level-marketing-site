@@ -66,7 +66,7 @@ The [G2 community guidelines](https://legal.g2.com/community-guidelines) say inc
 
 ## From Level Marketing's experience: measure reviews and sales together
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects. In our own CRM an AI assistant checks sales call quality and flags leads with no call, and that is how we judge software: does it make a person act?
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 200 projects. In our own CRM an AI assistant checks sales call quality and flags leads with no call, and that is how we judge software: does it make a person act?
 
 We have worked with business services such as accounting and law (more than 5 projects). Our advice: reviews are one channel, not the only one. Across our ad accounts a lead in B2B and production averages $1.89, $1.33 in the regions and $2.18 in Tashkent; for B2B a call button often beats a form. We can compare your channels in a [free audit](/en/request/).
 

@@ -86,7 +86,7 @@ Buyurtma yig‘ilayotgan yoki yo‘lda bo‘lsa, imkoniyat torayishi mumkin, shu
 
 ## Level Marketing tajribasi: xaridor ko‘rganini sotuvchi ham ko‘rsin
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi va 50 dan ortiq loyiha. Meta reklama kabinetlarimizda $700 000 dan ortiq byudjet boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi va 200 dan ortiq loyiha. Meta reklama kabinetlarimizda $700 000 dan ortiq byudjet boshqarilgan.
 
 Xaridor sifatida Wildberries’dan foydalanish marketpleysga mahsulot qo‘yadigan tadbirkorga tekin tadqiqot. Bir toifadagi 10 ta kartochkani ochib, sharhlardagi uchta eng ko‘p takrorlanadigan shikoyatni yozib oling: o‘lcham, rang, qadoq. Shikoyatlar sizning mahsulotingizda yopilganmi, shuni ko‘rsating: suratda, videoda va tavsifda.
 

@@ -63,7 +63,7 @@ Illustrative example. A Tashkent store posts a five-slide carousel weekly with t
 
 ## From Level Marketing's experience: templates give speed
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects. When Reels must be produced in 48 hours, repeated decisions should not be reinvented, and that applies to grids for covers and posts too.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects. When Reels must be produced in 48 hours, repeated decisions should not be reinvented, and that applies to grids for covers and posts too.
 
 Our advice: at the start of a brand, prepare a one-page template with margins, columns, places for headline and logo and a price block, and start every item from it. It saves time for the designer and the approver, so discussion is about the offer rather than placement. In furniture and home goods, lead-form leads across our ad accounts averaged about $4.39; in a niche that is not cheap, a creative has to be read fast. A grid does not guarantee leads; testing shows the result.
 

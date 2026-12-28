@@ -51,7 +51,7 @@ Check the number, adoption date and current version on [lex.uz](https://lex.uz).
 
 ## From Level Marketing's experience: put the source next to the number
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects. When we quote ad figures we say where they come from: for example, the average lead cost of $4.39 in furniture and interiors is given "across our ad accounts" and is not presented as a sales price.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects. When we quote ad figures we say where they come from: for example, the average lead cost of $4.39 in furniture and interiors is given "across our ad accounts" and is not presented as a sales price.
 
 Ask AI for the same note on every number: whose data, what period and what was measured. If there is no answer, delete the figure. To check the claims in your content and ads, [request a free audit](/en/request/). Before publishing, list every number in the text and write its source beside it; it takes about ten minutes. Empty rows show at once which claim is still unsupported. Then the question of where a number came from has a ready answer.
 

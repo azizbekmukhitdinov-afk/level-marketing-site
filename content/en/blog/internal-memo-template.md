@@ -71,7 +71,7 @@ The names, amounts and dates below are illustrative.
 
 ## From Level Marketing's experience: numbers speed up decisions
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 50 projects. Our process runs in six steps, and every month we present a plan-versus-actual report at the client's office.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 200 projects. Our process runs in six steps, and every month we present a plan-versus-actual report at the client's office.
 
 We suggest the same approach for internal notes. "Customers complain a lot" gives a manager nothing to act on; "seven enquiries on Monday were answered more than two hours late" does. Reply speed is a criterion of its own for us, at 30 minutes. In sales teams it is better to see forgotten enquiries directly in a CRM than to write memos about them, and our own CRM has an AI assistant that reminds the team about leads with no call. A small business can start with a spreadsheet: date, enquiry, who replied and after how many minutes.
 

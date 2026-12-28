@@ -98,7 +98,7 @@ Ilova tavsifida 18 dan ortiq mamlakatga yetkazish yozilgan, lekin O‘zbekiston 
 
 ## Level Marketing tajribasi: buyurtmadan oldin talabni o‘lchang
 
-Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilganmiz. Import tovar sotadigan biznesga maslahatimiz shunday: sotuvni tovar yo‘lga chiqqanda emas, namuna qo‘lingizda bo‘lganda boshlang.
+Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha qilganmiz. Import tovar sotadigan biznesga maslahatimiz shunday: sotuvni tovar yo‘lga chiqqanda emas, namuna qo‘lingizda bo‘lganda boshlang.
 
 Namuna kelgach, ikki-uch burchakdan surat va 15–20 soniyalik qo‘lda ushlagan video oling. Keyin kichik byudjetli reklama qo‘ying va ariza narxini ko‘ring. Reklama kabinetlarimizda (Meta, lid-forma) elektronika va asbob do‘konlari bo‘yicha o‘rtacha bitta ariza $0,39, mebel va interer bo‘yicha $4,39 turgan. Farq juda katta: shuning uchun boshqa sohaning raqamiga tayanmang. Bu sotuv emas, reklama ko‘rsatkichi.
 

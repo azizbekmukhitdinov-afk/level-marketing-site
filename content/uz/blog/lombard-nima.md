@@ -72,7 +72,7 @@ Jadvaldan xulosa oddiy: qarzni imkon qadar tez yopgan arzonroq to‘laydi. Shart
 
 ## Level Marketing tajribasi: ishonchni reklama emas, shaffof shart yaratadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 30 dan ortiq brendning ishonchi va 50 dan ortiq loyiha. Moliyaviy xizmat reklamasida bizning maslahatimiz — shartni yashirmaslik: baho qanday qo‘yiladi, kunlik stavka so‘mda qancha bo‘ladi, muddat o‘tsa nima bo‘ladi. Aniq yozilgan javob savol va shikoyatni kamaytiradi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 30 dan ortiq brendning ishonchi va 200 dan ortiq loyiha. Moliyaviy xizmat reklamasida bizning maslahatimiz — shartni yashirmaslik: baho qanday qo‘yiladi, kunlik stavka so‘mda qancha bo‘ladi, muddat o‘tsa nima bo‘ladi. Aniq yozilgan javob savol va shikoyatni kamaytiradi.
 
 Zargarlik va oltin bilan bog‘liq biznesda qanday ishlaganimizni [Chorsu Gold Center keysi](/blog/keys-chorsu-gold-center/)da ko‘rishingiz mumkin. Arizaga 30 daqiqa ichida javob berishga harakat qiling, chunki pulga shoshgan odam kutmaydi, lekin uni shoshiltirib ham bo‘lmaydi. Reklama matningizni tekshirib berishimiz uchun [bepul auditga yozilishingiz](/ariza/) mumkin. Kredit reklamasida ogohlantirish talablari ham bor — [shu maqola](/blog/kredit-reklamasida-ogohlantirish/)ni o‘qing.
 

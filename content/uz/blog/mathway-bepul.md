@@ -59,7 +59,7 @@ Kiritishda qavsni unutmang: `(x+1)/2` va `x+1/2` ikki xil ifoda. Daraja uchun `^
 
 ## Level Marketing tajribasi: hisob-kitobni ikki marta tekshiring
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 50 dan ortiq loyiha bilan ishlaganmiz. Reklamada hisob xatosi pulga aylanadi. Masalan, lid narxi = xarajat ÷ arizalar soni. Shartli misol: $300 sarflab 150 ta ariza olsangiz, bitta ariza $2.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 200 dan ortiq loyiha bilan ishlaganmiz. Reklamada hisob xatosi pulga aylanadi. Masalan, lid narxi = xarajat ÷ arizalar soni. Shartli misol: $300 sarflab 150 ta ariza olsangiz, bitta ariza $2.
 
 Bunday formulalarga qimmat ilova shart emas, oddiy jadval yetadi. Lekin mantiqni tushunish kerak: javobni ko‘chirmang, birinchi qatorni o‘zingiz yozing va natijani tekshiruvchi sifatida solishtiring. Mathway ham shunday ishlatilsa foydali: avval o‘zingiz yeching, keyin solishtiring.
 

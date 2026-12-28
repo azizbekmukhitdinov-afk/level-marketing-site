@@ -67,7 +67,7 @@ Sinov davri yoki pullik reja yoqilib qolsa, ilovani o‘chirish to‘lovni to‘
 
 ## Level Marketing tajribasi: bepul AI bilan bitta sinov
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yoshda, 50 dan ortiq loyiha. Har qanday AI yordamchiga maslahatimiz bir xil: avval o‘z vazifangizda sinang.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yoshda, 200 dan ortiq loyiha. Har qanday AI yordamchiga maslahatimiz bir xil: avval o‘z vazifangizda sinang.
 
 Shartli sinov: mijozning beshta savoliga javob yozdiring, bittasi narx, bittasi e’tiroz bo‘lsin. Javobni menejer tekshirsin: raqam to‘g‘rimi, o‘zbekcha tabiiymi. Uchtasi qo‘l tegizmasdan yaroqli bo‘lsa, ishga oling, bo‘lmasa bepul rejada ham vaqt yo‘qotasiz. Mijoz ismi, telefon raqami va shartnoma narxini chatga yozmang. Reklamadan kelgan lidga esa 30 daqiqa ichida javob bering — chatbot bu muddatni o‘zi ta’minlamaydi.
 

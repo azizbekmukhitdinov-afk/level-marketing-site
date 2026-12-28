@@ -77,7 +77,7 @@ Saralash natijasi CRM’ga tushsa, [lid formani CRM’ga ulash](/blog/lid-forman
 
 ## Level Marketing tajribasi: lid kelgandan keyingi birinchi daqiqalar
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil bozorda: 25+ mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet. Biz respond.io reseller emasmiz va u bilan ishlaganimizni da’vo qilmaymiz; quyida reklamadan kelgan murojaatlarga oid o‘z tajribamiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil bozorda: 25+ mutaxassis (targetolog, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet. Biz respond.io reseller emasmiz va u bilan ishlaganimizni da’vo qilmaymiz; quyida reklamadan kelgan murojaatlarga oid o‘z tajribamiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamasi, 2026-yil noyabrgacha):
 

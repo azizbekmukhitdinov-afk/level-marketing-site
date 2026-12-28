@@ -87,7 +87,7 @@ To make Reels look good in the grid, apply the rules from [Instagram Reels cover
 
 ## From Level Marketing's experience: a profile for a wedding hall and food businesses
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old and have run more than 50 projects and over $700,000 of ad budgets. We have worked with 10+ restaurant, food and hotel businesses. We do not quote a cost per lead for this niche because we do not have reliable data for it.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old and have run more than 200 projects and over $700,000 of ad budgets. We have worked with 10+ restaurant, food and hotel businesses. We do not quote a cost per lead for this niche because we do not have reliable data for it.
 
 A few rules come from that experience. First, a wedding hall profile is the first step of the sale, so we tie it to one goal: booking a hall tour. Second, every project follows 6 steps: brief and "point A", strategy (plan vs actual), content, launch, optimisation, and a report ("point B"). Setting up the profile belongs to the content and launch steps.
 

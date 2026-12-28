@@ -61,7 +61,7 @@ For comparison, filming a Reel depends on people, place and editing: [video ad p
 
 ## From Level Marketing's experience: AI video and ad results
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. We produce Reels in 48 hours and reply to leads within 30 minutes.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 200 projects and over $700,000 of ad budgets managed in Meta ad accounts. We produce Reels in 48 hours and reply to leads within 30 minutes.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rule grew from that: the offer in the first seconds matters more than a beautiful scene. So we treat a tool like Omni as «material», not «advertising»: a human writes the hook, price and call to action, and Omni supplies a B-roll clip or a background scene. Before a clip goes into ads, it is tested on a small budget by hook and hold, and the decision follows those numbers. Our specialists' bonus depends on the client renewing, so results matter to us more than a pretty video.
 

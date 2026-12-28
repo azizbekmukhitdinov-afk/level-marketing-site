@@ -51,7 +51,7 @@ Oyiga 30 ta buyurtma, har biri 120 000 so‘m: tushum 3 600 000 so‘m. Mato va 
 
 ## Level Marketing tajribasi: uydagi biznesga birinchi mijozlar
 
-Level Marketing — Toshkentdagi marketing agentlik, 50 dan ortiq loyihada qatnashganmiz va 30 dan ortiq brend bizga ishonadi. Uydan ishlayotgan tadbirkorga marketing tomonidan shuni maslahat beramiz: katta ofisga emas, takrorlanadigan so‘rovga sarmoya qiling.
+Level Marketing — Toshkentdagi marketing agentlik, 200 dan ortiq loyihada qatnashganmiz va 30 dan ortiq brend bizga ishonadi. Uydan ishlayotgan tadbirkorga marketing tomonidan shuni maslahat beramiz: katta ofisga emas, takrorlanadigan so‘rovga sarmoya qiling.
 
 Bitta aniq mahsulotni tanlang, 3–5 ta haqiqiy ish rasmini joylang, narx va muddatni yozing, buyurtmani qayerda qabul qilishingizni ayting. Javobni kechiktirmang: biz o‘z ishimizda arizaga 30 daqiqada javob beramiz. Reels kabi qisqa videoda ish jarayonini ko‘rsating; uy manzilini ochiq yozmang, faqat tumanni. Kiyim, bolalar mollari va taqinchoq sohalarida ham loyihalarimiz bo‘lgan. Sahifa va taklifingizni [bepul auditda](/ariza/) ko‘ramiz.
 

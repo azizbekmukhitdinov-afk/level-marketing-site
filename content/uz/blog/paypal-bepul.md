@@ -59,7 +59,7 @@ Mamlakatingizda nima ochiqligini paypal.com pastidagi bayroqchani bosib ko‘rin
 
 ## Level Marketing tajribasi: «to‘lov bepulmi» degan savolga oldindan javob
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil davomida 50 dan ortiq loyiha. Bizda arizaga javob berish qoidasi 30 daqiqa. To‘lov savoli aynan shu vaqt ichida aniq javob talab qiladi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil davomida 200 dan ortiq loyiha. Bizda arizaga javob berish qoidasi 30 daqiqa. To‘lov savoli aynan shu vaqt ichida aniq javob talab qiladi.
 
 Maslahatimiz: chet ellik mijozga «PayPal orqali to‘lang» deb yozishdan oldin kichik sinov bilan pul sizga yetib kelishini tekshiring. Kelmasa, taklifga bank o‘tkazmasi va invoysni yozing. Komissiyani kim to‘lashi ham o‘sha xabarda tursin, aks holda summa kam kelganda bahs chiqadi. Ulgurji biznes onlayn kanalini qanday qurgani: [TEH keysi](/blog/keys-teh-elektr-asboblar/). Arizalar yo‘lini birga ko‘rish uchun [bepul auditga yozing](/ariza/).
 

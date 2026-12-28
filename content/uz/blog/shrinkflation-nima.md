@@ -56,7 +56,7 @@ Ammo xavfi ham bor: doimiy xaridor qutining yengillashganini sezsa, masala narxd
 
 ## Level Marketing tajribasi: o‘zgarishni reklamada qanday aytish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yillik ish davomida 50 dan ortiq loyiha bilan ishlaganmiz va 700 000 dollardan ziyod reklama byudjetini boshqarganmiz. Qadoq yoki narx o‘zgarganda reklama matni ham o‘zgarishi kerakligini maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yillik ish davomida 200 dan ortiq loyiha bilan ishlaganmiz va 700 000 dollardan ziyod reklama byudjetini boshqarganmiz. Qadoq yoki narx o‘zgarganda reklama matni ham o‘zgarishi kerakligini maslahat beramiz.
 
 Reklamada eski og‘irlik yozilgan kreativ qolib ketsa, odam kelib boshqa narsani ko‘radi va menejer bahona qilishga majbur bo‘ladi. Shu sababli yangi qadoq chiqqan kuni faol e’lonlar, katalog rasmlari va avtojavoblarni bitta ro‘yxat bilan tekshiring. Har oylik hisobotimizni mijozning ofisida shaxsan taqdim etamiz, va bunday o‘zgarishlarni aynan shunday uchrashuvda oldindan gaplashib olish qulay: sotuv bo‘limi «nega kichrayibdi» degan savolga nima deb javob berishini bilishi kerak. Javob qisqa va rost bo‘lsin: nima o‘zgardi va nega.
 

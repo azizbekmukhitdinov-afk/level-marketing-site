@@ -62,7 +62,7 @@ Uslubni inglizcha, so‘zni kerakli tilda yozing. Ikki variant yarating va brend
 
 ## Level Marketing tajribasi: avval qo‘shiq tilini hal qiling
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi va 50 dan ortiq loyiha qilgan. Reels’ni 48 soatda tayyorlaymiz, shuning uchun ovoz va til masalasi suratga olishdan oldin kelishib olinadi. Umumiy maslahat: menyu qaysi tilda ekani ikkinchi darajali, qo‘shiq qaysi tilda eshitilishi esa asosiy. Auditoriyangiz aralash bo‘lsa, o‘zbek va rus variantini alohida yarating, bitta qo‘shiqda tillarni aralashtirmang. Matnni avval qog‘ozga yozib, brend nomini ovoz chiqarib o‘qing. Tayyor trekni tilni ona tilida biladigan bitta odamga eshittiring. Video ovozsiz ham tushunarli bo‘lishi uchun asosiy taklifni ekranda yozuv bilan ham bering: ko‘p odam lentani ovozsiz aylantiradi. Roliklaringiz ariza keltirmayotgan bo‘lsa, [bepul auditga yoziling](/ariza/).
+Level Marketing Toshkentda 3 yildan beri ishlaydi va 200 dan ortiq loyiha qilgan. Reels’ni 48 soatda tayyorlaymiz, shuning uchun ovoz va til masalasi suratga olishdan oldin kelishib olinadi. Umumiy maslahat: menyu qaysi tilda ekani ikkinchi darajali, qo‘shiq qaysi tilda eshitilishi esa asosiy. Auditoriyangiz aralash bo‘lsa, o‘zbek va rus variantini alohida yarating, bitta qo‘shiqda tillarni aralashtirmang. Matnni avval qog‘ozga yozib, brend nomini ovoz chiqarib o‘qing. Tayyor trekni tilni ona tilida biladigan bitta odamga eshittiring. Video ovozsiz ham tushunarli bo‘lishi uchun asosiy taklifni ekranda yozuv bilan ham bering: ko‘p odam lentani ovozsiz aylantiradi. Roliklaringiz ariza keltirmayotgan bo‘lsa, [bepul auditga yoziling](/ariza/).
 
 ## Muammo, sabab va yechim
 

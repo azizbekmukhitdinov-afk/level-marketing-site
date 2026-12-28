@@ -62,7 +62,7 @@ AI yordamchiga berish uchun tayyor ko‘rsatma (transkript matnini qo‘shgandan
 
 ## Level Marketing tajribasi: AI va video tahlili
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda. 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq byudjet boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda. 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, 30 dan ortiq brend ishonadi, 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq byudjet boshqarilgan.
 
 Matnga o‘girish bizga ham ish bergan: taxminan 3 000 ta o‘z reklama videomizni matnga aylantirdik va hook rate, hold rate hamda lid narxini solishtirdik. Shuning uchun biz “videoni matn sifatida o‘qish” g‘oyasining kuchini bilamiz: matnda hook va takrorlar ko‘zga tashlanadi. Lekin o‘zbek tilidagi videoda vosita matnni qanchalik to‘g‘ri yozishini har safar o‘zingiz tekshiring.
 

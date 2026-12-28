@@ -52,7 +52,7 @@ A [content plan](/en/blog/what-is-a-content-plan/) and [project plan](/en/blog/p
 
 ## From Level Marketing's experience: plan and actual
 
-Level Marketing is a marketing agency in Tashkent. We have worked for three years, have more than 25 specialists and more than 50 projects behind us. Our work has six stages: brief or point A, strategy with plan against actual, content, launch, optimisation and a point B report. We present each monthly report in person at the client's office.
+Level Marketing is a marketing agency in Tashkent. We have worked for three years, have more than 25 specialists and more than 200 projects behind us. Our work has six stages: brief or point A, strategy with plan against actual, content, launch, optimisation and a point B report. We present each monthly report in person at the client's office.
 
 Our advice: calculate the marketing plan backwards from lead cost. Across our ad accounts the average Meta lead-form cost is $1.59 in education and $1.89 in B2B and production. These are ad figures, not sales; run a test in your own channel and put the real cost into the plan. Once it is written, compare it with actual results weekly; the habit matters more than the document. We can review your plan and funnel in a [free audit](/en/request/).
 

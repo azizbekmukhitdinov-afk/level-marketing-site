@@ -64,7 +64,7 @@ Agentlikda daromad ko‘pincha komissiyadan keladi. Shartli misol: paket 20 000 
 
 ## Level Marketing tajribasi: turizm mijozi tez javob kutadi
 
-Level Marketing — Toshkentdagi marketing agentligi; 50 dan ortiq loyihada ishlaganmiz va portfelimizda turizm sohasidagi 5 ta loyiha bor. Bu yo‘nalishda ishonchli o‘rtacha raqamimiz yo‘q, shu sababli lid narxini aytmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi; 200 dan ortiq loyihada ishlaganmiz va portfelimizda turizm sohasidagi 5 ta loyiha bor. Bu yo‘nalishda ishonchli o‘rtacha raqamimiz yo‘q, shu sababli lid narxini aytmaymiz.
 
 Bizning umumiy qoidamiz: lidga 30 daqiqa ichida javob beramiz. Turagentlikda ham so‘rov yuborgan odam bir vaqtda bir nechta joyga yozadi, shuning uchun birinchi bo‘lib aniq savol berish foydali. Ikkinchidan, kontentda va reklamada ishontirish uchun haqiqiy rasm va shartlarni ko‘rsating, va’dani oshirib yubormang. Kontent ishlab chiqarishda Reels’ni 48 soatda tayyorlaymiz. Sotuv kanalingizni tekshirtirish uchun [bepul auditga ariza](/ariza/) qoldiring. Batafsil: [turizm agentligi marketingi](/blog/turizm-agentligi-marketing/) va [turagentlik uchun Reels ssenariylari](/blog/turizm-reels-ssenariylari/).
 

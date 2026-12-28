@@ -84,7 +84,7 @@ Bepul modellar test uchun yaxshi, lekin mijoz bilan ishlaydigan chatbot uchun ta
 
 ## Level Marketing tajribasi: AI’ni jarayonga qanday ulaymiz
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Reklama raqamlari bilan har kuni ishlagani uchun biz “model va narx”ni ham reklama kabi sinaymiz: kichik tajriba, o‘lchov, keyin kengaytirish.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Reklama raqamlari bilan har kuni ishlagani uchun biz “model va narx”ni ham reklama kabi sinaymiz: kichik tajriba, o‘lchov, keyin kengaytirish.
 
 Nima ishlashi haqida amaliy xulosa. Biz o‘z reklama videolarimizning 3 000 ga yaqinini matnga aylantirib, hook, ushlab turish va lid narxini solishtirganmiz. Maslahatimiz: oddiy va takrorlanuvchi vazifalar (matnni tozalash, guruhlash, tipik savollarga javob) odatda arzonroq modelga mos keladi, kuchli model esa yakuniy tahlil uchun kerak. Buni o‘z savollaringizda sinab ko‘ring.
 

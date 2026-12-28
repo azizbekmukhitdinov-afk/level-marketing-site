@@ -50,7 +50,7 @@ Write the answers down and compare them with the documents.
 
 ## From Level Marketing's experience: what ad history reveals
 
-Level Marketing is a Tashkent agency that has worked on more than 50 projects. Check the claim that "customers come on their own": it may rest on steady ad spending. Ask for monthly ad costs and lead numbers for recent months: stop the budget and revenue may drop.
+Level Marketing is a Tashkent agency that has worked on more than 200 projects. Check the claim that "customers come on their own": it may rest on steady ad spending. Ask for monthly ad costs and lead numbers for recent months: stop the budget and revenue may drop.
 
 Our advice is to write the transfer of the ad account and pages into the contract. Across our ad accounts average lead cost varies a lot by niche, $0.49 in medicine and $4.39 in furniture and interiors, and that is the price of an enquiry, not a sale. We can walk through the funnel for your niche in a [free audit](/en/request/).
 

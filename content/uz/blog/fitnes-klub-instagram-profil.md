@@ -62,7 +62,7 @@ Hech bir bio’da “3 oyda -10 kg”, “eng yaxshi jismoniy shakl” kabi va�
 
 ## Level Marketing tajribasi: fitnes sahifalarida profil nimaga ta’sir qiladi
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi: 50 dan ortiq loyiha, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika). Fitnes klub profili uchun o‘z ish tajribamizdan ikki fikr aytamiz.
+Level Marketing Toshkentda 3 yildan beri ishlaydi: 200 dan ortiq loyiha, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika). Fitnes klub profili uchun o‘z ish tajribamizdan ikki fikr aytamiz.
 
 Birinchisi: reklama yoki Reels odamni sahifaga olib keladi, keyingi qaror profilda qabul qilinadi. Biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz; hook va video davomiyligi bo‘yicha qoidalarimiz shundan chiqqan. Profil uchun alohida maslahat: bio va aktual ro‘yxati videodan keyin odam birinchi ko‘radigan joy, shuning uchun u “5 soniyada tushunarli” bo‘lsin: kim siz, qayerda, qancha turadi, qanday yozilish mumkin.
 

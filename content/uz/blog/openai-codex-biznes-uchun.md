@@ -70,7 +70,7 @@ Faqat nusxada ishlang. Sayt ishlab turgan serverga o‘zgarishni dasturchi ko‘
 
 ## Level Marketing tajribasi: kod agentidan oldin nimani hal qilish kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yoshda, 25+ mutaxassis (target, SMM, video, analitika), 30+ brend va 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Avtomatlashtirish bizga kerak, ammo har bir vositadan oldin “qaysi jarayonni tezlashtiramiz” degan savolni hal qilamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yoshda, 25+ mutaxassis (target, SMM, video, analitika), 30+ brend va 200 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Avtomatlashtirish bizga kerak, ammo har bir vositadan oldin “qaysi jarayonni tezlashtiramiz” degan savolni hal qilamiz.
 
 Bizning olti bosqichli jarayonimizda (brif va A nuqta, strategiya, kontent, ishga tushirish, optimizatsiya, hisobot va B nuqta) kod agenti qaysi bosqichga yordam beradi, shuni aniq aytish mumkin: hisobotlarni tozalash, jadvallarni tayyorlash, sodda sahifalar. Strategiya va mijoz bilan muloqot esa odamda qoladi.
 

@@ -86,7 +86,7 @@ Vebinar va podkastda to‘liq matn yozilmaydi: tezis va savollar kerak. Podkast 
 
 ## Level Marketing tajribasi: ssenariy va video matni
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjetini boshqarganmiz. Reklama kabinetlarimizda o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirdik; hook va video uzunligi bo‘yicha qoidalarimiz shundan chiqqan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, 200 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjetini boshqarganmiz. Reklama kabinetlarimizda o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirdik; hook va video uzunligi bo‘yicha qoidalarimiz shundan chiqqan.
 
 Bundan ssenariy yozuvchisi uchun uch amaliy xulosa kelib chiqadi. Birinchisi: hook ssenariyning eng qimmat qismi, shuning uchun uni promptda alohida so‘rang va 3 variantni solishtiring (2-prompt). Ikkinchisi: video uzunligini kayfiyatga qarab emas, mavzuga qarab belgilang; jadvaldagi so‘z soni shu uchun kerak. Uchinchisi: har ssenariy yakunida bitta harakat bo‘lsin, ariza formasi. Reels’ni biz 48 soatda tayyorlaymiz; bunday tezlikda ssenariyni syomkadan oldin tasdiqlab olishni maslahat beramiz, aks holda tuzatishlarni montaj paytida kiritishga to‘g‘ri keladi: [video ssenariyni tasdiqlash](/blog/video-ssenariy-tasdiqlash/).
 

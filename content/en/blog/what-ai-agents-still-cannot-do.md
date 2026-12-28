@@ -71,7 +71,7 @@ Explicitly allowing "unclear" matters, otherwise the agent fills the gap with a 
 
 ## From Level Marketing's experience: AI checks, people decide
 
-Level Marketing is a marketing agency in Tashkent, three years old, trusted by more than 30 brands, with over 50 projects completed. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads nobody has called. In other words, AI handles control and reminders, while people handle the relationship with the client.
+Level Marketing is a marketing agency in Tashkent, three years old, trusted by more than 30 brands, with over 200 projects completed. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads nobody has called. In other words, AI handles control and reminders, while people handle the relationship with the client.
 
 Our advice is to expect an agent to stop a manager from forgetting, not to replace the manager. Replying to a lead within 30 minutes is a standard we care about, and reminders help, but a person still makes the call. Our strategy work compares the plan with the actual result, so ask the same of the agent: what did you expect and what did you get? In a free audit we can see where leads from your ads get stuck: [send a request](/en/request/).
 

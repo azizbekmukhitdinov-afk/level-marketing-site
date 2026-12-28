@@ -63,7 +63,7 @@ Har bir vazifa uchun bitta rasmiy ilova yetadi. Misollar:
 
 ## Level Marketing tajribasi: telefondagi ilovani tanlash qoidasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Shu tajribadan telefondagi AI ilovalari uchun uch qoida chiqadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Shu tajribadan telefondagi AI ilovalari uchun uch qoida chiqadi.
 
 **Birinchi qoida: ilova ishni kunga sig‘dirsin.** Agentligimizda Reels 48 soat ichida tayyor bo‘ladi. Demak, telefondagi muharrir ham montaj, subtitr va eksportni bir kunda tugatishga imkon berishi kerak. Ilova eksportda suv belgisi qo‘ysa yoki subtitrni qo‘lda yozdirsa, u vaqt tejamaydi. Uni bitta real Reels’da sinab, soatni o‘lchang.
 

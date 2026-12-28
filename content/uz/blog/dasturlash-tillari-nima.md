@@ -60,7 +60,7 @@ Birinchi oyda asosiy tushunchalar va kichik mashqlar. Ikkinchi oyda bitta loyiha
 
 ## Level Marketing tajribasi: biznes uchun til emas, vazifa muhim
 
-Biz Toshkentdagi 3 yillik marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis bor va 50 dan ortiq loyihada qatnashganmiz. O‘z CRM tizimimizda AI yordamchi qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi. Foydalanuvchi uchun qaysi til ishlatilgani emas, eslatma vaqtida kelishi muhim.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis bor va 200 dan ortiq loyihada qatnashganmiz. O‘z CRM tizimimizda AI yordamchi qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi. Foydalanuvchi uchun qaysi til ishlatilgani emas, eslatma vaqtida kelishi muhim.
 
 Maslahatimiz: dasturchi yollashdan oldin vazifani bir sahifada yozing: kim ishlatadi, qaysi ma’lumot kiradi, natija nima. Shunda til va texnologiyani mutaxassis asosli tanlaydi. Lid yo‘lini avtomatlashtirishdan oldin uni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

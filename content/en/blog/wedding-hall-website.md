@@ -90,7 +90,7 @@ Where the lead goes matters just as much: it should land at once in a CRM or a m
 
 ## From Level Marketing's experience: what a site does after the ad
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (target ads, SMM, video, analytics), more than $700,000 of ad budgets managed in Meta accounts and more than 50 projects. We have worked with 10+ businesses in restaurants, food and hotels; a wedding hall is close to them because it also lives on bookings and a family decision. We have no reliable lead-cost number for this niche, so we do not give one.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (target ads, SMM, video, analytics), more than $700,000 of ad budgets managed in Meta accounts and more than 200 projects. We have worked with 10+ businesses in restaurants, food and hotels; a wedding hall is close to them because it also lives on bookings and a family decision. We have no reliable lead-cost number for this niche, so we do not give one.
 
 From our work with ads, three rules about the site:
 

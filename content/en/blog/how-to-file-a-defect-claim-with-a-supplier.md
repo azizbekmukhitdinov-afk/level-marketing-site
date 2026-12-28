@@ -34,7 +34,7 @@ Article 17 of that law requires a written claim with both parties' names, date a
 
 ## From Level Marketing's experience: keeping the dispute away from customers
 
-Level Marketing is a Tashkent agency, three years old; over 30 brands trust us and we have worked on more than 50 projects. A faulty batch affects customers too, since advertised goods may be unavailable. On the day you find it, review your ads and pause models that are out of stock. We compare plan and actual in monthly reports; keep ads and stock in one sheet in the same way.
+Level Marketing is a Tashkent agency, three years old; over 30 brands trust us and we have worked on more than 200 projects. A faulty batch affects customers too, since advertised goods may be unavailable. On the day you find it, review your ads and pause models that are out of stock. We compare plan and actual in monthly reports; keep ads and stock in one sheet in the same way.
 
 Tell waiting customers before they ask. We answer enquiries within 30 minutes, and that speed protects trust in complaints too. If you cannot give a date, give the date you will write again and keep it. To link stock and ads, [request a free audit](/en/request/).
 

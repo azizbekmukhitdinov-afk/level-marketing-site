@@ -37,7 +37,7 @@ Check local demand separately with [Yandex Wordstat](/en/blog/yandex-wordstat-gu
 
 ## From Level Marketing's experience: the decision matters more than the list
 
-Level Marketing is a Tashkent marketing agency: 3 years, 25+ specialists, 30+ brands and more than 50 projects. We work in 6 steps: brief, strategy, content, launch, optimisation, report. A query list belongs to the strategy step, but it produces no result by itself.
+Level Marketing is a Tashkent marketing agency: 3 years, 25+ specialists, 30+ brands and more than 200 projects. We work in 6 steps: brief, strategy, content, launch, optimisation, report. A query list belongs to the strategy step, but it produces no result by itself.
 
 In our Meta ad accounts the average lead cost differs sharply by niche: $0.49 in medicine and $2.02 in real estate and construction (lead-form ads, not search). Do not read search volume as revenue: demand, price and sales process are judged together. To discuss which queries come first for you, [request a free audit](/en/request/).
 

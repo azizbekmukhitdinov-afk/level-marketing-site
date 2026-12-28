@@ -59,7 +59,7 @@ Jadval shartli, lekin mantiqi aniq: eng yuqori ball olgan mavzu biznesga yaqin, 
 
 ## Level Marketing tajribasi: avval ish, keyin kontent
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi; asoschimiz Aziz Muxitdinov marketingda 6 yil, jamoada 25 dan ortiq mutaxassis bor. 50 dan ortiq loyiha ustida ishlaganmiz va bir narsani maslahat beramiz: KSO haqidagi post tadbirning o‘zidan kattaroq ko‘rinmasin.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi; asoschimiz Aziz Muxitdinov marketingda 6 yil, jamoada 25 dan ortiq mutaxassis bor. 200 dan ortiq loyiha ustida ishlaganmiz va bir narsani maslahat beramiz: KSO haqidagi post tadbirning o‘zidan kattaroq ko‘rinmasin.
 
 Kontent bilan ishlashda bizda Reels 48 soatda tayyorlanadi. Shu tezlik KSO uchun ham foydali: tadbir kuni olingan qisqa, tabiiy lavha bir oydan keyingi rasmiy bayonotdan ko‘proq jonli ko‘rinadi.
 

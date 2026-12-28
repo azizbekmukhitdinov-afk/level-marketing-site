@@ -56,7 +56,7 @@ Fix the text before launching if any answer is no.
 
 ## From Level Marketing's experience: the promise matters more than the click
 
-Level Marketing is a marketing agency in Tashkent. In three years we have run more than 50 projects and managed over $700,000 of Meta ad budgets. Across our ad accounts the average lead-form lead in clinics and medicine costs $0.49, and in dentistry $1.71, although the dentistry data is thin.
+Level Marketing is a marketing agency in Tashkent. In three years we have run more than 200 projects and managed over $700,000 of Meta ad budgets. Across our ad accounts the average lead-form lead in clinics and medicine costs $0.49, and in dentistry $1.71, although the dentistry data is thin.
 
 When enquiries are cheap, it is tempting to inflate the promise, especially in a sensitive field such as health. We advise one test: can your receptionist repeat each promise on the phone word for word? If not, take it out of the ad. These are advertising enquiry figures, not sales. To review your creatives together, [request a free audit](/en/request/). One more step: keep the approved promises in a single document and let whoever writes a new creative use only those. When a price or deadline changes, update the list first and then the running ads.
 

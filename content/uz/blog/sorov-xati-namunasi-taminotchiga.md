@@ -82,7 +82,7 @@ Tanlagan ta’minotchiga: «[Sana]dagi taklifingiz ko‘rib chiqildi. [Shartlar]
 
 ## Level Marketing tajribasi: aniq brif aniq javob beradi
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, 30 dan ortiq brend ishonchi. Har bir loyihamiz brif va A nuqtadan boshlanadi, keyin reja-fakt ko‘rinishida strategiya tuziladi. Bu tartib ta’minotchiga so‘rovda ham ishlaydi: talab qanchalik aniq bo‘lsa, javoblar shunchalik solishtiriladi.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, 30 dan ortiq brend ishonchi. Har bir loyihamiz brif va A nuqtadan boshlanadi, keyin reja-fakt ko‘rinishida strategiya tuziladi. Bu tartib ta’minotchiga so‘rovda ham ishlaydi: talab qanchalik aniq bo‘lsa, javoblar shunchalik solishtiriladi.
 
 B2B va ishlab chiqarish yo‘nalishida 10 dan ortiq loyiha qilganmiz; reklama kabinetlarimiz bo‘yicha Meta lid-forma murojaati o‘rtacha $1,89 (viloyatlarda $1,33, Toshkentda $2,18). Shu sohada ko‘pincha qo‘ng‘iroq tugmasi forma o‘rnini yaxshiroq bosadi. Ta’minotchi sifatida so‘rov qabul qilsangiz, lid-forma arizasiga 30 daqiqa ichida javob bering. [Bepul auditga yoziling](/ariza/).
 

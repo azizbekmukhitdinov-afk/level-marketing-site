@@ -107,7 +107,7 @@ Birinchi yo‘lda siz tezlashganingiz uchun jazolanasiz. Ikkinchisida o‘sha is
 
 ## Level Marketing tajribasi: frilanser va agentlik chegarasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis bor (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet bilan ishlaganmiz. Quyida frilanser o‘z ishiga ko‘chirishi mumkin bo‘lgan tartibimiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis bor (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet bilan ishlaganmiz. Quyida frilanser o‘z ishiga ko‘chirishi mumkin bo‘lgan tartibimiz.
 
 Biz ishni 6 qadamda quramiz: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Frilanser uchun bu tartib foydali andoza: har bir mijoz bilan avval boshlang‘ich holatni yozib oling, aks holda oy oxirida "nima o‘zgardi" degan savolga javob bo‘lmaydi.
 

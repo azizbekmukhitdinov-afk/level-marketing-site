@@ -55,7 +55,7 @@ All of it is tied to generative credits, and the amount depends on the plan. Be 
 
 ## From Level Marketing's experience: what matters more on an ad banner
 
-Level Marketing is a marketing agency in Tashkent. Our team has 25+ specialists in targeting, SMM, video and analytics, and we have three years of work behind us, more than $700,000 of ad budgets managed in Meta accounts, 30+ brands and more than 50 projects.
+Level Marketing is a marketing agency in Tashkent. Our team has 25+ specialists in targeting, SMM, video and analytics, and we have three years of work behind us, more than $700,000 of ad budgets managed in Meta accounts, 30+ brands and more than 200 projects.
 
 A practical rule: before spending long on retouching a banner, test the offer. Across our ad accounts (Meta lead-form ads) the average cost per lead depends on the niche:
 

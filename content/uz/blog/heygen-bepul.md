@@ -54,7 +54,7 @@ Amaliy xulosa: bepul tarifga mijozning yuzi, ovozi, shartnomasi yoki ichki mater
 
 ## Level Marketing tajribasi: avatar qayerda yaraydi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha; Reels’ni 48 soatda tayyorlaymiz. O‘zimizning 3 000 ga yaqin reklama videomizni o‘rganib, birinchi soniyalar va davomiylik bo‘yicha qoidalar chiqarganmiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha; Reels’ni 48 soatda tayyorlaymiz. O‘zimizning 3 000 ga yaqin reklama videomizni o‘rganib, birinchi soniyalar va davomiylik bo‘yicha qoidalar chiqarganmiz.
 
 Maslahatimiz: avatarni ishonchni sotadigan videoga emas, takrorlanadigan tushuntirishga sinab ko‘ring — ish vaqti, yetkazib berish tartibi, ichki yo‘riqnoma. Shifokor, usta yoki murabbiy reklamasida jonli odam ko‘rinsin. Har bir AI videoni e’lon qilishdan oldin narx va va’dalarni odam tekshirsin.
 

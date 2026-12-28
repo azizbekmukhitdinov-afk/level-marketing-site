@@ -44,7 +44,7 @@ Ko‘p muhokama qilinadigan yo‘nalishlar: raqamli chiptalar va sertifikatlar, 
 
 ## Level Marketing tajribasi: avtomatlashtirishda qoida aniq bo‘lsin
 
-Biz Toshkentdagi 3 yillik marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis bor va 50 dan ortiq loyihada ishlaganmiz. Smart-kontrakt yozmaymiz, lekin avtomatlashtirishning umumiy qoidasini eslatamiz: jarayon qog‘ozda aniq bo‘lmasa, dastur uni tuzatmaydi. O‘z CRM tizimimizdagi AI yordamchi qo‘ng‘iroqqa javob berilmagan lidlarni eslatadi — bunday eslatma ham aniq qoidaga tayanadi.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis bor va 200 dan ortiq loyihada ishlaganmiz. Smart-kontrakt yozmaymiz, lekin avtomatlashtirishning umumiy qoidasini eslatamiz: jarayon qog‘ozda aniq bo‘lmasa, dastur uni tuzatmaydi. O‘z CRM tizimimizdagi AI yordamchi qo‘ng‘iroqqa javob berilmagan lidlarni eslatadi — bunday eslatma ham aniq qoidaga tayanadi.
 
 Maslahat: avtomatlashtirishdan oldin “agar … bo‘lsa, unda …” ko‘rinishida barcha holatlarni yozing: to‘lov kechiksa, buyurtma qaytsa, mijoz javob bermasa. Ro‘yxat sotuv bo‘limiga ham foydali. Lidlar yo‘lini tekshirish uchun [bepul auditga ariza qoldiring](/ariza/).
 

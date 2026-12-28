@@ -58,7 +58,7 @@ The Bot API lets you set different lists for languages and groups of users. Scop
 
 ## From Level Marketing's experience: the menu should shorten the path
 
-We are a marketing agency in Tashkent with more than 25 specialists and over 50 projects. Someone arriving from an ad should find what they need in one tap, so we advise putting “price”, “order” and “operator” among the first three.
+We are a marketing agency in Tashkent with more than 25 specialists and over 200 projects. Someone arriving from an ad should find what they need in one tap, so we advise putting “price”, “order” and “operator” among the first three.
 
 In education, where our ad accounts show an average lead cost of $1.59, a free first step makes leads several times cheaper. In a bot that could be a /trial command offering a trial lesson. Take operator requests quickly; our own rule is to answer a lead within 30 minutes.
 

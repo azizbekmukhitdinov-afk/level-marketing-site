@@ -44,7 +44,7 @@ Record current tier shares, add only the third option, compare equal periods and
 
 ## From Level Marketing's experience: test price, do not guess
 
-Level Marketing is a 3-year-old Tashkent agency with more than 50 projects and over $700,000 of Meta ad budgets managed. Niches differ sharply: average lead-form cost is $0.49 for clinics, $1.59 for education and $4.39 for furniture.
+Level Marketing is a 3-year-old Tashkent agency with more than 200 projects and over $700,000 of Meta ad budgets managed. Niches differ sharply: average lead-form cost is $0.49 for clinics, $1.59 for education and $4.39 for furniture.
 
 Price offers behave the same way: a trick from another sector need not work in yours. We advise comparing tiers in a short test and counting sales together with leads. Discuss your offer in a [free audit](/en/request/).
 

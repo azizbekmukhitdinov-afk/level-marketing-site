@@ -74,7 +74,7 @@ If four of five answers are favourable, enhancement makes sense. Otherwise spend
 
 ## From Level Marketing's experience: where photo quality starts
 
-Level Marketing is a marketing agency in Tashkent. We are 3 years old, with more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects and over $700 000 of ad budgets managed in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent. We are 3 years old, with more than 25 specialists (targeting, SMM, video, analytics), more than 200 projects and over $700 000 of ad budgets managed in Meta ad accounts.
 
 Our practical conclusions about photos:
 

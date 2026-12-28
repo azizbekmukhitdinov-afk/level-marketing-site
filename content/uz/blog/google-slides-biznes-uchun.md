@@ -68,7 +68,7 @@ Narx slaydi uchun hisob (shartli): 10 stol × 1 800 000 = 18 000 000; 40 stul ×
 
 ## Level Marketing tajribasi: hisobotni mijoz ofisida slayd bilan o‘tkazish
 
-Taqdimotni ko‘rsatish — bizning kundalik ishimizning bir qismi: Level Marketing’da oylik hisobotni mijozning ofisida shaxsan taqdim etamiz. Toshkentda 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha; Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Shu tajribadan hisobot slaydlari uchun amaliy qoida chiqadi.
+Taqdimotni ko‘rsatish — bizning kundalik ishimizning bir qismi: Level Marketing’da oylik hisobotni mijozning ofisida shaxsan taqdim etamiz. Toshkentda 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 200 dan ortiq loyiha; Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Shu tajribadan hisobot slaydlari uchun amaliy qoida chiqadi.
 
 Egasiga raqam emas, qaror kerak. Slaydni «reja va haqiqat» ko‘rinishida qurish ma’qul: oyga qo‘yilgan maqsad va olingan natija yonma-yon. Bizning 6 bosqichli jarayonimizda bu ikkinchi bosqich (reja va fakt); oxirgi bosqich — hisobot va yangi nuqta B. Shu tartibda slaydlarni bering: brif/nuqta A, reja, kontent, ishga tushirish, optimallashtirish, hisobot.
 

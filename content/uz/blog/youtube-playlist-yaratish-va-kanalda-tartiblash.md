@@ -61,7 +61,7 @@ Birinchi videodan boshlang. Aloqa: <telefon yoki Telegram>.
 
 ## Level Marketing tajribasi: tartib mijoz savolidan chiqadi
 
-Level Marketing Toshkentda ishlaydigan marketing agentligi: 3 yil, 50 dan ortiq loyiha, 30 dan ortiq brend ishonchi. Ishni brif va A nuqtadan boshlaymiz, keyin strategiya, kontent va ishga tushirishga o‘tamiz.
+Level Marketing Toshkentda ishlaydigan marketing agentligi: 3 yil, 200 dan ortiq loyiha, 30 dan ortiq brend ishonchi. Ishni brif va A nuqtadan boshlaymiz, keyin strategiya, kontent va ishga tushirishga o‘tamiz.
 
 Playlist borasida maslahatimiz shu tartibga mos: ro‘yxatlarni videolar to‘planib qolgandan keyin emas, kontent rejasida oching. Har bir ro‘yxat mijoz yo‘lidagi bitta bosqichga javob bersin — qiziqish, solishtirish, qaror. Shunda qaysi bosqichda video yetishmayotgani jadvaldayoq ko‘rinadi va keyingi suratga olish kuni aniq ro‘yxat bilan o‘tadi. Reels uchun 48 soatlik ishlab chiqarish tezligida ham aynan tayyor savollar ro‘yxati ishni yengillashtiradi: mavzu ustida o‘ylashga vaqt ketmaydi.
 

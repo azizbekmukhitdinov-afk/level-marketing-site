@@ -42,7 +42,7 @@ Tayyor taklif «nima kerak?» degan savoldan kuchliroq: do‘konchi javob qidirm
 
 ## Level Marketing tajribasi: B2B mijoz bilan aloqa
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz. Portfelimizda B2B va ishlab chiqarish yo‘nalishida 10 dan ortiq biznes bor. Meta reklama kabinetlarimiz bo‘yicha bu nishada lid-forma orqali o‘rtacha lid narxi $1,89: Toshkentda $2,18, viloyatlarda $1,33. Bu reklama raqami, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qilganmiz. Portfelimizda B2B va ishlab chiqarish yo‘nalishida 10 dan ortiq biznes bor. Meta reklama kabinetlarimiz bo‘yicha bu nishada lid-forma orqali o‘rtacha lid narxi $1,89: Toshkentda $2,18, viloyatlarda $1,33. Bu reklama raqami, sotuv emas.
 
 B2B uchun amaliy xulosa: forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi, chunki do‘konchi darhol gaplashishni xohlaydi. Yangi nuqta qidirayotgan kompaniyaga savdo vakili marshrutini reklama bilan to‘ldirishni maslahat beramiz: so‘rov kelgan hudud keyingi tashrif kuniga qo‘shiladi va 30 daqiqa ichida javob beriladi. Taklifingizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

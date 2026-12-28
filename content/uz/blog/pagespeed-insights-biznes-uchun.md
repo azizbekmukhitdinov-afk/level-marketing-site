@@ -88,7 +88,7 @@ Daftarchaga oddiy jadval yuriting: sana, LCP, CLS, ball, nima o‘zgartirildi. I
 
 ## Level Marketing tajribasi: tezlik tekshiruvi reklama byudjetini qanday saqlaydi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Reklamachi nuqtai nazaridan qoida oddiy: reklama bosishni sotib oladi, lidni esa sahifa beradi. Shuning uchun byudjetni oshirishdan oldin sahifani tekshirish eng arzon qadam.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Reklamachi nuqtai nazaridan qoida oddiy: reklama bosishni sotib oladi, lidni esa sahifa beradi. Shuning uchun byudjetni oshirishdan oldin sahifani tekshirish eng arzon qadam.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (Meta lid-forma reklamalari, 2026-yil noyabrgacha) sohaga qarab farq qiladi:
 

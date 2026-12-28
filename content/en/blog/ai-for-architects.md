@@ -86,7 +86,7 @@ Saving: 16 − 7 = 9 hours. If your hour costs, say, 80,000 soums, then 9 × 80,
 
 ## From Level Marketing's experience: clients from construction and architecture
 
-Level Marketing is a marketing agency in Tashkent: more than 50 projects in 3 years, 25+ specialists, and over $700,000 of ad budgets managed in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent: more than 200 projects in 3 years, 25+ specialists, and over $700,000 of ad budgets managed in Meta ad accounts.
 
 In real estate and construction we have more than 10 projects. Across our ad accounts, on average (lead-form ads, to November 2026): about $9,000 of spend, about 4,600 leads, an average lead cost of $2.02. Country-wide it is $1.29, in the regions $2.75. Interior design is the most expensive: for furniture and interiors the average is $4.39. These are ad numbers, not sales.
 

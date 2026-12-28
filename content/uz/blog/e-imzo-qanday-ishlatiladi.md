@@ -103,7 +103,7 @@ Ikki xil «yangilash» bor, ularni aralashtirmang.
 
 ## Level Marketing tajribasi: imzo bitta odamga qamalib qolmasin
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Ishimiz olti bosqichda boradi va oylik hisobot mijoz ofisida yuzma-yuz topshiriladi. Bunday tartib shuni o‘rgatdi: har bir qadamda kim nimani tasdiqlashi oldindan yozib qo‘yilmasa, ish eng oxirgi kunda to‘xtaydi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Ishimiz olti bosqichda boradi va oylik hisobot mijoz ofisida yuzma-yuz topshiriladi. Bunday tartib shuni o‘rgatdi: har bir qadamda kim nimani tasdiqlashi oldindan yozib qo‘yilmasa, ish eng oxirgi kunda to‘xtaydi.
 
 ERI bilan ishlovchi kichik biznesga maslahatimiz shunday.
 

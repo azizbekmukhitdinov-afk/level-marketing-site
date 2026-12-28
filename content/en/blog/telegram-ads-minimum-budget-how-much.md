@@ -40,7 +40,7 @@ The real CPM depends on the channels you pick and on competition. The minimum do
 
 ## From Level Marketing's experience: budget for a question
 
-Level Marketing is a Tashkent agency that has managed more than $700,000 of ad budgets in Meta accounts across more than 50 projects. Those figures concern Meta, not Telegram Ads, so do not read them as a Telegram price guide.
+Level Marketing is a Tashkent agency that has managed more than $700,000 of ad budgets in Meta accounts across more than 200 projects. Those figures concern Meta, not Telegram Ads, so do not read them as a Telegram price guide.
 
 We present the monthly report in person at the client's office. Our advice from that practice: write down which question a test must answer before you allocate money. For example, which of two channel groups brings leads, or which offer gets people to start the bot. A clear question tells you how many views you need, and the conclusion is more than a feeling. For work with a Telegram audience, see [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/). We can count your budget and funnel together in a [free audit](/en/request/).
 

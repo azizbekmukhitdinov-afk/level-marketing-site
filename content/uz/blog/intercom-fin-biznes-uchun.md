@@ -64,7 +64,7 @@ Qoida: eskirgan narx va muddatni birinchi bo‘lib bazadan olib tashlang. Eng ko
 
 ## Level Marketing tajribasi: xizmat sifati va javob tezligi
 
-Biz — Toshkentdagi Level Marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz. Reklamadan keladigan lidga 30 daqiqa ichida javob berish — bizning standartimiz. Chunki lid pul turadi: reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda $1,59, klinikalarda $0,49, B2B va ishlab chiqarishda $1,89 (bu reklama raqamlari, sotuv emas).
+Biz — Toshkentdagi Level Marketing agentligi: 3 yildan beri ishlaymiz, 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz. Reklamadan keladigan lidga 30 daqiqa ichida javob berish — bizning standartimiz. Chunki lid pul turadi: reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda $1,59, klinikalarda $0,49, B2B va ishlab chiqarishda $1,89 (bu reklama raqamlari, sotuv emas).
 
 Reklama kabinetlarimizda yana bir kuzatuv: ta’limda bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha barobar arzonlashtiradi, demak mijozning birinchi savollari ham shu qadam atrofida bo‘ladi. Shu savollarni bazaga birinchi bo‘lib yozing: narx, vaqt, manzil, ro‘yxatdan o‘tish tartibi. Qoida oddiy bo‘lsin: bitta takroriy savol — bitta tayyor javob, va har oy bazani eskirgan narxlardan tozalash.
 

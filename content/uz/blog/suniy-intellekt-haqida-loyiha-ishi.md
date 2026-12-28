@@ -102,7 +102,7 @@ Manba yozish shakli: Muallif. Nomi. Sayt/nashr. Sana. Havola. Qoida: havolasini 
 
 ## Level Marketing tajribasi: o‘quv markazlari reklamasidan nimani ko‘rdik
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va 50 dan ortiq loyihada ishlaganmiz. Portfelimizda ta’lim yo‘nalishida 25 dan ortiq loyiha: maktablar, o‘quv markazlari, kurslar va trenerlar.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va 200 dan ortiq loyihada ishlaganmiz. Portfelimizda ta’lim yo‘nalishida 25 dan ortiq loyiha: maktablar, o‘quv markazlari, kurslar va trenerlar.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha, Meta lid-forma reklamalarida ta’limning bir lidi taxminan 1,59 dollar turadi. Toshkentda 1,27, viloyatlarda 2,13 dollar. Bu reklama raqami, sotuv emas. Til maktablarida odatda 2–4 dollar atrofida. Bepul birinchi qadam (sinov darsi, master-klass) lid narxini bir necha baravar arzonlashtirgan.
 

@@ -48,7 +48,7 @@ Alohida ehtiyot: ishga taklif yuborib bo‘lgan nomzodga rad javobi berish mumki
 
 ## Level Marketing tajribasi: javob tezligi ham brend
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil ichida 50 dan ortiq loyiha, jamoada 25 dan ortiq mutaxassis. Bizning ishimizda lidga 30 daqiqa ichida javob berish qoidasi bor, chunki kechikkan javob odamning kompaniyaga munosabatini o‘zgartiradi. Nomzod ham xuddi shunday: javobsiz qolgan odam buni tanishlariga aytadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil ichida 200 dan ortiq loyiha, jamoada 25 dan ortiq mutaxassis. Bizning ishimizda lidga 30 daqiqa ichida javob berish qoidasi bor, chunki kechikkan javob odamning kompaniyaga munosabatini o‘zgartiradi. Nomzod ham xuddi shunday: javobsiz qolgan odam buni tanishlariga aytadi.
 
 Maslahatimiz: vakansiya e’loni marketing materiali kabi yozilsin va har bir arizaga avtomatik tasdiq, so‘ng qisqa qaror yuborilsin. CRM’imizda qo‘ng‘iroq qilinmagan lidlarni eslatadigan AI-yordamchi bor; nomzodlar uchun ham jadvalda «javob yuborildi» ustuni shu vazifani bajaradi. Ish beruvchi brendi va reklamangizni ko‘rib chiqishimizni istasangiz, [bepul auditga ariza bering](/ariza/).
 

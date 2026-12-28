@@ -44,7 +44,7 @@ Xuddi shu yo‘l instagram.com saytida ham ishlaydi, jumladan Google Chrome brau
 
 ## Level Marketing tajribasi: biznes sahifasini o‘chirishdan oldin
 
-Level Marketing — Toshkentdagi marketing agentligi: jamoada 25 dan ortiq mutaxassis, loyihalar soni 50 dan oshgan. Biznes sahifasida obunachidan tashqari yozishmalar, kontent arxivi va reklama bog‘lanishlari yig‘iladi. Shuning uchun biz shoshilmaslikni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentligi: jamoada 25 dan ortiq mutaxassis, loyihalar soni 200 dan oshgan. Biznes sahifasida obunachidan tashqari yozishmalar, kontent arxivi va reklama bog‘lanishlari yig‘iladi. Shuning uchun biz shoshilmaslikni maslahat beramiz.
 
 Tekshiruv ro‘yxati:
 

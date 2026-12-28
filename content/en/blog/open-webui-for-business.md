@@ -79,7 +79,7 @@ The rule: work data goes into the company chat, not personal accounts. The admin
 
 ## From Level Marketing's experience: an internal AI chat pays off only inside a process
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. A few rules from that practice for anyone choosing an internal AI chat.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. A few rules from that practice for anyone choosing an internal AI chat.
 
 Rule one: ask "which task" before "which tool". Our work follows 6 steps: brief and point A, strategy, content, launch, optimisation, report and point B. Each step has repeated texts and checks. An internal chat works the same way: find the step where time leaks and build an assistant for that step, rather than one general chat for everything.
 

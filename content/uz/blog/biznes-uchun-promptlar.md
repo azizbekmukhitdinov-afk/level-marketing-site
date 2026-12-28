@@ -76,7 +76,7 @@ Bu yerda model hisoblamaydi: siz jadvaldagi sonlarni beradi, u izoh yozadi. Asos
 
 ## Level Marketing tajribasi: promptlar tezlashtiradi, qaror sizda qoladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 50 dan ortiq loyiha, 25 dan ortiq mutaxassis, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Biz AI’ni kundalik ishda ishlatamiz, shuning uchun qayerda yordam berishini va qayerda adashtirishini bilamiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 200 dan ortiq loyiha, 25 dan ortiq mutaxassis, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Biz AI’ni kundalik ishda ishlatamiz, shuning uchun qayerda yordam berishini va qayerda adashtirishini bilamiz.
 
 Birinchi misol: taxminan 3 000 reklama videomizni matnga o‘tkazib, hook rate, hold rate va lid narxini solishtirganmiz. Modellar matnni tartibga solishga yordam berdi, lekin qoidalarni (video uzunligi, birinchi soniyalar) sonlarni ko‘rib odam chiqardi. Xuddi shu tartib prompt uchun ham to‘g‘ri: AI ro‘yxat va qoralama beradi, siz sonni solishtirib xulosa qilasiz.
 

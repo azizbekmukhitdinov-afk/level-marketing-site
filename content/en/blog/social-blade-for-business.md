@@ -55,7 +55,7 @@ Social Blade has free viewing and a paid membership; check the exact plans, pric
 
 ## From Level Marketing's experience: compare the influencer's price with your lead cost
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects, over $700,000 of ad budgets managed and 25+ specialists.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects, over $700,000 of ad budgets managed and 25+ specialists.
 
 The main mistake in influencer advertising is judging it by follower count. Across our Meta ad accounts we know average lead costs: education $1.59, furniture and interior $4.39, electronics and tools stores $0.39 (these are ad numbers, not sales). Those numbers give you a baseline to compare with an influencer.
 

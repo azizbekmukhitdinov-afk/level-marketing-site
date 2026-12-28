@@ -64,7 +64,7 @@ Shartli misol: bot oy bo‘yi o‘rtacha 0,5 GB xotira va 0,1 protsessor yadrosi
 
 ## Level Marketing tajribasi: kompyuter yonda bo‘lmaganda
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha. Reklama yoqilgan paytda sayt yoki bot to‘xtab qolsa, biznes uchun oqibati aniq: pul ketadi, murojaat kelmaydi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 200 dan ortiq loyiha. Reklama yoqilgan paytda sayt yoki bot to‘xtab qolsa, biznes uchun oqibati aniq: pul ketadi, murojaat kelmaydi.
 
 Maslahatimiz: telefon ilovasiga ogohlantirishni yoqing, lekin unga tayanib qolmang. Kuniga bir marta sinov arizasi yuborib, u menejerga yetib borishini tekshiring. Bizda maqsad murojaatga 30 daqiqada javob berish, va u ariza yo‘lda yo‘qolmasagina bajariladi. Kim xizmatni qayta ishga tushirishi mumkinligini oldindan yozib qo‘ying: ismi, telefoni va akkauntga kirish yo‘li bir joyda tursin. Aks holda dam olish kuni to‘xtagan bot dushanbagacha jim turadi. Ariza yo‘lingizni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

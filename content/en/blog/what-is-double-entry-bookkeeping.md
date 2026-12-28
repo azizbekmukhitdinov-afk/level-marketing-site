@@ -54,7 +54,7 @@ A sale needs two entries, revenue and cost. Goods costing 9,000,000 are sold for
 
 ## From Level Marketing's experience: every expense needs a second side
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects. The logic of double entry helps management too: every expense should have a counterpart showing what it bought. Record ad spend and set leads, calls and sales against it.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects. The logic of double entry helps management too: every expense should have a counterpart showing what it bought. Record ad spend and set leads, calls and sales against it.
 
 Across our ad accounts the average lead costs $1.17 for curtains and home textiles and $0.39 for electronics stores. These are advertising figures, not sales. A [free audit](/en/request/) can help link spend to results.
 

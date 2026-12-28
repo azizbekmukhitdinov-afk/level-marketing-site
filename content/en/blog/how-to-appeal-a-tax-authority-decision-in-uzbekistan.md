@@ -62,7 +62,7 @@ You may withdraw wholly or partly before a decision, but then lose the right to 
 
 ## From Level Marketing's experience: evidence discipline
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects; in legal and accounting services we have worked with over 5 brands. An appeal should be written by a lawyer and an accountant; we do not give that advice. A general habit still helps: record agreements in writing and keep contracts and invoices in one folder. We present the monthly report in person at the client's office, so proof of work is always at hand. To attract clients to a legal or accounting firm, request a [free audit](/en/request/).
+We are a marketing agency in Tashkent, three years old, with more than 200 projects; in legal and accounting services we have worked with over 5 brands. An appeal should be written by a lawyer and an accountant; we do not give that advice. A general habit still helps: record agreements in writing and keep contracts and invoices in one folder. We present the monthly report in person at the client's office, so proof of work is always at hand. To attract clients to a legal or accounting firm, request a [free audit](/en/request/).
 
 Split the work: one person tracks the deadline, one collects documents, one drafts. If one person does it all, their holiday can cost you the deadline. For such a firm we would start by reviewing its site and social pages.
 

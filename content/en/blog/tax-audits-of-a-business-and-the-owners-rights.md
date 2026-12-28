@@ -71,7 +71,7 @@ A company gets a cameral notice on Monday 5 April 2027. Counting starts the next
 
 ## From Level Marketing's experience: tidy numbers mean fewer questions
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects and over 30 brands. Inspections are a tax specialist's job, but we have one marketing tip: keep ad spend and results documented.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects and over 30 brands. Inspections are a tax specialist's job, but we have one marketing tip: keep ad spend and results documented.
 
 Keep the ad account in the company's name, define which card pays and show budget and result in one monthly table. We present the monthly report at the client's office, so figures are reconciled regularly. Record leads in a CRM too: knowing where sales come from makes the next budget easier to plan. We can review your account and reporting in a [free audit](/en/request/).
 

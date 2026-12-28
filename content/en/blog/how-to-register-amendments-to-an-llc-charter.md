@@ -48,7 +48,7 @@ On 1 March a company decides to change its name. The 30-day window closes on 31 
 
 ## From Level Marketing's experience: customers should see it too
 
-Level Marketing is a Tashkent marketing agency, three years old, with more than 25 specialists, over 50 projects and more than 30 brands. We have worked with more than 5 businesses in legal, accounting and business services. We start from a brief and point A, build a plan-versus-actual strategy and deliver the monthly report in person.
+Level Marketing is a Tashkent marketing agency, three years old, with more than 25 specialists, over 200 projects and more than 30 brands. We have worked with more than 5 businesses in legal, accounting and business services. We start from a brief and point A, build a plan-versus-actual strategy and deliver the monthly report in person.
 
 When the name changes, update the website, maps, lead-form text, ad page and contracts, not only the charter. Put each on the plan with an owner. To review your channels, [request a free audit](/en/request/).
 

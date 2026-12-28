@@ -56,7 +56,7 @@ Shartli misol: 100 ta parta. Tannarx 100 × 400 000 = 40 000 000 so‘m, yetkazi
 
 ## Level Marketing tajribasi: davlatga sotishda ham ko‘rinish muhim
 
-Level Marketing Toshkentdagi 3 yillik marketing agentligi, portfelimizda 50 dan ortiq loyiha, ularning 10 dan ortig‘i B2B va ishlab chiqarish sohasida. Davlat xaridlaridagi g‘alaba reklama bilan emas, talablarga mos hujjat va narx bilan hal bo‘ladi — buni ochiq aytamiz. Bizning ishimiz tijorat tomonida: kompaniya tanilishi, sayt, katalog va B2B mijozlar oqimi.
+Level Marketing Toshkentdagi 3 yillik marketing agentligi, portfelimizda 200 dan ortiq loyiha, ularning 10 dan ortig‘i B2B va ishlab chiqarish sohasida. Davlat xaridlaridagi g‘alaba reklama bilan emas, talablarga mos hujjat va narx bilan hal bo‘ladi — buni ochiq aytamiz. Bizning ishimiz tijorat tomonida: kompaniya tanilishi, sayt, katalog va B2B mijozlar oqimi.
 
 Maslahatimiz: tenderni yagona daromad manbai qilmang. Davlat buyurtmasi kechikishi yoki tanlov boshqaga nasib etishi mumkin, shu payt tijorat mijozlari oqimi korxonani ushlab turadi. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda lid-forma lidi o‘rtacha $1,89 turgan, bunda qo‘ng‘iroq tugmasi ko‘pincha formadan yaxshiroq ishlaydi. Tijorat kanalingizni [bepul auditda](/ariza/) ko‘rib chiqishimiz mumkin.
 

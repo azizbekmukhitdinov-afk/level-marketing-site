@@ -96,7 +96,7 @@ The point is time, not money: the 12 freed hours go to site visits and control. 
 
 ## From Level Marketing's experience: ads for B2B and production
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects, 30+ brands trusting us and more than $700,000 in ad budgets managed. We run ads for production, construction and equipment companies, so we have numbers for these fields.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 200 projects, 30+ brands trusting us and more than $700,000 in ad budgets managed. We run ads for production, construction and equipment companies, so we have numbers for these fields.
 
 Averages for Meta lead-form ads (across our ad accounts, up to November 2026; these are ad numbers, not sales):
 

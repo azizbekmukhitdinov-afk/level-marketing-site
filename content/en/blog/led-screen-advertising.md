@@ -42,7 +42,7 @@ The text must be in the state language and must not mislead.
 
 ## From Level Marketing's experience: design for silent viewing
 
-Level Marketing is a three-year-old marketing agency; founder Aziz Mukhitdinov has six years in marketing. We have worked on more than 50 projects and transcribed about 3,000 of our own ad videos to compare hook rate and hold rate.
+Level Marketing is a three-year-old marketing agency; founder Aziz Mukhitdinov has six years in marketing. We have worked on more than 200 projects and transcribed about 3,000 of our own ad videos to compare hook rate and hold rate.
 
 Those observations concern online video and do not transfer automatically to a street screen. They do help in preparation: watch your clip on a phone without sound and from a distance, and make sure the first frame carries the message by itself. Our Reels are made within 48 hours, so we suggest shooting material for the screen and adapting it for social media, making one shoot serve two channels.
 

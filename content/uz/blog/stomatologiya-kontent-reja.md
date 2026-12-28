@@ -91,7 +91,7 @@ Savollarni to‘plash uchun administratordan oyiga bir marta eng ko‘p so‘ral
 
 ## Level Marketing tajribasi: stomatologiya kontenti va reklama
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 50 dan ortiq loyiha. Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 200 dan ortiq loyiha. Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
 
 Klinika va tibbiyot yo‘nalishida 15 dan ortiq loyihamiz bor. Reklama kabinetlarimiz bo‘yicha lid formali reklamalarning o‘rtacha ko‘rsatkichlari (2026-yil noyabrgacha):
 

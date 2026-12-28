@@ -51,7 +51,7 @@ Misolda doimiy xarajatlar (1-oy): 5 + 9 + 3 + 2 = 19 mln, xomashyo ulushi 40 %. 
 
 ## Level Marketing tajribasi: reklama qatori qayerdan olinadi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta kabinetlarida 700 ming dollardan ortiq reklama byudjetini boshqarganmiz, 50 dan ortiq loyiha bajarilgan. Moliyaviy rejada reklama qatorini «qolganidan» emas, ariza soni bo‘yicha hisoblashni maslahat beramiz. Bizning kabinetlarimiz bo‘yicha lid-formalarda o‘rtacha ariza narxi sohaga qarab juda farq qiladi: ta’limda taxminan 1,59 dollar, B2B va ishlab chiqarishda 1,89 dollar, mebel va interyerda 4,39 dollar. Bu reklama raqamlari, sotuv emas, va sizning natijangiz boshqacha bo‘lishi mumkin. Shuning uchun rejaga kichik sinov byudjeti qo‘yib, o‘z ariza narxingizni o‘lchang. Hisobni birga ko‘rib chiqishni istasangiz, [bepul audit](/ariza/) buyurtma qiling.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta kabinetlarida 700 ming dollardan ortiq reklama byudjetini boshqarganmiz, 200 dan ortiq loyiha bajarilgan. Moliyaviy rejada reklama qatorini «qolganidan» emas, ariza soni bo‘yicha hisoblashni maslahat beramiz. Bizning kabinetlarimiz bo‘yicha lid-formalarda o‘rtacha ariza narxi sohaga qarab juda farq qiladi: ta’limda taxminan 1,59 dollar, B2B va ishlab chiqarishda 1,89 dollar, mebel va interyerda 4,39 dollar. Bu reklama raqamlari, sotuv emas, va sizning natijangiz boshqacha bo‘lishi mumkin. Shuning uchun rejaga kichik sinov byudjeti qo‘yib, o‘z ariza narxingizni o‘lchang. Hisobni birga ko‘rib chiqishni istasangiz, [bepul audit](/ariza/) buyurtma qiling.
 
 Reklamadan keladigan daromadni hisoblaganda ariza narxiga qo‘shimcha ravishda menejer qancha arizani sotuvga aylantirishini ham o‘lchang, aks holda hisob yarim bo‘ladi.
 

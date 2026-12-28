@@ -48,7 +48,7 @@ Two colours, one or two fonts and a fixed corner mark are enough. Check that you
 
 ## From Level Marketing's experience: content before decoration
 
-Our Tashkent marketing agency is three years old, with more than 25 specialists and over 50 projects, and we have studied about 3,000 of our own ad videos. Our video rules come from comparing hook rate, hold rate and lead cost. We aim to produce Reels within 48 hours. Each month we present the report in person at the client’s office. We suggest judging design by a number too: how many channel visitors subscribed.
+Our Tashkent marketing agency is three years old, with more than 25 specialists and over 200 projects, and we have studied about 3,000 of our own ad videos. Our video rules come from comparing hook rate, hold rate and lead cost. We aim to produce Reels within 48 hours. Each month we present the report in person at the client’s office. We suggest judging design by a number too: how many channel visitors subscribed.
 
 We advise against spending weeks on a banner. Publish five useful videos first, see which topics are watched and then adjust the banner and playlist names. Viewers are held by the first seconds of a video, not the design. We can check whether your channel is set up to bring customers in a [free audit](/en/request/).
 

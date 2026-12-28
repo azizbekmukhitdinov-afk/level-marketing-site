@@ -125,7 +125,7 @@ Chastota — bir odam reklamangizni o‘rtacha necha marta ko‘rgani. U ko‘ta
 
 ## Level Marketing tajribasi: chegara qayerdan olinadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Shu tajribadan bitta xulosa: qoidadagi chegara internetdan ko‘chirilmaydi, u nisha va hududga qarab chiqadi.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Shu tajribadan bitta xulosa: qoidadagi chegara internetdan ko‘chirilmaydi, u nisha va hududga qarab chiqadi.
 
 Lead-forma reklamalari bo‘yicha kabinetlarimizdagi o‘rtacha ariza narxi (2026-yil noyabrgacha):
 

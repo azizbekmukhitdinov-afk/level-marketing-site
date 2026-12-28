@@ -74,7 +74,7 @@ Kodeks ichida kerakli moddani topish uchun brauzerda sahifa ichidan qidiruv (Ctr
 
 ## Level Marketing tajribasi: reklama matni va qonun
 
-Level Marketing jamoasi Toshkentda 3 yildan beri ishlaydi va 50 dan ko‘p loyiha qilgan. Reklama ko‘rib chiqilmasdan chiqsa, keyin matnni tuzatish qimmatga tushadi.
+Level Marketing jamoasi Toshkentda 3 yildan beri ishlaydi va 200 dan ko‘p loyiha qilgan. Reklama ko‘rib chiqilmasdan chiqsa, keyin matnni tuzatish qimmatga tushadi.
 
 Amaliy maslahat: va’da, chegirma yoki «eng yaxshi» kabi da’voli matnni e’lon qilishdan oldin amaldagi qoidani lex.uz’da tekshiring va hujjat raqami bilan sanasini yozib qo‘ying. Kimdir «qonun ruxsat bermaydi» desa, havolani so‘rang. Asosiy qoidalar bilan [reklama to‘g‘risidagi qonun](/blog/reklama-togrisidagi-qonun/) maqolasida tanishing, ammo yakuniy so‘z uchun huquqshunosga murojaat qiling. Sun’iy intellekt yozgan matn ham shu tekshiruvdan o‘tishi kerak: [AI va qonun](/blog/ai-va-qonun/). Reklama va sotuv jarayoningizni ko‘rib chiqishni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

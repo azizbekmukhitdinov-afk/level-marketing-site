@@ -50,7 +50,7 @@ Zararsizlik (shartli): doimiy xarajat oyiga 45 000 000 so‘m, o‘rtacha marja 
 
 ## Level Marketing tajribasi: B2B mijozga qanday yetib boriladi
 
-Level Marketing — Toshkentda 3 yildan beri ishlaydigan agentlik: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. B2B va ishlab chiqarish yo‘nalishida 10 dan ortiq loyihada Meta lid-forma reklamasining o‘rtacha lid narxi reklama kabinetlarimiz bo‘yicha 1,89 dollar; viloyatlarda 1,33, Toshkentda 2,18. Bu lid narxi, sotuv emas.
+Level Marketing — Toshkentda 3 yildan beri ishlaydigan agentlik: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. B2B va ishlab chiqarish yo‘nalishida 10 dan ortiq loyihada Meta lid-forma reklamasining o‘rtacha lid narxi reklama kabinetlarimiz bo‘yicha 1,89 dollar; viloyatlarda 1,33, Toshkentda 2,18. Bu lid narxi, sotuv emas.
 
 Amaliy qoida: B2B auditoriyada ko‘pincha forma emas, qo‘ng‘iroq tugmasi yaxshi ishlaydi. Ulgurji asboblar bo‘yicha [TEH keysi](/blog/keys-teh-elektr-asboblar/) bilan tanishing. Qurilish mollari do‘koni uchun ustalar va prorablarga alohida taklif tayyorlang va natijani oldindan hisoblab boring. O‘z vaziyatingizni [bepul audit](/ariza/)da ko‘rib chiqamiz.
 

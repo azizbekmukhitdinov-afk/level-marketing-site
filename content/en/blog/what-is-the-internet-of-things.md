@@ -53,7 +53,7 @@ Before buying, test the signal at the exact spot. A metal warehouse, a basement 
 
 ## From Level Marketing's experience: data without action is useless
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects, and we have studied about 3,000 of our own ad videos. That is not IoT, but the lesson is the same: collecting data brings nothing unless you know in advance what will change. Comparing retention and lead cost gave us our internal rules for video.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects, and we have studied about 3,000 of our own ad videos. That is not IoT, but the lesson is the same: collecting data brings nothing unless you know in advance what will change. Comparing retention and lead cost gave us our internal rules for video.
 
 Our advice: before fitting a sensor, write the rule of who does what at which reading. Who gets the alert and how quickly must they react? We can discuss which data in your business helps sales in a [free audit](/en/request/).
 

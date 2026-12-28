@@ -62,7 +62,7 @@ Ta’mirlash va mebel xarajatlari daromad solig‘ini kamaytirmaydi deb hisoblas
 
 ## Level Marketing tajribasi: ijaraga mijoz va ofis hisobi
 
-Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentlik, 50 dan ortiq loyiha va 30 dan ortiq brend bilan ishlaganmiz. Ko‘chmas mulk va ijara bo‘yicha reklama qilayotganlarga marketing tomonidan shuni maslahat beramiz: e’londa narx, maydon, manzil va to‘lov shartini aniq yozing, shunda keraksiz murojaat kamayadi.
+Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentlik, 200 dan ortiq loyiha va 30 dan ortiq brend bilan ishlaganmiz. Ko‘chmas mulk va ijara bo‘yicha reklama qilayotganlarga marketing tomonidan shuni maslahat beramiz: e’londa narx, maydon, manzil va to‘lov shartini aniq yozing, shunda keraksiz murojaat kamayadi.
 
 Kabinetlarimizda ko‘chmas mulk arizasi o‘rtacha 2,02 dollar bo‘lgan; bu ariza narxi, shartnoma emas. Toshkent auditoriyasi odatda butun mamlakatga qaraganda qimmatroq chiqadi. Arizalarga tez javob bering va kim qayerdan kelganini yozib boring. Ofis yoki savdo joyini ijaraga bermoqchi bo‘lsangiz, reklama rejasini [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

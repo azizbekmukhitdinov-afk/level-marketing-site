@@ -53,7 +53,7 @@ Talabnomani yuborishdan oldin huquqshunosga ko‘rsating: ba’zi nizolarda da�
 
 ## Level Marketing tajribasi: kechikishning oldini suhbatda olish
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan agentlik, 50 dan ortiq loyiha va 30 dan ortiq brend bilan tajribamiz bor. Biz huquqiy maslahat bermaymiz, lekin mijoz bilan ishlashda tushunarli hujjatlashtirishni qadrlaymiz: ishimiz 6 bosqichdan iborat bo‘lib, brif va boshlang‘ich nuqtadan hisobot va yakuniy nuqtagacha yuradi, oylik hisobotni esa mijoz ofisida shaxsan taqdim etamiz.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan agentlik, 200 dan ortiq loyiha va 30 dan ortiq brend bilan tajribamiz bor. Biz huquqiy maslahat bermaymiz, lekin mijoz bilan ishlashda tushunarli hujjatlashtirishni qadrlaymiz: ishimiz 6 bosqichdan iborat bo‘lib, brif va boshlang‘ich nuqtadan hisobot va yakuniy nuqtagacha yuradi, oylik hisobotni esa mijoz ofisida shaxsan taqdim etamiz.
 
 Qarzga aylanmaydigan savdo uchun maslahatimiz: taklifdayoq to‘lov muddati va bosqichini yozing, har bir bosqich yakunida natijani ko‘rsating, eslatmani muddat tugashidan oldin yuboring. Mijoz nima uchun to‘layotganini ko‘rsa, tortishuv kamayadi. Sotuv jarayonini tartibga solmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 

@@ -47,7 +47,7 @@ Argument separators depend on regional settings: a comma in English locales, usu
 
 ## From Level Marketing's experience: filtering a lead sheet
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind it. Once ad leads land in a spreadsheet, filtering is the quickest control you have. Our standard is to reply to a lead within 30 minutes, so we advise keeping "Received at" and "Status" columns: every untouched enquiry then collects into one short list.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind it. Once ad leads land in a spreadsheet, filtering is the quickest control you have. Our standard is to reply to a lead within 30 minutes, so we advise keeping "Received at" and "Status" columns: every untouched enquiry then collects into one short list.
 
 Across our ad accounts, B2B and production leads from Meta lead forms average 1.89 dollars, at 1.33 in the regions and 2.18 in Tashkent. A gap like that is worth checking in your own file. Add a "Region" column, filter by it and compare how many enquiries become deals in each place, because a cheaper lead is not automatically a better one.
 

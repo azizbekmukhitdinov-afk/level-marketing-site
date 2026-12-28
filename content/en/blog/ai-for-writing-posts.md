@@ -125,7 +125,7 @@ Over a week of 5 posts the difference is 5 × 28 = 140 minutes, about 2 hours 20
 
 ## From Level Marketing's experience: how hook and voice work
 
-We are a marketing agency in Tashkent: 3 years of work, 25+ specialists (targeting, SMM, video, analytics), more than 30 brands trust us, and we have run more than 50 projects and managed over $700,000 of ad budgets.
+We are a marketing agency in Tashkent: 3 years of work, 25+ specialists (targeting, SMM, video, analytics), more than 30 brands trust us, and we have run more than 200 projects and managed over $700,000 of ad budgets.
 
 Our most practical experience with copy grew out of studying our own ad videos: we transcribed about 3,000 of them and compared hook rate, hold rate and lead cost. Our rules about hooks and video length come from that work. In text, the hook is the first sentence, so in posts we choose it separately: not the AI's first variant but one picked from 10 and rewritten. That is why Prompt 3 above asks for 10 variants: the choice stays with a person.
 

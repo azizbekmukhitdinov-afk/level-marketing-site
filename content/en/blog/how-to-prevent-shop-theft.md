@@ -50,7 +50,7 @@ Layout is the cheapest defence. Put the till near the entrance and slightly rais
 
 ## From Level Marketing's experience: when footfall grows
 
-Level Marketing is a three-year-old Tashkent marketing agency trusted by more than 30 brands, with over 50 projects. In our ad accounts the average lead-form cost for electronics and tool stores is about $0.39.
+Level Marketing is a three-year-old Tashkent marketing agency trusted by more than 30 brands, with over 200 projects. In our ad accounts the average lead-form cost for electronics and tool stores is about $0.39.
 
 That is an advertising result, not sales. Still, a fuller shop needs tighter control: add a staff member before a promotion, show costly models as samples and count stock before and after, so sales and shortages do not blur. Marketing and the stock manager should plan the promotion together.
 

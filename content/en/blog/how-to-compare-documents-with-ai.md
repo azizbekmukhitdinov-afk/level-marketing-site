@@ -49,7 +49,7 @@ In Uzbekistan contracts are often made in two languages, and a small mismatch ca
 
 ## From Level Marketing's experience: plan against actual
 
-Level Marketing has worked in Tashkent for three years and on more than 50 projects. Comparison is constant for us: in a six-step process the strategy is checked as plan against actual, and at the end the starting point is compared with the end point, with a monthly report presented in person in the client's office.
+Level Marketing has worked in Tashkent for three years and on more than 200 projects. Comparison is constant for us: in a six-step process the strategy is checked as plan against actual, and at the end the starting point is compared with the end point, with a monthly report presented in person in the client's office.
 
 Our advice: before comparing documents or proposals, write the criteria, such as price, term, warranty and who provides what. A table without criteria looks neat but does not help you decide. When comparing proposals for Meta advertising, put media budget, service fee and result metric in separate columns. If you want help assessing agency proposals, [request a free audit](/en/request/).
 

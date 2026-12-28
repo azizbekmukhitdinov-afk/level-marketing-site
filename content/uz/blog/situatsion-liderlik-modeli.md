@@ -57,7 +57,7 @@ Kartani xodim bilan birga to‘ldiring: o‘z bahosi rahbarnikidan farq qilsa, s
 
 ## Level Marketing tajribasi: aniq chegarali topshiriq
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoada 25 dan ortiq mutaxassis, 50 dan ko‘p loyiha. Bizda ba’zi chegaralar barcha daraja uchun bir xil: lidga 30 daqiqa ichida javob, Reels 48 soatda tayyor, oylik hisobot mijoz ofisida shaxsan taqdim etiladi. Situatsion yondashuv uchun bu foydali: muddat o‘zgarmaydi, o‘zgaradigani — xodimga qancha yordam berilishi.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoada 25 dan ortiq mutaxassis, 200 dan ko‘p loyiha. Bizda ba’zi chegaralar barcha daraja uchun bir xil: lidga 30 daqiqa ichida javob, Reels 48 soatda tayyor, oylik hisobot mijoz ofisida shaxsan taqdim etiladi. Situatsion yondashuv uchun bu foydali: muddat o‘zgarmaydi, o‘zgaradigani — xodimga qancha yordam berilishi.
 
 Maslahatimiz: yangi xodimga bunday muddatni aytish bilan cheklanmang, namuna javob va tekshiruv nuqtalarini bering. Tajribali xodimga esa faqat natijani belgilang. Biz 3 000 ga yaqin o‘z reklama videomizni o‘rganib, hook va davomiylik qoidalarini shu raqamlardan chiqarganmiz — yangi videograf uchun yozma qoida S1 bosqichini qisqartiradi.
 

@@ -43,7 +43,7 @@ Ammo ikkinchi tomoni bor: tez-tez yetkazish qimmatroq. Oyiga 1 marta o‘rniga 4
 
 ## Level Marketing tajribasi: reklama ham vaqtida bo‘lsin
 
-Level Marketing — Toshkentdagi 25 dan ortiq mutaxassisli agentlik, biz 50 dan ortiq loyihada qatnashganmiz. JIT mantig‘i marketingda ham ishlaydi: oylar oldin tayyorlangan katta kontent zaxirasi mavsum o‘zgarganda eskiradi.
+Level Marketing — Toshkentdagi 25 dan ortiq mutaxassisli agentlik, biz 200 dan ortiq loyihada qatnashganmiz. JIT mantig‘i marketingda ham ishlaydi: oylar oldin tayyorlangan katta kontent zaxirasi mavsum o‘zgarganda eskiradi.
 
 Bizda Reels 48 soatda tayyorlanadi, shuning uchun assortiment yoki aksiya o‘zgarsa, kreativni tez yangilash mumkin. O‘zimizning 3 000 ga yaqin reklama videomizni o‘rganib, xuk va video uzunligi bo‘yicha qoidalarimizni shundan chiqarganmiz.
 

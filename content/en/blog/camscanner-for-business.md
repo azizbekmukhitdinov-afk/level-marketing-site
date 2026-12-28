@@ -66,7 +66,7 @@ Illustrative example: a 6-page contract, each page photo about 3 MB, the merged 
 
 ## From Level Marketing's experience: document speed is tied to lead cost
 
-Level Marketing is a Tashkent agency: 3 years old, more than 25 specialists, trusted by more than 30 brands, with more than 50 projects delivered and more than $700,000 in ad budgets managed in Meta ad accounts.
+Level Marketing is a Tashkent agency: 3 years old, more than 25 specialists, trusted by more than 30 brands, with more than 200 projects delivered and more than $700,000 in ad budgets managed in Meta ad accounts.
 
 Speed of paperwork turns into money in sales. The average cost per lead across our ad accounts (lead-form ads, up to November 2026) looks like this:
 

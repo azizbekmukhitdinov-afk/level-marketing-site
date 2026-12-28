@@ -42,7 +42,7 @@ The manager's job is not to say "take a look" but to set the next step. For ever
 
 ## From Level Marketing's experience: taking an enquiry to a visit
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 50 projects. We do not quote a separate lead price for car sales, but one rule applies in any niche: reply to a lead within 30 minutes, or the customer will already be writing to another showroom.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 200 projects. We do not quote a separate lead price for car sales, but one rule applies in any niche: reply to a lead within 30 minutes, or the customer will already be writing to another showroom.
 
 The AI assistant in our own CRM checks the quality of sales calls and reminds the team about leads nobody has called. Our advice to dealerships is to read more than cost per enquiry in the advertising report: include visits and contracts too. Otherwise cheap enquiries from people who never come will look like success. To review the path from ad to contract together, [request a free audit](/en/request/).
 

@@ -87,7 +87,7 @@ Yetti kanaldan boshlang. Bo‘sh turgan kanal jamoani chalg‘itadi, kerak bo‘
 
 ## Level Marketing tajribasi: chat ariza bazasi emas
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Jamoada ko‘p odam bo‘lganda yozishma vositasi tezda «hamma narsa tashlanadigan joy»ga aylanishi mumkin. Shuning uchun maslahatimiz: Discord’da ichki muhokama yursin, mijoz arizalari esa CRM yoki jadvalda tursin.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Jamoada ko‘p odam bo‘lganda yozishma vositasi tezda «hamma narsa tashlanadigan joy»ga aylanishi mumkin. Shuning uchun maslahatimiz: Discord’da ichki muhokama yursin, mijoz arizalari esa CRM yoki jadvalda tursin.
 
 Sababi oddiy. Meta lid-forma reklamalarimizda o‘rtacha ariza narxi ta’limda $1,59, klinika va tibbiyotda $0,49, B2B va ishlab chiqarishda $1,89 atrofida. Bular reklama raqamlari, sotuv emas. Har bir ariza uchun pul to‘langan, chatda yuqoriga surilib ketgan xabar esa shu pulning yo‘qolishi. Biz lidga 30 daqiqada javob berishga intilamiz; chatda «kim javob berdi?» degan savolga javob topish qiyin.
 

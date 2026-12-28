@@ -63,7 +63,7 @@ Eng muhimi: Dreamina’ning [foydalanish shartlarida](https://dreamina.capcut.co
 
 ## Level Marketing tajribasi: bepul klip bilan nimani o‘rganasiz
 
-Level Marketing — Toshkentdagi marketing agentligi: 50 dan ortiq loyiha, Reels’ni 48 soatda tayyorlaymiz va o‘zimizning 3 000 ga yaqin reklama videomizni tahlil qilganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 200 dan ortiq loyiha, Reels’ni 48 soatda tayyorlaymiz va o‘zimizning 3 000 ga yaqin reklama videomizni tahlil qilganmiz.
 
 Maslahat: bepul kreditni tayyor reklama olishga emas, bitta savolga javob berishga sarflang: AI mahsulotingiz shaklini va logotipini saqlaydimi? Bitta toza surat oling, 2–3 kun bitta promptni sinang, natijalarni yonma-yon qo‘ying. Saqlamasa, haqiqiy suratga olish arzonroq va ishonchliroq. Har urinishda bitta narsani o‘zgartiring: avval kamera, keyin yorug‘lik. Shunda natija nimaga bog‘liqligi ko‘rinadi. Yozib boring: sana, model, davomiylik, sarflangan kredit va klip yaroqli-yaroqsizligi. Uch kundan keyin bitta tayyor klip sizga o‘rtacha necha kreditga tushishini bilasiz va pullik tarifni shu raqam bilan solishtirasiz. Reklama kreativingizni [bepul auditda](/ariza/) birga ko‘ramiz.
 

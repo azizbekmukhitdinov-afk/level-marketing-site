@@ -117,7 +117,7 @@ Ularning o‘z maqolalari: [Flaticon](/blog/flaticon-biznes-uchun/), [Freepik AI
 
 ## Level Marketing tajribasi: reklama kreativida vizual izchillik
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz, asoschimiz marketingda 6 yil. Jamoamizda 25 dan ortiq mutaxassis bor, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha qilganmiz.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz, asoschimiz marketingda 6 yil. Jamoamizda 25 dan ortiq mutaxassis bor, 30 dan ortiq brend ishonadi, 200 dan ortiq loyiha qilganmiz.
 
 Tayyor ikonka va illyustratsiyalar kreativlarni tezlashtiradi, lekin ularni reklama bilan to‘g‘ri bog‘lash kerak:
 

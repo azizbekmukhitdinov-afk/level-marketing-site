@@ -64,7 +64,7 @@ Tovarni jo‘natishdan oldin bojxona rasmiylashtiruvi, sertifikat, yorliq va mam
 
 ## Level Marketing tajribasi: mahsulotni sinamasdan partiya yubormang
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha. Ishlab chiqarish va B2B sohasida reklama kabinetlarimiz bo‘yicha lid o‘rtacha 1,89 dollar, viloyatlarda 1,33, Toshkentda 2,18. Bu mahalliy bozor raqami, Amazon narxi emas, lekin qoida bir: avval kichik sinov, keyin hajm.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyiha. Ishlab chiqarish va B2B sohasida reklama kabinetlarimiz bo‘yicha lid o‘rtacha 1,89 dollar, viloyatlarda 1,33, Toshkentda 2,18. Bu mahalliy bozor raqami, Amazon narxi emas, lekin qoida bir: avval kichik sinov, keyin hajm.
 
 Uy jihozlari va mebel sohasida tayyor mebel va matras bo‘yicha lid 0,2 dan 3 dollargacha chiqqan — bitta nisha ichida ham farq katta. Shuning uchun har bir mahsulot bo‘yicha alohida hisob qiling. Mahalliy bozorda talabni qanday sinashni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

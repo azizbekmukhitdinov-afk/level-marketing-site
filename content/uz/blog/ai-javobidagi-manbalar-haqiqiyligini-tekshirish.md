@@ -51,7 +51,7 @@ Rasmiy hujjat raqami, qabul qilingan sana va amaldagi tahririni [lex.uz](https:/
 
 ## Level Marketing tajribasi: raqam yonida manba
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Reklama raqamlari haqida gapirganda ularning qayerdan olinganini aytishga odatlanganmiz: masalan, mebel va interyerda o‘rtacha lid narxi 4,39 dollar degan son “reklama kabinetlarimiz bo‘yicha” degan izoh bilan beriladi va sotuv narxi deb talqin qilinmaydi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Reklama raqamlari haqida gapirganda ularning qayerdan olinganini aytishga odatlanganmiz: masalan, mebel va interyerda o‘rtacha lid narxi 4,39 dollar degan son “reklama kabinetlarimiz bo‘yicha” degan izoh bilan beriladi va sotuv narxi deb talqin qilinmaydi.
 
 AI matnidagi har son uchun shunga o‘xshash izoh so‘rang: kimning ma’lumoti, qaysi davr, nima o‘lchangan. Javob bo‘lmasa, sonni o‘chiring. Kontent va reklamangizdagi da’volarni ko‘rib chiqishni istasangiz, [bepul auditga yozilishingiz mumkin](/ariza/). Matnni nashr qilishdan oldin unda qatnashgan barcha sonlarni bir ro‘yxatga chiqarib, har biriga manba yozib chiqish o‘n daqiqa oladi. Bo‘sh qolgan qatorlar qaysi gap hali isbotlanmaganini darhol ko‘rsatadi. Bu odat mijoz oldida ham foydali: savol berilsa, javob tayyor turadi.
 

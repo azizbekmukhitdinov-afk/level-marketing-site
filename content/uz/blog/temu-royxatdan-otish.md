@@ -59,7 +59,7 @@ Kutilayotgan buyurtma yoki qaytarilmagan pul bo‘yicha savolni faqat Temu yorda
 
 ## Level Marketing tajribasi: mijoz Temu’ni eslatganda nima qilish kerak
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Temu cheklangan bo‘lsa ham, xaridor undagi narxlarni biladi va do‘kondan shu haqda so‘raydi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Temu cheklangan bo‘lsa ham, xaridor undagi narxlarni biladi va do‘kondan shu haqda so‘raydi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha, elektronika va asbob do‘konlarida faqat Toshkent auditoriyasi butun mamlakatga qaraganda qimmatroq ($0,68 va $0,45 bir lid uchun). Onlayn sotuvchiga bundan xulosa: viloyatlarga yetkazib bera olsangiz, reklamani faqat poytaxt bilan cheklamang va yetkazish shartini e’londa ochiq yozing. Bu reklama raqami, sotuv natijasi emas.
 

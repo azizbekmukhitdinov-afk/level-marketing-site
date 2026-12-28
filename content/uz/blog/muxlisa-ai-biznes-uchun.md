@@ -82,7 +82,7 @@ Video ovozini matnga o‘tkazib, subtitr uchun asos qilib olish mumkin. Chiqish 
 
 ## Level Marketing tajribasi: qo‘ng‘iroqlar va lidlar
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ziyod byudjet. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma): tibbiyotda $0,49, ta’limda $1,59, B2B va ishlab chiqarishda $1,89. B2B uchun forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi, ya’ni ko‘p savdo telefonda hal bo‘ladi. Bu reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ziyod byudjet. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma): tibbiyotda $0,49, ta’limda $1,59, B2B va ishlab chiqarishda $1,89. B2B uchun forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi, ya’ni ko‘p savdo telefonda hal bo‘ladi. Bu reklama raqamlari, sotuv emas.
 
 Amaliy qoida: lid uchun to‘langan pulning samarasi qo‘ng‘iroqda aniq bo‘ladi. Shartli hisob: $1,89 lik 100 lid $189 turadi; telefonga javob berilmagan yoki noto‘g‘ri gapirilgan har bir o‘ninchi lid bu summaning o‘ndan birini, ya’ni $18,9 ni yo‘qotadi. Shu sabab biz lidga 30 daqiqa ichida javob beramiz va qo‘ng‘iroq sifati nazoratini muhim deb hisoblaymiz. Bizning CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatib turadi.
 

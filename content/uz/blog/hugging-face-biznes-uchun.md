@@ -72,7 +72,7 @@ Qoida oddiy: vazifa takrorlanadigan va hajmi katta bo‘lsa yoki ma’lumot chiq
 
 ## Level Marketing tajribasi: nutq va matn modellari bizning ishimizda
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Ochiq modellar va nutq texnologiyalari bizga yaqin, chunki reklamani raqamlar bilan tahlil qilishni yoqtiramiz.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Ochiq modellar va nutq texnologiyalari bizga yaqin, chunki reklamani raqamlar bilan tahlil qilishni yoqtiramiz.
 
 O‘z reklama videolarimizdan taxminan 3 000 tasini transkripsiya qilib, hook, ushlab turish ko‘rsatkichi va lid narxini solishtirganmiz. Bu ishning mohiyati: nutq matnga aylansa, uni jadvalga solib, sonlar bilan taqqoslash mumkin. Shundan chiqqan qoidalar maqolalarimizda yozilgan. Xulosa egasi uchun: “AI” so‘zi emas, aniq vazifa va o‘lchov muhim.
 

@@ -57,7 +57,7 @@ Bir agent reklama kabineti eksportidan raqamlarni oladi, ikkinchisi o‘tgan oy 
 
 ## Level Marketing tajribasi: agentga ajratishdan oldin vazifani qadamlarga bo‘ling
 
-Agentlar jamoasini yig‘ishdan oldin bitta jadval to‘ldiring: har bir qadam, uning kirishi va chiqishi. Biz shunday ishlaymiz: Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri bozordamiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama byudjetlaridan $700 000 dan ortig‘ini boshqarganmiz.
+Agentlar jamoasini yig‘ishdan oldin bitta jadval to‘ldiring: har bir qadam, uning kirishi va chiqishi. Biz shunday ishlaymiz: Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri bozordamiz, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta reklama byudjetlaridan $700 000 dan ortig‘ini boshqarganmiz.
 
 O‘z tajribamizdan misol: o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirdik. Bu aynan «qadamlar zanjiri» vazifasi: matnga aylantir → ko‘rsatkichlarni yoz → qoidalarga umumlashtir. Bunday zanjirda har bir qadamni o‘lchash mumkin (nechta video, qaysi ustun). Agent jamoasida ham shunday qiling: har bir agentning chiqishini alohida tekshiring, aks holda xato zanjir bo‘ylab kattalashadi.
 

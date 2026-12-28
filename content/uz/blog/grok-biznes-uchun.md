@@ -71,7 +71,7 @@ Reklama matnlarini tekshirish tartibi: [AI bilan reklama matni](/blog/ai-bilan-r
 
 ## Level Marketing tajribasi: AI bilan bozor tadqiqoti va reklama
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz.
 
 Bozor tadqiqotida AI ni qanday ishlatish haqida amaliy qoidalarimiz.
 

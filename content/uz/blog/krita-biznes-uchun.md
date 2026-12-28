@@ -72,7 +72,7 @@ Birinchi 4 ta stikerni sinov uchun yasab, mijozlar qaysi birini ko‘proq yubori
 
 ## Level Marketing tajribasi: rasm uslubi qanday qilib reklama natijasiga ta’sir qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25+ mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25+ mutaxassis (targetolog, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet bor.
 
 Reklamadagi illyustratsiyaning vazifasi videoning ilk soniyalari bilan bir xil. Taxminan 3 000 ta o‘z reklama videomizni matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz; hook va video davomiyligi haqidagi qoidalarimiz ana shu ishdan kelib chiqqan. Bu sizga quyidagicha foyda beradi: chizilgan maskot yoki stiker ham birinchi soniyada e’tibor tortishi kerak, ya’ni personaj katta, kontrastli va bitta his bilan ko‘rinsin.
 

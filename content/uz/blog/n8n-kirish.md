@@ -43,7 +43,7 @@ Yangi bulut akkaunti [n8n.io](https://n8n.io/) orqali ochiladi. Sinov muddati 14
 
 ## Level Marketing tajribasi: kirishning egasi bo‘lsin
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yoshdamiz, 50 dan ortiq loyiha qilganmiz. Reklamadan keladigan arizalar n8n orqali o‘tsa, unga kirish dasturchining emas, rahbarning masalasi. Biz lidga 30 daqiqa ichida javob berish qoidasiga amal qilamiz, bunday tezlikda uzilgan zanjirni mijoz sizdan oldin sezadi.
+Level Marketing Toshkentdagi marketing agentligi: 3 yoshdamiz, 200 dan ortiq loyiha qilganmiz. Reklamadan keladigan arizalar n8n orqali o‘tsa, unga kirish dasturchining emas, rahbarning masalasi. Biz lidga 30 daqiqa ichida javob berish qoidasiga amal qilamiz, bunday tezlikda uzilgan zanjirni mijoz sizdan oldin sezadi.
 
 Uch narsani yozib qo‘yishni maslahat beramiz: ega akkaunti kimning pochtasida, tiklash kodlari qayerda va o‘sha odam ta’tilda bo‘lsa, nosozlikda kim kiradi. Ega pochtasi pudratchining shaxsiy qutisi emas, kompaniyaning ish pochtasi bo‘lsin. Ariza yo‘lini qanday qurish [lidlarga AI bilan javob berish](/blog/lidlarga-ai-bilan-javob-berish/) maqolasida ko‘rsatilgan. Arizalar menejerga yetib borayotganiga ishonchingiz bo‘lmasa, [bepul auditga yoziling](/ariza/).
 

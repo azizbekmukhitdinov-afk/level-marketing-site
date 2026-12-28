@@ -53,7 +53,7 @@ Note that EBITDA is not a measure defined by international reporting standards, 
 
 ## From Level Marketing's experience: ad spend sits inside EBITDA
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind us. An advertising budget is an operating expense, so it reduces EBITDA directly. Leaving it out on the grounds that "it is an investment" makes the figure look better than it is.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind us. An advertising budget is an operating expense, so it reduces EBITDA directly. Leaving it out on the grounds that "it is an investment" makes the figure look better than it is.
 
 For manufacturers, here is a figure from our ad accounts: the average cost per lead in B2B and manufacturing is $1.89, with $1.33 in the regions and $2.18 in Tashkent. That is the price of an enquiry, not a sale. A wider area changes the cost of leads but adds delivery and workload for sales staff, so weigh all of it together. In B2B a call button often works better than a form. We advise keeping each channel's monthly spend and the margin it produced in one table.
 

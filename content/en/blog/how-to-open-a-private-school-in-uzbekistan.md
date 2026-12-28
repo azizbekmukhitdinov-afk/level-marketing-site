@@ -63,7 +63,7 @@ With 55 paying pupils instead of 72, revenue would be 137,500,000 soum, and unle
 
 ## From Level Marketing's experience: the admissions campaign
 
-Level Marketing is a three-year-old Tashkent agency with more than 25 specialists and over 50 projects. In education a lead-form enquiry across our ad accounts averages $1.59: $1.27 in Tashkent and $2.13 in the regions. That blends schools, centres and courses; parents take longer to decide on a school.
+Level Marketing is a three-year-old Tashkent agency with more than 25 specialists and over 200 projects. In education a lead-form enquiry across our ad accounts averages $1.59: $1.27 in Tashkent and $2.13 in the regions. That blends schools, centres and courses; parents take longer to decide on a school.
 
 So the number that matters is not the price of an enquiry but how many families attend an open day and sign. Offer a free open lesson in your adverts: in our experience such a first step makes enquiries several times cheaper. Reply within 30 minutes, record your starting point and compare results against it. To review your admissions plan, [request a free audit](/en/request/).
 

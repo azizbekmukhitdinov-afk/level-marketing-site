@@ -49,7 +49,7 @@ Cost per kilogram: fruit 4 × 8,000 = 32,000, processing 5,000, packaging 3,000,
 
 ## From Level Marketing's experience: selling packed fruit
 
-Level Marketing is a marketing agency in Tashkent with three years of work and more than 50 projects. We have worked with over 10 food, restaurant and hotel businesses, but we have no reliable average lead cost for that niche and will not invent one. For production and B2B we do: across our ad accounts a lead averages 1.89 dollars, 1.33 in the regions.
+Level Marketing is a marketing agency in Tashkent with three years of work and more than 200 projects. We have worked with over 10 food, restaurant and hotel businesses, but we have no reliable average lead cost for that niche and will not invent one. For production and B2B we do: across our ad accounts a lead averages 1.89 dollars, 1.33 in the regions.
 
 Dried fruit has two different buyers, so write two messages: a gift box and clear ingredients for families; festive sets, minimum quantity and delivery date for companies. Film the sorting table and closed dryer, because buyers want to see cleanliness. Start advertising before Eid and New Year rather than during them. We can go through your plan in a [free audit](/en/request/).
 

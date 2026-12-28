@@ -88,7 +88,7 @@ Time (illustrative example): writing a story from scratch, including hunting for
 
 ## From Level Marketing's experience: a story as a road from point A to point B
 
-Level Marketing is a marketing agency in Tashkent, three years old; founder Aziz Mukhitdinov has worked in marketing for 6 years. The team has 25+ specialists, 30+ brands trust us, and we have done more than 50 projects.
+Level Marketing is a marketing agency in Tashkent, three years old; founder Aziz Mukhitdinov has worked in marketing for 6 years. The team has 25+ specialists, 30+ brands trust us, and we have done more than 200 projects.
 
 Our work starts at "point A" (the brief: the current state) and ends at "point B" (the report: the result reached). That is the same structure as a story: starting position, obstacle, decision, result. A rule for you: before writing a story, put point A on paper, with numbers. A story without facts does not become advertising.
 

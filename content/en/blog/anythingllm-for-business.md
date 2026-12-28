@@ -78,7 +78,7 @@ Contracts, invoices, spec sheets: "what penalty does supplier X charge for delay
 
 ## From Level Marketing's experience: why a document bot helps only a tidy process
 
-We are a marketing agency in Tashkent, three years old, with 25+ specialists and more than 50 projects; over $700,000 in ad budgets have gone through Meta ad accounts we manage. Here is what that taught us that applies to anyone building a sales knowledge base.
+We are a marketing agency in Tashkent, three years old, with 25+ specialists and more than 200 projects; over $700,000 in ad budgets have gone through Meta ad accounts we manage. Here is what that taught us that applies to anyone building a sales knowledge base.
 
 First, a bot speeds up a process, it does not repair one. Our standard is to reply to a lead within 30 minutes, because leads cool fast. If a manager spends 10 minutes hunting for the right line in a script, a third of that window is gone. Cutting the search is exactly what a knowledge base does. But if the script is outdated or contradicts the price list, the bot simply delivers the outdated answer faster.
 

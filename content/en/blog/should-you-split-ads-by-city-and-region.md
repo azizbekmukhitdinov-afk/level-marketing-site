@@ -51,7 +51,7 @@ Location is not exact: Meta [relies on several signals](https://www.facebook.com
 
 ## From Level Marketing's experience: regions do not behave one way
 
-Level Marketing works from Tashkent and has more than 50 projects behind it. In lead form data from our accounts, a Tashkent-only audience costs more than country-wide in most niches, with medicine the exception where there is almost no difference.
+Level Marketing works from Tashkent and has more than 200 projects behind it. In lead form data from our accounts, a Tashkent-only audience costs more than country-wide in most niches, with medicine the exception where there is almost no difference.
 
 The rule is not universal. In B2B and production the average lead is 1.33 dollars in the regions and 2.18 in Tashkent. Education is the reverse: 1.27 dollars in Tashkent and 2.13 in the regions. In real estate it is 1.29 dollars country-wide and 2.75 in the regions. So we advise not splitting in advance on the idea that regions are always cheaper: look at your own region report, together with sales, because a cheap lead may come from a place you cannot serve. For a review of your structure, [request a free audit](/en/request/).
 

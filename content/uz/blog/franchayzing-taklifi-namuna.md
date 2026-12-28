@@ -50,7 +50,7 @@ O‘zbekistonda franshiza Fuqarolik kodeksida kompleks tadbirkorlik litsenziyasi
 
 ## Level Marketing tajribasi: hamkor topish ham reklama
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Franshiza taklifi yuborish bilan ish tugamaydi: nomzodlar arizasi keladi va ularning ko‘pi tayyor bo‘lmaydi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Franshiza taklifi yuborish bilan ish tugamaydi: nomzodlar arizasi keladi va ularning ko‘pi tayyor bo‘lmaydi.
 
 Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda lid formasidagi o‘rtacha bitta lid 1,89 dollar; viloyatlarda 1,33, Toshkentda 2,18 dollar. B2B’da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Franshiza nomzodlarini izlashda ham ikkalasini sinab ko‘ring va sarmoya summasini reklamadayoq yozing — tasodifiy arizalar kamayadi.
 

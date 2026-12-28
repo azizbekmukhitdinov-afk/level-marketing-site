@@ -46,7 +46,7 @@ SMM mutaxassisini faqat layk soniga qarab baholash noto‘g‘ri: u qiziqarli, a
 
 ## Level Marketing tajribasi: maqsad layk emas, ariza
 
-Biz Toshkentdagi 3 yillik marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis bor, 50 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘lchov birligimiz lid narxi: klinika va tibbiyotda o‘rtacha 0,49 dollar, ta’limda 1,59 dollar, mebel va interyerda 4,39 dollar. Bu lid-forma reklamasi raqamlari, sotuv emas va layk soni bunday hisobda qatnashmaydi.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis bor, 200 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘lchov birligimiz lid narxi: klinika va tibbiyotda o‘rtacha 0,49 dollar, ta’limda 1,59 dollar, mebel va interyerda 4,39 dollar. Bu lid-forma reklamasi raqamlari, sotuv emas va layk soni bunday hisobda qatnashmaydi.
 
 Maslahat: hisobotda layklarni emas, qatordagi ketma-ketlikni ko‘ring — qamrov, saqlash va ulashish, xabar, ariza, sotuv. Layk ko‘p, ariza yo‘q bo‘lsa, taklif yoki chaqiriqni o‘zgartiring. Layk kam, ariza bor bo‘lsa, vahima qilmang. Hisobotingizni [bepul auditda](/ariza/) ko‘rib chiqamiz. Layk — kuzatish uchun qulay, qaror uchun yetarli emas.
 

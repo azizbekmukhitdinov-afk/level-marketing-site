@@ -87,7 +87,7 @@ Har andozadan to‘rttadan tuzsangiz, 30 ta variant tez yig‘iladi. Shaxsiy bre
 
 ## Level Marketing tajribasi: nik reklamada ham ishlashi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjeti bilan ishlaganmiz. Nik tanlash reklama ishga tushishidan oldingi eng arzon, lekin keyin o‘zgartirish eng qimmat qarorlardan biri — shuning uchun uni brend va reklama bilan birga hal qiling.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 200 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjeti bilan ishlaganmiz. Nik tanlash reklama ishga tushishidan oldingi eng arzon, lekin keyin o‘zgartirish eng qimmat qarorlardan biri — shuning uchun uni brend va reklama bilan birga hal qiling.
 
 Siz uchun kelib chiqadigan qoidalar:
 

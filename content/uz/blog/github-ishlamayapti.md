@@ -64,7 +64,7 @@ Bu yarim daqiqalik ish ko‘pincha bir soatlik behuda sozlashdan qutqaradi.
 
 ## Level Marketing tajribasi: kod uzilishi sotuvni to‘xtatmasin
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis va 50 dan ko‘p loyiha. Tadbirkor uchun GitHub odatda sayt yoki bot kodi turadigan joy. U vaqtincha ochilmasa, alohida xostingdagi (GitHub Pages emas) sayt odatda ochiq qoladi, lekin yangilanish chiqarib bo‘lmaydi. Shu sabab maslahatimiz: ariza formasi yoki narxdagi o‘zgarishni aksiya arafasidagi kechga qoldirmang.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis va 200 dan ko‘p loyiha. Tadbirkor uchun GitHub odatda sayt yoki bot kodi turadigan joy. U vaqtincha ochilmasa, alohida xostingdagi (GitHub Pages emas) sayt odatda ochiq qoladi, lekin yangilanish chiqarib bo‘lmaydi. Shu sabab maslahatimiz: ariza formasi yoki narxdagi o‘zgarishni aksiya arafasidagi kechga qoldirmang.
 
 Yana mijoz yo‘lini koddan alohida tekshiring: telefondan sinov arizasi yuborib, menejerga yetib borganiga ishonch hosil qiling. Bizda arizaga 30 daqiqa ichida javob berish qoidasi bor — jamoangiz shunga ulguryaptimi, tekshiring. Sayt uchun kim javobgar, ruxsatlar qayerda va dam olish kuni kimga yozish kerakligini bitta sahifaga yozib qo‘ying. Trafik bor, ariza yo‘q bo‘lsa, [bepul auditga ariza qoldiring](/ariza/).
 

@@ -51,7 +51,7 @@ The budget logic: [Allocating budget across channels](/en/blog/budget-allocation
 
 ## From Level Marketing's experience: B2B, furniture and the "regions" average
 
-Level Marketing is a marketing agency in Tashkent: 25+ specialists, 30+ brands trust us, over 50 projects. We do not break our figures down by city, and the numbers below are an overall average for the regions, not for Urgench.
+Level Marketing is a marketing agency in Tashkent: 25+ specialists, 30+ brands trust us, over 200 projects. We do not break our figures down by city, and the numbers below are an overall average for the regions, not for Urgench.
 
 Across our ad accounts (Meta lead-form ads, all periods to November 2026), the regions came out cheaper than Tashkent in B2B and production: a lead costs $1.33 in the regions and $2.18 in Tashkent. Furniture and interiors show the same reversal: about $2 for Tashkent versus about $0.4 in the regions. The general pattern: in many niches a Tashkent-only audience costs more than the whole country; medicine is the exception.
 

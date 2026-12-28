@@ -53,7 +53,7 @@ Illustrative example: an English course builds a page on how long it takes to ge
 
 ## From Level Marketing's experience: long content prepares the B2B call
 
-We are a marketing agency in Tashkent with more than 50 projects behind us. In B2B and manufacturing our Meta ad accounts show an average cost per lead of $1.89: $1.33 in the regions and $2.18 in Tashkent, and a call button often works better than a form. Our advice: let the longread answer what buyers ask before calling (minimum order, delivery, payment), so the salesperson can start the conversation from that page.
+We are a marketing agency in Tashkent with more than 200 projects behind us. In B2B and manufacturing our Meta ad accounts show an average cost per lead of $1.89: $1.33 in the regions and $2.18 in Tashkent, and a call button often works better than a form. Our advice: let the longread answer what buyers ask before calling (minimum order, delivery, payment), so the salesperson can start the conversation from that page.
 
 For a wholesale example, see the [TEH case](/en/blog/case-teh-power-tools/). We can identify which topic your site should start with in a [free audit](/en/request/).
 

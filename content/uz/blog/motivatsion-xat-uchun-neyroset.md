@@ -87,7 +87,7 @@ Tejalgan 40 soat (shartli) xat sifatini oshirishga, ya’ni har abituriyentning 
 
 ## Level Marketing tajribasi: o‘quv markazi abituriyentni qanday topadi
 
-Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yildan beri ishlaydi, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan. Ta’lim sohasi bo‘yicha portfelimizda 25 dan ortiq loyiha bor: maktablar, o‘quv markazlari, kurslar va trenerlar. Meta reklama kabinetlarimiz bo‘yicha lid-forma reklamalarida taxminan 146 000 dollar sarflangan va taxminan 92 000 lid olingan, o‘rtacha lid narxi 1,59 dollar.
+Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yildan beri ishlaydi, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan. Ta’lim sohasi bo‘yicha portfelimizda 25 dan ortiq loyiha bor: maktablar, o‘quv markazlari, kurslar va trenerlar. Meta reklama kabinetlarimiz bo‘yicha lid-forma reklamalarida taxminan 146 000 dollar sarflangan va taxminan 92 000 lid olingan, o‘rtacha lid narxi 1,59 dollar.
 
 | Ko‘rsatkich (ta’lim, Meta lid-forma reklamasi) | O‘rtacha lid narxi |
 |---|---|

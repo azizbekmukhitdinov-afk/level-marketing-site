@@ -53,7 +53,7 @@ Charter capital is UZS 200,000,000 and the seller holds 30%, nominal value UZS 6
 
 ## From Level Marketing's experience: assets travel with the share
 
-Level Marketing is a marketing agency in Tashkent and has worked on more than 50 projects. As marketers we advise a buyer to look beyond the balance sheet and debts to where customers come from.
+Level Marketing is a marketing agency in Tashkent and has worked on more than 200 projects. As marketers we advise a buyer to look beyond the balance sheet and debts to where customers come from.
 
 Add to your checks the ownership of the ad account, pages, domain, CRM customer base and recent lead costs. For reference, in our ad accounts a B2B or manufacturing lead averaged about USD 1.89 and construction and real estate about USD 2.02; if the company's numbers differ sharply, ask why. These are lead costs, not sales. We can review the marketing of a business you are buying in a [free audit](/en/request/).
 

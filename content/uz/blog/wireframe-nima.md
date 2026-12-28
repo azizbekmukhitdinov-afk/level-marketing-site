@@ -66,7 +66,7 @@ Sxemada rasm o‘rniga chizilgan to‘rtburchak (ichida X), matn o‘rniga chizi
 
 ## Level Marketing tajribasi: ariza yo‘lini avval chizing
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Arizaga 30 daqiqa ichida javob berishni muhim deb bilamiz, chunki sahifadagi ariza faqat ish boshlanishi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Arizaga 30 daqiqa ichida javob berishni muhim deb bilamiz, chunki sahifadagi ariza faqat ish boshlanishi.
 
 Maslahat: wireframeda tugma bosilgandan keyingi qadamni ham chizing: odam qaysi xabarni ko‘radi, ariza kimga boradi, kim qachon qo‘ng‘iroq qiladi. Ko‘pincha sahifa puxta o‘ylanadi, keyingi qadam esa bo‘sh qoladi. B2B va ishlab chiqarishda reklama kabinetlarimiz bo‘yicha lead-forma arizasining o‘rtacha narxi $1.89 atrofida bo‘lgan va bunday sohada qo‘ng‘iroq tugmasi shakldan yaxshiroq ishlashi mumkin. Shuning uchun sxemada ikkalasini — qo‘ng‘iroq va shaklni — ko‘rsatib sinang. Bu raqam reklama narxi, sayt konversiyasi emas. Sxema yoniga arizani kim va qancha vaqtda qabul qilishini ham yozib qo‘ying.
 

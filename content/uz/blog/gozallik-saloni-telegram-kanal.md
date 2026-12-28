@@ -60,7 +60,7 @@ Postlarni mijoz savollaridan oling: [E’tirozlardan kontent: mijoz savollaridan
 
 ## Level Marketing tajribasi: salon uchun javob tezligi va hisob
 
-Salon uchun Telegram — avvalo javob tezligi masalasi: odam kanalda bo‘sh vaqtni ko‘rib yozadi, javob 2 soatdan keyin kelsa, boshqa salonga ketadi. Level Marketing’da biz shu qoida bilan yashaymiz: lidga 30 daqiqa ichida javob beramiz. Bizda 30 dan ortiq brend ishonadi, agentlik Toshkentda 3 yildan beri ishlaydi va 50 dan ortiq loyiha o‘tgan.
+Salon uchun Telegram — avvalo javob tezligi masalasi: odam kanalda bo‘sh vaqtni ko‘rib yozadi, javob 2 soatdan keyin kelsa, boshqa salonga ketadi. Level Marketing’da biz shu qoida bilan yashaymiz: lidga 30 daqiqa ichida javob beramiz. Bizda 30 dan ortiq brend ishonadi, agentlik Toshkentda 3 yildan beri ishlaydi va 200 dan ortiq loyiha o‘tgan.
 
 Jarayon uchun 6 qadamdan foydalanamiz: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Salon kanaliga moslab shunday: A nuqta — hozir oyiga nechta yozilish keladi va qayerdan; B nuqta — kanaldan nechta; oraliqda har hafta reja bilan fakt solishtiriladi.
 

@@ -52,7 +52,7 @@ Replace the fields in square brackets.
 
 ## From Level Marketing's experience: what to agree with a service provider early
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 30 brands that trust us and over 50 projects completed. Ending a service contract is far easier when the deliverables can be checked. Our process has six steps: brief and point A, strategy with plan versus actual, content, launch, optimisation, then report and point B. We present the monthly report in person at the client's office, and a specialist's bonus depends on the client renewing.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 30 brands that trust us and over 200 projects completed. Ending a service contract is far easier when the deliverables can be checked. Our process has six steps: brief and point A, strategy with plan versus actual, content, launch, optimisation, then report and point B. We present the monthly report in person at the client's office, and a specialist's bonus depends on the client renewing.
 
 Our advice to any customer: write down what is delivered each month, the report format, who keeps the advertising accounts and how much notice is needed to stop. Then the ground line in your notice is filled with facts. If you want an outside look at your current ads and reports, [request a free audit](/en/request/).
 

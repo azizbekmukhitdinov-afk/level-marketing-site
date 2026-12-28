@@ -73,7 +73,7 @@ Umumiy byudjet qoidalari: [Target reklama narxi O‘zbekistonda 2026](/blog/targ
 
 ## Level Marketing tajribasi: ta’lim reklamasi va viloyat lid narxi
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz, 50 dan ortiq loyihamiz bor, Meta kabinetlarida 700 000 dollardan ko‘p byudjetni boshqarganmiz. Ta’lim — bizning eng katta yo‘nalishlarimizdan biri: portfelimizda 25 dan ortiq maktab, o‘quv markazi, kurs va trener. Quyidagi son va raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamasi uchun; ular sotuv emas, reklama ko‘rsatkichi.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz, 200 dan ortiq loyihamiz bor, Meta kabinetlarida 700 000 dollardan ko‘p byudjetni boshqarganmiz. Ta’lim — bizning eng katta yo‘nalishlarimizdan biri: portfelimizda 25 dan ortiq maktab, o‘quv markazi, kurs va trener. Quyidagi son va raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamasi uchun; ular sotuv emas, reklama ko‘rsatkichi.
 
 | Ta’lim | O‘rtacha lid narxi |
 |---|---|

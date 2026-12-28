@@ -70,7 +70,7 @@ Jadval shartli. Arzon narx bilan noaniq javob ko‘pincha qimmatga tushadi.
 
 ## Level Marketing tajribasi: mahsulot reklamasi nimaga tayanadi
 
-Level Marketing — Toshkentdagi agentlik, 3 yil tajriba va 50 dan ortiq loyiha. Meta kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida bitta lid o‘rtacha $0,39, bo‘lib to‘lash taklifi bilan $0,16–0,47. Alohida misol: asbob do‘konida faqat Toshkent auditoriyasida $0,68, butun mamlakat bo‘yicha $0,45. Ochiq misol sifatida [iComfort keysini](/blog/keys-icomfort/) o‘qing. Bular reklama murojaatlari, sotuv va’dasi emas.
+Level Marketing — Toshkentdagi agentlik, 3 yil tajriba va 200 dan ortiq loyiha. Meta kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida bitta lid o‘rtacha $0,39, bo‘lib to‘lash taklifi bilan $0,16–0,47. Alohida misol: asbob do‘konida faqat Toshkent auditoriyasida $0,68, butun mamlakat bo‘yicha $0,45. Ochiq misol sifatida [iComfort keysini](/blog/keys-icomfort/) o‘qing. Bular reklama murojaatlari, sotuv va’dasi emas.
 
 Import tovari bilan maslahat: birinchi partiya kelmasidan oldin reklama kreativini tayyorlang, tovar videosini real foydalanishda ko‘rsating va javobni 30 daqiqada bering. Qo‘lda bor zaxiradan ortiq reklama qilmang. Hisobni birga ko‘rish uchun [bepul audit](/ariza/) so‘rang.
 

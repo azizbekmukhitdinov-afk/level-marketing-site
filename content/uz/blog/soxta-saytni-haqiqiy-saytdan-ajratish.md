@@ -39,7 +39,7 @@ Ular brauzer bilan sayt orasidagi ulanish shifrlanganini bildiradi. Sayt egasi k
 
 ## Level Marketing tajribasi: haqiqiy saytni tanitish ham marketing
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha tajribasiga egamiz.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha tajribasiga egamiz.
 
 Ishimiz reklama orqali odamni sahifaga olib kelish bilan bog‘liq, shuning uchun mijoz ishonchi biz uchun amaliy masala. Kompaniya egalariga maslahatimiz: barcha rasmiy kanallarda bitta domenni ko‘rsating, reklama havolasi ham o‘sha domenga olib borsin, saytda telefon va rekvizitlar ochiq tursin va “biz shaxsiy kartaga pul so‘ramaymiz” kabi aniq qoida yozilsin. Shunda soxta nusxa paydo bo‘lsa, mijoz farqni tezroq ko‘radi. Lidga 30 daqiqada javob berish ham ishonchni oshiradi: javobsiz qolgan odam boshqa, ba’zan shubhali sotuvchiga o‘tadi.
 

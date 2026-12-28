@@ -56,7 +56,7 @@ Having a font on your computer does not mean you may use it commercially. Read t
 
 ## From Level Marketing's experience: ad text must be readable first
 
-Level Marketing is a marketing agency in Tashkent, trusted by more than 30 brands and involved in more than 50 projects. We transcribed about 3,000 of our own ad videos and compared whether they held viewers at the start and what a lead cost.
+Level Marketing is a marketing agency in Tashkent, trusted by more than 30 brands and involved in more than 200 projects. We transcribed about 3,000 of our own ad videos and compared whether they held viewers at the start and what a lead cost.
 
 Our font advice comes down to a simple test. Send the layout to your phone, look for two seconds at arm’s length and say what you read. If the price or offer did not register, shorten the text and enlarge it before changing the typeface. Often the problem is not the family but too many words on one screen. The same applies to captions in video: short lines and a colour that stands out.
 

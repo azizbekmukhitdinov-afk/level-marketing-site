@@ -59,7 +59,7 @@ Collecting reviews and answering criticism is covered in [online reputation](/en
 
 ## From Level Marketing's experience: ads meet the search impression
 
-Level Marketing is a marketing agency in Tashkent. We have worked for three years, have more than 25 specialists and have been involved in over 50 projects.
+Level Marketing is a marketing agency in Tashkent. We have worked for three years, have more than 25 specialists and have been involved in over 200 projects.
 
 Across our Meta ad accounts, the average cost of a lead-form lead is $0.49 for clinics and medicine and about $1.59 for education. These are advertising figures, not sales. Our practical advice follows from them: someone who leaves a request may search your name before answering your call, so look at the search results before you launch ads. We answer leads within 30 minutes, and we suggest setting a definite reply time for reviews and comments as well. We present our monthly report in person at the client's office.
 

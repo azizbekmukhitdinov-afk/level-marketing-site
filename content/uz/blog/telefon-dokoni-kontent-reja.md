@@ -66,7 +66,7 @@ Telefon narxi kun bo‘yi o‘zgaradi, shuning uchun narx postida sana va «ombo
 
 ## Level Marketing tajribasi: telefon kontenti va so‘rovga javob
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Elektronika va asbob-uskuna do‘konlari bilan 5 dan ortiq loyihada ishlaganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Elektronika va asbob-uskuna do‘konlari bilan 5 dan ortiq loyihada ishlaganmiz.
 
 Meta lid-forma reklamalari bo‘yicha o‘rtacha so‘rov narxi bu nishada taxminan $0,39. Nasiya taklifi bo‘lganda esa $0,16–0,47 atrofida bo‘ladi (reklama kabinetlarimiz bo‘yicha o‘rtacha, bu sotuv emas). Shundan kontent uchun xulosa: nasiya jadvaldagi eng yuqori ulushli ustun bo‘lishi kerak, ya’ni 30%.
 

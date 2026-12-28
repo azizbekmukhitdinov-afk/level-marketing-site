@@ -76,7 +76,7 @@ Zero and missing data are different things. If ads did not run in a month, say s
 
 ## From Level Marketing's experience: read regions separately
 
-Level Marketing has managed more than USD 600,000 of ad budgets in Meta ad accounts across over 50 projects. In our data a Tashkent-only audience costs more than a country-wide one in most niches: for courses it is USD 1.58 against 0.55. Medicine is the exception.
+Level Marketing has managed more than USD 600,000 of ad budgets in Meta ad accounts across over 200 projects. In our data a Tashkent-only audience costs more than a country-wide one in most niches: for courses it is USD 1.58 against 0.55. Medicine is the exception.
 
 So do not stop at one average cost in a report. Split the regions and place the sales share next to them. A cheap lead from a town you cannot deliver to earns nothing. If you want us to check the geography of your ads, [send a free audit request](/en/request/).
 

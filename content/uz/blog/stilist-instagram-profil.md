@@ -69,7 +69,7 @@ Muqova va tartib uchun — [aktual Stories dizayni](/blog/aktual-stories-dizayni
 
 ## Level Marketing tajribasi: ekspert profili va Reels’ning birinchi soniyalari
 
-Ekspertlar va shaxsiy brendlar bilan 5 dan ortiq loyihada ishlaganmiz: Level Marketing — Toshkentdagi 3 yoshli agentlik, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq byudjet. Yuristlar, shifokorlar va ekspertlar haqida ochiq keyslar [shaxsiy brend keyslari](/blog/keys-shaxsiy-brend/) maqolasida.
+Ekspertlar va shaxsiy brendlar bilan 5 dan ortiq loyihada ishlaganmiz: Level Marketing — Toshkentdagi 3 yoshli agentlik, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq byudjet. Yuristlar, shifokorlar va ekspertlar haqida ochiq keyslar [shaxsiy brend keyslari](/blog/keys-shaxsiy-brend/) maqolasida.
 
 Stilist ham ekspert: odamlar sizning didingizni emas, ishonchingizni sotib oladi. Bu yerdan amaliy qoidalar:
 

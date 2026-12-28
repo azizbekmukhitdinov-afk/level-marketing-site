@@ -40,7 +40,7 @@ Vakansiya uchun tayyor shablon:
 
 ## Level Marketing tajribasi: vakansiya ham reklama matni
 
-Level Marketing Toshkentdagi marketing agentligi bo‘lib, 25 dan ortiq mutaxassis bilan ishlaydi va 3 yil davomida 50 dan ortiq loyihani bajargan. Jamoamizda target, SMM, video va analitika yo‘nalishlari bor, shuning uchun yaxshi e’lon nomzodga aniq javob berishi kerakligini o‘z ishimizdan bilamiz.
+Level Marketing Toshkentdagi marketing agentligi bo‘lib, 25 dan ortiq mutaxassis bilan ishlaydi va 3 yil davomida 200 dan ortiq loyihani bajargan. Jamoamizda target, SMM, video va analitika yo‘nalishlari bor, shuning uchun yaxshi e’lon nomzodga aniq javob berishi kerakligini o‘z ishimizdan bilamiz.
 
 Bizning jarayonimiz 6 bosqichdan iborat: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Xodim qidirishda ham shu tartibni maslahat beramiz: avval nimaga xodim kerakligini yozing, keyin e’lonni ikki xil sarlavha bilan sinang, arizalar qaysi kanaldan kelganini alohida hisoblang va birinchi javobni tez bering — lidlarga 30 daqiqada javob beramiz, nomzodga ham kechiktirmang. Vakansiyangizga auditoriya yig‘ish yoki brendingizni ko‘rsatishda yordam kerak bo‘lsa, [bepul auditga yoziling](/ariza/).
 

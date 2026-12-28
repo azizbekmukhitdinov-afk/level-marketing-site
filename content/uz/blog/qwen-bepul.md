@@ -59,7 +59,7 @@ Kvota ro‘yxati o‘zgaradi: [o‘chirilgan kvotalar sahifasi](https://www.alib
 
 ## Level Marketing tajribasi: bepul limitni rejaga qo‘shmang
 
-Level Marketing Toshkentdagi marketing agentligi: jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Bizning maslahatimiz: bepul chatni sinov va qoralama uchun ishlating, muddati qat’iy ishni unga bog‘lamang. Limit ish o‘rtasida tugashi mumkin.
+Level Marketing Toshkentdagi marketing agentligi: jamoada 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Bizning maslahatimiz: bepul chatni sinov va qoralama uchun ishlating, muddati qat’iy ishni unga bog‘lamang. Limit ish o‘rtasida tugashi mumkin.
 
 Tekshirish oson: bir hafta davomida xodim bepul chat bilan qaysi vazifalarni bajarganini va necha marta limitga urilganini yozib boring. Hafta oxirida limit ishni to‘xtatgan bo‘lsa, pullik tarif narxini tejalgan soat bilan solishtiring. Mijoz telefoni, shartnoma va to‘lov ma’lumotlarini chatga yuklamang.
 

@@ -53,7 +53,7 @@ As an illustration, 90,000,000 soums of cash against fixed costs of 45,000,000 a
 
 ## From Level Marketing's experience: measure advertising in a downturn
 
-When demand weakens, both switching ads off and raising spend blindly are risky. Level Marketing is a three-year-old agency in Tashkent with more than 50 projects behind it. Across our ad accounts the average lead-form cost is $0.49 in medicine, $1.59 in education and $4.39 in furniture. The spread is large, so your own niche figure matters more than a general claim that ads are expensive.
+When demand weakens, both switching ads off and raising spend blindly are risky. Level Marketing is a three-year-old agency in Tashkent with more than 200 projects behind it. Across our ad accounts the average lead-form cost is $0.49 in medicine, $1.59 in education and $4.39 in furniture. The spread is large, so your own niche figure matters more than a general claim that ads are expensive.
 
 If you must cut, reduce the channel with the weakest sales conversion first and review after two weeks; switching everything off at once hides which step mattered.
 

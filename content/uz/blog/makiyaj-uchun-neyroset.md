@@ -86,7 +86,7 @@ Teri bilan bog‘liq muammo (qizarish, toshma, yallig‘lanish, allergik reaksiy
 
 ## Level Marketing tajribasi: vizajist — shaxsiy brend
 
-Vizajistni mijoz avval odam sifatida ko‘radi, keyin xizmat sifatida. Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz (target, SMM, video, analitika) bor, 50 dan ortiq loyiha qilganmiz.
+Vizajistni mijoz avval odam sifatida ko‘radi, keyin xizmat sifatida. Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz (target, SMM, video, analitika) bor, 200 dan ortiq loyiha qilganmiz.
 
 Shaxsiy brend va ekspertlar bilan 5 dan ortiq loyiha qilganmiz. Bu yo‘nalishdan amaliy qoida: shaxsiy brendda ishonchni haqiqiy ish natijasi, jarayon va mijoz bilan muloqot beradi. Shu sababli neyroset vizajist uchun yordamchi vosita, brend esa vizajistning o‘zi. Ochiq keysimiz: [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/).
 

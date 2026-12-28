@@ -74,7 +74,7 @@ Shablonni «qonuniy» deb emas, «umumiy namuna» deb yozing: har ish individual
 
 ## Level Marketing tajribasi: yuridik va ekspert sahifalari
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha. Yuridik, buxgalteriya va biznes xizmatlari yo‘nalishida 5 dan ortiq biznes bilan ishlaganmiz, shuningdek ekspertlar va shaxsiy brendlar bilan ham 5 dan ortiq loyiha qilganmiz. Bu nishada lid narxi raqamini keltirmaymiz: ma’lumot yetarli emas, yurist uchun esa lid sifati narxdan muhimroq.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 200 dan ortiq loyiha. Yuridik, buxgalteriya va biznes xizmatlari yo‘nalishida 5 dan ortiq biznes bilan ishlaganmiz, shuningdek ekspertlar va shaxsiy brendlar bilan ham 5 dan ortiq loyiha qilganmiz. Bu nishada lid narxi raqamini keltirmaymiz: ma’lumot yetarli emas, yurist uchun esa lid sifati narxdan muhimroq.
 
 Amaliyotdan xulosalar:
 

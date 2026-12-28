@@ -87,7 +87,7 @@ Speechify AI ovoz generatori sahifasida tijorat maqsadida ishlatish mumkinligi a
 
 ## Level Marketing tajribasi: ovozli rolik va Reels bo‘yicha
 
-Level Marketing — Toshkentdagi marketing agentligi: uch yildan beri ishlaymiz, 25+ mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan byudjet $700 000 dan oshgan. Bu raqamlar reklama bo‘yicha, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi: uch yildan beri ishlaymiz, 25+ mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan byudjet $700 000 dan oshgan. Bu raqamlar reklama bo‘yicha, sotuv emas.
 
 Ovozli kontent bo‘yicha qoidamiz bitta kuzatuvdan chiqqan: biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook ko‘rilishi, ushlab turish va lid narxini solishtirdik. Hook va video uzunligi bo‘yicha qoidalarimiz shundan kelib chiqqan. Ovoz uchun amaliy xulosa oddiy: birinchi gap aniq eshitilsin, subtitr esa ovozsiz ko‘radiganlar uchun yoqilgan bo‘lsin.
 

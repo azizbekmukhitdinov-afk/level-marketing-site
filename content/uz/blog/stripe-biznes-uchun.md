@@ -85,7 +85,7 @@ Javoblarni AI’dan emas, mutaxassisdan oling; AI faqat savollarni to‘g‘ri t
 
 ## Level Marketing tajribasi: to‘lov usulidan oldin ariza oqimi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet bilan ishlaganmiz. Shu tajribadan bitta qoida: to‘lov tizimi sotuvning oxirgi qadami, lekin odatda yo‘qotish undan ancha oldin bo‘ladi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor, 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet bilan ishlaganmiz. Shu tajribadan bitta qoida: to‘lov tizimi sotuvning oxirgi qadami, lekin odatda yo‘qotish undan ancha oldin bo‘ladi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi sohaga qarab farq qiladi: ta’lim — 1,59 dollar, elektronika va asboblar do‘konlari — 0,39 dollar, mebel va interyer — 4,39 dollar (lid-forma reklamalari, 2026-yil noyabrgacha). Bu reklama raqamlari, sotuv emas. Ammo ularning foydasi shundaki: lid qimmat bo‘lgan sohada har bir arizani yo‘qotish pulga aniq tushadi.
 

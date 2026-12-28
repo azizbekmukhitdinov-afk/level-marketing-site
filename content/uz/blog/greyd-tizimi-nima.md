@@ -56,7 +56,7 @@ Joriy maosh oraliqdan past bo‘lsa, bosqichli ko‘tarish rejasini tuzing. Yuqo
 
 ## Level Marketing tajribasi: natijaga bog‘langan mukofot
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; jamoada targetolog, SMM, video va tahlil bo‘yicha 25 dan ortiq mutaxassis ishlaydi va 50 dan ortiq loyiha bajarilgan. Turli kasblar bir joyda ishlaganda, har birining natijasi boshqacha o‘lchanadi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; jamoada targetolog, SMM, video va tahlil bo‘yicha 25 dan ortiq mutaxassis ishlaydi va 200 dan ortiq loyiha bajarilgan. Turli kasblar bir joyda ishlaganda, har birining natijasi boshqacha o‘lchanadi.
 
 Bizda ishlaydigan bitta aniq qoida: mutaxassisning bonusi mijoz hamkorlikni davom ettirishiga bog‘langan. Bu greyd o‘rnini bosmaydi, ammo o‘zgaruvchan qism nimaga to‘lanishini ko‘rsatadi: bajarilgan ishlar soniga emas, mijoz uchun qadrga.
 

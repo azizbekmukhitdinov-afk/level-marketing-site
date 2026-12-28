@@ -44,7 +44,7 @@ Revenue is not profit, so work out the margin of the new line separately. [Unit 
 
 ## From Level Marketing's experience: test new demand separately
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects. Across our ad accounts the average cost per lead depends heavily on the niche: about $4.39 in furniture and interiors, $1.59 in education and $0.39 for electronics stores. These are advertising figures, not sales, but the practical lesson holds: do not copy the lead cost of your old line into the plan for a new one.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects. Across our ad accounts the average cost per lead depends heavily on the niche: about $4.39 in furniture and interiors, $1.59 in education and $0.39 for electronics stores. These are advertising figures, not sales, but the practical lesson holds: do not copy the lead cost of your old line into the plan for a new one.
 
 We advise giving the new product its own ad, its own budget and its own report, otherwise a strong product hides a weak one. Test geography too: in many niches a Tashkent-only audience costs more than a nationwide one, with medicine as the exception.
 

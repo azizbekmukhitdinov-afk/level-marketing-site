@@ -46,7 +46,7 @@ The shortfall in the first three months is 10,500,000 soums, so even a 10-millio
 
 ## From Level Marketing's experience: testing demand with ads before opening
 
-Level Marketing is a Tashkent agency with more than 50 projects and over $700,000 of ad budgets managed. Across our accounts an average lead cost $2.02 in construction and real estate, $4.39 in furniture and interiors and $1.89 in B2B and manufacturing. These are lead-form prices, not sales.
+Level Marketing is a Tashkent agency with more than 200 projects and over $700,000 of ad budgets managed. Across our accounts an average lead cost $2.02 in construction and real estate, $4.39 in furniture and interiors and $1.89 in B2B and manufacturing. These are lead-form prices, not sales.
 
 Do not spend the 3 million on ads at once. Before opening, announce the launch and collect interested people: that shows demand before you sign a lease. Reply within 30 minutes and compare plan with fact weekly. We can help review your plan in a [free audit](/en/request/).
 

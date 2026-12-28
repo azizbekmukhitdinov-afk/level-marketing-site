@@ -76,7 +76,7 @@ A client's drawing and the site address are commercial information. Before uploa
 
 ## From Level Marketing's experience: made-to-order production and selling with a drawing
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and more than $700 000 of ad budgets managed in Meta accounts. In furniture and interiors we have more than 20 projects.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 200 projects and more than $700 000 of ad budgets managed in Meta accounts. In furniture and interiors we have more than 20 projects.
 
 Average figures across our ad accounts:
 

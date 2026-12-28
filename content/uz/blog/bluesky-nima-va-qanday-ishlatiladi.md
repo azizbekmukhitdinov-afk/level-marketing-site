@@ -53,7 +53,7 @@ O‘zbekiston bo‘yicha foydalanuvchilar soni haqida ishonchli rasmiy ma’lumo
 
 ## Level Marketing tajribasi: kanal tanlovi
 
-Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Ish tartibimiz olti bosqich: brief, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Yangi platforma ham shu tartibning brief bosqichidan o‘tishi kerak: mijozingiz u yerdami, maqsad nima, kim yuritadi.
+Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Ish tartibimiz olti bosqich: brief, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Yangi platforma ham shu tartibning brief bosqichidan o‘tishi kerak: mijozingiz u yerdami, maqsad nima, kim yuritadi.
 
 Maslahatimiz: yangi tarmoqqa ikki oylik kichik sinov ajrating va oldindan «davom etamiz» mezonini yozing, masalan saytga kelgan tashriflar va suhbat so‘rovlari. Mavjud kanallaringizda javob berish ulgurilmayotgan bo‘lsa, yangisini ochish shart emas. Qaysi kanalga kuch sarflashni birga aniqlash uchun [bepul auditga yoziling](/ariza/).
 

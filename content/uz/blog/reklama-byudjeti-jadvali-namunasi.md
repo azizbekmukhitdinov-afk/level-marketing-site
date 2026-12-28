@@ -59,7 +59,7 @@ Hisob: ariza narxi reklama sarfi bo‘yicha 12 900 000 ÷ 270 ≈ 47 800 so‘m.
 
 ## Level Marketing tajribasi: boshlang‘ich raqamni sohadan oling
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyihada ishlaganmiz va Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Kabinetlarimiz bo‘yicha lid formasi arizasining o‘rtacha narxi sohaga qarab farq qiladi: elektronika do‘konlarida taxminan 0,39 dollar, B2B va ishlab chiqarishda 1,89, mebel va interyerda 4,39.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyihada ishlaganmiz va Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Kabinetlarimiz bo‘yicha lid formasi arizasining o‘rtacha narxi sohaga qarab farq qiladi: elektronika do‘konlarida taxminan 0,39 dollar, B2B va ishlab chiqarishda 1,89, mebel va interyerda 4,39.
 
 Jadval to‘ldirayotganda shu farqni yodda tuting: bir sohaning rejasini boshqasiga ko‘chirmang. Ko‘p sohalarda faqat Toshkent auditoriyasi butun mamlakatga qaraganda qimmatroq, shuning uchun hudud ustunini alohida qo‘shishni maslahat beramiz. Raqamlar reklama ko‘rsatkichi, sotuv emas.
 

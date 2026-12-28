@@ -64,7 +64,7 @@ Shuning uchun avval Instagram akkauntingizni Business yoki Creator’ga o‘tkaz
 
 ## Level Marketing tajribasi: rejalashtirgich vaqtni tejaydi, qaror o‘rnini bosmaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda. 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend, 50 dan ortiq loyiha. Quyidagilar SMM bilan ishlash tajribasidan olingan amaliy qoidalar, vosita reklamasi emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda. 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend, 200 dan ortiq loyiha. Quyidagilar SMM bilan ishlash tajribasidan olingan amaliy qoidalar, vosita reklamasi emas.
 
 Birinchi qoida: kalendar to‘liq bo‘lishi uchun kontent oldindan tayyor bo‘lishi kerak. Reels’ni biz 48 soatda tayyorlaymiz, shuning uchun haftalik navbat uchun ishlab chiqarish kunini bir marta belgilash o‘zini oqlaydi. Rejalashtirgichda bo‘sh slot ko‘rsangiz, bu vositaning emas, ishlab chiqarish jarayonining kamchiligi.
 

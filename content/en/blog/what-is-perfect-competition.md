@@ -55,7 +55,7 @@ Most small businesses, such as cafés, salons and learning centres, operate in m
 
 ## From Level Marketing's experience: difference beats price
 
-Level Marketing has worked in Tashkent for three years and on more than 50 projects. Pure perfect competition is rare in practice, but when a product looks identical, the fight is only over price.
+Level Marketing has worked in Tashkent for three years and on more than 200 projects. Pure perfect competition is rare in practice, but when a product looks identical, the fight is only over price.
 
 In our ad accounts, language schools usually pay $2–4 a lead, and offering a free first step such as a trial lesson or master class makes leads several times cheaper. This is an advertising figure, not sales. Our advice: add a difference the buyer can feel, such as warranty, speed, advice or installation. To check your offer, [book a free audit](/en/request/). Test the offer for a week or two: the current ad first, then a version with a warranty or free advice. Record which one turns into purchases more often and decide on that.
 

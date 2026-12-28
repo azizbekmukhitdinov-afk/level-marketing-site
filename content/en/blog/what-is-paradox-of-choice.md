@@ -48,7 +48,7 @@ For building packages, see [pricing psychology](/en/blog/pricing-psychology/).
 
 ## From Level Marketing's experience: one clear offer in an ad
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects delivered. Across our ad accounts, the average lead cost for electronics and tool shops is $0.39, and with instalments it ranges from $0.16 to $0.47. These are lead-form figures, not sales.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects delivered. Across our ad accounts, the average lead cost for electronics and tool shops is $0.39, and with instalments it ranges from $0.16 to $0.47. These are lead-form figures, not sales.
 
 Our advice to a shop with a large range: do not show the whole catalogue in an ad; take one situation and one or two products and reveal the rest in the conversation or on the page. Treat this as a test rather than a rule: run a wide-set creative and a narrow-offer creative side by side on the same budget and compare lead quality as well as cost. If you want us to look at your offers, [request a free audit](/en/request/).
 

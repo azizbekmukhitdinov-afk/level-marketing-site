@@ -59,7 +59,7 @@ Yuridik shaxs sifatida ishlash uchun korxonaga hisob-faktura va shartnoma kerak 
 
 ## Level Marketing tajribasi: AI’ni jamoaga ulashda xarajat va nazorat
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yilda 50 dan ortiq loyiha, 25 dan ortiq mutaxassis (target, SMM, video, analitika), Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Bu reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yilda 200 dan ortiq loyiha, 25 dan ortiq mutaxassis (target, SMM, video, analitika), Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Bu reklama raqamlari, sotuv emas.
 
 Token bo‘yicha to‘lov bizga tanish mantiq: reklamada ham narx natijaga qarab o‘lchanadi. O‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz, shuning uchun o‘lchovsiz «yaxshi ko‘rinadi» degan fikrga ishonmaymiz. Tavsiyamiz: AI’ga ham shu qoidani qo‘llang va har bir ish uchun «necha so‘rov, qancha token, qanday natija» deb yozib boring.
 

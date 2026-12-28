@@ -50,7 +50,7 @@ Group causes into four: materials, equipment, working method, storage and transp
 
 ## From Level Marketing's experience: quality comes before ads
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects, including over 10 in B2B and production. Ads bring an enquiry, but a defective item loses that customer a second time and leaves a poor review.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects, including over 10 in B2B and production. Ads bring an enquiry, but a defective item loses that customer a second time and leaves a poor review.
 
 Across our ad accounts, a lead-form lead in B2B and production averages 1.89 dollars (1.33 in the regions, 2.18 in Tashkent). This is the price of a lead, not a sale. Still, every lost wholesale client also wastes the money spent on winning such leads. See our [public case on wholesale tools](/en/blog/case-teh-power-tools/).
 

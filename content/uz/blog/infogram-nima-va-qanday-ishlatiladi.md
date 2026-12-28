@@ -76,7 +76,7 @@ Nol bilan ma’lumot yo‘qligi bir xil emas: agar reklama ishlamagan oy bo‘ls
 
 ## Level Marketing tajribasi: hudud bo‘yicha raqamni alohida o‘qing
 
-Level Marketing Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqargan, portfelda 50 dan ziyod loyiha bor. Hisoblarimizga qaraganda, ko‘p nishalarda faqat Toshkentga yo‘naltirilgan auditoriya butun mamlakatga qaraganda qimmatroq: masalan, kurslarda ariza narxi Toshkentda 1,58 dollar, respublika bo‘yicha 0,55 dollar. Tibbiyot bundan mustasno.
+Level Marketing Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqargan, portfelda 200 dan ziyod loyiha bor. Hisoblarimizga qaraganda, ko‘p nishalarda faqat Toshkentga yo‘naltirilgan auditoriya butun mamlakatga qaraganda qimmatroq: masalan, kurslarda ariza narxi Toshkentda 1,58 dollar, respublika bo‘yicha 0,55 dollar. Tibbiyot bundan mustasno.
 
 Demak, hisobotda bitta o‘rtacha narx bilan cheklanmang: hududlarni ajrating, yonida sotuv ulushini qo‘ying. Arzon ariza yetkazib berib bo‘lmaydigan joydan kelsa, u foyda bermaydi. Reklama geografiyangizni ko‘rib chiqishimiz uchun [bepul auditga ariza yuboring](/ariza/).
 

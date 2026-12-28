@@ -80,7 +80,7 @@ Poster's page lists a customer database, loyalty programmes and promotions. From
 
 ## From Level Marketing's experience: a cafe's till and advertising
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; 25+ specialists, more than 50 projects and over $700,000 of Meta ad budgets managed. In the restaurant, food and hotel direction we have worked with 10+ businesses. We give no average cost per lead for this sector because we have no reliable figures.
+Level Marketing is a marketing agency in Tashkent, 3 years old; 25+ specialists, more than 200 projects and over $700,000 of Meta ad budgets managed. In the restaurant, food and hotel direction we have worked with 10+ businesses. We give no average cost per lead for this sector because we have no reliable figures.
 
 Three things from the till are enough for advertising, all listed above: average check, the 5 best-selling items and sales by hour. Rule: before launching ads, write down the average check and the sales hours, and compare two weeks later. That is the only way to see whether ads affected sales.
 

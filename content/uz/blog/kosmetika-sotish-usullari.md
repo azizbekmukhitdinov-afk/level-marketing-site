@@ -49,7 +49,7 @@ Shartli misol: yuz yuvish vositasi 90 000 so‘m, krem 160 000 so‘m, quyosh kr
 
 ## Level Marketing tajribasi: kosmetika do‘koniga maslahatimiz
 
-Biz Level Marketing — Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz; portfelimizda 50 dan ortiq loyiha bor va 30 dan ortiq brend bizga ishonadi. O‘z reklama videolarimizdan 3 000 ga yaqinini yozib chiqib, hook va ushlab qolish ko‘rsatkichlari hamda ariza narxini solishtirganmiz; shu tahlil video uzunligi va boshlanishi bo‘yicha qoidalarimizning manbai.
+Biz Level Marketing — Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz; portfelimizda 200 dan ortiq loyiha bor va 30 dan ortiq brend bizga ishonadi. O‘z reklama videolarimizdan 3 000 ga yaqinini yozib chiqib, hook va ushlab qolish ko‘rsatkichlari hamda ariza narxini solishtirganmiz; shu tahlil video uzunligi va boshlanishi bo‘yicha qoidalarimizning manbai.
 
 Kosmetika do‘koni uchun maslahatimiz: video mahsulot qutisidan emas, mijozning muammosidan boshlansin, birinchi ikki soniyada tanish holatni ko‘rsating. Direct yoki Telegramdan kelgan savolga 30 daqiqa ichida javob bering, chunki xaridor bir vaqtda bir nechta sahifaga yozadi. Har bir savolga «qaysi teri uchun?» deb aniqlik kiriting, so‘ng ikki variant taklif qiling. Qaysi video haqiqiy xaridorni olib kelganini kassadagi belgi yoki kod bilan yozib boring.
 

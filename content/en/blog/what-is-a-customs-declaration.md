@@ -55,7 +55,7 @@ Here goods plus transport come to USD 5,700. Customs value and payments are calc
 
 ## From Level Marketing's experience: check demand before the container
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects behind us. Filing declarations is not our service, but every importer soon faces the next question: who will buy these goods, and at what price.
+We are a marketing agency in Tashkent, three years old, with more than 200 projects behind us. Filing declarations is not our service, but every importer soon faces the next question: who will buy these goods, and at what price.
 
 Across our ad accounts, the average lead-form cost in B2B and production is USD 1.89 (regions 1.33, Tashkent 2.18), and in electronics and tool stores it is USD 0.39. These are advertising figures, not sales. Our advice is to run a small test ad before placing a large order, measure interest and include acquisition cost in your price. In B2B, a call button often works better than a form.
 

@@ -65,7 +65,7 @@ Jadvalga «qoldiq» va «qayta buyurtma chegarasi» ustunlarini qo‘shing. Masa
 
 ## Level Marketing tajribasi: ofis tartibi mijozga ham ko‘rinadi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor. Shuncha odam va 50 dan ortiq loyiha bilan ishlaganda bir narsa aniq: javobsiz qolgan mayda masala katta kechikishga aylanadi. Bizda arizaga 30 daqiqa ichida javob berish qoidasi bor va uni ofis bilan bog‘liq har qanday so‘rovga ham tatbiq qilishni maslahat beramiz: qo‘ng‘iroq, xat yoki mehmon kimnidir kutib qolmasin.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor. Shuncha odam va 200 dan ortiq loyiha bilan ishlaganda bir narsa aniq: javobsiz qolgan mayda masala katta kechikishga aylanadi. Bizda arizaga 30 daqiqa ichida javob berish qoidasi bor va uni ofis bilan bog‘liq har qanday so‘rovga ham tatbiq qilishni maslahat beramiz: qo‘ng‘iroq, xat yoki mehmon kimnidir kutib qolmasin.
 
 Ofis-menejer mijoz bilan birinchi uchrashadigan odam bo‘lsa, uning gapirishi va kutib olishi brendning bir qismidir. Maslahatimiz: unga qisqa matn (salomlashish, kutish joyi, kimga xabar berish) tayyorlab bering. Kompaniyangizga keladigan arizalar ko‘payib ulgurmayotgan bo‘lsa, [bepul audit](/ariza/) orqali reklama va ariza qabul qilish jarayonini birga ko‘rib chiqamiz.
 

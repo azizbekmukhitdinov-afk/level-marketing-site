@@ -77,7 +77,7 @@ The bio speaks briefly, highlights answer in full. For covers see [Instagram Hig
 
 ## From Level Marketing's experience: three rules for a lash tech
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Three working rules from that practice are useful for a lash master.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. Three working rules from that practice are useful for a lash master.
 
 Rule one is reply speed. We treat 30 minutes as the standard reply time to a lead-form or Direct enquiry: a lash tech mid-procedure cannot look at the phone, so the greeting text and the list of free slots should be ready in advance. A late reply usually means a client who went to another master.
 

@@ -70,7 +70,7 @@ It is a schema only: the exact order of elements and punctuation depend on your 
 
 ## From Level Marketing's experience: lessons for learning centres and authors of materials
 
-Level Marketing is a marketing agency in Tashkent with three years of work, 25+ specialists, 30+ brands and 50+ projects. In education (schools, learning centres, courses, trainers) we have 25+ projects. Below are averages from our Meta ad accounts (lead-form ads, cost per lead, not sales).
+Level Marketing is a marketing agency in Tashkent with three years of work, 25+ specialists, 30+ brands and 200+ projects. In education (schools, learning centres, courses, trainers) we have 25+ projects. Below are averages from our Meta ad accounts (lead-form ads, cost per lead, not sales).
 
 | Education | Average cost per lead |
 |---|---|

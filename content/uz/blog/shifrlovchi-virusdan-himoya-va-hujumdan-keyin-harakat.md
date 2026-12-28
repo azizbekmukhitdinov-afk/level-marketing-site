@@ -45,7 +45,7 @@ Bu shartli reja: uni o‘z ofisingiz uchun ism va telefon raqamlari bilan to‘l
 
 ## Level Marketing tajribasi: mijoz bazasi turadigan joylarni bilish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va 50 dan ortiq loyihada qatnashganmiz. Marketingda mijoz ma’lumoti bir joyda turmaydi: lid formasi, jadval, CRM, menejer telefoni. O‘z CRM’imizdagi AI yordamchisi qo‘ng‘iroqlar sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi, shuning uchun bu bazaning ish uchun qanchalik muhimligini bilamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va 200 dan ortiq loyihada qatnashganmiz. Marketingda mijoz ma’lumoti bir joyda turmaydi: lid formasi, jadval, CRM, menejer telefoni. O‘z CRM’imizdagi AI yordamchisi qo‘ng‘iroqlar sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi, shuning uchun bu bazaning ish uchun qanchalik muhimligini bilamiz.
 
 Maslahatimiz: bir varaqqa lid keladigan barcha joylarni yozing va har birining yoniga uchta javob qo‘ying — kim kira oladi, nusxasi qayerda, parol kimda. Javobsiz qator topilsa, o‘sha joy birinchi navbatda himoyalanadi. Reklama kabineti va lid yo‘lini birga ko‘rib chiqishni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

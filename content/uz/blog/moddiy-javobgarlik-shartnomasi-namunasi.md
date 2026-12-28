@@ -47,7 +47,7 @@ Qiymatliklar dalolatnoma bilan sanab qabul qilinmasa, kamomadni isbotlash qiyin.
 
 ## Level Marketing tajribasi: hisob intizomi sotuvga ham ta’sir qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat davomida 50 dan ortiq loyiha, 30 dan ortiq brend bizga ishonch bildirgan. Portfelimizda jumladan elektronika va asbob-uskunalar do‘konlari bor, bu nishada reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi taxminan 0,39 dollar. Arzon ariza ko‘p keladigan joyda ombor va kassa hisobi ham jiddiy bo‘lishi kerak: tovar bor-yo‘qligi noaniq bo‘lsa, menejer mijozga «bor» deb aytib, keyin topa olmaydi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat davomida 200 dan ortiq loyiha, 30 dan ortiq brend bizga ishonch bildirgan. Portfelimizda jumladan elektronika va asbob-uskunalar do‘konlari bor, bu nishada reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi taxminan 0,39 dollar. Arzon ariza ko‘p keladigan joyda ombor va kassa hisobi ham jiddiy bo‘lishi kerak: tovar bor-yo‘qligi noaniq bo‘lsa, menejer mijozga «bor» deb aytib, keyin topa olmaydi.
 
 Maslahatimiz: aksiya boshlashdan oldin qoldiqni sanang va e’londagi tovar soni bilan solishtiring. Lidlar oqimi oshganda 30 daqiqa ichida javob berish qoidasi ham ishlaydi, lekin javob to‘g‘ri bo‘lishi uchun hisob aniq bo‘lishi shart. Reklama va sotuv zanjirini ko‘rib chiqishimizni xohlasangiz, [bepul auditga ariza bering](/ariza/).
 

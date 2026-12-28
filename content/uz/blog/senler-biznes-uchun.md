@@ -74,7 +74,7 @@ Mijoz telefon raqami va ismini AI chatiga kiritmang; matn uchun faqat shablon ma
 
 ## Level Marketing tajribasi: obunachini lidga aylantirish
 
-Level Marketing — Toshkent marketing agentligi; uch yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) jamoasida 50 dan ortiq loyiha qilganmiz. Lidga javob berish qoidamiz: 30 daqiqa ichida.
+Level Marketing — Toshkent marketing agentligi; uch yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) jamoasida 200 dan ortiq loyiha qilganmiz. Lidga javob berish qoidamiz: 30 daqiqa ichida.
 
 Rassilka va bot — kanal emas, ariza yo‘lining bir qismi. Ta’lim sohasida reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi $1,59, Toshkentda $1,27, viloyatlarda $2,13; til maktablarida odatda $2–4. Bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha baravar arzonlashtiradi. Bu reklama raqamlari, sotuv emas.
 

@@ -131,7 +131,7 @@ OLX va Telegram’da odam ko‘pincha narxni qidiradi, Instagram’da — natija
 
 ## Level Marketing tajribasi: matn va hook bo‘yicha qoidalar
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan agentlik: 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha. Kiyim, bolalar tovarlari va zargarlik yo‘nalishida 5 dan ortiq loyihamiz bor; atelye uchun alohida raqam keltirmaymiz.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan agentlik: 25 dan ortiq mutaxassis, 30 dan ortiq brend va 200 dan ortiq loyiha. Kiyim, bolalar tovarlari va zargarlik yo‘nalishida 5 dan ortiq loyihamiz bor; atelye uchun alohida raqam keltirmaymiz.
 
 Reklama matnlarini yozishda quyidagilarga tayanamiz:
 

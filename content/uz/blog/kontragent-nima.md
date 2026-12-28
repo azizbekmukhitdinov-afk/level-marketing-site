@@ -62,7 +62,7 @@ Jadval — amaliy maslahat, qoida emas.
 
 ## Level Marketing tajribasi: B2B kontragent qanday topiladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha. B2B va ishlab chiqarishda o‘ndan ortiq loyiha bilan ishlaganmiz; reklama kabinetlarimiz bo‘yicha o‘rtacha ariza narxi viloyatlarda $1,33, Toshkentda $2,18. B2B’da forma o‘rniga ko‘pincha qo‘ng‘iroq tugmasi yaxshiroq ishlaydi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 200 dan ortiq loyiha. B2B va ishlab chiqarishda o‘ndan ortiq loyiha bilan ishlaganmiz; reklama kabinetlarimiz bo‘yicha o‘rtacha ariza narxi viloyatlarda $1,33, Toshkentda $2,18. B2B’da forma o‘rniga ko‘pincha qo‘ng‘iroq tugmasi yaxshiroq ishlaydi.
 
 Maslahatimiz: arizani qabul qilishda STIR, lavozim va taxminiy buyurtma hajmini so‘rang, lekin formani uzaytirib yubormang. Menejer 30 daqiqa ichida qo‘ng‘iroq qilsin va suhbat natijasini kartaga yozsin. Ulgurji savdodagi misol uchun [TEH keysi: elektr asboblari ulgurjichisi onlayn savdoga chiqdi — $0,51 dan 18 661 ta murojaat](/blog/keys-teh-elektr-asboblar/) maqolasini o‘qing. Voronkangizni ko‘rib chiqish uchun [bepul audit](/ariza/) so‘rang. Shunda reklama xarajati haqiqiy buyurtma bera oladigan korxonalarga yo‘naladi. Suhbatdan so‘ng kelishilgan keyingi qadamni ham yozib qo‘ying.
 

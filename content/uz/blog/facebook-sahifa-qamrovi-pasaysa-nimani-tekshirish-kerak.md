@@ -54,7 +54,7 @@ Umumiy qamrov 39 % kamaygan, lekin bir postga o‘rtacha qamrov oshgan va xabarl
 
 ## Level Marketing tajribasi: qamrovdan keyingi raqamga qarang
 
-Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qildik. Har oy hisobotni mijoz ofisiga borib shaxsan taqdim etamiz va jarayonimizning oxirgi bosqichi — A nuqtadan B nuqtaga nima o‘zgarganini ko‘rsatish.
+Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha qildik. Har oy hisobotni mijoz ofisiga borib shaxsan taqdim etamiz va jarayonimizning oxirgi bosqichi — A nuqtadan B nuqtaga nima o‘zgarganini ko‘rsatish.
 
 Maslahatimiz shu: qamrov tushganda darhol byudjet qo‘shmang. Avval xabar, qo‘ng‘iroq va arizalar ham tushganmi — shuni ko‘ring. Ular joyida bo‘lsa, muammo ehtimol ko‘rsatkichning o‘zida; arizalar ham kamaygan bo‘lsa, taklif, kontent va reklamani birga tekshirish kerak. O‘zimizning 3000 ga yaqin reklama videomizni tahlil qilib, kirish soniyalari natijaga qanchalik ta’sir qilishini o‘lchaganmiz, shuning uchun video kirishidan boshlashni tavsiya qilamiz.
 

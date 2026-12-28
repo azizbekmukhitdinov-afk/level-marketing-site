@@ -101,7 +101,7 @@ Manbali qidiruv uchun [Perplexity biznes tadqiqoti uchun: manbali qidiruv va tek
 
 ## Level Marketing tajribasi: o‘quv sohasida AI va raqamlar
 
-Referat — o‘quv mavzusi, ta’lim esa bizda reklama ma’lumoti eng ko‘p bo‘lgan soha. Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; jami 50 dan ortiq loyihamizdan 25 dan ortig‘i maktablar, o‘quv markazlari, kurslar va trenerlar bilan.
+Referat — o‘quv mavzusi, ta’lim esa bizda reklama ma’lumoti eng ko‘p bo‘lgan soha. Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; jami 200 dan ortiq loyihamizdan 25 dan ortig‘i maktablar, o‘quv markazlari, kurslar va trenerlar bilan.
 
 Reklama kabinetlarimiz nimani ko‘rsatadi (Meta lid-forma reklamalari; bu reklama raqamlari, sotuv emas): ta’limda taxminan 146 000 dollar sarf bilan taxminan 92 000 ta ariza, ya’ni o‘rtacha bitta ariza 1,59 dollar. Viloyatlarda ariza Toshkentdagidan qimmatroq: Toshkentda 1,27 dollar, viloyatlarda esa 2,13 dollar. Eng muhim kuzatuv: bepul birinchi qadam, ya’ni sinov darsi yoki master-klass, arizani bir necha barobar arzonlashtiradi.
 

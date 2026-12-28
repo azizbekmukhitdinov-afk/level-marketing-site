@@ -55,7 +55,7 @@ Illustrative example: 12 Reels a month with 40 seconds of voice each is 8 minute
 
 ## From Level Marketing's experience: AI voice and video production
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics). We have worked on 50+ projects and managed more than $700,000 of ad budgets in Meta accounts. Voice in video is a daily matter for us: we produce Reels in 48 hours.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics). We have worked on 200+ projects and managed more than $700,000 of ad budgets in Meta accounts. Voice in video is a daily matter for us: we produce Reels in 48 hours.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead. One rule from that also applies to voiceover: viewers stay or leave based on what they hear in the first seconds, so tone and the opening line matter as much as the message. Our working rule is to generate 2–3 AI voice variants, have a person listen to the opening, and only then put the video into an ad.
 

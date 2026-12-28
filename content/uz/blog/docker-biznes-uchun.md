@@ -80,7 +80,7 @@ Qadamlar (umumiy ko‘rinish): VPS ijaraga olish → Docker Engine’ni rasmiy q
 
 ## Level Marketing tajribasi: nima uchun egasi «bitta buyruq»ga ishonmasligi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Egasining texnik tafsilotlar bilan ishi kam bo‘lishi kerak, lekin bitta qoida bor: texnik yechim savdo zanjirini uzmasligi shart.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Egasining texnik tafsilotlar bilan ishi kam bo‘lishi kerak, lekin bitta qoida bor: texnik yechim savdo zanjirini uzmasligi shart.
 
 Reklamadan kelgan lid avtomatik jarayonga tushsa, uning tezligi muhim: lidga 30 daqiqa ichida javob berish qoidasi ishlashi uchun server «yiqilmasligi» kerak. Shu sababli avtomatlashtirishni o‘z serveringizga ko‘chirishdan oldin o‘zingizdan so‘rang: server to‘xtasa, lidlar qayerga tushadi va kim bilib qoladi?
 

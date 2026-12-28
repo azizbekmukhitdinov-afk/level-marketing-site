@@ -45,7 +45,7 @@ Qayta xarid ulushi 280 ÷ 800 × 100 = 35 %. Qaytgan mijozlar jami mijozlarning 
 
 ## Level Marketing tajribasi: avval qaytishni, keyin reklamani tekshiring
 
-Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz. Jarayonimiz brif va A nuqtadan boshlanadi: brend sodiqligi bo‘yicha A nuqta — bugungi qayta xarid ulushi va mijozlar qaytish sabablari. Keyin reja va fakt taqqoslanadi.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qilganmiz. Jarayonimiz brif va A nuqtadan boshlanadi: brend sodiqligi bo‘yicha A nuqta — bugungi qayta xarid ulushi va mijozlar qaytish sabablari. Keyin reja va fakt taqqoslanadi.
 
 Oylik hisobotni mijoz ofisida shaxsan taqdim qilamiz, mutaxassislarimizning bonusi esa mijoz hamkorlikni davom ettirishiga bog‘liq. Ya’ni sodiqlik bizning o‘z ishimizda ham pulga tegadigan ko‘rsatkich. Shundan kelib chiqqan maslahat: xodim mukofotini faqat yangi sotuvga emas, qaytgan mijozga ham bog‘lang. Yana bir amaliy qoida: murojaatga 30 daqiqa ichida javob berishga harakat qiling — biz o‘zimizda shunday qilamiz, chunki kutib qolgan odam boshqa variant qidiradi.
 

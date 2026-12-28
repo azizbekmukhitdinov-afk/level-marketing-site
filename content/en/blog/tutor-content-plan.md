@@ -81,7 +81,7 @@ Take reach from problems and mistake breakdowns, and raise offers by season. Whe
 
 ## From Level Marketing's experience: what a plan gives a tutor
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and 25+ specialists (targeting, SMM, video, analytics). In education we have 25+ projects.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects and 25+ specialists (targeting, SMM, video, analytics). In education we have 25+ projects.
 
 Across our ad accounts (lead-form ads, all periods to November 2026) one enquiry in education costs about $1.59 on average: $1.27 in Tashkent and $2.13 in the regions. These are ad numbers, not sales.
 

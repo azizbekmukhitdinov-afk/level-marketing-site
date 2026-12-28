@@ -72,7 +72,7 @@ Vazifa, auditoriya, format va taqiqni alohida yozing. Masalan: «O‘quv markazi
 
 ## Level Marketing tajribasi: avval xavfsiz vazifada sinang
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 30 dan ortiq brend bilan, 50 dan ortiq loyiha qilganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 30 dan ortiq brend bilan, 200 dan ortiq loyiha qilganmiz.
 
 Bepul kalitni mijoz ma’lumotisiz vazifadan boshlashni maslahat beramiz: e’lon matni variantlari, savol-javob qoralamasi, ichki yo‘riqnomani soddalashtirish. Biz o‘zimiz taxminan 3 000 ta reklama videomizni matnga o‘girib tahlil qilganmiz, bundan bir xulosa chiqadi: AI bilan ishlashda avval katta hajmli, takrorlanadigan vazifani tanlang va natijani o‘lchang.
 

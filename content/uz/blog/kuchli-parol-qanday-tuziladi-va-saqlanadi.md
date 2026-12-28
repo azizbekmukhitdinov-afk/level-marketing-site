@@ -57,7 +57,7 @@ Har birini almashtirayotganda tiklash telefoni va emailini ham tekshiring: eski 
 
 ## Level Marketing tajribasi: bitta parol besh kishida
 
-Level Marketing — Toshkentdagi marketing agentligi: jamoada 25 dan ortiq mutaxassis bor va 50 dan ortiq loyihada ishlaganmiz. Marketingda bitta akkauntga target mutaxassisi, SMM xodimi va buyurtmachi kirishi kerak bo‘ladi, shuning uchun parolni chatda tarqatish vasvasasi katta.
+Level Marketing — Toshkentdagi marketing agentligi: jamoada 25 dan ortiq mutaxassis bor va 200 dan ortiq loyihada ishlaganmiz. Marketingda bitta akkauntga target mutaxassisi, SMM xodimi va buyurtmachi kirishi kerak bo‘ladi, shuning uchun parolni chatda tarqatish vasvasasi katta.
 
 Maslahatimiz: parol ulashmang, rol bering. Reklama kabineti va sahifalarda har kim o‘z akkaunti bilan kirsin, shunda kimdir ketganda bitta ruxsatni o‘chirish kifoya, hammaning parolini almashtirish shart emas. Rol berib bo‘lmaydigan xizmatlar uchun parol menejeridagi umumiy papkadan foydalaning. Biznes sahifa va kabinetlaringiz qanday tashkil etilganini marketing nuqtayi nazaridan ko‘rib chiqish uchun [bepul audit so‘rang](/ariza/).
 

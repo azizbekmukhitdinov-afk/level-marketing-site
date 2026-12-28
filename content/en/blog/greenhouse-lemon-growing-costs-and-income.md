@@ -55,7 +55,7 @@ Buy healthy saplings of known origin and a suitable variety and keep the purchas
 
 ## From Level Marketing's experience: selling the harvest
 
-Level Marketing is a Tashkent marketing agency trusted by more than 30 brands, with over 50 projects behind it. We have no average lead cost for greenhouse produce. In production and B2B projects, a lead across our ad accounts averages 1.89 dollars: 2.18 in Tashkent and 1.33 in the regions. That is the cost of an enquiry, not a sale. A practical rule: note each calling shop's monthly kilograms, payment term and next contact date, so that by harvest you have an order list.
+Level Marketing is a Tashkent marketing agency trusted by more than 30 brands, with over 200 projects behind it. We have no average lead cost for greenhouse produce. In production and B2B projects, a lead across our ad accounts averages 1.89 dollars: 2.18 in Tashkent and 1.33 in the regions. That is the cost of an enquiry, not a sale. A practical rule: note each calling shop's monthly kilograms, payment term and next contact date, so that by harvest you have an order list.
 
 Spending on ads in the years without fruit is premature. Two to three months before harvest, we advise listing wholesalers, shops and cafés, collecting real video of the trees and showing that the lemons are local and fresh. Advertise saplings separately if you sell them too. We can talk through the plan at a [free audit](/en/request/).
 

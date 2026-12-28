@@ -38,7 +38,7 @@ A project lead watches dates and dependencies; an employee filters their own tas
 
 ## From Level Marketing's experience: splitting a campaign into stages
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects in three years. Our process runs in six steps: brief, strategy (plan against actual), content, launch, optimisation and report. That order moves easily into any management table as a "stage" column.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects in three years. Our process runs in six steps: brief, strategy (plan against actual), content, launch, optimisation and report. That order moves easily into any management table as a "stage" column.
 
 A practical tip: each row should hold one result and one owner. If filming is late in an ad campaign, the launch moves too, so show the dependency. Our Reels are produced in 48 hours; write your own team's real lead time, not the hoped-for one. To have your advertising plan checked, [request a free audit](/en/request/).
 

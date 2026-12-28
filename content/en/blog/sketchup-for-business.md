@@ -84,7 +84,7 @@ The benefit: the client sees what they are buying, and the objection "we will th
 
 ## From Level Marketing's experience: from a 3D picture to a lead
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed. In furniture and interiors we have 20+ projects.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed. In furniture and interiors we have 20+ projects.
 
 Averages across our ad accounts (lead-form ads, through November 2026):
 

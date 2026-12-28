@@ -65,7 +65,7 @@ VS Code kabi muharrirda ishlasangiz, alohida ilova shart emas: Codex’ning [IDE
 
 ## Level Marketing tajribasi: o‘rnatishdan oldin bitta savol
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. O‘z CRM’imizda qo‘ng‘iroqlarni tekshiradigan AI yordamchi bor, shuning uchun AI vositasiga qaysi ma’lumot berilishi biz uchun amaliy savol.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. O‘z CRM’imizda qo‘ng‘iroqlarni tekshiradigan AI yordamchi bor, shuning uchun AI vositasiga qaysi ma’lumot berilishi biz uchun amaliy savol.
 
 Maslahatimiz: Codex’ni o‘rnatishdan oldin «u qaysi papkani ko‘radi?» deb so‘rang. Sinov uchun bo‘sh yoki nusxa papka oching. Mijozlar telefonlari, parollar va to‘lov ma’lumoti turgan fayllarni unga bermang. Ilova buyruqlarni bajara oladi, shuning uchun dastlab har amal uchun ruxsat so‘raydigan rejimda ishlang. Reklama va ariza oqimingizni tartibga solmoqchi bo‘lsangiz, [bepul audit uchun ariza](/ariza/) qoldiring.
 

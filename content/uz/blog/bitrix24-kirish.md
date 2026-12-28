@@ -69,7 +69,7 @@ Bir odam ikki kompaniya portaliga taklif qilingan bo‘lsa, Bitrix24 Passport’
 
 ## Level Marketing tajribasi: CRM’ga kirish sotuvga ta’sir qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Reklamadan kelgan arizaga 30 daqiqa ichida javob berish bizning tartibimiz, va buning uchun menejer CRM’ga muammosiz kira olishi kerak.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Reklamadan kelgan arizaga 30 daqiqa ichida javob berish bizning tartibimiz, va buning uchun menejer CRM’ga muammosiz kira olishi kerak.
 
 Shuning uchun maslahatimiz: har bir sotuvchiga alohida login bering, umumiy parol ishlatmang. Ish boshlanishida menejer telefonida ilova ochilib turganini tekshiring. Xodim ketganda uning kirishini shu kuni yoping va lidlarini boshqasiga o‘tkazing. Haftada bir marta CRM’da javobsiz qolgan arizalarni ham ko‘rib chiqing: ko‘pincha sabab reklamada emas, menejerning tizimga kirmaganida bo‘ladi. Arizalar qayerda yo‘qolayotganini ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

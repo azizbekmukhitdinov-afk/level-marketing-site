@@ -70,7 +70,7 @@ Uchrashuvga kirayotganda mikrofon va videoni o‘chirib kirish mumkin, keyin ker
 
 ## Level Marketing tajribasi: uchrashuvdan 10 daqiqa oldin tekshiring
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyihada qatnashganmiz. Reklamadan kelgan mijozga 30 daqiqa ichida javob berish bizning qoidamiz, chunki issiq qiziqish tez soviydi. Onlayn uchrashuv taklif qilsangiz ham xuddi shu narsa muhim.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyihada qatnashganmiz. Reklamadan kelgan mijozga 30 daqiqa ichida javob berish bizning qoidamiz, chunki issiq qiziqish tez soviydi. Onlayn uchrashuv taklif qilsangiz ham xuddi shu narsa muhim.
 
 Maslahatimiz: mijozga Zoom havolasini yuborganda unga ilovani oldindan o‘rnatishni yoki brauzerdan kirishni aytib qo‘ying. Uchrashuv boshida «dastur yuklanyapti» degan besh daqiqa birinchi taassurotni buzadi. O‘zingiz esa 10 daqiqa oldin mikrofon, kamera va internetni sinang, telefonni zaxira sifatida tayyor tuting.
 

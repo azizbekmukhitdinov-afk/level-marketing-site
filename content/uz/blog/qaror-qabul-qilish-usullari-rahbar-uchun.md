@@ -69,7 +69,7 @@ Qarorni cheksiz kechiktirish ham qarordir: imkoniyat yo‘qoladi. Har muhim qaro
 
 ## Level Marketing tajribasi: sinov raqami bahsni qisqartiradi
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha. Reklama bo‘yicha qarorda «menga yoqadi» bahsi ko‘p vaqt oladi, shuning uchun kichik sinov va o‘lchovni maslahat beramiz. Bizning reklama ishlanmalarimizda hook va video davomiyligi bo‘yicha qoidalar taxminan 3 000 ta o‘z videomizni o‘rganishdan chiqqan.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyiha. Reklama bo‘yicha qarorda «menga yoqadi» bahsi ko‘p vaqt oladi, shuning uchun kichik sinov va o‘lchovni maslahat beramiz. Bizning reklama ishlanmalarimizda hook va video davomiyligi bo‘yicha qoidalar taxminan 3 000 ta o‘z videomizni o‘rganishdan chiqqan.
 
 Auditoriya tanlovi ham raqamga muhtoj. Kabinetlarimizda asbob-uskuna do‘konida Toshkent auditoriyasi lidga 0,68 dollar, butun mamlakat 0,45 dollar chiqqan; tibbiyotda esa farq deyarli yo‘q. Demak, «hamma joyda Toshkent qimmatroq» degan umumiy qoida ham har sohada ishlamaydi.
 

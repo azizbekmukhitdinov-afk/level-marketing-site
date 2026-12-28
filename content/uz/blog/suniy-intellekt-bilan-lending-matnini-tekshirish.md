@@ -41,7 +41,7 @@ Tekshirishdan oldin sahifaning bitta maqsadini belgilang: qo‘ng‘iroq, forma 
 
 ## Level Marketing tajribasi: sahifadan oldin yo‘l
 
-Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyiha bajarilgan. Bizning 6 bosqichli jarayonimizda ishga tushirishdan keyin optimallashtirish bosqichi keladi: sahifani bir marta yozib qo‘ymaslik, raqamga qarab yaxshilash shundan.
+Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyiha bajarilgan. Bizning 6 bosqichli jarayonimizda ishga tushirishdan keyin optimallashtirish bosqichi keladi: sahifani bir marta yozib qo‘ymaslik, raqamga qarab yaxshilash shundan.
 
 Bitta amaliy eslatma: ba’zi sohalarda sahifa umuman birinchi vosita emas. Masalan, B2B va ishlab chiqarishda qo‘ng‘iroq tugmasi ko‘pincha formadan yaxshiroq ishlaydi. Ta’limda reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 1,59 dollar bo‘lib, bepul sinov darsi kabi birinchi qadam lidni bir necha barobar arzonlashtiradi. Bu Meta lid formasi ko‘rsatkichi, lending konversiyasi emas. Yana bir qoida: arizaga 30 daqiqa ichida javob beramiz. Shuning uchun sahifani tekshirganda ariza yuborilgandan keyin nima bo‘lishini ham sinang: kim ko‘radi, qancha vaqtda qo‘ng‘iroq qiladi. Sahifangizni birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

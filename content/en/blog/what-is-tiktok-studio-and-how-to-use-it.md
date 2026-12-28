@@ -42,7 +42,7 @@ We cover business account requirements separately in [TikTok for business](/en/b
 
 ## From Level Marketing's experience: numbers should end in a decision
 
-Level Marketing is a Tashkent agency: 3 years, 25+ specialists, more than 50 projects. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Studio analytics deserve the same reading: not "how many views", but where people leave.
+Level Marketing is a Tashkent agency: 3 years, 25+ specialists, more than 200 projects. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Studio analytics deserve the same reading: not "how many views", but where people leave.
 
 Across our Meta ad accounts, the average lead-form cost is $1.59 in education and $0.49 in medicine (Meta, not TikTok). We mention it only as a reminder that every niche has its own normal, so measure TikTok results on your own data. If you are unsure how to split budget between channels, [request a free audit](/en/request/).
 

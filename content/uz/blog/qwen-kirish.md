@@ -62,7 +62,7 @@ Rasmiy veb-manzillar chat.qwen.ai va qwen.ai. “Qwen Pro bepul” deb APK tarqa
 
 ## Level Marketing tajribasi: yangi chatni sinash qoidasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Har qanday yangi vositaga bitta savol foydali: u mijozga beriladigan javobni yaxshilaydimi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Har qanday yangi vositaga bitta savol foydali: u mijozga beriladigan javobni yaxshilaydimi.
 
 Amaliy qoida, agentlikning 6 qadamli ish mantiqidan: avval A nuqtani yozing. Masalan, mijoz savoliga javob hozir necha daqiqada tayyorlanadi va nechta xatosi bor. Keyin Qwen’ga o‘zingizning 10 ta haqiqiy, ammo shaxsiy ma’lumotsiz savolingizni bering va natijani shu o‘lchov bilan solishtiring. O‘zbekcha javobni ona tilida yozadigan xodim tekshirsin. Aks holda “zo‘r ko‘rindi” degan taassurotdan boshqa dalil qolmaydi.
 

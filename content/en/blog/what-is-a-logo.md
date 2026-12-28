@@ -52,7 +52,7 @@ The name itself matters when choosing a type. A long name of two or three words 
 
 ## From Level Marketing's experience: how a logo behaves in advertising
 
-We are an agency in Tashkent with more than 25 specialists in video, social media and targeting, and more than 50 projects behind us. We transcribed about 3,000 of our own ad videos and compared how they held attention in the first seconds and what a lead cost.
+We are an agency in Tashkent with more than 25 specialists in video, social media and targeting, and more than 200 projects behind us. We transcribed about 3,000 of our own ad videos and compared how they held attention in the first seconds and what a lead cost.
 
 Our advice follows from that: do not spend the opening of a video on a large logo. Show the customer's problem or the result first, then place the mark in a corner or at the end. We produce Reels in 48 hours, so editing runs much more smoothly when transparent and white versions of the logo are ready beforehand. Ask your designer to deliver those files with the main one.
 

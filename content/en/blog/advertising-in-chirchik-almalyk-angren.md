@@ -74,7 +74,7 @@ Add the word "Tashkent" too: comparisons such as "30 minutes from Tashkent" or "
 
 ## From Level Marketing's experience: lead cost near Tashkent
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, over 50 projects and more than $700,000 of ad budgets run in Meta accounts. The figures below are not about Chirchik, Almalyk or Angren; they are averages for Tashkent and for "regions" overall, taken from lead-form ads across our ad accounts. They are advertising numbers, not sales.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, over 200 projects and more than $700,000 of ad budgets run in Meta accounts. The figures below are not about Chirchik, Almalyk or Angren; they are averages for Tashkent and for "regions" overall, taken from lead-form ads across our ad accounts. They are advertising numbers, not sales.
 
 | Niche | Tashkent | Regions | Whole country |
 |---|---|---|---|

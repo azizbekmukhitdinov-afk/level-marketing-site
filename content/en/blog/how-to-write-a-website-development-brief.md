@@ -70,7 +70,7 @@ Split features into those required at launch and those you will add later. The f
 
 ## From Level Marketing's experience: the site has to deliver the lead
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind it. Our process starts with a brief and a written starting point, and the strategy stage then compares plan with actual results. The same order helps with a website brief: first record how many enquiries you get today and where they come from, then describe what you expect the site to change.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind it. Our process starts with a brief and a written starting point, and the strategy stage then compares plan with actual results. The same order helps with a website brief: first record how many enquiries you get today and where they come from, then describe what you expect the site to change.
 
 We hold ourselves to replying to a lead within 30 minutes. So our advice is not to write "the form works" in the brief. Write whose phone the enquiry reaches, how quickly and with which label. An unanswered enquiry wastes the money spent on the website as well. Before development starts you can [request a free audit](/en/request/) to see where customers drop off now.
 

@@ -59,7 +59,7 @@ For a fuller rival review use [Competitor analysis table template with a filled 
 
 ## From Level Marketing's experience: read price with the offer
 
-Level Marketing is a marketing agency in Tashkent, three years old, trusted by more than 30 brands, with over 50 projects. Across our ad accounts the average lead-form lead for electronics and tool shops costs $0.39; with instalments in the offer the lead cost ranges from $0.16 to $0.47. For tool shops a Tashkent audience costs $0.68 and a nationwide one $0.45.
+Level Marketing is a marketing agency in Tashkent, three years old, trusted by more than 30 brands, with over 200 projects. Across our ad accounts the average lead-form lead for electronics and tool shops costs $0.39; with instalments in the offer the lead cost ranges from $0.16 to $0.47. For tool shops a Tashkent audience costs $0.68 and a nationwide one $0.45.
 
 Our advice: if a rival is cheaper, do not cut the price at once; compare instalments, delivery and warranty first. These are advertising enquiries, not sales. To review your offer together, [request a free audit](/en/request/). A wholesale tools example is on the [TEH case](/en/blog/case-teh-power-tools/) page.
 

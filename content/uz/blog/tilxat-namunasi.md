@@ -47,7 +47,7 @@ Imkon bo‘lsa tilxatni oluvchining o‘zi qo‘lda yozsin: keyin imzo haqida to
 
 ## Level Marketing tajribasi: kelishuvni yozib qo‘yish odati
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyihada ishlaganmiz. Biz huquqiy maslahat bermaymiz. Lekin ishimizdan bir odatni tavsiya qilamiz: har bir kelishuvning natijasi va muddati yozib qo‘yilsin. Bizning 6 bosqichli jarayonimizda brifdan hisobotgacha reja va fakt taqqoslanadi, oylik hisobot mijoz ofisida shaxsan taqdim etiladi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyihada ishlaganmiz. Biz huquqiy maslahat bermaymiz. Lekin ishimizdan bir odatni tavsiya qilamiz: har bir kelishuvning natijasi va muddati yozib qo‘yilsin. Bizning 6 bosqichli jarayonimizda brifdan hisobotgacha reja va fakt taqqoslanadi, oylik hisobot mijoz ofisida shaxsan taqdim etiladi.
 
 Tadbirkor uchun amaliy maslahat: hamkordan yoki mijozdan naqd pul olsangiz yoki bersangiz, shu kuniyoq qog‘ozga tushiring va nusxasini saqlang. Keyin eslab o‘tirishdan ko‘ra hozir ikki daqiqa sarflang. Marketing xarajatlaringizni ham shunday tartibga solishni istasangiz, [bepul auditga yoziling](/ariza/).
 

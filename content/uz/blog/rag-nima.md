@@ -39,7 +39,7 @@ Ko‘p kichik bizneslar uchun avval RAG yoki oddiy yuklangan fayl sinab ko‘ril
 
 ## Level Marketing tajribasi: bilim bazasi mijoz savolidan boshlanadi
 
-Level Marketing Toshkentda ishlaydigan marketing agentligi: 30 dan ortiq brend bilan hamkorlik va 50 dan ortiq loyiha. Biz har bir mijoz uchun brif va boshlang‘ich nuqtani aniqlashdan boshlaymiz, keyin strategiyaga o‘tamiz. Bilim bazasi qurishda ham shu tartibni maslahat beramiz: avval texnologiya emas, mijozlar aslida nima so‘rayotganini yig‘ing.
+Level Marketing Toshkentda ishlaydigan marketing agentligi: 30 dan ortiq brend bilan hamkorlik va 200 dan ortiq loyiha. Biz har bir mijoz uchun brif va boshlang‘ich nuqtani aniqlashdan boshlaymiz, keyin strategiyaga o‘tamiz. Bilim bazasi qurishda ham shu tartibni maslahat beramiz: avval texnologiya emas, mijozlar aslida nima so‘rayotganini yig‘ing.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda $1,59, klinikalarda $0,49. Har bir lid narx, manzil, jadval haqida so‘raydi; javob eskirgan hujjatdan olinsa, pulga kelgan qiziqish so‘nadi. Shu sabab bazada har bir hujjatning egasi va yangilanish sanasi bo‘lsin, narx o‘zgarsa, u o‘sha kuni bazaga kirsin. Lidga javob tezligi ham muhim: biz 30 daqiqalik standartga tayanamiz.
 

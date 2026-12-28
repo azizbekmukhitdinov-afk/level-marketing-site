@@ -94,7 +94,7 @@ Important: this is time saved, not cash. It turns into money only if you spend t
 
 ## From Level Marketing's experience: advertising B2B producers and working with AI
 
-Level Marketing is a marketing agency in Tashkent, three years old: more than 25 specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We work with producers: our portfolio has more than 10 B2B and production projects.
+Level Marketing is a marketing agency in Tashkent, three years old: more than 25 specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. We work with producers: our portfolio has more than 10 B2B and production projects.
 
 Averages across our ad accounts (lead-form ads, all periods up to November 2026):
 

@@ -55,7 +55,7 @@ Bu yerda eng katta xavf — matnni dizayndan keyin yozish: maket matnga mos kelm
 
 ## Level Marketing tajribasi: rejali va moslashuvchan qism
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi: 25 dan ortiq mutaxassis, 50 dan ko‘p loyiha. Mijoz bilan ishimiz olti bosqichda boradi: A nuqta, strategiya, kontent, ishga tushirish, optimizatsiya, hisobot va B nuqta. Boshlanish ketma-ket: strategiyasiz kontent yozilmaydi. Ammo optimizatsiya bosqichi takrorlanadi — raqamga qarab o‘zgartiriladi. Ya’ni marketing loyihasi sof Waterfall emas.
+Level Marketing Toshkentda 3 yildan beri ishlaydi: 25 dan ortiq mutaxassis, 200 dan ko‘p loyiha. Mijoz bilan ishimiz olti bosqichda boradi: A nuqta, strategiya, kontent, ishga tushirish, optimizatsiya, hisobot va B nuqta. Boshlanish ketma-ket: strategiyasiz kontent yozilmaydi. Ammo optimizatsiya bosqichi takrorlanadi — raqamga qarab o‘zgartiriladi. Ya’ni marketing loyihasi sof Waterfall emas.
 
 Amaliy maslahat: brif va sayt tuzilmasini bir marta tasdiqlang, reklama kreativlarini esa sinov asosida o‘zgartirib boring. Biz 3 000 ga yaqin o‘z videomizni solishtirib, hook va davomiylik bo‘yicha qoidalarimizni shu natijalardan olganmiz — bunday o‘rganish bosqichlar oldindan qotib qolsa, mumkin bo‘lmaydi.
 

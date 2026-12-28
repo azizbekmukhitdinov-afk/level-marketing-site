@@ -78,7 +78,7 @@ Publish client photos, reviews and videos only with written or chat consent: the
 
 ## From Level Marketing's experience: what should stand behind the plan
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, 30+ brands working with us and more than $700 000 of ad budgets managed across 50+ projects. The practical content lessons apply to a massage therapist too.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, 30+ brands working with us and more than $700 000 of ad budgets managed across 200+ projects. The practical content lessons apply to a massage therapist too.
 
 We transcribed about 3 000 of our own ad videos and compared hold rate, hooks and lead cost; our hook and length rules come from there. For a massage therapist it means:
 

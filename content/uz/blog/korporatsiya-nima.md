@@ -60,7 +60,7 @@ Agar bitim 60 000 000 so‘m, foyda ulushi 25 foiz bo‘lsa, taxminiy yalpi foyd
 
 ## Level Marketing tajribasi: korporativ va B2B mijozlar
 
-Toshkentda 3 yildan beri ishlaydigan agentligimiz 50 dan ortiq loyihada qatnashgan. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarish yo‘nalishida lead-forma arizasi o‘rtacha $1,89 ga tushgan: viloyatlarda $1,33, Toshkentda $2,18. Bu reklama raqamlari, sotuv natijasi emas. Amaliy qoidamiz: B2B da ko‘pincha forma emas, qo‘ng‘iroq tugmasi yaxshiroq ishlaydi.
+Toshkentda 3 yildan beri ishlaydigan agentligimiz 200 dan ortiq loyihada qatnashgan. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarish yo‘nalishida lead-forma arizasi o‘rtacha $1,89 ga tushgan: viloyatlarda $1,33, Toshkentda $2,18. Bu reklama raqamlari, sotuv natijasi emas. Amaliy qoidamiz: B2B da ko‘pincha forma emas, qo‘ng‘iroq tugmasi yaxshiroq ishlaydi.
 
 Korporativ xaridor tez qaror qilmaydi, shuning uchun arizaga 30 daqiqa ichida javob berib, keyin uni kuzatib borish muhim. Ulgurji savdo misoli sifatida [TEH keysi](/blog/keys-teh-elektr-asboblar/)ni ko‘ring. Korporativ mijozlar uchun reklamangizni [bepul auditda](/ariza/) tahlil qilamiz.
 

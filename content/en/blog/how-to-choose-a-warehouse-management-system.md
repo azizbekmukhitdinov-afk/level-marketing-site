@@ -51,7 +51,7 @@ With a 20,000,000 soum implementation, payback is 20,000,000 / 4,360,000 ≈ 4.6
 
 ## From Level Marketing's experience: process first, software second
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. Our advice from that: software helps only when it solves a specific repeated problem.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. Our advice from that: software helps only when it solves a specific repeated problem.
 
 Across our ad accounts the average lead costs 0.39 dollars for electronics and tool shops and 1.89 dollars in B2B and manufacturing. More enquiries mean more order mistakes, so check warehouse readiness before raising ad spend. See the [iComfort case](/en/blog/case-icomfort/). To review the sales process together, [request a free audit](/en/request/). Noting the product code on each enquiry also shows which data you really need from the system.
 

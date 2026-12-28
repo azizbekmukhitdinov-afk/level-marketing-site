@@ -71,7 +71,7 @@ To measure the result: turn noise cancelling on and for 4 weeks mark "asked to r
 
 ## From Level Marketing's experience: the lead is there, call quality decides
 
-We are a marketing agency in Tashkent: 3 years in business, more than 50 projects and more than $700,000 of Meta ad budgets managed. The team has 25+ specialists.
+We are a marketing agency in Tashkent: 3 years in business, more than 200 projects and more than $700,000 of Meta ad budgets managed. The team has 25+ specialists.
 
 Ads bring a lead; the next step is the manager's call. Averages across our ad accounts (lead-form ads, up to November 2026; these are ad numbers, not sales):
 

@@ -55,7 +55,7 @@ Repetition matters more than count: resolve a hard problem without hints three d
 
 ## From Level Marketing's experience: practise and measure
 
-Level Marketing is a marketing agency in Tashkent with 3 years of work, more than 25 specialists and over 50 projects. We studied about 3,000 of our own ad videos, comparing attention at the start, watch time and lead cost. That built a habit of working with numbers rather than opinions.
+Level Marketing is a marketing agency in Tashkent with 3 years of work, more than 25 specialists and over 200 projects. We studied about 3,000 of our own ad videos, comparing attention at the start, watch time and lead cost. That built a habit of working with numbers rather than opinions.
 
 We advise the same for coding: record not only how many problems you solved but which type trips you up. Review the notes weekly and pick next week's topic from them. If you hire a developer or ad specialist, one test task with clear criteria also makes interviews easier. To see in numbers where your advertising is stuck, [request a free audit](/en/request/).
 

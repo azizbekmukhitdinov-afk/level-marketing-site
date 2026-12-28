@@ -75,7 +75,7 @@ Zaxira uzilib qolmasligi uchun [qayta buyurtma nuqtasini](/blog/tovar-zaxirasini
 
 ## Level Marketing tajribasi: assortimentni reklamada ko‘rsatish
 
-Biz 3 yildan beri Toshkentda marketing agentligi sifatida ishlaymiz, 50 dan ortiq loyiha qildik. Keng assortiment reklamada ko‘pincha muammo bo‘ladi: bitta e’londa hamma narsani sig‘dirib bo‘lmaydi. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi nishaga qarab keskin farq qiladi:
+Biz 3 yildan beri Toshkentda marketing agentligi sifatida ishlaymiz, 200 dan ortiq loyiha qildik. Keng assortiment reklamada ko‘pincha muammo bo‘ladi: bitta e’londa hamma narsani sig‘dirib bo‘lmaydi. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi nishaga qarab keskin farq qiladi:
 
 | Nisha | O‘rtacha lid narxi |
 |---|---|

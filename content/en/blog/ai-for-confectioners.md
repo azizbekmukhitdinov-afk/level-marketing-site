@@ -98,7 +98,7 @@ AI built the table, but you check the total by hand: AI sometimes forgets the ga
 
 ## From Level Marketing's experience: food and made-to-order businesses
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 50 projects, and over $700,000 of ad budgets managed in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 200 projects, and over $700,000 of ad budgets managed in Meta ad accounts.
 
 We have worked with more than 10 restaurant, food and hotel businesses. We do not quote a reliable average lead cost for this niche, because here the customer's path starts not with a form but with Direct and a phone call. The rule is the same everywhere: people choose by the first reply. So we keep a standing rule to answer an enquiry within 30 minutes, and for a confectioner that means "reply in Direct within the first 30 minutes". AI helps here: once a reply template exists, you can answer an order without putting the dough down.
 

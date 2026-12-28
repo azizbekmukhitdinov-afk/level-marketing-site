@@ -50,7 +50,7 @@ Growth slowed sharply in year three, a possible sign of maturity. A single seaso
 
 ## From Level Marketing's experience: watch lead cost over time
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects. Across our ad accounts the average lead-form lead costs $1.59 in education, $1.89 in B2B and production and $4.39 in furniture and interiors. The gap reflects product type and how hard the buying decision is.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects. Across our ad accounts the average lead-form lead costs $1.59 in education, $1.89 in B2B and production and $4.39 in furniture and interiors. The gap reflects product type and how hard the buying decision is.
 
 For the life cycle, we advise watching how lead cost changes rather than the number alone. Explaining a new product can be expensive, while a mature one tires the same audience. So prepare separate creatives and offers for each stage. These are advertising enquiries, not sales. To judge your product's stage together, [request a free audit](/en/request/). Keep two monthly figures side by side: the cost per enquiry and the share of enquiries that reach a sales conversation. If the first rises while the second falls, change the message or the audience.
 

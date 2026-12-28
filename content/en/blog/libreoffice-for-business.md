@@ -70,7 +70,7 @@ Calc sheet for numbers, Impress for three summary slides, export both to PDF and
 
 ## From Level Marketing's experience: files that clients actually open
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists and more than 50 projects behind us. Our monthly report is presented in person in the client's office. Make sure the files you send to clients open on any computer and print cleanly.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists and more than 200 projects behind us. Our monthly report is presented in person in the client's office. Make sure the files you send to clients open on any computer and print cleanly.
 
 Turn that into a rule for your own files: whatever leaves the company, whether a price offer, a report or a contract draft, goes out as PDF. Keep editable files (.docx, .xlsx, .odt, .ods) inside the team. Then the question "which program did the sender use" stops mattering to the customer.
 

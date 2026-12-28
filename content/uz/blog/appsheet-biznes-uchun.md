@@ -67,7 +67,7 @@ Qoida: har bir ssenariyda jadvalning birinchi ustuni noyob ID bo‘lsin, aks hol
 
 ## Level Marketing tajribasi: dala buyurtmasi va ariza bir jadvalda
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 30+ brend, 50 dan ortiq loyiha. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha: B2B va ishlab chiqarish nishasida lead-forma arizasi ≈ $1,89 turadi (viloyatlarda $1,33, Toshkentda $2,18). B2B’da ariza narxi arzon emas, shuning uchun har bir ariza yo‘qolmasligi kerak.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 30+ brend, 200 dan ortiq loyiha. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha: B2B va ishlab chiqarish nishasida lead-forma arizasi ≈ $1,89 turadi (viloyatlarda $1,33, Toshkentda $2,18). B2B’da ariza narxi arzon emas, shuning uchun har bir ariza yo‘qolmasligi kerak.
 
 Shu yerda AppSheet’ning o‘rni bor. Savdo vakili dalada olgan buyurtma ham, reklamadan kelgan ariza ham bitta jadvalga tushsa, rahbar kim qayerda qolganini ko‘radi. Qoidamiz: arizaga 30 daqiqa ichida javob berilsin, buning uchun jadvalda «qabul qilingan vaqt» va «birinchi javob vaqti» ustunlarini qo‘shing. Ular farqi 30 daqiqadan oshgan qatorlarni qizil rang bilan belgilang.
 

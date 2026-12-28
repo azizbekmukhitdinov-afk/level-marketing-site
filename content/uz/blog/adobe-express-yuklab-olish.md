@@ -55,7 +55,7 @@ Safari va Firefox PWA o‘rnatishni qo‘llamaydi, Mac’da ham Chrome yoki Edge
 
 ## Level Marketing tajribasi: rasm chiroyli bo‘lishi yetmaydi
 
-Toshkentdagi Level Marketing agentligida 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha bajarilgan. O‘zimizning 3 000 ga yaqin reklama videomizni ko‘rib chiqib, matn va birinchi soniyalarga e’tibor berishni o‘rgandik.
+Toshkentdagi Level Marketing agentligida 25 dan ortiq mutaxassis bor, 200 dan ortiq loyiha bajarilgan. O‘zimizning 3 000 ga yaqin reklama videomizni ko‘rib chiqib, matn va birinchi soniyalarga e’tibor berishni o‘rgandik.
 
 Shuning uchun shablon tanlaganda bezakdan oldin uch narsani tekshiring: taklif bir qarashda o‘qiladimi, narx yoki shart ko‘rinadimi, mijoz keyin nima qilishi aytilganmi. Telefonda kichraytirib ko‘ring, o‘qilmasa, matnni qisqartiring. Bir xil dizaynni har hafta takrorlashdan ko‘ra, ikki variant qo‘yib, qaysi biri ariza berayotganini solishtiring. Ikki-uch kishilik jamoada kim maket tayyorlashi, kim narx va sanani tekshirishi va tayyor fayl qayerda turishini yozib qo‘ying. Ish jarayoni tartibsiz bo‘lsa, [bepul auditga ariza qoldiring](/ariza/).
 

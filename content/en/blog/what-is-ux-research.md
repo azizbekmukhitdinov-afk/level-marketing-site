@@ -69,7 +69,7 @@ Fix first what happens often and blocks requests.
 
 ## From Level Marketing's experience: start with calls
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call.
 
 Our advice: do not limit UX research to the website. Listen to sales conversations, because what customers ask twice is often missing on the page. In education, lead-form leads across our ad accounts averaged about $1.59, and a free first step such as a trial lesson or master class made leads several times cheaper. Test that on your page as a hypothesis and judge it by your own numbers. If a manager notes each caller's main question in one line, a month gives ready research material.
 

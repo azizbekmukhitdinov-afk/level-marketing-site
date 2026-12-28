@@ -54,7 +54,7 @@ Keep payments documented: with a sole trader or self-employed creator, bank tran
 
 ## From Level Marketing's experience: write down how results are measured
 
-Level Marketing is a marketing agency in Tashkent that has handled more than 50 projects and over $700,000 of ad budgets. Our Reels are produced in 48 hours and leads get a reply within 30 minutes. With creators, we likewise advise fixing two things in writing: when the video will be ready and who answers the questions under it, and how fast.
+Level Marketing is a marketing agency in Tashkent that has handled more than 200 projects and over $700,000 of ad budgets. Our Reels are produced in 48 hours and leads get a reply within 30 minutes. With creators, we likewise advise fixing two things in writing: when the video will be ready and who answers the questions under it, and how fast.
 
 We transcribed about 3,000 of our own ad videos and compared how well openings held viewers against lead cost. So agree the first line of the script separately. Our personal brand work is described in [personal brand cases](/en/blog/case-personal-brand/), and for your own task you can [request a free audit](/en/request/).
 

@@ -80,7 +80,7 @@ Level Marketing — Toshkentdagi 3 yoshli agentlik, jamoada 25+ mutaxassis (targ
 
 Yakka fotograf uchun amaliy tartib: bir sessiyadan bitta Reels emas, uchta qisqa video chiqaring: jarayon kadrlari, tayyor natija va mijozning ruxsat bilan reaksiyasi. Bitta suratga olish kuni materialni bir necha haftaga yetkazadi. Reels uzunligini ham o‘lchang: g‘oya bitta fikrni ochib bergach, videoni cho‘zmang, chunki oxirigacha qaramagan tomoshabin yozilish tugmasigacha yetib bormaydi. Kamida oyiga bir marta o‘z Reels’laringizni ochib, qaysi hook tomoshabinni ushlab qolganini ko‘ring va o‘sha shaklni takrorlang.
 
-Agentlik sifatida 50 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjetini boshqarganimiz ham shuni ko‘rsatdi: kontent tizimli bo‘lsa, natija tasodifiy bo‘lmaydi. Fotograf uchun tizim oddiy: oyiga bir marta g‘oyalar jadvalidan 8–10 ta tanlang, bir kunda suratga oling, hafta davomida joylang.
+Agentlik sifatida 200 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjetini boshqarganimiz ham shuni ko‘rsatdi: kontent tizimli bo‘lsa, natija tasodifiy bo‘lmaydi. Fotograf uchun tizim oddiy: oyiga bir marta g‘oyalar jadvalidan 8–10 ta tanlang, bir kunda suratga oling, hafta davomida joylang.
 
 Reels sizga sessiya olib kelyaptimi, buni auditda ko‘rib beramiz: [bepul audit uchun ariza](/ariza/).
 

@@ -58,7 +58,7 @@ Do not mix stock cars and orders: stock brings quick decisions, an order brings 
 
 ## From Level Marketing's experience: what big-ticket ads taught us
 
-We are a 3-year-old marketing agency in Tashkent with 25+ specialists (target, SMM, video, analytics), 30+ brands and more than 50 projects, and over $700,000 of ad budget managed in Meta ad accounts. We do not quote an average lead cost for car dealerships: we have no reliable number for this niche, and borrowing a neighbouring niche's figure would be dishonest. Our process and rules, however, are the same everywhere.
+We are a 3-year-old marketing agency in Tashkent with 25+ specialists (target, SMM, video, analytics), 30+ brands and more than 200 projects, and over $700,000 of ad budget managed in Meta ad accounts. We do not quote an average lead cost for car dealerships: we have no reliable number for this niche, and borrowing a neighbouring niche's figure would be dishonest. Our process and rules, however, are the same everywhere.
 
 Rule one: ads are half of the process. We require a reply to every enquiry within 30 minutes, because on a large purchase the buyer writes to 3–4 showrooms at once and the first to answer leads the conversation. Rule two: we run our own CRM where an AI assistant checks the quality of sales calls and reminds the team about leads nobody called; a showroom needs the same "no lead without a call" order.
 

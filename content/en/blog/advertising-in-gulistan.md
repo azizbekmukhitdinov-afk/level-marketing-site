@@ -80,7 +80,7 @@ The ad account may show an audience of tens of thousands for Gulistan, but real 
 
 ## From Level Marketing's experience: lead cost in regional centres
 
-We are a marketing agency in Tashkent: 3 years in business, more than 25 specialists (ads, SMM, video, analytics), over 50 projects and more than $700,000 of ad budgets managed in Meta accounts. The figures below are not about Gulistan; they describe "regions" as a whole, and they are averages of lead-form ads across our ad accounts — advertising numbers, not sales.
+We are a marketing agency in Tashkent: 3 years in business, more than 25 specialists (ads, SMM, video, analytics), over 200 projects and more than $700,000 of ad budgets managed in Meta accounts. The figures below are not about Gulistan; they describe "regions" as a whole, and they are averages of lead-form ads across our ad accounts — advertising numbers, not sales.
 
 | Direction | Tashkent | Regions |
 |---|---|---|

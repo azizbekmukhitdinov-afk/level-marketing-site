@@ -47,7 +47,7 @@ Jadvalda chiziqcha chegirma marjaga teng bo‘lganini bildiradi. Excel da: A ust
 
 ## Level Marketing tajribasi: chegirmani reklama bilan birga hisoblang
 
-Level Marketing — 3 yildan beri ishlayotgan Toshkent marketing agentligi; 50 dan ortiq loyihada qatnashganmiz. Chegirma e’lon qilinganda reklama ham odatda kuchayadi, shuning uchun hisobga ikkalasini birga qo‘yishni maslahat beramiz: reklama sarfini sotuvlar soniga bo‘lib, birlik marjasidan ayiring.
+Level Marketing — 3 yildan beri ishlayotgan Toshkent marketing agentligi; 200 dan ortiq loyihada qatnashganmiz. Chegirma e’lon qilinganda reklama ham odatda kuchayadi, shuning uchun hisobga ikkalasini birga qo‘yishni maslahat beramiz: reklama sarfini sotuvlar soniga bo‘lib, birlik marjasidan ayiring.
 
 Aksiya muvaffaqiyatini arizalar soni bilan o‘lchamang. Kabinetlarimizda muddatli to‘lovli elektronika va asbob-uskuna do‘konlarida ariza narxi $0,16 dan $0,47 gacha oralig‘ida bo‘lgan, o‘rtachasi $0,39; bu sotuv emas. Aksiyadan keyingi sotuv va marjani yozib boring. Reja uchun [bepul audit](/ariza/) oling.
 

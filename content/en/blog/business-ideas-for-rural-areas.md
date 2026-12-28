@@ -47,7 +47,7 @@ Test the plan at three prices: good, average and bad. If a bunch falls to 3,500 
 
 ## From Level Marketing's experience: finding customers outside the capital
 
-Level Marketing has worked in Tashkent for three years and taken part in more than 50 projects. Across our ad accounts, a manufacturing and B2B lead cost $1.33 in the regions and $2.18 in Tashkent. In construction and real estate the picture differs: $1.29 country-wide and $2.75 in the regions. So there is no rule that the regions are always cheaper; the niche decides.
+Level Marketing has worked in Tashkent for three years and taken part in more than 200 projects. Across our ad accounts, a manufacturing and B2B lead cost $1.33 in the regions and $2.18 in Tashkent. In construction and real estate the picture differs: $1.29 country-wide and $2.75 in the regions. So there is no rule that the regions are always cheaper; the niche decides.
 
 We advise a rural entrepreneur to agree directly with the market, teahouse, shops and wedding halls first and add advertising later. If you need wholesale buyers, note that for B2B a call button often works better than a form. Answer calls straight away and send price, volume and delivery day in one message. Before launching ads you can check your numbers in a [free audit](/en/request/).
 

@@ -90,7 +90,7 @@ Matn tekshirish uchun alohida vosita turlari bor: [Imlo tekshirish uchun neyrose
 
 ## Level Marketing tajribasi: mijozga o‘zbekcha javob berish
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend, 50 dan ortiq loyiha. Quyida faqat o‘z raqamlarimiz va ulardan chiqadigan qoidalar.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend, 200 dan ortiq loyiha. Quyida faqat o‘z raqamlarimiz va ulardan chiqadigan qoidalar.
 
 Birinchi fakt: lidga javob muddati — 30 daqiqa. Ikkinchi fakt: reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lead-forma reklamalari, 2026-yil noyabrgacha) ta’limda ariza narxi Toshkentda 1,27 dollar, viloyatlarda 2,13 dollar, umumiy o‘rtacha 1,59 dollar. Bu sotuv emas, reklama ko‘rsatkichi. Uchinchi fakt: Reels’ni 48 soat ichida ishlab chiqaramiz.
 

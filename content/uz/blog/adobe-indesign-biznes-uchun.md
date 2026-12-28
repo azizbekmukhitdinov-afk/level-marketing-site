@@ -93,7 +93,7 @@ Qo‘shimcha o‘qing: [Adobe Illustrator](/blog/adobe-illustrator-biznes-uchun/
 
 ## Level Marketing tajribasi: katalog va bosma — dizaynerga to‘g‘ri topshiriq
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; asoschimiz marketingda 6 yil. Jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 30 dan ortiq brend bilan ishlaymiz, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; asoschimiz marketingda 6 yil. Jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 30 dan ortiq brend bilan ishlaymiz, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz.
 
 Bosma katalog marketing zanjirining bir halqasi, shuning uchun uni amaliyotchi qoidalari bilan tayyorlang:
 

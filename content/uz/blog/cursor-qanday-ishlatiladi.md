@@ -93,7 +93,7 @@ Natija buzilsa, ikki yo‘l bor. Avvalgi xabar ustidagi **Restore Checkpoint** f
 
 ## Level Marketing tajribasi: kalkulyator emas, ariza muhim
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qilganmiz. O‘z CRM’imizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan AI yordamchi bor, shuning uchun AI vositasiga munosabatimiz amaliy: u jarayonning bir bo‘lagi, jarayonning o‘zi emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 200 dan ortiq loyiha qilganmiz. O‘z CRM’imizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan AI yordamchi bor, shuning uchun AI vositasiga munosabatimiz amaliy: u jarayonning bir bo‘lagi, jarayonning o‘zi emas.
 
 Yuqoridagi misolga aynan mos raqam bor. Meta reklama kabinetlarimizda mebel va interyer yo‘nalishi bo‘yicha lid-forma orqali bitta ariza o‘rtacha $4,39 turgan. Markaziy bankning 24-dekabr kursida bu taxminan 53 000 so‘m. Demak, yangi sahifadagi forma xato ishlab, 10 ta arizani yo‘qotsa, qariyb 530 000 so‘mlik reklama behuda ketadi. Bu reklama ko‘rsatkichi, sotuv emas, lekin tekshiruvga yarim soat ajratishga yetarli sabab.
 

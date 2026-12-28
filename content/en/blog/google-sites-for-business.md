@@ -112,7 +112,7 @@ Signals to move: (1) you run ads and must change and test the page quickly; (2) 
 
 ## From Level Marketing's experience: the enquiry path matters more than the site type
 
-Level Marketing is a marketing agency in Tashkent: we have worked for 3 years and managed ad budgets of more than $700 000 across 50+ projects. When choosing a site, our main observation is that it is not the builder that decides but the path by which the customer contacts you.
+Level Marketing is a marketing agency in Tashkent: we have worked for 3 years and managed ad budgets of more than $700 000 across 200+ projects. When choosing a site, our main observation is that it is not the builder that decides but the path by which the customer contacts you.
 
 Across our ad accounts, on average (lead-form ads, to November 2026), in B2B and production we have more than 10 projects and a lead costs about $1.89: $1.33 in the regions and $2.18 in Tashkent. These are ad numbers, not sales. In B2B a call button often works better than a form: the buyer asks for a wholesale price and wants to talk at once.
 

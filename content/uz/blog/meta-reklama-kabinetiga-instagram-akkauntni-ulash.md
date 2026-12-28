@@ -42,7 +42,7 @@ Interfeys nomlari vaqt o‘tishi bilan o‘zgaradi: farq ko‘rsangiz, yordam ma
 
 ## Level Marketing tajribasi: aktivlar kimda qolishi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi, jamoada 25 dan ortiq mutaxassis bor. Oylik hisobotni mijozning ofisida shaxsan taqdim etamiz va 50 dan ortiq loyihada qatnashganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, jamoada 25 dan ortiq mutaxassis bor. Oylik hisobotni mijozning ofisida shaxsan taqdim etamiz va 200 dan ortiq loyihada qatnashganmiz.
 
 Shu mavzuda maslahatimiz: ulashni boshlashdan oldin bitta varaqqa yozib oling — Instagram profili kimning emaili va telefoniga ro‘yxatdan o‘tgan, biznes portfeli kim nomida, to‘lov kartasi kimniki. Akkaunt, sahifa va kabinet biznesning o‘ziga tegishli bo‘lsin, pudratchiga esa hamkor sifatida ruxsat bering. Parolni chatda yubormang. Shunda ijrochi almashganda reklama tarixi va auditoriyalar sizda qoladi. Kabinet tuzilmasini birga tekshirish uchun [bepul audit](/ariza/) so‘rang.
 

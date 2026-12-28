@@ -57,7 +57,7 @@ Arizani ro‘yxatdan o‘tkazing va qabul belgisini oling. Sud arizasi uchun yur
 
 ## Level Marketing tajribasi: nizoni erta ushlash
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va 50 dan ortiq loyiha qilganmiz. Har oy natijani mijoz ofisida shaxsan ko‘rsatish odatimiz bor. Shu tajribadan maslahat: jamoada ham muntazam, yakka suhbatlar bo‘lsa, norozilik ariza darajasiga yetmaydi.
+Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va 200 dan ortiq loyiha qilganmiz. Har oy natijani mijoz ofisida shaxsan ko‘rsatish odatimiz bor. Shu tajribadan maslahat: jamoada ham muntazam, yakka suhbatlar bo‘lsa, norozilik ariza darajasiga yetmaydi.
 
 Har suhbatdan keyin kelishilgan vazifani yozib qo‘ying: ish haqi, mukofot mezoni va muddatni so‘z bilan emas, matn bilan. Jamoa va sotuv jarayonini bepul auditda ko‘rib chiqamiz: [ariza qoldiring](/ariza/). Huquqiy pozitsiyani albatta yurist bilan tuzing. [Jamoadagi nizolar](/blog/jamoadagi-nizolar/) maqolasi rahbar uchun yordam beradi.
 

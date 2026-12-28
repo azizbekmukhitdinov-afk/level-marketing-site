@@ -63,7 +63,7 @@ On a free plan, Uzbek quality may be lower than Russian or English: check spelli
 
 ## From Level Marketing's experience: the "free first step" rule
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects and over $700,000 of ad budgets managed. From that we draw two conclusions about free AI.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 200 projects and over $700,000 of ad budgets managed. From that we draw two conclusions about free AI.
 
 First, a free plan works on the same logic as a free first step in advertising. In education, across our ad accounts a lead costs $1.59 on average, and a free first step (a trial lesson, a master class) makes leads several times cheaper. Services offer free plans for the same reason: they are for trying, not for running a business. The rule: test the task on the free plan, and if the result works and repeats every week, start calculating a paid one.
 

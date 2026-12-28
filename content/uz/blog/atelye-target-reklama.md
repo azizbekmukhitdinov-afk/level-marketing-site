@@ -76,7 +76,7 @@ Chegirma o‘rniga «xizmat qo‘shimchasi» (bepul o‘lchov, bepul dazmollash)
 
 ## Level Marketing tajribasi: kiyim sohasida reklamani nimadan boshlash kerak
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi. 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan. Kiyim, bolalar tovarlari va zargarlik sohasida biz 5 dan ortiq loyiha bilan ishlaganmiz; atelyening o‘zi uchun alohida raqam keltirmaymiz, chunki ishonchli statistika yo‘q.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi. 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan. Kiyim, bolalar tovarlari va zargarlik sohasida biz 5 dan ortiq loyiha bilan ishlaganmiz; atelyening o‘zi uchun alohida raqam keltirmaymiz, chunki ishonchli statistika yo‘q.
 
 Bu tajribadan reklamachiga kelib chiqadigan qoidalar:
 

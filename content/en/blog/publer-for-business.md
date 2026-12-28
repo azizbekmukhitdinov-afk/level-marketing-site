@@ -88,7 +88,7 @@ Keep medical promises and guaranteed outcomes out of the text; this niche needs 
 
 ## From Level Marketing's experience: bulk planning and reply control
 
-More than 30 brands trust us and we have delivered more than 50 projects; the agency in Tashkent is 3 years old and founder Aziz Mukhitdinov has 6 years in marketing. The main lesson from that many projects: a publishing plan is the beginning of the work, not the end.
+More than 30 brands trust us and we have delivered more than 200 projects; the agency in Tashkent is 3 years old and founder Aziz Mukhitdinov has 6 years in marketing. The main lesson from that many projects: a publishing plan is the beginning of the work, not the end.
 
 Our process has 6 steps: brief and point A, a strategy comparing plan with actual, content, launch, optimisation, and a report (point B). In the content step the easiest job is building a month's table, so bulk upload in a scheduler such as Publer speeds up exactly that part. But every row should carry one question: which action does this post ask for, and from whom? A post without an action is mere presence.
 

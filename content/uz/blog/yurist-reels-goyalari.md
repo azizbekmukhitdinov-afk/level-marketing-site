@@ -76,7 +76,7 @@ Kvadrat qavsdagi joylarga o‘zingiz tekshirgan, sanasi aniq javobni qo‘ying; 
 
 ## Level Marketing tajribasi: yuridik xizmat uchun video va ariza
 
-Yuridik, buxgalteriya va biznes xizmatlari sohasida biz 5 dan ortiq loyiha bilan ishlaganmiz. Level Marketing — Toshkentdagi marketing agentligi, 3 yil bozorda, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz.
+Yuridik, buxgalteriya va biznes xizmatlari sohasida biz 5 dan ortiq loyiha bilan ishlaganmiz. Level Marketing — Toshkentdagi marketing agentligi, 3 yil bozorda, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz.
 
 Yurist videosiga tegishli amaliy xulosalar:
 

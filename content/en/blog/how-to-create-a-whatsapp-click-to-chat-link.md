@@ -40,7 +40,7 @@ Use different text for each source ("from the website", "from a flyer") so you s
 
 ## From Level Marketing's experience: easy messaging still needs counting
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists in targeting, SMM, video and analytics and over 50 projects behind it. We bring a plan-versus-actual report to the client’s office each month, so the source of every enquiry matters to us.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists in targeting, SMM, video and analytics and over 200 projects behind it. We bring a plan-versus-actual report to the client’s office each month, so the source of every enquiry matters to us.
 
 Across our furniture and interior ad accounts, a message to Direct costs about $1.2, while a lead-form lead averages $4.39. These are different actions: a message starts a conversation, a lead gives you a phone number. Our advice is not to judge by the cost of a message alone but to count how many people who wrote actually ordered. A source note inside the pre-filled WhatsApp text makes that count much easier.
 

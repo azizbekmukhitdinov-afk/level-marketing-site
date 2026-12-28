@@ -46,7 +46,7 @@ Stage definitions are explained in [CRM lead statuses](/en/blog/crm-lead-statuse
 
 ## From Level Marketing's experience: no lead without a reminder
 
-Level Marketing is a Tashkent marketing agency with 25+ specialists and more than 50 projects. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call. The lesson for a studio: the system should not only store data but give a daily list of who to contact. Make the source field mandatory, so you see which ad brought someone to a trial and split the budget on facts. Set a 30-minute reply target. To check how your ads connect to your CRM, [request a free audit](/en/request/).
+Level Marketing is a Tashkent marketing agency with 25+ specialists and more than 200 projects. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call. The lesson for a studio: the system should not only store data but give a daily list of who to contact. Make the source field mandatory, so you see which ad brought someone to a trial and split the budget on facts. Set a 30-minute reply target. To check how your ads connect to your CRM, [request a free audit](/en/request/).
 
 We work in six steps from brief to report, and a studio report should also show the path from enquiry to visit and renewal, so the leak is visible.
 

@@ -80,7 +80,7 @@ Formani o‘lchash uchun har bir ariza qayerdan kelganini ko‘rishingiz kerak. 
 
 ## Level Marketing tajribasi: yuristlar uchun sayt va ishonch
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassisimiz bor (target, SMM, video, analitika), 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha amalga oshirilgan va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassisimiz bor (target, SMM, video, analitika), 30 dan ortiq brend ishonadi, 200 dan ortiq loyiha amalga oshirilgan va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan.
 
 Yuridik, buxgalteriya va biznes xizmatlari sohasida 5 dan ortiq loyihada ishlaganmiz; yuristlar, shifokorlar va ekspertlar bilan shaxsiy brend loyihalarimiz [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) sahifasida. Bu nishada ishonchli o‘rtacha lid narxi ma’lumotimiz yo‘q, shuning uchun raqam keltirmaymiz.
 

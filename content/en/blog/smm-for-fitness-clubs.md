@@ -58,7 +58,7 @@ An illustrative example (not real data): 150 DMs a month, 60% answered within 30
 
 ## From Level Marketing's experience: reports, bonuses and process
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands, 50+ projects and more than $700 000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands, 200+ projects and more than $700 000 of ad budgets managed in Meta accounts.
 
 How we build SMM, gyms included:
 

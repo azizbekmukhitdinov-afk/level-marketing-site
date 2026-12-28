@@ -40,7 +40,7 @@ With 1PL you carry goods yourself; with 2PL you buy a carrier's service; with 3P
 
 ## From Level Marketing's experience: ads come before delivery
 
-Level Marketing is a Tashkent marketing agency trusted by over 30 brands, with more than 50 projects. Advertising can raise lead numbers quickly, but if the warehouse and delivery are not ready, a customer comes only once. Across our accounts the average B2B and manufacturing lead costs about $1.89: $1.33 in the regions and $2.18 in Tashkent. Our advice: limit a campaign to the area you can actually serve and state delivery time honestly in the ad. Prepare a page explaining delivery terms. We can review how ads and sales connect with a [free audit](/en/request/).
+Level Marketing is a Tashkent marketing agency trusted by over 30 brands, with more than 200 projects. Advertising can raise lead numbers quickly, but if the warehouse and delivery are not ready, a customer comes only once. Across our accounts the average B2B and manufacturing lead costs about $1.89: $1.33 in the regions and $2.18 in Tashkent. Our advice: limit a campaign to the area you can actually serve and state delivery time honestly in the ad. Prepare a page explaining delivery terms. We can review how ads and sales connect with a [free audit](/en/request/).
 
 A second tip: before launching, agree which delivery time the manager, storekeeper and courier will promise. A customer who hears one answer will wait; different answers destroy trust.
 

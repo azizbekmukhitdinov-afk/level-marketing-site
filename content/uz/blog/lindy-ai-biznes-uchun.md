@@ -67,7 +67,7 @@ Qoida oddiy: avval stsenariy bilan boshlang, “o‘qish va qaror” kerak bo‘
 
 ## Level Marketing tajribasi: lidga tez javob va agentni qayerda ishlatish mumkin
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yoshda, 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz: reklamaga pul sarflanadi, murojaat esa sovib ketadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yoshda, 25 dan ortiq mutaxassis, 30 dan ortiq brend, 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz: reklamaga pul sarflanadi, murojaat esa sovib ketadi.
 
 Shu sababli agent pochta va kalendar bilan ishlashda eng foydali joy: tezlik. Lid kelganda qaysi xat javobsiz qolganini ko‘rsatish, uchrashuv tugagach qisqacha mazmun va keyingi qadamni tayyorlash, mijozga eslatma loyihasini yozish. Bular qaror emas, loyiha: yuboradigan odam sizsiz. Bizning o‘z CRM’imizda ham AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlar haqida jamoaga eslatadi, ya’ni mantiq shu: mashina eslatadi, inson gaplashadi.
 

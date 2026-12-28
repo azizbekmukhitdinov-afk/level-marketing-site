@@ -61,7 +61,7 @@ If 140 boxes sell after buying for 200: revenue 16,800,000, food and packaging 1
 
 ## From Level Marketing's experience: speed in a short season
 
-Level Marketing is a marketing agency in Tashkent: 3 years, over 25 specialists and more than 50 projects. We produce Reels within 48 hours, and that rhythm helps in a short season: shoot when stock arrives, publish the next day. Across our Meta ad accounts the average lead costs $0.39 for electronics and tools stores and $4.39 in furniture. The spread between niches is wide, so do not budget on someone else's figure.
+Level Marketing is a marketing agency in Tashkent: 3 years, over 25 specialists and more than 200 projects. We produce Reels within 48 hours, and that rhythm helps in a short season: shoot when stock arrives, publish the next day. Across our Meta ad accounts the average lead costs $0.39 for electronics and tools stores and $4.39 in furniture. The spread between niches is wide, so do not budget on someone else's figure.
 
 We advise testing two or three offers on a small budget and strengthening the one that draws more enquiries. For corporate orders a phone call and a sample box may beat a form. Reply within 30 minutes. To check your plan, [request a free audit](/en/request/).
 

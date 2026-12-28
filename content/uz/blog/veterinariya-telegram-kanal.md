@@ -70,7 +70,7 @@ Qaysi kunga qaysi mavzu tushishini ko‘rsatuvchi tayyor jadval — [veterinariy
 
 ## Level Marketing tajribasi: veterinariya kanalida javob tezligi va video
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Veterinariya uchun alohida lid narxini aytmaymiz: bu nishada ishonchli o‘rtacha raqamimiz yo‘q, boshqa nishaning raqamini bu yerga qo‘yish esa noto‘g‘ri bo‘lardi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Veterinariya uchun alohida lid narxini aytmaymiz: bu nishada ishonchli o‘rtacha raqamimiz yo‘q, boshqa nishaning raqamini bu yerga qo‘yish esa noto‘g‘ri bo‘lardi.
 
 Umumiy tajribadan veterinar kanali uchun uchta qoida:
 

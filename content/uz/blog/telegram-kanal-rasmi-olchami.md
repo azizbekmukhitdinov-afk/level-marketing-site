@@ -53,7 +53,7 @@ Telefon raqami va aksiya matnini rasmga yozmang: 160 pikselda o‘qilmaydi. Ular
 
 ## Level Marketing tajribasi: rasm kichik joyda ishlaydi
 
-Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassisimiz bor, 30 dan ko‘p brend bizga ishonadi, 50 dan ortiq loyiha qilganmiz. SMM, target va video bir jamoada ishlaydi, shuning uchun kanal rasmini alohida «chiroyli narsa» emas, butun aloqaning bir qismi deb ko‘rishni maslahat beramiz.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassisimiz bor, 30 dan ko‘p brend bizga ishonadi, 200 dan ortiq loyiha qilganmiz. SMM, target va video bir jamoada ishlaydi, shuning uchun kanal rasmini alohida «chiroyli narsa» emas, butun aloqaning bir qismi deb ko‘rishni maslahat beramiz.
 
 Amalda bu shunday: rasm, kanal nomi va birinchi mahkamlangan post bir xil gapni aytsin. Reklamadan kelgan odam bir necha soniyada to‘g‘ri joyga tushganini tanishi kerak, ya’ni reklama rasmidagi rang va belgi kanaldagi bilan mos bo‘lsa yaxshi. Yangi rasmni qo‘yishdan oldin uni telefonda kichik holatda jamoadagi ikki-uch kishiga ko‘rsating va «bu qaysi kompaniya?» deb so‘rang. Kanalingiz va reklamangiz birga qanday ko‘rinishini tahlil qilishimizni istasangiz, [bepul auditga yoziling](/ariza/).
 

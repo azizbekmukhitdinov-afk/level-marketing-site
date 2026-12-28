@@ -92,7 +92,7 @@ Shartli misol: 5 variant, har biriga kuniga $5, 3 kun. Jami xarajat 5 × $5 × 3
 
 ## Level Marketing tajribasi: AI matn va reklama
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Matn bilan ishlaganimizda eng ko‘p vaqt yozishga emas, tekshirishga ketadi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Matn bilan ishlaganimizda eng ko‘p vaqt yozishga emas, tekshirishga ketadi.
 
 Biz o‘zimizning taxminan 3 000 ta reklama videosini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Bundan chiqqan amaliy xulosa: matn kuchi uning “chiroyliligi”da emas, aynan birinchi so‘zlardagi aniqligida. AI o‘nlab variant beradi, lekin qaysi ilgak ishlashini faqat haqiqiy reklama ko‘rsatadi, shuning uchun biz variantlarni qisqa testlarda sinaymiz.
 

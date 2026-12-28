@@ -82,7 +82,7 @@ Speech from a video can be turned into text as the base for subtitles. Check in 
 
 ## From Level Marketing's experience: calls and leads
 
-Level Marketing is a marketing agency in Tashkent: 3 years of experience, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Across our ad accounts the average lead-form lead costs $0.49 in medicine, $1.59 in education and $1.89 in B2B and production. In B2B a call button often works better than a form, which means much is decided on the phone. These are ad numbers, not sales.
+Level Marketing is a marketing agency in Tashkent: 3 years of experience, 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. Across our ad accounts the average lead-form lead costs $0.49 in medicine, $1.59 in education and $1.89 in B2B and production. In B2B a call button often works better than a form, which means much is decided on the phone. These are ad numbers, not sales.
 
 A practical rule: the return on what you paid for a lead shows up in the conversation. Illustrative arithmetic: 100 leads at $1.89 cost $189; if every tenth lead is lost because nobody picked up or the conversation went wrong, that is about $18.90 of that sum. That is why we reply to a lead within 30 minutes and take call-quality control seriously. The AI assistant in our own CRM checks the quality of sales calls and reminds the team about leads with no call.
 

@@ -45,7 +45,7 @@ Telegram advises keeping the account on an active phone number you control even 
 
 ## From Level Marketing's experience: tidy up access
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and more than 50 projects. In marketing work several people enter the ad account, page and spreadsheets, and the riskiest habit is dropping a password into a chat.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and more than 200 projects. In marketing work several people enter the ad account, page and spreadsheets, and the riskiest habit is dropping a password into a chat.
 
 Start with a list: who owns the Google account, the Telegram channel and the advertising page. Replace the shared password with personal logins and roles, and turn on passkeys for owner accounts. When someone leaves, remove the role the same day. If you want to review access in your ad account together, [request a free audit](/en/request/).
 

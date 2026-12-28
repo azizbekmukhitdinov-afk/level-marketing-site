@@ -39,7 +39,7 @@ Split costs in two. One-off: fit-out, equipment, sign, registration. Monthly: re
 
 ## From Level Marketing's experience: showing a neighbourhood salon
 
-Level Marketing is a Tashkent marketing agency, three years old, with more than 50 projects. For a small salon the right radius and a quick reply matter more than a big budget: we follow a rule of answering a lead within 30 minutes. Have someone who can instantly answer "how much, and when are you free".
+Level Marketing is a Tashkent marketing agency, three years old, with more than 200 projects. For a small salon the right radius and a quick reply matter more than a big budget: we follow a rule of answering a lead within 30 minutes. Have someone who can instantly answer "how much, and when are you free".
 
 For video, we have compared about 3,000 of our own ad clips and recommend showing the result at the start. Put before and after in one frame, film a client's face only with consent and write price and address on screen at the end. We can review your plan in a free audit: [send a request](/en/request/).
 

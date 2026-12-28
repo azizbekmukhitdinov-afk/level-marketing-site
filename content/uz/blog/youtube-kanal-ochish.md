@@ -53,7 +53,7 @@ O‘lchamlar [brending sahifasidan](https://support.google.com/youtube/answer/10
 
 ## Level Marketing tajribasi: kanalni videolar soni emas, savollar tanlaydi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha. O‘zimizning taxminan 3 000 ta reklama videomizni transkript qilib, birinchi soniyalardagi e’tibor, videoda qolish va lid narxini solishtirganmiz. Videoning boshlanishi va uzunligi haqidagi qoidalarimiz shundan chiqqan. Bu reklama videolari, YouTube qidiruvi emas, lekin kanal uchun ham bitta amaliy xulosa bor: tomoshabin birinchi gapda o‘z savolini eshitishi kerak, sizning tanishtiruvingizni emas.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 200 dan ortiq loyiha. O‘zimizning taxminan 3 000 ta reklama videomizni transkript qilib, birinchi soniyalardagi e’tibor, videoda qolish va lid narxini solishtirganmiz. Videoning boshlanishi va uzunligi haqidagi qoidalarimiz shundan chiqqan. Bu reklama videolari, YouTube qidiruvi emas, lekin kanal uchun ham bitta amaliy xulosa bor: tomoshabin birinchi gapda o‘z savolini eshitishi kerak, sizning tanishtiruvingizni emas.
 
 Reklama kabinetlarimizdagi (Meta lid-forma) o‘rtacha lid narxlari mavzuni tanlashda foydali mo‘ljal beradi:
 

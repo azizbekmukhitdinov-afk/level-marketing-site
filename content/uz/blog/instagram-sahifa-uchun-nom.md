@@ -51,7 +51,7 @@ Shartli misol: «@sh.ashirinliklar» eshitilganda «shashirin» bo‘lib qoladi.
 
 ## Level Marketing tajribasi: nomdan keyingi ish
 
-Level Marketing — Toshkentdagi agentlik; 30 dan ortiq brend bizga ishonadi, jamoada 25 dan ortiq mutaxassis. Reklama kabinetlarimizda 50 dan ortiq loyiha bo‘yicha ishlaganmiz va bir narsani doim maslahat beramiz: reklamaga pul sarflashdan oldin profil «kimman, nima sotaman, qanday bog‘lanasiz» savollariga javob bersin.
+Level Marketing — Toshkentdagi agentlik; 30 dan ortiq brend bizga ishonadi, jamoada 25 dan ortiq mutaxassis. Reklama kabinetlarimizda 200 dan ortiq loyiha bo‘yicha ishlaganmiz va bir narsani doim maslahat beramiz: reklamaga pul sarflashdan oldin profil «kimman, nima sotaman, qanday bog‘lanasiz» savollariga javob bersin.
 
 Lidga javob berish tezligi ham muhim: biz 30 daqiqa ichida javob berishni qoida qilganmiz. Chiroyli username direct javobsiz qolsa, foyda keltirmaydi. Organik kontent bilan obunachi yig‘ishga misol — [AutoRobot keysi](/blog/keys-autorobot/).
 

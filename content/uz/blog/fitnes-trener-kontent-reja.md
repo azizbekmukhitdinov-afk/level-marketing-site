@@ -107,7 +107,7 @@ Reklama yo‘nalishi uchun [fitnes klub target reklamasi](/blog/fitnes-klub-targ
 
 ## Level Marketing tajribasi: reja va videolar qanday ishlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend va 50 dan ortiq loyiha. Shaxsiy brend va ekspert sahifalar bilan ish tajribamiz ochiq yozilgan: [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/).
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend va 200 dan ortiq loyiha. Shaxsiy brend va ekspert sahifalar bilan ish tajribamiz ochiq yozilgan: [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/).
 
 Biz taxminan 3 000 ta o‘z reklama videomizni matnga o‘tkazib, hook ko‘rsatkichi, ushlab turish va lid narxini solishtirganmiz; Reels davomiyligi va hook bo‘yicha qoidalarimiz shu ishdan chiqqan. Trenerga maslahat: rejadagi har bir video birinchi soniyada bitta aniq savolga javob bersin, masalan «cho‘kka tushishda belni qanday saqlash», «o‘rtacha mashq» emas.
 

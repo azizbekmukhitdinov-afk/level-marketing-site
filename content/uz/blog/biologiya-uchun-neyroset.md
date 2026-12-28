@@ -93,7 +93,7 @@ Tejash ≈ 1 soat 50 daqiqa haftasiga, oyiga ~7 soat. Bu soatlar yangi o‘quvch
 
 ## Level Marketing tajribasi: abituriyent oqimi va arizaning narxi
 
-Abituriyentni jalb qilish narxidan boshlaymiz. Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Ta’lim sohasida 25 dan ortiq loyiha bor: maktablar, o‘quv markazlari, kurslar, trenerlar.
+Abituriyentni jalb qilish narxidan boshlaymiz. Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend ishonadi, 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Ta’lim sohasida 25 dan ortiq loyiha bor: maktablar, o‘quv markazlari, kurslar, trenerlar.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lead-forma reklamalari, 2026-yil noyabrigacha): ta’limda ariza narxi $1,59; Toshkentda $1,27, viloyatlarda $2,13. Til maktablarida odatda $2–4. Bu reklama raqamlari, sotuv emas.
 

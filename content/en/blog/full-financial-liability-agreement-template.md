@@ -45,7 +45,7 @@ Without a handover act, a shortage is hard to prove.
 
 ## From Level Marketing's experience: stock discipline affects sales
 
-Level Marketing is a marketing agency in Tashkent with over 50 projects in 3 years and more than 30 brands. Our portfolio includes electronics and tool stores; across our ad accounts the average lead cost in this niche is about $0.39. When leads are cheap and plentiful, stock and cash records must be just as serious: if balances are unclear, a manager promises goods and then cannot find them.
+Level Marketing is a marketing agency in Tashkent with over 200 projects in 3 years and more than 30 brands. Our portfolio includes electronics and tool stores; across our ad accounts the average lead cost in this niche is about $0.39. When leads are cheap and plentiful, stock and cash records must be just as serious: if balances are unclear, a manager promises goods and then cannot find them.
 
 We advise counting stock before a promotion and matching it with the quantity advertised. Replying to a lead within 30 minutes helps only if the answer is accurate. To review the chain from ad to sale, [request a free audit](/en/request/).
 

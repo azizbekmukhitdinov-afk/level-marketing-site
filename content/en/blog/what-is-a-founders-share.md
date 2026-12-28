@@ -46,7 +46,7 @@ New money can shift the proportions. Charter capital may be increased only once 
 
 ## From Level Marketing's experience: partners and the marketing budget
 
-Level Marketing is a 3-year-old Tashkent agency with 25+ specialists and more than 50 projects behind it. We present the monthly report in person at the client's office and compare plan with results. For a business with several owners this helps, because everyone discusses the same numbers.
+Level Marketing is a 3-year-old Tashkent agency with 25+ specialists and more than 200 projects behind it. We present the monthly report in person at the client's office and compare plan with results. For a business with several owners this helps, because everyone discusses the same numbers.
 
 We advise writing down, next to the share percentages, who approves the advertising budget and which indicators change it. In our ad accounts, a lead from a Meta lead form in B2B and production averages $1.89: $1.33 in the regions and $2.18 in Tashkent. These are advertising figures, not sales, yet they give partners a sensible starting point for arguing about where to spend. For B2B, a call button often works better than a form. For an outside view, [request a free audit](/en/request/).
 

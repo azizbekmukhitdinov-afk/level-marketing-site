@@ -109,7 +109,7 @@ Make at least 3 of the 9 posts video (Reels): seeing a cosmetologist speak build
 
 ## From Level Marketing's experience: working with expert profiles
 
-Level Marketing is a three-year-old marketing agency in Tashkent with 25+ specialists and more than 50 projects. We have worked with personal brands and experts on 5+ projects; a public case with doctors and lawyers is on our site: [personal brand cases](/en/blog/case-personal-brand/).
+Level Marketing is a three-year-old marketing agency in Tashkent with 25+ specialists and more than 200 projects. We have worked with personal brands and experts on 5+ projects; a public case with doctors and lawyers is on our site: [personal brand cases](/en/blog/case-personal-brand/).
 
 What we see in practice: a person from an ad or a Reel first lands on the profile, so the more ready it is, the less ad money is wasted. Step one of our six-step process is the brief and "point A", an honest look at the current state. For a cosmetologist, point A includes the profile, reply speed and the path to booking, and we advise looking at them before ads start.
 

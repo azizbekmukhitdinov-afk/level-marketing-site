@@ -52,7 +52,7 @@ A price segment answers "how much will they pay", a customer segment answers "wh
 
 ## From Level Marketing's experience: price level and cost per lead
 
-Level Marketing is a three-year-old marketing agency in Tashkent with 25+ specialists and more than 50 projects. Across our ad accounts, the average lead cost in furniture and interiors is 4.39 dollars. The spread inside the niche is wide: interior design is the most expensive, ready-made furniture and mattresses run from 0.2 to 3 dollars, and a direct message costs about 1.2 dollars. In most niches, an audience limited to Tashkent costs more than a country-wide one.
+Level Marketing is a three-year-old marketing agency in Tashkent with 25+ specialists and more than 200 projects. Across our ad accounts, the average lead cost in furniture and interiors is 4.39 dollars. The spread inside the niche is wide: interior design is the most expensive, ready-made furniture and mattresses run from 0.2 to 3 dollars, and a direct message costs about 1.2 dollars. In most niches, an audience limited to Tashkent costs more than a country-wide one.
 
 These are advertising figures, not sales. The practical point is that an enquiry for an expensive, made-to-order offer may also cost more, so budget for it. To work out how to present your segment in ads, [request a free audit](/en/request/). Whoever answers the enquiry should speak at the level of the segment: a rushed discount offered to a premium buyer damages trust.
 

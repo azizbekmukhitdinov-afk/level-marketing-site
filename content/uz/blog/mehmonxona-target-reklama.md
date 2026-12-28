@@ -72,7 +72,7 @@ Mehmonlar bron qilishdan 2–8 hafta oldin qidiradi, shuning uchun reklamani tad
 
 ## Level Marketing tajribasi: mehmonxona va restoran reklamasi
 
-Level Marketing — Toshkentdagi marketing agentligi, uch yillik tajriba va 50 dan ortiq loyiha bilan. Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz, jamoada 25+ mutaxassis (target, SMM, video, analitika) ishlaydi. Restoran, ovqat va mehmonxona yo‘nalishidagi 10 dan ortiq biznes bilan ishlaganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, uch yillik tajriba va 200 dan ortiq loyiha bilan. Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz, jamoada 25+ mutaxassis (target, SMM, video, analitika) ishlaydi. Restoran, ovqat va mehmonxona yo‘nalishidagi 10 dan ortiq biznes bilan ishlaganmiz.
 
 Shu sababli mehmonxona reklamasi bo‘yicha amaliy qoidalarimiz quyidagicha:
 

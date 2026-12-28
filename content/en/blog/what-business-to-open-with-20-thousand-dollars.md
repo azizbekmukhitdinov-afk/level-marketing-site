@@ -49,7 +49,7 @@ Illustrative: monthly revenue 90,000,000, variable costs 45,000,000, fixed costs
 
 ## From Level Marketing's experience: marketing when the stake is large
 
-Level Marketing is a marketing agency in Tashkent: 3 years, over 25 specialists, more than 50 projects and over 700,000 dollars of ad budgets. We work in six steps: point A, strategy with plan and fact, content, launch, optimisation and report.
+Level Marketing is a marketing agency in Tashkent: 3 years, over 25 specialists, more than 200 projects and over 700,000 dollars of ad budgets. We work in six steps: point A, strategy with plan and fact, content, launch, optimisation and report.
 
 Our advice for a large investment: do not let advertising be a single line in the business plan. Work out how many customers you need and translate that into enquiry cost. In our accounts the average lead is $1.59 in education, $4.39 in furniture and $1.89 in manufacturing and B2B. That is an enquiry, not a sale, and you measure the share that buys. Prepare your profile, map listing and content 4–6 weeks before opening. To check your plan, [request a free audit](/en/request/).
 

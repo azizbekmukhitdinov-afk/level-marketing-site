@@ -40,7 +40,7 @@ Kerakli storisni ochgach, «Options» menyusidan rasmni yoki videoni telefonga s
 
 ## Level Marketing tajribasi: arxiv ham kontent ombori
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyiha bajarganmiz. Reels’ni 48 soat ichida tayyorlaymiz, shuning uchun xomashyoni tez topish biz uchun amaliy masala.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyiha bajarganmiz. Reels’ni 48 soat ichida tayyorlaymiz, shuning uchun xomashyoni tez topish biz uchun amaliy masala.
 
 Maslahatimiz shunday: arxivni «omonatxona» deb emas, qayta ishlanadigan material deb ko‘ring. Oyiga bir marta arxivni varaqlang va uch turdagi hikoyani ajratib oling: mijozlar ko‘p javob yozgani, jarayonni ko‘rsatgani va narx haqidagi savollarga javob bergani. Ularni Highlights’ga qo‘shing yoki yangi video uchun asos qiling. Qaysi turdagi hikoyaga javob ko‘proq kelganini yozib borsangiz, keyingi suratga olishda nimani takrorlash kerakligini taxmin bilan emas, o‘z kuzatuvingiz bilan hal qilasiz. Saralashga yarim soat yetadi, natijada keyingi oy uchun bir nechta tayyor mavzu paydo bo‘ladi. Sahifangiz mijozga qanday ko‘rinishini tekshirib berishimiz kerak bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/).
 

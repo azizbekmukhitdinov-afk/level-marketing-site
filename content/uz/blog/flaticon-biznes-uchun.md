@@ -89,7 +89,7 @@ Agar ikonkalar soni 100 dan oshsa va doimiy ishlatilsa, o‘z ikonkalar to‘pla
 
 ## Level Marketing tajribasi: ikonka isbot o‘rnini bosmaydi
 
-Level Marketing’da 25 dan ortiq mutaxassis ishlaydi, 30 dan ortiq brend bizga ishonadi va 50 dan ortiq loyihani yuritganmiz. Shu loyihalarda saytdagi «afzalliklar» bloki doim bitta savolga javob berishi kerak: mijoz nega aynan sizni tanlasin. Ikonka bu savolga javob bermaydi, u faqat ko‘z tutadi. Javobni raqam beradi.
+Level Marketing’da 25 dan ortiq mutaxassis ishlaydi, 30 dan ortiq brend bizga ishonadi va 200 dan ortiq loyihani yuritganmiz. Shu loyihalarda saytdagi «afzalliklar» bloki doim bitta savolga javob berishi kerak: mijoz nega aynan sizni tanlasin. Ikonka bu savolga javob bermaydi, u faqat ko‘z tutadi. Javobni raqam beradi.
 
 Amaliy qoida: ikonkaga raqam va davr qo‘shing, o‘z faktlaringizdan foydalaning.
 

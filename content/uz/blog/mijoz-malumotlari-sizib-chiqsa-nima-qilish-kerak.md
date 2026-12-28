@@ -44,7 +44,7 @@ Bu shartli tasnif: aniq holatda yurist boshqa darajani belgilashi mumkin.
 
 ## Level Marketing tajribasi: lid ham shaxsiy ma’lumot
 
-Level Marketing — Toshkentdagi marketing agentligi. Reklama kabinetlarimizda lid formalari orqali ta’lim yo‘nalishida taxminan 92 000, tibbiyotda taxminan 132 000 ariza kelgan — bu reklama raqamlari, sotuv emas. Har bir ariza ortida ism va telefon turadi. 50 dan ortiq loyiha va 30 dan ortiq brend bilan ishlagan jamoa sifatida maslahat beramiz: lid bazasiga reklama byudjetidek munosabatda bo‘ling.
+Level Marketing — Toshkentdagi marketing agentligi. Reklama kabinetlarimizda lid formalari orqali ta’lim yo‘nalishida taxminan 92 000, tibbiyotda taxminan 132 000 ariza kelgan — bu reklama raqamlari, sotuv emas. Har bir ariza ortida ism va telefon turadi. 200 dan ortiq loyiha va 30 dan ortiq brend bilan ishlagan jamoa sifatida maslahat beramiz: lid bazasiga reklama byudjetidek munosabatda bo‘ling.
 
 Amalda bu uch narsa: formada faqat qo‘ng‘iroq uchun kerak maydonlarni so‘rang; arizalar bitta tizimga tushsin, menejerlar shaxsiy chatiga nusxa ko‘chirmasin; kim kirishini oyda bir marta ko‘rib chiqing. Arizadan qo‘ng‘iroqqacha yo‘lni tekshirib berishimizni istasangiz, [bepul audit uchun yozing](/ariza/).
 

@@ -56,7 +56,7 @@ If results differ sharply between staff, compare [sales rep conversion](/en/blog
 
 ## From Level Marketing's experience: start the diagnosis at the enquiry
 
-We are a marketing agency in Tashkent with more than 50 projects behind us. Our process begins at "point A": we record the current position and then compare plan with actual results in the strategy. We advise the same order to a business with falling sales: baseline numbers first, solutions second.
+We are a marketing agency in Tashkent with more than 200 projects behind us. Our process begins at "point A": we record the current position and then compare plan with actual results in the strategy. We advise the same order to a business with falling sales: baseline numbers first, solutions second.
 
 The second rule is that no enquiry should be left unanswered. Our standard is a reply within 30 minutes. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads nobody has called. Without such a system, it still helps to review a list of "who did we not answer today" every evening.
 

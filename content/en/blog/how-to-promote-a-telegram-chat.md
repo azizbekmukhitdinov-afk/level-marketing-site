@@ -45,7 +45,7 @@ According to the [Telegram Ad Platform guide](https://ads.telegram.org/getting-s
 
 ## From Level Marketing's experience: gathering a Telegram audience
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects in three years and over 25 specialists. Our public example of building a Telegram audience is the [online courses case](/en/blog/case-online-courses-telegram-audience/); it is about channels rather than chats, and the figures are on that page. Our practical advice is to record the starting point before adding members: current size, messages per day and how many are questions. Give each source its own invite link, and after a week count not only those who joined but those who wrote. That shows where money and time are worth spending. To review your Telegram approach together, request a [free audit](/en/request/). Also note who invited people and which text worked, so the next wave needs no guessing.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects in three years and over 25 specialists. Our public example of building a Telegram audience is the [online courses case](/en/blog/case-online-courses-telegram-audience/); it is about channels rather than chats, and the figures are on that page. Our practical advice is to record the starting point before adding members: current size, messages per day and how many are questions. Give each source its own invite link, and after a week count not only those who joined but those who wrote. That shows where money and time are worth spending. To review your Telegram approach together, request a [free audit](/en/request/). Also note who invited people and which text worked, so the next wave needs no guessing.
 
 ## Invitation copy
 

@@ -97,7 +97,7 @@ Qarshi ko‘rsatmalar ro‘yxati umumiy yo‘nalish: har mijoz uchun to‘liq ro
 
 ## Level Marketing tajribasi: 3 000 ta videodan olingan qoidalar
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha. Reels haqida taxmin qilmaslik uchun biz o‘zimiz yuritgan taxminan 3 000 ta reklama videosini matnga ko‘chirdik va hook rate, hold rate hamda lid narxini solishtirdik. Hook va davomiylik qoidalarimiz aynan shu ishdan chiqqan, ularni [Reels uchun 10 ta hook](/blog/reels-uchun-hooklar/) va [Reels davomiyligi](/blog/reels-davomiyligi/) maqolalarida yozganmiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend va 200 dan ortiq loyiha. Reels haqida taxmin qilmaslik uchun biz o‘zimiz yuritgan taxminan 3 000 ta reklama videosini matnga ko‘chirdik va hook rate, hold rate hamda lid narxini solishtirdik. Hook va davomiylik qoidalarimiz aynan shu ishdan chiqqan, ularni [Reels uchun 10 ta hook](/blog/reels-uchun-hooklar/) va [Reels davomiyligi](/blog/reels-davomiyligi/) maqolalarida yozganmiz.
 
 Massajist uchun uchta amaliy qoida:
 

@@ -63,7 +63,7 @@ Batafsil umumiy qoidalar: [lokal SEO](/blog/lokal-seo/).
 
 ## Level Marketing tajribasi: barbershop uchun sayt va ariza yo‘li
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 50 dan ortiq loyihamiz bor, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarganmiz. Barbershop uchun alohida lid narxi ko‘rsatkichimiz yo‘q, shuning uchun raqam keltirmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 200 dan ortiq loyihamiz bor, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarganmiz. Barbershop uchun alohida lid narxi ko‘rsatkichimiz yo‘q, shuning uchun raqam keltirmaymiz.
 
 Umumiy amaliyotdan sayt uchun uch xulosa:
 

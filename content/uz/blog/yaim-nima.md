@@ -43,7 +43,7 @@ Nominal YaIM joriy narxlarda, real YaIM esa narx o‘zgarishidan tozalangan hold
 
 ## Level Marketing tajribasi: hudud va soha farqi reklamada
 
-Level Marketing — Toshkentdagi marketing agentligi; 50 dan ortiq loyiha yuritganmiz. YaIM mamlakat bo‘yicha umumiy manzara beradi, lekin biznes qarori aniq soha va hududga bog‘liq. Kabinetlarimiz bo‘yicha lid formasidagi o‘rtacha murojaat narxi shuni ko‘rsatadi: B2B va ishlab chiqarishda viloyatlarda $1,33, Toshkentda $2,18; ko‘chmas mulkda butun mamlakat bo‘yicha $1,29, viloyatlarda $2,75. Bitta qoida hamma sohaga to‘g‘ri kelmaydi: B2B viloyatda arzonroq, uy-joyda esa aksincha.
+Level Marketing — Toshkentdagi marketing agentligi; 200 dan ortiq loyiha yuritganmiz. YaIM mamlakat bo‘yicha umumiy manzara beradi, lekin biznes qarori aniq soha va hududga bog‘liq. Kabinetlarimiz bo‘yicha lid formasidagi o‘rtacha murojaat narxi shuni ko‘rsatadi: B2B va ishlab chiqarishda viloyatlarda $1,33, Toshkentda $2,18; ko‘chmas mulkda butun mamlakat bo‘yicha $1,29, viloyatlarda $2,75. Bitta qoida hamma sohaga to‘g‘ri kelmaydi: B2B viloyatda arzonroq, uy-joyda esa aksincha.
 
 Shu bois «iqtisodiyot o‘syapti, demak savdo oshadi» degan xulosaga tayanmang, o‘z bozoringizni kichik test bilan tekshiring. Ko‘chmas mulk bo‘yicha [Global Avenue keysi](/blog/keys-global-avenue/) ham foydali. Qaysi hududdan boshlash kerakligini [bepul auditda](/ariza/) muhokama qilamiz.
 

@@ -64,7 +64,7 @@ Ovozli suhbat uchun alohida **Spoken Language** tanlovi bor, u menyu tilidan bos
 
 ## Level Marketing tajribasi: mijozga ketadigan matn tili
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik ish va 50 dan ortiq loyiha. Qwen bilan ishlaydigan jamoaga maslahatimiz: menyu tilini xodimga qoldiring, mijozga ketadigan matn tilini esa rahbar belgilasin.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik ish va 200 dan ortiq loyiha. Qwen bilan ishlaydigan jamoaga maslahatimiz: menyu tilini xodimga qoldiring, mijozga ketadigan matn tilini esa rahbar belgilasin.
 
 Sababi amaliy. Arizaga tez javob berish muhim, biz o‘zimizda 30 daqiqa ichida javob beramiz. Shoshganda xodim modeldan chiqqan matnni o‘qimay yuborishi mumkin. Shuning uchun oldindan uchta tayyor javob yarating (narx, manzil, navbat), ona tilida o‘qiydigan odam tekshirsin va faqat tasdiqlangan variant ishlatilsin. Telefon raqami, ism va shartnoma ma’lumotini chatga yozmang. Arizadan sotuvgacha qayerda vaqt yo‘qolayotganini birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

@@ -97,7 +97,7 @@ Practical rule: never type a name, phone, photo or diagnosis into a public chat.
 
 ## From Level Marketing's experience: advertising dental practices and clinics
 
-Level Marketing is a marketing agency in Tashkent, three years old: more than 25 specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We have worked with clinics on more than 15 projects.
+Level Marketing is a marketing agency in Tashkent, three years old: more than 25 specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. We have worked with clinics on more than 15 projects.
 
 Averages across our ad accounts (lead-form ads, all periods up to November 2026):
 

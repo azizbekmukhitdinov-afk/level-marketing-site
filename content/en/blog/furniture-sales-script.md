@@ -60,7 +60,7 @@ Say if measuring is free or warn if paid. Remind before the visit and confirm th
 
 ## From Level Marketing's experience: furniture enquiries
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects, including over 20 furniture, interior and home goods businesses. Across our ad accounts the average lead-form cost in this niche is $4.39, ready furniture and mattresses $0.2 to $3, and a direct message about $1.2. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects, including over 20 furniture, interior and home goods businesses. Across our ad accounts the average lead-form cost in this niche is $4.39, ready furniture and mattresses $0.2 to $3, and a direct message about $1.2. These are advertising figures, not sales.
 
 Because a lead costs more, the script matters: answer every enquiry within 30 minutes and record why a customer did not reach measurement. Count measurements, not cheap leads. To review furniture ads and script together, [request a free audit](/en/request/).
 

@@ -55,7 +55,7 @@ For termination by agreement, cite the supplementary agreement; see the [supplem
 
 ## From Level Marketing's experience: closing paperwork and access together
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects in 3 years. Our work involves many access rights (ad accounts, pages, CRM, content folders), so it helps to see documents and technical shut-off in one list when someone leaves.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects in 3 years. Our work involves many access rights (ad accounts, pages, CRM, content folders), so it helps to see documents and technical shut-off in one list when someone leaves.
 
 Attach a handover sheet to the order: which access was removed, which files were received, who took over unanswered leads. Our CRM has an AI assistant that reminds the team about leads with no call, which is especially useful during a handover. To review your marketing processes, [request a free audit](/en/request/).
 

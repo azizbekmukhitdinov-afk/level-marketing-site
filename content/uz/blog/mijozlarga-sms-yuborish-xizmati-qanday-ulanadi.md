@@ -52,7 +52,7 @@ PQ-265 bo‘yicha reklama SMS tarqatish xizmatini ko‘rsatuvchi kompaniyalar ax
 
 ## Level Marketing tajribasi: SMS — bazani qayta ishlatish vositasi
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, portfelimizda 50 dan ortiq loyiha. Reklama kabinetlarimiz bo‘yicha ta’limda o‘rtacha lid narxi $1,59 (Toshkentda $1,27, viloyatlarda $2,13), klinikalarda $0,49 (reklama raqamlari, sotuv emas).
+Level Marketing Toshkentda 3 yildan beri ishlaydi, portfelimizda 200 dan ortiq loyiha. Reklama kabinetlarimiz bo‘yicha ta’limda o‘rtacha lid narxi $1,59 (Toshkentda $1,27, viloyatlarda $2,13), klinikalarda $0,49 (reklama raqamlari, sotuv emas).
 
 Yangi lidni topishga pul sarflaysiz, shuning uchun rozilik bergan eski mijozga o‘z vaqtida eslatma yuborish — yaxshi qo‘shimcha kanal. Lekin SMS yangi mijoz jalb qilish o‘rnini bosmaydi. Maslahat: kichik segmentdan boshlang va qaytgan arizalarni CRM’da manba bilan belgilang. SMS yuborishdan oldin qo‘ng‘iroq qabul qiladigan xodimni ogohlantiring: aksiya kuni savollar ko‘payadi va javobsiz qolgan mijoz xabarga sarflangan pulni bekorga chiqaradi. Har yuborishdan keyin natijani qisqa yozib qo‘ying. Qaysi kanalga qancha byudjet ajratishni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

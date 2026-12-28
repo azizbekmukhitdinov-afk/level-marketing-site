@@ -59,7 +59,7 @@ The gap is usually filled with extra property, a [surety](/en/blog/what-is-suret
 
 ## From Level Marketing's experience: test before you borrow for ads
 
-Level Marketing is a Tashkent agency that has worked for three years, with more than 25 specialists and over 50 projects behind it. When an owner plans to pledge property to pay for promotion, we suggest measuring the cost of an enquiry on a small test budget first.
+Level Marketing is a Tashkent agency that has worked for three years, with more than 25 specialists and over 200 projects behind it. When an owner plans to pledge property to pay for promotion, we suggest measuring the cost of an enquiry on a small test budget first.
 
 Across our ad accounts (lead-form ads), the average cost per lead in real estate and construction was about $1.29 nationwide and $2.75 in regional targeting; learning centres averaged $1.59. These are enquiry costs, not sales, so work out revenue from your own funnel. Before putting an asset at risk, collect at least two weeks of data and check how fast your team calls back; our own benchmark is answering a lead within 30 minutes. A loan repaid from hoped-for sales is a different risk from one repaid from existing cash flow.
 

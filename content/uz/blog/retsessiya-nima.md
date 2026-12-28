@@ -61,7 +61,7 @@ Shartli misol: kassada 90 000 000 so‘m, oylik doimiy xarajat 45 000 000 so‘m
 
 ## Level Marketing tajribasi: pasayishda reklamani o‘lchab yuritish
 
-Talab susayganda reklamani butunlay o‘chirish ham, ko‘r-ko‘rona oshirish ham xavfli. Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyiha qilganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma narxi tibbiyotda 0,49 dollar, ta’limda 1,59, mebel yo‘nalishida 4,39 dollar. Farq katta, shuning uchun «reklama qimmat» degan umumiy xulosa emas, o‘z yo‘nalishingiz raqami muhim.
+Talab susayganda reklamani butunlay o‘chirish ham, ko‘r-ko‘rona oshirish ham xavfli. Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyiha qilganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma narxi tibbiyotda 0,49 dollar, ta’limda 1,59, mebel yo‘nalishida 4,39 dollar. Farq katta, shuning uchun «reklama qimmat» degan umumiy xulosa emas, o‘z yo‘nalishingiz raqami muhim.
 
 Kamaytirish kerak bo‘lsa, avval sotuvga aylanishi past kanalni qisqartiring va natijani ikki haftadan keyin qayta ko‘rib chiqing; hammasini birdan o‘chirsangiz, qaysi qadam ta’sir qilgani bilinmaydi.
 

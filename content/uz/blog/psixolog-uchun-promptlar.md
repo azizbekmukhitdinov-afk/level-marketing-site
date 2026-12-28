@@ -97,7 +97,7 @@ Tekshiruv: atamaning ilmiy ma’nosi o‘zgarmaganini tekshiring.
 
 ## Level Marketing tajribasi: ekspert va shaxsiy brend
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Ekspertlar va shaxsiy brendlar bilan 5 dan ortiq loyihamiz bor; ular ichida shifokor va yuristlar ham bor, qarang: [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/).
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Ekspertlar va shaxsiy brendlar bilan 5 dan ortiq loyihamiz bor; ular ichida shifokor va yuristlar ham bor, qarang: [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/).
 
 Psixolog uchun raqamli lid narxini bermaymiz: bu nishada bizda ishonchli o‘rtacha raqam yo‘q. Lekin ekspert sahifasi bo‘yicha bizning ishimizdan olingan qoidalar bor.
 

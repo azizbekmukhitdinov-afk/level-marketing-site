@@ -88,7 +88,7 @@ Frame: a bright room, camera at eye level, subtitles. Client footage and stories
 
 ## From Level Marketing's experience: an expert's brand and trust
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, 50+ projects and more than $700,000 of ad budgets in Meta accounts. We have worked with experts and personal brands on more than 5 projects; we have no separate lead-cost table for psychologists, so we give no numbers.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, 200+ projects and more than $700,000 of ad budgets in Meta accounts. We have worked with experts and personal brands on more than 5 projects; we have no separate lead-cost table for psychologists, so we give no numbers.
 
 - **A personal brand starts with trust.** Our work with experts, doctors and lawyers is in [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/). For a psychologist it means: before ads, the profile, the "who I am" and the first 9 posts are ready.
 - **Audience through Telegram.** We grew online courses and a psychologist's channel from zero: [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/) and [How I got a psychologist 30,000 subscribers in 15 days](/en/blog/30000-subscribers-for-a-psychologist-in-15-days/).

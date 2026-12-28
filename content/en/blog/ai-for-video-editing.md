@@ -56,7 +56,7 @@ Getting 5–8 Reels from one conversation or webinar is the biggest saving. The 
 
 ## From Level Marketing's experience: what editing decides in advertising
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $700 000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), 200+ projects and more than $700 000 of ad budgets managed in Meta accounts.
 
 Editing speed at our agency is tied directly to ad results: we make Reels for clients within 48 hours, because advertising wins by testing quickly. For the same reason we built a routine for getting several creatives from one shoot; the editing plan is in [10 ad creatives from one video shoot](/en/blog/one-shoot-10-ad-creatives/).
 

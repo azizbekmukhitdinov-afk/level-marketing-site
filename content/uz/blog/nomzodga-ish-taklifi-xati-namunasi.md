@@ -47,7 +47,7 @@ Taklif mehnat shartnomasining o‘rnini bosmaydi: ish shartnoma imzolanib, buyru
 
 ## Level Marketing tajribasi: va’dani aniq yozish
 
-Level Marketing — Toshkentdagi marketing agentligi, jamoamizda 25 dan ortiq mutaxassis: targetolog, SMM, videochi, analitik. 3 yillik faoliyatda 50 dan ortiq loyiha bajardik. Ishimizda reklamaga ham, odamga ham bir xil qoida mos keladi: va’da qilingan narsa yozilgan bo‘lishi va keyin bajarilishi kerak.
+Level Marketing — Toshkentdagi marketing agentligi, jamoamizda 25 dan ortiq mutaxassis: targetolog, SMM, videochi, analitik. 3 yillik faoliyatda 200 dan ortiq loyiha bajardik. Ishimizda reklamaga ham, odamga ham bir xil qoida mos keladi: va’da qilingan narsa yozilgan bo‘lishi va keyin bajarilishi kerak.
 
 Bizda mutaxassislarning bonusi mijoz hamkorlikni davom ettirishiga bog‘langan — ya’ni natija bilan bog‘liq. Maslahatimiz: taklif xatida «bonus bo‘ladi» deb emas, uning shartini bitta jumlada ko‘rsating. Nomzod uchun tushunarli qoida e’londa boshlanadi: reklamada va’da qilingan maosh suhbatda o‘zgarsa, ishonch yo‘qoladi. Vakansiya reklamangizni tekshirib berishimizni xohlasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

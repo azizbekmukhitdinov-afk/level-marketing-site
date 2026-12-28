@@ -105,7 +105,7 @@ Postlar mavzusi va kunlar bo‘yicha reja uchun [Instagram uchun kontent-reja](/
 
 ## Level Marketing tajribasi: profil reklama uchun qanday tayyorlanadi
 
-Biz — Toshkentdagi Level Marketing: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti bilan ishlash tajribasi. Optika uchun alohida lid narxi raqamini keltirmaymiz: bu soha uchun ishonchli o‘rtacha ko‘rsatkich yo‘q, boshqa soha raqamini ko‘chirish esa noto‘g‘ri bo‘lardi.
+Biz — Toshkentdagi Level Marketing: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti bilan ishlash tajribasi. Optika uchun alohida lid narxi raqamini keltirmaymiz: bu soha uchun ishonchli o‘rtacha ko‘rsatkich yo‘q, boshqa soha raqamini ko‘chirish esa noto‘g‘ri bo‘lardi.
 
 Profil haqida amaliy xulosa shunday: reklama odamni profilga olib keladi, profil esa arizaga aylantiradi. Shuning uchun reklamani ishga tushirishdan oldin profilni tekshirish kerak. Ishimizda bu «ishga tushirish»dan oldingi qadam: brif va A nuqtasi, strategiya, kontent, shundan keyingina ishga tushirish.
 

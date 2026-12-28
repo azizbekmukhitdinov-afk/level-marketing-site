@@ -51,7 +51,7 @@ An illustrative case: a restaurant poster 1080 px wide with the headline «NEW Y
 
 ## From Level Marketing's experience: small settings in ad creatives
 
-Level Marketing has worked in Tashkent for three years, with more than 30 brands trusting us and over 50 projects delivered. Clients rarely name kerning or leading when they comment on a creative, yet these settings decide whether it feels tidy or rushed.
+Level Marketing has worked in Tashkent for three years, with more than 30 brands trusting us and over 200 projects delivered. Clients rarely name kerning or leading when they comment on a creative, yet these settings decide whether it feels tidy or rushed.
 
 Our practical advice is not to pack ad headlines too tightly, especially in bilingual campaigns. In Uzbek Latin the marks in o‘ and g‘ and the descenders of some letters can collide between lines. Russian words tend to be longer than Uzbek ones, so when you move a layout to another language, check spacing and line breaks again. After launch, judge versions by numbers rather than taste: compare lead cost and response for each creative.
 

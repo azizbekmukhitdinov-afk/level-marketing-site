@@ -104,7 +104,7 @@ Vaqt (shartli): ssenariy 15 daqiqa, 6 kadr 6 × 8 daqiqa, pufaklar va yig‘ish 
 
 ## Level Marketing tajribasi: komiks kontent sifatida
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Komiks karusel formati sifatida ham, reklama kreativi sifatida ham ishlaydi, lekin qoida oddiy: format tanlanadi, o‘lchanadi va qaytariladi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Komiks karusel formati sifatida ham, reklama kreativi sifatida ham ishlaydi, lekin qoida oddiy: format tanlanadi, o‘lchanadi va qaytariladi.
 
 O‘z 3 000 ga yaqin reklama videomizni matnga o‘girib, hook va ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirganmiz. Amaliy qoida komiksga ham o‘tadi: birinchi kadr hook vazifasini bajaradi, shuning uchun u haqiqiy savol yoki holatdan boshlansin, qahramonni tanishtirishdan emas.
 

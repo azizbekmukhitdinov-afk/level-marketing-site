@@ -88,7 +88,7 @@ If a long table breaks off, write "continue from the last row, do not repeat the
 
 ## From Level Marketing's experience: same columns make comparison possible
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and over 25 specialists including analytics. In strategy work we compare plan with actual and report monthly, and comparison only makes sense when the columns are the same each time. For instance, across our ad accounts the average lead cost is about 1.59 dollars in education and about 2.02 dollars in real estate; such figures sit side by side only because one formula and period produced them.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects and over 25 specialists including analytics. In strategy work we compare plan with actual and report monthly, and comparison only makes sense when the columns are the same each time. For instance, across our ad accounts the average lead cost is about 1.59 dollars in education and about 2.02 dollars in real estate; such figures sit side by side only because one formula and period produced them.
 
 Our advice: agree a report template once and give the AI exactly those columns each time. A free audit shows where your numbers get lost: [send a request](/en/request/).
 

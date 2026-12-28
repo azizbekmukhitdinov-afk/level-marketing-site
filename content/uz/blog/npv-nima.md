@@ -48,7 +48,7 @@ Yuqoridagi misolda stavka NPV’ni keskin o‘zgartiradi: 14% da 54,6 mln, 20% d
 
 ## Level Marketing tajribasi: pul oqimi prognozini reklama raqamlaridan boshlash
 
-NPV’ning eng zaif joyi — tushum prognozi: u ko‘pincha «bozor katta» degan taxminga quriladi. Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz va 50 dan ortiq loyiha o‘tkazganmiz. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi sohaga qarab juda farq qiladi:
+NPV’ning eng zaif joyi — tushum prognozi: u ko‘pincha «bozor katta» degan taxminga quriladi. Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz va 200 dan ortiq loyiha o‘tkazganmiz. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi sohaga qarab juda farq qiladi:
 
 | Soha | O‘rtacha lid narxi |
 |---|---|

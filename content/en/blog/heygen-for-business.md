@@ -52,7 +52,7 @@ HeyGen is good where information repeats and stays fixed. Where emotional trust 
 
 ## From Level Marketing's experience: avatar or real face
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta ad accounts.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. A practical rule came out of it: viewers decide "this is about me" in the first seconds. So when choosing an avatar, the first question is not "which plan?" but "who says what in the first 3 seconds?". If the presenter names the customer's problem but the face looks lifeless, retention drops, and you only know by testing each new format.
 

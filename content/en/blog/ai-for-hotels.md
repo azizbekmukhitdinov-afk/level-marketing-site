@@ -71,7 +71,7 @@ The decision is yours; AI only organises the table and asks: "Why is July low?".
 
 ## From Level Marketing's experience: AI and guest service
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists across ads, SMM, video and analytics. Across 50+ projects we have managed more than $700,000 of ad budgets in Meta accounts. We have worked with 10+ businesses in restaurants, food and hotels, but we will not quote a lead cost for this niche because our data is uneven.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists across ads, SMM, video and analytics. Across 200+ projects we have managed more than $700,000 of ad budgets in Meta accounts. We have worked with 10+ businesses in restaurants, food and hotels, but we will not quote a lead cost for this niche because our data is uneven.
 
 What we see in practice: ads bring the enquiry, but speed keeps the guest. That is why we have a rule: reply to a lead within 30 minutes. AI helps keep it: it prepares the draft, a person sends it. If a night-time message waits until morning, the guest can book elsewhere.
 

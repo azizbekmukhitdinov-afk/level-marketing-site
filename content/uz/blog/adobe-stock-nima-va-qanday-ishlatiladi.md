@@ -58,7 +58,7 @@ Mumkin emas: faylni alohida tarqatish, asosiy qiymati rasmning o‘zi bo‘lgan 
 
 ## Level Marketing tajribasi: stok kadr va jonli kadr
 
-Level Marketing — Toshkentdagi marketing agentlik, 30 dan ortiq brend bizga ishongan, 50 dan ortiq loyiha qilganmiz. Meta reklama kabinetlarimizda 700 000 dollardan ortiq byudjetni boshqarganmiz. Stok fotoning jonli suratga nisbatan samaradorligi haqida alohida raqam keltirmaymiz.
+Level Marketing — Toshkentdagi marketing agentlik, 30 dan ortiq brend bizga ishongan, 200 dan ortiq loyiha qilganmiz. Meta reklama kabinetlarimizda 700 000 dollardan ortiq byudjetni boshqarganmiz. Stok fotoning jonli suratga nisbatan samaradorligi haqida alohida raqam keltirmaymiz.
 
 Maslahatimiz: stokni yordamchi qiling, asosiy taklifni esa o‘z mahsulotingiz, jamoangiz va joyingiz bilan ko‘rsating. Ikkalasini bir xil auditoriya va byudjetda sinab, arizalar narxini solishtiring. O‘zimiz o‘rgangan 3000 ga yaqin reklama videomiz bizga dastlabki soniyalarga e’tibor berishni o‘rgatgan: tanish muhit va aniq taklif birinchi kadrda bo‘lsin. Kreativlaringizni birga baholash uchun [bepul auditga yoziling](/ariza/).
 

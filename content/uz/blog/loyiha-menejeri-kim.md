@@ -103,7 +103,7 @@ Jadvalsiz ega ikkala taklifga ham «tezroq bo‘lsin» deb rozi bo‘lardi. Loyi
 
 ## Level Marketing tajribasi: marketing loyihasini qanday boshqaramiz
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha. Ish jarayonimiz olti qadamdan iborat, va uni loyiha menejerining tiliga o‘girsangiz, tayyor shablon chiqadi:
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 200 dan ortiq loyiha. Ish jarayonimiz olti qadamdan iborat, va uni loyiha menejerining tiliga o‘girsangiz, tayyor shablon chiqadi:
 
 | Bizning qadam | PM tilida | Amaliy qoida |
 |---|---|---|

@@ -63,7 +63,7 @@ A ko‘rishda arzon, B esa ariza bo‘yicha foydaliroq. Formula: narx ÷ ariza s
 
 ## Level Marketing tajribasi: blogerni raqam bilan baholash
 
-Level Marketing — Toshkentdagi marketing agentligi; 50 dan ortiq loyihada ishlaganmiz va Meta reklama kabinetlarida 700 000 dollardan ko‘proq byudjet boshqarganmiz. Kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlarda ta’lim sohasida reklama formasi orqali kelgan lid narxi Toshkentda taxminan 1,27 dollar, viloyatlarda 2,13 dollar bo‘lgan. Bu reklama raqami, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi; 200 dan ortiq loyihada ishlaganmiz va Meta reklama kabinetlarida 700 000 dollardan ko‘proq byudjet boshqarganmiz. Kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlarda ta’lim sohasida reklama formasi orqali kelgan lid narxi Toshkentda taxminan 1,27 dollar, viloyatlarda 2,13 dollar bo‘lgan. Bu reklama raqami, sotuv emas.
 
 Har bir arizaga 30 daqiqa ichida javob berishni ham me’yor qilganmiz, chunki bloger posti chiqqan kuni yozishmalar to‘planib qoladi. Bloger bilan ishlashda shunday mo‘ljal asqatadi: agar o‘sha soha uchun target reklamada ariza narxini bilsangiz, bloger arizasining narxini shu bilan taqqoslang. Tafovut katta bo‘lsa, buni ariza sifati oqlaydimi, sotuv xodimidan so‘rang. Shaxsiy brend yo‘li qiziqtirsa, [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) sahifasini ko‘ring.
 

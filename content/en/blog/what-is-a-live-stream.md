@@ -38,7 +38,7 @@ For streaming from a computer, many people use software such as [OBS Studio](/en
 
 ## From Level Marketing's experience: who replies after the broadcast
 
-We are a marketing agency in Tashkent with more than 50 projects behind us and over $700,000 in Meta ad budgets managed. To keep questions from a broadcast warm, we follow a simple rule: a lead gets a reply within 30 minutes. We advise naming in advance who watches the chat and who calls people back.
+We are a marketing agency in Tashkent with more than 200 projects behind us and over $700,000 in Meta ad budgets managed. To keep questions from a broadcast warm, we follow a simple rule: a lead gets a reply within 30 minutes. We advise naming in advance who watches the chat and who calls people back.
 
 In education, a free first step such as a trial lesson or master class makes leads several times cheaper; across our ad accounts the average cost per lead in education is $1.59. An open broadcast can be that free step. For an audience-building example, see the [online course cases](/en/blog/case-online-courses-telegram-audience/). We can review your stream plan in a [free audit](/en/request/).
 

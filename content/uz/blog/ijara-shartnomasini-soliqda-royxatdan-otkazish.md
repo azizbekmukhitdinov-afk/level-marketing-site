@@ -44,7 +44,7 @@ Ijara daromadidan soliq hisoblash tartibi alohida masala: shartlaringiz bo‘yic
 
 ## Level Marketing tajribasi: manzilli biznesda ijara reklama bilan bog‘liq
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 3 yilda 50 dan ortiq loyiha. Portfelimizda ko‘chmas mulk (10 dan ortiq loyiha) va restoran, kafe, mehmonxona kabi manzilga bog‘liq yo‘nalishlar bor. Ko‘chmas mulk nishasida reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi taxminan 2,02 dollar, shuning uchun har bir arizaning qiymati sezilarli.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 3 yilda 200 dan ortiq loyiha. Portfelimizda ko‘chmas mulk (10 dan ortiq loyiha) va restoran, kafe, mehmonxona kabi manzilga bog‘liq yo‘nalishlar bor. Ko‘chmas mulk nishasida reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi taxminan 2,02 dollar, shuning uchun har bir arizaning qiymati sezilarli.
 
 Maslahatimiz: yangi do‘kon yoki filial ochishdan oldin reklamani manzil aniq va shartnoma ro‘yxatdan o‘tgandan keyin boshlang. Aks holda reklama odamlarni yopiq eshikka olib borishi mumkin. Ochilish marketingini birga rejalashtirmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

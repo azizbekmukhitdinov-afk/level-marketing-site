@@ -48,7 +48,7 @@ In the bakery case the answer depends heavily on the rate: NPV is 54.6 million a
 
 ## From Level Marketing's experience: build the forecast from lead cost
 
-The weakest part of any NPV is the sales forecast, which often rests on "the market is big". Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind us. Across our Meta ad accounts the average cost of a lead differs a lot by niche:
+The weakest part of any NPV is the sales forecast, which often rests on "the market is big". Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind us. Across our Meta ad accounts the average cost of a lead differs a lot by niche:
 
 | Niche | Average lead cost |
 |---|---|

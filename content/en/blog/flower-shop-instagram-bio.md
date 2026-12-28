@@ -78,7 +78,7 @@ Refresh the holiday highlights every year: last year's prices leave an impressio
 
 ## From Level Marketing's experience: what a flower shop lacks before a holiday
 
-Level Marketing is a marketing agency in Tashkent; we work in six steps: brief and point A, strategy, content, launch, optimisation, report and point B. We have 25+ specialists, 30+ brands, more than 50 projects and over $700 000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent; we work in six steps: brief and point A, strategy, content, launch, optimisation, report and point B. We have 25+ specialists, 30+ brands, more than 200 projects and over $700 000 of ad budgets in Meta accounts.
 
 For a flower shop that scheme maps onto the profile. Point A: does the profile show price, delivery and hours today? Point B: the flow of orders on pre-holiday days. In between is the plan-versus-actual check: a date approaches and you change the highlights, the pinned post and the link in advance.
 

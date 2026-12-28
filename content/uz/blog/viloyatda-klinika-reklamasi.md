@@ -75,7 +75,7 @@ Viloyat uchun ikkita qo‘shimcha: shifokorning qaysi viloyat yoki shaharda ishl
 
 ## Level Marketing tajribasi: tibbiyotda Toshkent va viloyat
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqargan jamoamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqargan jamoamiz.
 
 Klinika va tibbiyot yo‘nalishida 15 dan ortiq loyiha bilan ishlagan tajribamiz bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (lid-forma reklamasi, 2026-yil noyabrgacha):
 

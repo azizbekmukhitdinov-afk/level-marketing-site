@@ -60,7 +60,7 @@ Illustrative example: a page "dental implant price in Tashkent". Surfer suggests
 
 ## From Level Marketing's experience: watch competitors, write your own
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets in Meta ad accounts. Our core work is advertising and content, so we treat a tool like Surfer as a "data-reading aid" and nothing more.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets in Meta ad accounts. Our core work is advertising and content, so we treat a tool like Surfer as a "data-reading aid" and nothing more.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The lesson applies to Surfer too: you do not write a text by one number (a score or a hook rate); you first measure what works and only then derive rules. Our video rules came out of measurement, not out of a "pretty" formula.
 

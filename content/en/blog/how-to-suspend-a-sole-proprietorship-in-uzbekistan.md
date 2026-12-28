@@ -47,7 +47,7 @@ Debts and fines built up before the pause stay. If records for hired staff are n
 
 ## From Level Marketing's experience: keeping customers through a pause
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects behind us. Our process has 6 steps and starts by recording the starting point. We advise the same before a pause: write down which channels brought enquiries and what they cost.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 200 projects behind us. Our process has 6 steps and starts by recording the starting point. We advise the same before a pause: write down which channels brought enquiries and what they cost.
 
 Stop your ad campaigns, switch off lead forms and tell visitors on your page when you will be back. Unanswered messages damage trust; in our own work we reply to a lead within 30 minutes. Keep the customer list, phone numbers and page access in your own hands. A few weeks before returning, plan content and budget. We can check your restart plan in a [free audit](/en/request/).
 

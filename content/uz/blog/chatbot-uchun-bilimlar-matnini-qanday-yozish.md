@@ -79,7 +79,7 @@ O‘zbek va rus tilidagi javoblarni bir jadvalda yonma-yon yuriting: bitta qator
 
 ## Level Marketing tajribasi: mijozning tilida yozing
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz, asoschimizning marketingdagi tajribasi 6 yil.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qilganmiz, asoschimizning marketingdagi tajribasi 6 yil.
 
 Qoidalarimizni biz o‘z materiallarimizdan chiqaramiz: taxminan 3 000 ta reklama videomizni matnga o‘girib, birinchi soniyalarda ushlab qolish, oxirigacha ko‘rish va lid narxini solishtirganmiz. Bot matniga ham shu yondashuvni maslahat beramiz: ichki atamalar bilan emas, mijoz haqiqatan yozgan so‘zlar bilan boshlang.
 

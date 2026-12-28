@@ -63,7 +63,7 @@ A name such as TransGlobalLogistic states the industry but disappears among simi
 
 ## From Level Marketing's experience: where a shipper meets the name
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects behind it, including over 10 in B2B and production. Across our Meta ad accounts, lead-form ads in that group spent about $37,000 and brought roughly 20,000 leads at an average of $1.89 each: $2.18 for Tashkent audiences and $1.33 for the regions. These are advertising figures, not sales, and they are not limited to carriers.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects behind it, including over 10 in B2B and production. Across our Meta ad accounts, lead-form ads in that group spent about $37,000 and brought roughly 20,000 leads at an average of $1.89 each: $2.18 for Tashkent audiences and $1.33 for the regions. These are advertising figures, not sales, and they are not limited to carriers.
 
 The practical lesson for B2B is that a call button often works better than a form. That means a freight company name is tested by voice first: a manager picks up the phone and says it, and the caller has to remember it. We advise writing your greeting sentence before approving the name and reading it aloud several times. A long name stretches the greeting and invites "sorry, who?" in the first seconds. Note too how it sounds when a dispatcher repeats it dozens of times a day.
 

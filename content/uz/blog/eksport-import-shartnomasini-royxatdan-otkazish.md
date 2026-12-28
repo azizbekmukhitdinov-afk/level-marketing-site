@@ -54,7 +54,7 @@ Kompaniya 10-martda yuk jo‘natmoqchi. Shartnoma 1-martda imzolanadi. Ma’lumo
 
 ## Level Marketing tajribasi: eksport sotuvi ham reja-fakt bilan
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. B2B va ishlab chiqarish yo‘nalishida 10 dan ortiq loyiha qilganmiz; reklama kabinetlarimiz bo‘yicha Meta lid-forma murojaati o‘rtacha $1,89, viloyatlarda $1,33, Toshkentda $2,18. Bu reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. B2B va ishlab chiqarish yo‘nalishida 10 dan ortiq loyiha qilganmiz; reklama kabinetlarimiz bo‘yicha Meta lid-forma murojaati o‘rtacha $1,89, viloyatlarda $1,33, Toshkentda $2,18. Bu reklama raqamlari, sotuv emas.
 
 Maslahat: xorijiy bozorga chiqishda reklama boshlashdan oldin shartnoma, to‘lov va hujjat tartibini tayyorlang, aks holda murojaat kelganda kompaniya javob bera olmaydi. Bizning jarayonimiz brif va A nuqtadan boshlanadi, keyin reja-fakt strategiyasi tuziladi. Kanallaringizni tekshirish uchun [bepul auditga ariza qoldiring](/ariza/).
 

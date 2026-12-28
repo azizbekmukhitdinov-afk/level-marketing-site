@@ -95,7 +95,7 @@ Bu misolda har yangi o‘quvchi uchun reklama xarajati ≈ 190 000 so‘m, ya’
 
 ## Level Marketing tajribasi: ta’limda kichik byudjet qanday ishlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Ta’lim yo‘nalishida 25 dan ortiq loyiha bilan ishlaganmiz: maktablar, o‘quv markazlari, kurslar va trenerlar.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Ta’lim yo‘nalishida 25 dan ortiq loyiha bilan ishlaganmiz: maktablar, o‘quv markazlari, kurslar va trenerlar.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha, ta’limda lid formali reklamadan bir ariza taxminan 1,59 $ turadi (bu reklama raqami, sotuv emas). Toshkentda o‘rtacha 1,27 $, viloyatlarda 2,13 $. Repetitor uchun bundan ikki xulosa: shahar markazida arizalar arzonroq, viloyatda esa raqobat kam, shuning uchun narx farqi har doim ham yomonlik emas.
 

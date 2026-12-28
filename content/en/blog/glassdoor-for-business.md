@@ -44,7 +44,7 @@ So before opening a Glassdoor profile, run a simple test: type your name into Go
 
 ## From Level Marketing's experience: a candidate waits for a reply like a customer
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, trusted by 30+ brands, 50+ projects. With clients we follow one rule: reply to a lead within 30 minutes. A candidate behaves the same way: a person who sent an application sent it to several companies and goes where they were answered first.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, trusted by 30+ brands, 200+ projects. With clients we follow one rule: reply to a lead within 30 minutes. A candidate behaves the same way: a person who sent an application sent it to several companies and goes where they were answered first.
 
 Three practical conclusions follow. First: handle vacancy applications like sales leads, in one place with a named person responsible. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call; the same logic works for candidates: every application gets a mark "replied / waiting". Second: an employer brand is not a page but the sum of client and staff experience. At our agency a specialist's bonus depends on the client renewing, so the team cares about results; naming such internal rules openly to a candidate strengthens trust. Third: show concrete facts on your page, such as a monthly report or a client meeting, not general words.
 

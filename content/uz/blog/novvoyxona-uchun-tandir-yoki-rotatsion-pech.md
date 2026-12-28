@@ -50,7 +50,7 @@ Sotuv joyi va mijoz odati pechni belgilaydi.
 
 ## Level Marketing tajribasi: pech quvvati va talab hisobi
 
-Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz. Portfelimizda restoran, oziq-ovqat va mehmonxona yo‘nalishidan 10 dan ortiq biznes bor. Bu sohada ishonchli o‘rtacha lid narximiz yo‘q, shuning uchun raqam aytmaymiz.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 200 dan ortiq loyihada qatnashganmiz. Portfelimizda restoran, oziq-ovqat va mehmonxona yo‘nalishidan 10 dan ortiq biznes bor. Bu sohada ishonchli o‘rtacha lid narximiz yo‘q, shuning uchun raqam aytmaymiz.
 
 Maslahatimiz: pech sotib olishdan oldin talabni tekshiring. Yaqin atrofdagi do‘kon, oshxona va ofislardan haftalik buyurtma hajmini so‘rang, ijtimoiy tarmoqda oldindan buyurtma e’lonini sinab ko‘ring. Umumiy qoidamiz shuki, kelgan murojaatga 30 daqiqa ichida javob berish kerak: ulgurji xaridor kutib turmaydi. Agar reklama orqali buyurtma yig‘moqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/) — auditoriya va taklifni birga ko‘rib chiqamiz.
 

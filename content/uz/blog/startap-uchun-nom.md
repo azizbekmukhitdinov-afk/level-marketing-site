@@ -43,7 +43,7 @@ Bu ro‘yxat ilhom uchun; hech birining bandligi tekshirilmagan.
 
 ## Level Marketing tajribasi: nomni bozorda sinash
 
-Level Marketing — Toshkentdagi agentlik: 3 yildan beri ishlaymiz, reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarganmiz, 50 dan ortiq loyihada qatnashganmiz. Ishimiz olti bosqichdan iborat: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Nom birinchi ikki bosqichda, ya’ni auditoriya va taklif aniqlangandan keyin ma’noli bo‘ladi.
+Level Marketing — Toshkentdagi agentlik: 3 yildan beri ishlaymiz, reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarganmiz, 200 dan ortiq loyihada qatnashganmiz. Ishimiz olti bosqichdan iborat: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Nom birinchi ikki bosqichda, ya’ni auditoriya va taklif aniqlangandan keyin ma’noli bo‘ladi.
 
 Shundan kelib chiqqan maslahatimiz: nomni muhokama qilishdan oldin «kimga, qanday muammo uchun, nima va’da qilasiz» degan bitta jumlani yozing. Ta’lim sohasida bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha barobar arzonlashtirishini ko‘rganmiz — startapda ham nomdan ko‘ra sinash oson bo‘lgan taklif muhimroq. Ta’limdagi o‘rtacha lid narximiz reklama kabinetlarimiz bo‘yicha $1,59 atrofida, bu lid narxi, sotuv emas.
 

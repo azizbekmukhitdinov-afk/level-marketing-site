@@ -47,7 +47,7 @@ Saytda «Mening profilim» → yangi parol yaratish havolasi, ilovada «Parolni 
 
 ## Level Marketing tajribasi: e’londagi qo‘ng‘iroqlar kimga keladi
 
-Level Marketing — Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. OLX’dan sotadigan biznesga maslahatimiz: profilni xodimning shaxsiy raqamiga ochmang. Xodim ketsa, e’lonlar, yozishmalar va reyting u bilan ketishi mumkin. Kompaniya SIM-kartasi va ish pochtasidan foydalaning, parolni kim bilishini yozib boring.
+Level Marketing — Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. OLX’dan sotadigan biznesga maslahatimiz: profilni xodimning shaxsiy raqamiga ochmang. Xodim ketsa, e’lonlar, yozishmalar va reyting u bilan ketishi mumkin. Kompaniya SIM-kartasi va ish pochtasidan foydalaning, parolni kim bilishini yozib boring.
 
 Kirishning o‘zi sotuv emas. Har bir qo‘ng‘iroq va xabar bitta ro‘yxatga tushsin, javobsizlari kun oxirida tekshirilsin. Lidga javobni 30 daqiqadan kechiktirmaslik — amaliyotimizdagi me’yor.
 

@@ -57,7 +57,7 @@ The limit is exceeded, so the batch fails. If the whole batch is similar, about 
 
 ## From Level Marketing's experience: advertising cannot rescue bad goods
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects behind it. Across our ad accounts the average lead for electronics and tool shops costs 0.39 dollars, and with instalments it ranges from 0.16 to 0.47 dollars. An enquiry may be cheap, but a poor batch turns those enquiries into returns and complaints.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects behind it. Across our ad accounts the average lead for electronics and tool shops costs 0.39 dollars, and with instalments it ranges from 0.16 to 0.47 dollars. An enquiry may be cheap, but a poor batch turns those enquiries into returns and complaints.
 
 So our advice is to write the ad script only once a checked sample is in your hands, and to film exactly that item. For the electronics niche, see the [iComfort case](/en/blog/case-icomfort/). If you are preparing to sell a new batch, [request a free audit](/en/request/) and we will look at your ads and lead handling together.
 

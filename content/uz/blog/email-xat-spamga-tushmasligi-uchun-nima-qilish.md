@@ -57,7 +57,7 @@ Sinov xati «Spam»ga tushsa, avval xat sarlavhasida SPF va DKIM natijasini teks
 
 ## Level Marketing tajribasi: kanalni mijozdan kelib chiqib tanlash
 
-Level Marketing — Toshkentdagi marketing agentlik: 3 yillik ish, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Loyihalarimizda jarayon brif va boshlang‘ich nuqtadan boshlanadi, keyin strategiyada reja va fakt yoziladi. Email uchun amaliy maslahat: birinchi xatdan oldin shu nuqtani yozib oling — bazada nechta manzil bor, ular qayerdan kelgan, so‘nggi xat qachon yuborilgan.
+Level Marketing — Toshkentdagi marketing agentlik: 3 yillik ish, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Loyihalarimizda jarayon brif va boshlang‘ich nuqtadan boshlanadi, keyin strategiyada reja va fakt yoziladi. Email uchun amaliy maslahat: birinchi xatdan oldin shu nuqtani yozib oling — bazada nechta manzil bor, ular qayerdan kelgan, so‘nggi xat qachon yuborilgan.
 
 Shu uch javob noaniq bo‘lsa, texnik sozlama yordam bermaydi. Kichik biznesda esa ko‘pincha email asosiy emas, yordamchi kanal: mijoz qayerda javob berishini ma’lumot bilan tekshiring. Marketing kanallaringizni birga ko‘rib chiqish uchun [bepul audit](/ariza/) so‘rang.
 

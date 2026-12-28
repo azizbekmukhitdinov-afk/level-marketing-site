@@ -42,7 +42,7 @@ Ko‘p kompaniyalar endi «kanal ruxsatlari» (channel permissions) dan foydalan
 
 ## Level Marketing tajribasi: kirish huquqlari ham biznes aktivi
 
-Level Marketing — Toshkentdagi marketing agentligi. 3 yil davomida 50 dan ortiq loyiha bajardik va 25 dan ortiq mutaxassislik jamoamiz bor. Oylik hisobotni mijozning ofisida shaxsan taqdim etamiz.
+Level Marketing — Toshkentdagi marketing agentligi. 3 yil davomida 200 dan ortiq loyiha bajardik va 25 dan ortiq mutaxassislik jamoamiz bor. Oylik hisobotni mijozning ofisida shaxsan taqdim etamiz.
 
 Shu tajribadan bitta maslahat: kanal agentlik yoki xodimning shaxsiy akkauntida emas, kompaniyaning o‘z akkauntida ochilgan bo‘lsin. Ijrochiga parol bermang, unga rol bering. Hamkorlik tugagach, rolni olib tashlaysiz, kanal esa sizda qoladi. Ruxsatlar ro‘yxatini har chorakda bir marta ko‘zdan kechiring va ketgan xodimlarni o‘chiring. Ro‘yxatni oddiy jadvalda yuriting: kim, qaysi akkaunt, qaysi rol, qachon berilgan va nima uchun. Bir qarashda ortiqcha huquq ko‘rinadi. Shu jadvalga reklama kabineti va ijtimoiy sahifalarni ham qo‘shsangiz, xodim almashganda hech narsa unutilmaydi. Kanal va reklama ruxsatlaringizni tartibga solishda yordam kerak bo‘lsa, [bepul audit uchun yozing](/ariza/).
 

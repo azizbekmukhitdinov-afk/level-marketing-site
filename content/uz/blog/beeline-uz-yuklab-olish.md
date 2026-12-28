@@ -91,7 +91,7 @@ Biznes uchun raqam olayotganda uch savol bering: oson aytiladimi (reklamada eshi
 
 ## Level Marketing tajribasi: raqam va ilova biznesda
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi va ortida 50 dan ko‘p loyiha bor. Mijozlar bilan ishlashda lidga 30 daqiqa ichida javob berishni qoida qilganmiz va CRM’imizdagi AI yordamchi qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
+Level Marketing Toshkentda 3 yildan beri ishlaydi va ortida 200 dan ko‘p loyiha bor. Mijozlar bilan ishlashda lidga 30 daqiqa ichida javob berishni qoida qilganmiz va CRM’imizdagi AI yordamchi qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
 
 Reklamadan kelgan qo‘ng‘iroqda bu ayniqsa sezilarli: mijoz javob olmasa, boshqa sotuvchiga o‘tib ketishi mumkin. Shundan biznes egasiga maslahat: reklamada ko‘rsatiladigan raqam shaxsiy emas, kompaniyaga rasmiylashtirilgan bo‘lsin. Xodim ketganda raqam u bilan ketmasin. Balans tugab qolmasligi uchun hambi’da tarifni tekshirib turing va javobsiz qo‘ng‘iroqlarni kun oxirida qaytaring. Reklamadan qo‘ng‘iroq kelyapti, lekin sotuv yo‘q bo‘lsa, [bepul auditga yoziling](/ariza/), voronkani birga ko‘rib chiqamiz.
 

@@ -73,7 +73,7 @@ The rule: Unlimited pays off when you download more than about 3 images a month 
 
 ## From Level Marketing's experience: photos build a brand only when they match
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists (media buying, SMM, video, analytics), 30+ brands and 50+ projects, and we have managed more than $700,000 in Meta ad budgets.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists (media buying, SMM, video, analytics), 30+ brands and 200+ projects, and we have managed more than $700,000 in Meta ad budgets.
 
 A practical rule for choosing photos for a brand: stock images must match in colours, mood and type of people. Twelve photos in one mood are a brand; twelve in different styles are a random feed. Our work follows 6 steps: brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B. Stock photos belong to the content step: look for them after the strategy is ready, otherwise attractive but random pictures pull the message sideways.
 

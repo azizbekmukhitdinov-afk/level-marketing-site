@@ -98,7 +98,7 @@ The saving is about 1.8 hours, but checking time went up: in finance it should n
 
 ## From Level Marketing's experience: working with numbers and AI
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We present the monthly report to each client in person in their office, so a number and its explanation are daily work for us.
+Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. We present the monthly report to each client in person in their office, so a number and its explanation are daily work for us.
 
 Two facts useful to a finance person. First, the AI assistant in our CRM checks the quality of calls and reminds the team about leads with no call: AI works on control, it does not replace accounting. Second, we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Collecting the numbers became a system, while decisions are made by a person reading those numbers.
 

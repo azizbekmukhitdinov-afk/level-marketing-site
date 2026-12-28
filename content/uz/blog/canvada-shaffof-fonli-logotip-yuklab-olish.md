@@ -75,7 +75,7 @@ Video ustiga logotip qo‘yganda fon rangiga qarab variantni tanlang va uni muhi
 
 ## Level Marketing tajribasi: logotip bitta fayl emas
 
-Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha bajarganmiz. Kiyim, bolalar tovarlari va zargarlik yo‘nalishidagi 5 dan ortiq biznes bilan ishlaganmiz; ochiq keyslardan biri: [Chorsu Gold Center keysi](/blog/keys-chorsu-gold-center/).
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyiha bajarganmiz. Kiyim, bolalar tovarlari va zargarlik yo‘nalishidagi 5 dan ortiq biznes bilan ishlaganmiz; ochiq keyslardan biri: [Chorsu Gold Center keysi](/blog/keys-chorsu-gold-center/).
 
 Maslahatimiz: logotipni bir necha versiyada saqlang — to‘q fon uchun oq variant, och fon uchun to‘q variant va faqat belgi. Har biri shaffof PNG va imkon bo‘lsa vektor holida umumiy papkada tursin. Shunda Instagram, banner va qadoqda har safar oq to‘rtburchak muammosi chiqmaydi. Fayllarni nomlashni ham kelishib oling, masalan «brend-logo-oq.png».
 

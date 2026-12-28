@@ -52,7 +52,7 @@ Have a lawyer review the final text.
 
 ## From Level Marketing's experience: filling open dates
 
-Level Marketing is a marketing agency in Tashkent with over 25 specialists and more than 50 projects. We have worked with more than 10 restaurant, food and hotel businesses. We have no reliable average lead cost for this group, so we do not promise a wedding hall a ready figure: measure yours in the first month.
+Level Marketing is a marketing agency in Tashkent with over 25 specialists and more than 200 projects. We have worked with more than 10 restaurant, food and hotel businesses. We have no reliable average lead cost for this group, so we do not promise a wedding hall a ready figure: measure yours in the first month.
 
 Our process has six steps: starting point, plan-versus-actual strategy, content, launch, optimisation and report. For a hall we advise listing the free dates first and aiming ads at exactly those. Show an evening video of the lit hall, the menu and table settings, and do not hide the price range. Answer requests within 30 minutes, since a family often calls several venues in one day. Record which channel brings bookings. To have your plan reviewed, [request a free audit](/en/request/); lead maths is covered in [wedding hall lead cost](/en/blog/wedding-hall-lead-cost/).
 

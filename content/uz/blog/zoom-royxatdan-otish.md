@@ -62,7 +62,7 @@ Agar ro‘yxatni siz yaratayotgan bo‘lsangiz: Zoom yordam sahifasiga ko‘ra u
 
 ## Level Marketing tajribasi: ro‘yxatdan o‘tish uchrashuvdan oldin
 
-Level Marketing Toshkentdagi marketing agentligi: jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Onlayn uchrashuvlarda bitta amaliy maslahat beramiz: akkauntni mijoz bilan qo‘ng‘iroq boshlanishidan besh daqiqa oldin emas, bir kun oldin oching va sinab ko‘ring. Tasdiqlash xati kechiksa, sotuvchi mijozni kutdirib qo‘yadi.
+Level Marketing Toshkentdagi marketing agentligi: jamoada 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Onlayn uchrashuvlarda bitta amaliy maslahat beramiz: akkauntni mijoz bilan qo‘ng‘iroq boshlanishidan besh daqiqa oldin emas, bir kun oldin oching va sinab ko‘ring. Tasdiqlash xati kechiksa, sotuvchi mijozni kutdirib qo‘yadi.
 
 Biz lidga 30 daqiqa ichida javob berishni me’yor qilganmiz. Shu me’yorni ushlash uchun sotuvchida oldindan tayyor turishi kerak bo‘lgan uchta narsa: ishlaydigan akkaunt, saqlangan parol va uchrashuv havolasini yuboradigan shablon xabar. Akkaunt bitta xodimning shaxsiy pochtasiga emas, kompaniya pochtasiga ochilsa, xodim almashganda uchrashuvlar yo‘qolmaydi.
 

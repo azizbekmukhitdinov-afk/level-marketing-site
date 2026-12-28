@@ -135,7 +135,7 @@ Stories uchun bitta jumla yetadi: “Bu hafta 3 ta bo‘sh vaqt qoldi — tugman
 
 ## Level Marketing tajribasi: matn va video birga ishlaganda
 
-Level Marketing — Toshkentdagi marketing agentligi; 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Gruming nishasi bo‘yicha lid narxi raqamini keltirmaymiz: bu soha bo‘yicha o‘z ma’lumotlarimiz yetarli emas va boshqa nisha raqamini ko‘chirmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi; 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Gruming nishasi bo‘yicha lid narxi raqamini keltirmaymiz: bu soha bo‘yicha o‘z ma’lumotlarimiz yetarli emas va boshqa nisha raqamini ko‘chirmaymiz.
 
 Reklama matni haqida tajribamizdan o‘zimiz tasdiqlay oladigan narsalar:
 

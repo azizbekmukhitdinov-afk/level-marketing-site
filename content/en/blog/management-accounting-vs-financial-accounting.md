@@ -49,7 +49,7 @@ Office furniture brings revenue but only a 10% margin. That view supports decisi
 
 ## From Level Marketing's experience: ad figures need their own view
 
-Marketing has the same two layers. Payment documents show how much went to advertising, but not which line brought enquiries more cheaply. We are a marketing agency in Tashkent with more than $700,000 of ad budgets managed and over 50 projects. Across our ad accounts the average lead cost is $1.59 in education, $4.39 in furniture and interiors and $1.89 in B2B and manufacturing. These are advertising figures, not sales.
+Marketing has the same two layers. Payment documents show how much went to advertising, but not which line brought enquiries more cheaply. We are a marketing agency in Tashkent with more than $700,000 of ad budgets managed and over 200 projects. Across our ad accounts the average lead cost is $1.59 in education, $4.39 in furniture and interiors and $1.89 in B2B and manufacturing. These are advertising figures, not sales.
 
 So we advise keeping marketing spend in the management table as separate rows by channel and product, and using the statutory advertising line only to reconcile the total. To review your ad numbers with us, [request a free audit](/en/request/).
 

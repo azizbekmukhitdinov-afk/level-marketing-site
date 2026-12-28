@@ -51,7 +51,7 @@ Batafsil: [Kreativ charchashi: reklama qachon «yonadi» va qanday almashtirish]
 
 ## Level Marketing tajribasi: ta’lim, texnika va ariza narxi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 $ dan ortiq byudjet. Shaharlar kesimida alohida raqam ajratmaymiz. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lid-forma, 2026-yil noyabrgacha) va «viloyatlar»ning umumiy ko‘rsatkichi, Namangan uchun emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis, 200 dan ortiq loyiha va Meta kabinetlarida 700 000 $ dan ortiq byudjet. Shaharlar kesimida alohida raqam ajratmaymiz. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lid-forma, 2026-yil noyabrgacha) va «viloyatlar»ning umumiy ko‘rsatkichi, Namangan uchun emas.
 
 - **Ta’lim** (25+ loyiha): arizaning o‘rtacha narxi 1,59 $; Toshkentda 1,27 $, viloyatlarda 2,13 $. Til maktablarida odatda 2–4 $. Bepul birinchi qadam (sinov darsi, master-klass) arizani bir necha baravar arzonlashtiradi.
 - **Elektronika va asboblar do‘konlari:** o‘rtacha 0,39 $; muddatli to‘lov bo‘lsa 0,16–0,47 $ gacha tushadi.

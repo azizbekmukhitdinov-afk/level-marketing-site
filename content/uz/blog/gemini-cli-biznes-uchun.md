@@ -95,7 +95,7 @@ Bu tartib sizni “bir buyruq bilan hamma narsani buzib qo‘ydim” holatidan s
 
 ## Level Marketing tajribasi: fayl avtomatizatsiyasi va lidlar
 
-Level Marketing Toshkentda 3 yildan beri faoliyat yuritadi. Bizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi; 50 dan ortiq loyihada Meta reklama kabinetlari orqali 700 000 $ dan ortiq byudjet boshqarilgan. Bular reklama ko‘rsatkichlari, sotuv natijasi emas.
+Level Marketing Toshkentda 3 yildan beri faoliyat yuritadi. Bizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi; 200 dan ortiq loyihada Meta reklama kabinetlari orqali 700 000 $ dan ortiq byudjet boshqarilgan. Bular reklama ko‘rsatkichlari, sotuv natijasi emas.
 
 Biz uchun “CSV bo‘yicha hisobot” kundalik ish. O‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz: bunday tahlilni faqat tartibli, bir xil formatdagi fayllar bilan qilish mumkin. Xulosa AI agentga ham taalluqli: agentdan oldin faylning tuzilishi (ustunlar, sana formati, manba nomi) bir xil bo‘lishi kerak, aks holda tezlashgan xato tezroq ko‘payadi.
 

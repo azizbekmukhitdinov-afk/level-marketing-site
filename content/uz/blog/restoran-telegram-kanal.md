@@ -105,7 +105,7 @@ Bu — boshlang‘ich taxmin; o‘z kanalingizda ko‘rishlar soatini [Telegram 
 
 ## Level Marketing tajribasi: restoran va kafe uchun nimaga e’tibor
 
-Level Marketing — Toshkentdagi agentlik; 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq bizness bilan ishlaganmiz, shuning uchun mehmon yo‘lini yaxshi ko‘ramiz: ko‘rdi, o‘ylab ko‘rdi, bron qildi, qaytib keldi.
+Level Marketing — Toshkentdagi agentlik; 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq bizness bilan ishlaganmiz, shuning uchun mehmon yo‘lini yaxshi ko‘ramiz: ko‘rdi, o‘ylab ko‘rdi, bron qildi, qaytib keldi.
 
 Amaliy qoidalarimiz:
 

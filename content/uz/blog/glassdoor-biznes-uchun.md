@@ -44,7 +44,7 @@ Shuning uchun Glassdoor profilini ochishdan oldin oddiy test qiling: nomingizni 
 
 ## Level Marketing tajribasi: nomzod ham mijoz kabi javobni kutadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi va 50 dan ortiq loyiha. Mijozlar bilan ishlashda bir qoidaga amal qilamiz: lidga 30 daqiqa ichida javob berish. Nomzod ham xuddi shunday: vakansiyaga ariza yuborgan odam bir necha kompaniyaga topshirgan bo‘ladi va birinchi javob bergan joyga boradi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi va 200 dan ortiq loyiha. Mijozlar bilan ishlashda bir qoidaga amal qilamiz: lidga 30 daqiqa ichida javob berish. Nomzod ham xuddi shunday: vakansiyaga ariza yuborgan odam bir necha kompaniyaga topshirgan bo‘ladi va birinchi javob bergan joyga boradi.
 
 Bundan uchta amaliy xulosa. Birinchi: vakansiya arizasini ham sotuv arizasidek qabul qiling, ya’ni bitta joyda, javob beruvchi aniq shaxs bilan. Bizning o‘z CRM’imiz sotuv qo‘ng‘iroqlari sifatini tekshiradigan AI yordamchiga ega va qo‘ng‘iroqsiz qolgan lidlarni eslatadi; xuddi shu mantiqni nomzodlarga ham qo‘llash mumkin: har bir arizaga “javob berildi / kutilmoqda” belgisi qo‘ying. Ikkinchi: ish beruvchi brendi sahifa emas, mijoz va xodim tajribasining yig‘indisi. Bizda mutaxassislar bonusi mijoz shartnomani yangilashiga bog‘liq, shuning uchun jamoa natijaga qiziqadi. Bunday ichki qoidani nomzodga ham ochiq aytish ishonchni oshiradi. Uchinchi: sahifada oylik hisobot, mijoz bilan uchrashuv kabi aniq faktlarni ko‘rsating, umumiy so‘zlarni emas.
 

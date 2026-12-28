@@ -98,7 +98,7 @@ Webex has messaging and teams, but if your team already works in Telegram, a sec
 
 ## From Level Marketing's experience: preparing for a meeting with a foreign partner
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands and more than 50 projects. In Meta ad accounts we have managed budgets above $700,000.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands and more than 200 projects. In Meta ad accounts we have managed budgets above $700,000.
 
 A meeting's result is decided by preparation, not by the program (Webex or another). We split work into six steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. The same order works for a foreign partner or a tender: before the meeting write point A in numbers, define what you want to get (point B), and after the meeting send the agreements in writing.
 

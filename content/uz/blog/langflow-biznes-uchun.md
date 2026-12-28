@@ -59,7 +59,7 @@ Xodimlar uchun: qoidalar, skriptlar, yo‘riqnomalarni yuklang va bot «qaytaris
 
 ## Level Marketing tajribasi: botni ham reklama kabi A nuqtadan B nuqtaga o‘lchang
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis, 50 dan ortiq loyiha. Agentlik ish tartibimiz 6 qadamdan iborat: brif va A nuqta → strategiya (reja va fakt) → kontent → ishga tushirish → optimallashtirish → hisobot va B nuqta. Bu tartib Langflow loyihasiga ham to‘g‘ri keladi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis, 200 dan ortiq loyiha. Agentlik ish tartibimiz 6 qadamdan iborat: brif va A nuqta → strategiya (reja va fakt) → kontent → ishga tushirish → optimallashtirish → hisobot va B nuqta. Bu tartib Langflow loyihasiga ham to‘g‘ri keladi.
 
 Birinchi qadam: bot nimani o‘zgartirishi kerak? Masalan, A nuqta — «lidga javob 2 soatda», B nuqta — «30 daqiqada». Biz mijozga 30 daqiqada javob berishni qoida qilganmiz, shuning uchun bot uchun ham shu raqam o‘lchovga aylanadi. Maqsad bo‘lmasa, chiroyli oqim ham foydasiz.
 

@@ -96,7 +96,7 @@ Ko‘proq namuna uchun: [prompt yozish qoidalari](/blog/prompt-yozish-qoidalari/
 
 ## Level Marketing tajribasi: marketingda AI qayerda, inson qayerda
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Bizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Shu tajribadan «AI marketologni almashtiradimi» savoliga javobimiz bor.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Bizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 200 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Shu tajribadan «AI marketologni almashtiradimi» savoliga javobimiz bor.
 
 Bizning ish jarayonimiz 6 qadamdan iborat: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Shu qadamlardan eng ko‘p tekshiruv va takrorlanuvchi ish bo‘lgan joylar, ya’ni matn qoralamasi va hisobot yig‘ish AI bilan tezlashadi. Lekin strategiya va byudjet qarorini odam qabul qiladi, chunki natija uchun mas’uliyat unda.
 

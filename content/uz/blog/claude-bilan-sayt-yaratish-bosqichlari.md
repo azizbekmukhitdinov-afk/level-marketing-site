@@ -68,7 +68,7 @@ Tayyor faylni hostingga yuklang yoki platformaga joylang va domenni ulang. Har b
 
 ## Level Marketing tajribasi: sayt reklama bilan birga ishlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yillik, 50 dan ortiq loyiha qilgan va 30 dan ziyod brend bilan ishlaydi. Reklama boshlanganidan keyin saytning vazifasi oddiy: kelgan odam bitta harakatni qilsin. Arizaga 30 daqiqa ichida javob berishni o‘zimizda qoida qilganmiz, shuning uchun sayt formasi kimga va qanday xabar berishini ishga tushirishdan oldin sinab ko‘ring.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yillik, 200 dan ortiq loyiha qilgan va 30 dan ziyod brend bilan ishlaydi. Reklama boshlanganidan keyin saytning vazifasi oddiy: kelgan odam bitta harakatni qilsin. Arizaga 30 daqiqa ichida javob berishni o‘zimizda qoida qilganmiz, shuning uchun sayt formasi kimga va qanday xabar berishini ishga tushirishdan oldin sinab ko‘ring.
 
 Amaliy maslahat: B2B va ishlab chiqarish yo‘nalishida reklama kabinetlarimiz bo‘yicha o‘rtacha ariza 1,89 dollar, qo‘ng‘iroq tugmasi esa ko‘pincha formadan yaxshiroq ishlaydi. Sahifangizga ikkalasini ham qo‘yib, qaysi biri ko‘proq natija berayotganini hisoblang. Sayt va reklama zanjirini [bepul auditda](/ariza/) ko‘rib beramiz.
 

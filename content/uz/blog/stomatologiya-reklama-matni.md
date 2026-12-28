@@ -128,7 +128,7 @@ Taklif matnning yarmini hal qiladi. Stomatologiyada ishlaydigan to‘rt tur:
 
 ## Level Marketing tajribasi: stomatologiya va klinika reklamasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Klinikalar bilan 15 dan ortiq loyihada ishlaganmiz, shuning uchun quyidagi raqamlar o‘z reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari; bu reklama raqamlari, sotuv emas).
+Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend, 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Klinikalar bilan 15 dan ortiq loyihada ishlaganmiz, shuning uchun quyidagi raqamlar o‘z reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari; bu reklama raqamlari, sotuv emas).
 
 | Yo‘nalish | Lid-forma xarajati | Lidlar | O‘rtacha lid narxi |
 |---|---|---|---|

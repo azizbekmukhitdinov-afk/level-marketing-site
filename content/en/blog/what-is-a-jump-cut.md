@@ -67,7 +67,7 @@ Hide the cut with a second camera or B-roll in these cases.
 
 ## From Level Marketing's experience: test rhythm with numbers
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, and our rules on length and openings come from that.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, and our rules on length and openings come from that.
 
 A practical tip: cut the text first, then the video. Waste is easy to see on paper, while in the edit your own voice makes everything seem important. In education, lead-form leads across our ad accounts averaged about $1.59; that is not a figure about cuts, but in such a niche testing two versions of one clip is cheap. Keep fast cuts in one and natural pauses in the other, then compare hold rates.
 

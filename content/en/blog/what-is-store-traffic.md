@@ -52,7 +52,7 @@ Greet them within 30 seconds, ask what they need and put the product in their ha
 
 ## From Level Marketing's experience: ads and physical shops
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and more than 50 projects behind it. Across our ad accounts, a lead-form lead for curtains and home textiles in Tashkent cost 0.81 dollars on average; for a tools store the Tashkent audience gave a lead at 0.68 and the whole country at 0.45. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and more than 200 projects behind it. Across our ad accounts, a lead-form lead for curtains and home textiles in Tashkent cost 0.81 dollars on average; for a tools store the Tashkent audience gave a lead at 0.68 and the whole country at 0.45. These are advertising figures, not sales.
 
 For a city shop, cheap countrywide leads are not always useful, because people have to get there. We advise matching ad geography to the location and asking buyers how they heard of you. We can check whether your ads bring people in during a [free audit](/en/request/).
 

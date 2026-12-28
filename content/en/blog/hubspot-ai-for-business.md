@@ -70,7 +70,7 @@ Check before registering:
 
 ## From Level Marketing's experience: before the CRM, you need lead flow and reply speed
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects, over $700,000 of ad budgets in Meta accounts. Before choosing a powerful CRM like HubSpot, answer a simple question: how many enquiries arrive a day and who calls them?
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 200 projects, over $700,000 of ad budgets in Meta accounts. Before choosing a powerful CRM like HubSpot, answer a simple question: how many enquiries arrive a day and who calls them?
 
 Averages across our ad accounts (lead-form ads, to November 2026; these are ad numbers, not sales):
 

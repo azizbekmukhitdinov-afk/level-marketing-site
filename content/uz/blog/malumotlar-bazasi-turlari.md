@@ -39,7 +39,7 @@ Vektorli baza matn yoki rasmni sonlar qatori sifatida saqlab, ma’nosi yaqin yo
 
 ## Level Marketing tajribasi: baza turi emas, tartib muhim
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, reklama kabinetlarimiz orqali 50 dan ortiq loyiha o‘tgan. Meta lid-formalari bo‘yicha o‘rtacha lid narxi ta’lim sohasida taxminan 1,59 dollar, B2B va ishlab chiqarishda 1,89 dollar. Har bir lid — bazadagi yangi qator, u yo‘qolsa, to‘langan reklama ham yo‘qoladi.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, reklama kabinetlarimiz orqali 200 dan ortiq loyiha o‘tgan. Meta lid-formalari bo‘yicha o‘rtacha lid narxi ta’lim sohasida taxminan 1,59 dollar, B2B va ishlab chiqarishda 1,89 dollar. Har bir lid — bazadagi yangi qator, u yo‘qolsa, to‘langan reklama ham yo‘qoladi.
 
 O‘z CRM’imizda AI yordamchi qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatib turadi. Shundan amaliy maslahat: baza turini tanlashdan oldin har bir yozuvda uchta maydon majburiy ekanini belgilang — manba, mas’ul va holat. Ular bo‘lmasa, eng kuchli baza ham «bu mijoz kimniki va qayerdan kelgan» degan savolga javob bermaydi.
 

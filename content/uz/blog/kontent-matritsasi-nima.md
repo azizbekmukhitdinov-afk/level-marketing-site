@@ -56,7 +56,7 @@ Boshlang‘ich nisbat sifatida o‘rgatuvchi 40%, ishontiruvchi 25%, ilhomlantir
 
 ## Level Marketing tajribasi: brifdan kontentga
 
-Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha bilan. Ishimiz 6 bosqichda boradi: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Reels 48 soatda tayyorlanadi.
+Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha bilan. Ishimiz 6 bosqichda boradi: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Reels 48 soatda tayyorlanadi.
 
 Matritsa bilan ishlaganda shu tartibdan bitta amaliy xulosa chiqadi: kontent strategiyadan keyin keladi. Avval qaysi raqam o‘zgarishi kerakligi yoziladi, keyin kvadratlar to‘ldiriladi. Aks holda jadval chiroyli bo‘ladi, lekin natijani tekshirib bo‘lmaydi. Har oy oxirida kvadratlar bo‘yicha reja va haqiqatda chiqqan postlarni yonma-yon qo‘yishni maslahat beramiz: farq bo‘lsa, sababini yozib qo‘ying. Matritsangizni birga ko‘rib chiqishni istasangiz, [bepul auditga yoziling](/ariza/).
 

@@ -79,7 +79,7 @@ Jadvalni nusxalab, xonalar nomlarini, aniq masofalarni va narxlarni o‘zingizni
 
 ## Level Marketing tajribasi: mehmonxona kontentida nimani birinchi qo‘yish kerak
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 50 dan ortiq loyiha. Ular orasida 10 dan ortiq restoran, oziq-ovqat va mehmonxona biznesi bor. Shu soha bilan ishlaganda mehmonxona kontenti uchun uchta qoida aniq bo‘ladi.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 200 dan ortiq loyiha. Ular orasida 10 dan ortiq restoran, oziq-ovqat va mehmonxona biznesi bor. Shu soha bilan ishlaganda mehmonxona kontenti uchun uchta qoida aniq bo‘ladi.
 
 **Birinchi qoida: ko‘rsatilgan narsa mehmonni kutib olsin.** Rasmda bitta xona, kelganda boshqasi bo‘lsa, ishonch bir daqiqada buziladi. Reels ham, post ham real xonani va real nonushtani ko‘rsatsin.
 

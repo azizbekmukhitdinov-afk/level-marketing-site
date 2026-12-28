@@ -50,7 +50,7 @@ A practical solution for a Uzbek business:
 
 ## From Level Marketing's experience: video, training and client reports
 
-Level Marketing has worked in Tashkent for three years. Our team counts more than 25 specialists (targeting, SMM, video, analytics); we have handled over 50 projects and run upwards of $700,000 in Meta ad budgets. A note: these figures describe advertising, not sales.
+Level Marketing has worked in Tashkent for three years. Our team counts more than 25 specialists (targeting, SMM, video, analytics); we have handled over 200 projects and run upwards of $700,000 in Meta ad budgets. A note: these figures describe advertising, not sales.
 
 Two lessons from our video work apply to Vids. First: we transcribed about 3,000 of our own ad videos and compared hook rate and hold rate; viewers decide in the first seconds, so even in a training video the key point belongs at the start ([Meta video ad metrics](/en/blog/meta-video-ad-metrics/)). Second: we make Reels in 48 hours, but the secret is simple: a shot plan first, shooting second. In Vids the storyboard plays that role.
 

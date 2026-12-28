@@ -56,7 +56,7 @@ Shartli misol, “matras tanlash” mavzusi: birinchisi — 5 ta xato haqida kar
 
 ## Level Marketing tajribasi: post nimani o‘lchaydi
 
-Biz Toshkentdagi 3 yillik marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis bor, 50 dan ortiq loyihada ishlaganmiz. O‘zimizning 3 000 ga yaqin reklama videomizni yozib chiqib, boshlanish qismi, ushlab turish va lid narxini solishtirganmiz. Shu tajribadan maslahat: postning ham eng qimmat qismi birinchi qator yoki birinchi kadr, shuning uchun uni eng oxirida emas, birinchi bo‘lib yozing va 2–3 variant tayyorlang.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis bor, 200 dan ortiq loyihada ishlaganmiz. O‘zimizning 3 000 ga yaqin reklama videomizni yozib chiqib, boshlanish qismi, ushlab turish va lid narxini solishtirganmiz. Shu tajribadan maslahat: postning ham eng qimmat qismi birinchi qator yoki birinchi kadr, shuning uchun uni eng oxirida emas, birinchi bo‘lib yozing va 2–3 variant tayyorlang.
 
 Ikkinchi maslahat: har post uchun bitta o‘lchov tanlang. Foydali post — saqlash, sotuvchi post — xabar va ariza, muloqot posti — izoh. Mebel va interyer yo‘nalishida reklama kabinetlarimizdagi o‘rtacha lid narxi 4,39 dollar, Direct’ga xabar esa taxminan 1,2 dollar turadi. Bu reklama raqamlari, sotuv emas, lekin chaqiriqni tanlashda foydali mo‘ljal: kichik qadam arzonroq. Kontentingizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

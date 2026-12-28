@@ -58,7 +58,7 @@ Har tushlikdan 15 000 so‘m qoladi. 330 tushlik 4 950 000 so‘m beradi, doimiy
 
 ## Level Marketing tajribasi: kichik byudjetni qayerga sarflash
 
-Biz Toshkentdagi marketing agentlikmiz: 3 yillik tajriba, 30 dan ortiq brend ishonchi va 50 dan ortiq loyiha. O‘z pulida ishlayotgan tadbirkor uchun eng og‘riqli savol — reklama puli qaytadimi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yillik tajriba, 30 dan ortiq brend ishonchi va 200 dan ortiq loyiha. O‘z pulida ishlayotgan tadbirkor uchun eng og‘riqli savol — reklama puli qaytadimi.
 
 Meta reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi sohaga qarab keskin farq qiladi: ta’limda $1,59, ishlab chiqarish va B2B’da $1,89, mebel va interyerda $4,39. Bu reklama raqamlari, sotuv emas. Ulardan oddiy xulosa chiqadi: birovning byudjetini ko‘chirmang, o‘z sohangizda kichik sinov o‘tkazib, lid narxini o‘lchang. Ta’limda bepul birinchi qadam — sinov darsi yoki master-klass — lidni bir necha barobar arzonlashtirishini ham ko‘rganmiz.
 

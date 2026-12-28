@@ -85,7 +85,7 @@ Illustrative example (a rough calculation, use your own numbers): 40 customer qu
 
 ## From Level Marketing's experience: replying to a lead matters more than the bot
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects, 30+ brands and over $700,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 200 projects, 30+ brands and over $700,000 of ad budgets managed in Meta accounts.
 
 First fact about bots: for a client running ads, reply speed to a lead is a quality signal. Our rule is to reply to a lead within 30 minutes. A chatbot speeds up first contact but does not replace the sale: the bot greets, asks questions, collects data, then a person calls. The rule for you: every lead in the bot needs a "hand over to a human" button and a responsible employee.
 

@@ -57,7 +57,7 @@ Uchinchi qadam — stress-test. Agar taxmin ikki baravar optimistik bo‘lib chi
 
 ## Level Marketing tajribasi: raqamni qarorga aylantirish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va $700 000 dan ortiq reklama byudjeti (Meta kabinetlari) bilan. Bu reklama tajribasi, marketpleys sotuvlari emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 30 dan ortiq brend ishonadi, 200 dan ortiq loyiha va $700 000 dan ortiq reklama byudjeti (Meta kabinetlari) bilan. Bu reklama tajribasi, marketpleys sotuvlari emas.
 
 Bizning amaliyotdan ikki foydali nisbat. Birinchi: elektronika va asbob-uskuna do‘konlari bo‘yicha reklama kabinetlarimizda lead-forma o‘rtacha narxi $0,39 atrofida, muddatli to‘lov (rassrochka) taklifi bilan esa $0,16–0,47 ga tushadi. Demak, tovar qimmat bo‘lsa ham, to‘lovni bo‘lib berish talabni arzon ochadi. Marketpleysda ham shu mantiqni sinab ko‘ring: kartochkada bo‘lib to‘lash sharti ko‘rinadigan variantni oddiy variant bilan solishtiring.
 

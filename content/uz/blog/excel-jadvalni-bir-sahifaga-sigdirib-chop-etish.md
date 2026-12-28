@@ -42,7 +42,7 @@ Jadval ikki va undan ko‘p sahifaga bo‘linsa, ikkinchi varaqda ustun nomlari 
 
 ## Level Marketing tajribasi: qog‘ozdagi hisobot nimani ko‘rsatishi kerak
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyihada ishlaganmiz. Oylik hisobotni mijozning ofisida o‘zimiz taqdim etamiz, shu sababli bir varaqqa sig‘adigan qisqa jadvalning qadrini bilamiz: rahbar uni varaqlamaydi, bir qarashda o‘qiydi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyihada ishlaganmiz. Oylik hisobotni mijozning ofisida o‘zimiz taqdim etamiz, shu sababli bir varaqqa sig‘adigan qisqa jadvalning qadrini bilamiz: rahbar uni varaqlamaydi, bir qarashda o‘qiydi.
 
 Hisobot varag‘iga nimani qoldirish kerak? Sarf, ariza soni, bitta ariza narxi va o‘tgan oy bilan farq. Taqqoslash uchun nishaning o‘rtacha raqami ham foydali: reklama kabinetlarimiz bo‘yicha tibbiyotda lid formasi orqali bitta lid o‘rtacha 0,49 dollar, ta’limda 1,59 dollar. Qolgan batafsil ustunlarni ilova varag‘ida qoldiring.
 

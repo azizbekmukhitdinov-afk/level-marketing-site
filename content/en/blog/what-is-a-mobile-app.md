@@ -41,7 +41,7 @@ Three screens may be enough: menu, order and loyalty card. The customer picks a 
 
 ## From Level Marketing's experience: test demand first
 
-Level Marketing is a Tashkent marketing agency with three years of work, more than 25 specialists and over 50 projects. For learning centres, a lead-form lead across our ad accounts costs $1.59 on average ($1.27 in Tashkent and $2.13 in the regions), and a free trial lesson makes leads several times cheaper. Before ordering an app, you can measure demand with a simple lead form.
+Level Marketing is a Tashkent marketing agency with three years of work, more than 25 specialists and over 200 projects. For learning centres, a lead-form lead across our ad accounts costs $1.59 on average ($1.27 in Tashkent and $2.13 in the regions), and a free trial lesson makes leads several times cheaper. Before ordering an app, you can measure demand with a simple lead form.
 
 Our advice is to make sure customers ask for your solution before paying for development. Also decide in advance why a downloaded app would be opened again: reminders, bonuses or easy reordering. To have your ads and landing page reviewed, [request a free audit](/en/request/).
 

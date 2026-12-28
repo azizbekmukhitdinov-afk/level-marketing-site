@@ -54,7 +54,7 @@ Ko‘p ishlatiladigan juftlik — [Google Forms](/blog/google-forms-biznes-uchun
 
 ## Level Marketing tajribasi: lid javobini avtomatlashtirish
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yillik ish davomida 50 dan ortiq loyiha bilan ishlaganmiz va lidga 30 daqiqa ichida javob berishni o‘z qoidamiz deb bilamiz. Kechikkan javob reklamaga sarflangan pulni bekor ketkazadi, shuning uchun avtomatlashtirishning birinchi nomzodi odatda «yangi ariza → mas’ulga xabar → javob muddati»dir.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yillik ish davomida 200 dan ortiq loyiha bilan ishlaganmiz va lidga 30 daqiqa ichida javob berishni o‘z qoidamiz deb bilamiz. Kechikkan javob reklamaga sarflangan pulni bekor ketkazadi, shuning uchun avtomatlashtirishning birinchi nomzodi odatda «yangi ariza → mas’ulga xabar → javob muddati»dir.
 
 Kabinetlarimiz bo‘yicha o‘quv sohasida o‘rtacha lid narxi 1,59 dollar, mebel va interyerda 4,39 dollar. Bunday narxda javobsiz qolgan har lid aniq pul. Maslahatimiz: flow menejerning o‘rnini bosmasin, u faqat eslatib tursin va 30 daqiqadan keyin javob bo‘lmasa rahbarga ko‘tarsin. Arizalaringiz yo‘lini birga tekshirishni istasangiz, [bepul auditga yoziling](/ariza/). Flow ishga tushgach, ikki hafta davomida birinchi javobgacha o‘tgan o‘rtacha vaqtni yozib boring: aynan shu raqam avtomatlashtirish foyda berdimi yoki yo‘qmi, aniq ko‘rsatadi.
 

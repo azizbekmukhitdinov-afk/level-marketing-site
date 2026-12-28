@@ -93,7 +93,7 @@ Illustrative example: 5 variants at $5 a day for 3 days. Spend is 5 × $5 × 3 =
 
 ## From Level Marketing's experience: AI copy and ads
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets in Meta accounts. When we work with copy, most of the time goes not on writing but on checking.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets in Meta accounts. When we work with copy, most of the time goes not on writing but on checking.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The practical conclusion: the strength of copy is not its elegance but the precision of its first words. AI gives dozens of variants, but only real advertising shows which hook works, so we test variants in short runs.
 

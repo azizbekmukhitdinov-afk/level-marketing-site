@@ -49,7 +49,7 @@ Shartli: oylik tushum 90 000 000, o‘zgaruvchan xarajat 45 000 000, doimiy xara
 
 ## Level Marketing tajribasi: katta sarmoyada marketing rejasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, 700 000 dollardan ortiq reklama byudjeti. Ish tartibimiz olti bosqich: boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, 700 000 dollardan ortiq reklama byudjeti. Ish tartibimiz olti bosqich: boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot.
 
 Katta sarmoya kiritayotganlarga maslahat: biznes-rejada «reklama» bitta qator bo‘lib qolmasin. Nechta mijoz kerakligini hisoblang, keyin murojaat narxiga qaytaring. Masalan, kabinetlarimizda o‘rtacha lid ta’limda $1,59, mebelda $4,39, ishlab chiqarish va B2B’da $1,89 — bu ariza, sotuv emas, va har bir arizadan qanchasi xaridga aylanishini o‘zingiz o‘lchaysiz. Ochilishdan 4–6 hafta oldin profil, xarita va kontentni tayyorlang. Birinchi oylarda har bir arizaning manbasi va natijasini yozib boring, keyingi byudjetni shu yozuvga qarab taqsimlang. Rejani tekshirtirish uchun [bepul auditga yoziling](/ariza/).
 

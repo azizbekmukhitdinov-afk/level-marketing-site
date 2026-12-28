@@ -57,7 +57,7 @@ The gap comes from revenue, not costs: 36 students came instead of 40. So the an
 
 ## From Level Marketing's experience: budgeting ads from lead cost
 
-We are a marketing agency in Tashkent with more than 50 projects and over $700,000 of Meta ad budgets managed. We advise setting the advertising line from the number of enquiries you need rather than from what is left over. Average lead-form costs across our ad accounts:
+We are a marketing agency in Tashkent with more than 200 projects and over $700,000 of Meta ad budgets managed. We advise setting the advertising line from the number of enquiries you need rather than from what is left over. Average lead-form costs across our ad accounts:
 
 | Niche | Average cost per lead |
 |---|---|

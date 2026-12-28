@@ -65,7 +65,7 @@ Transcription quality in Uzbek depends on the tool. Test a new tool on a 2–3 m
 
 ## From Level Marketing's experience: choosing a clip by the numbers
 
-We are a marketing agency in Tashkent: three years old, more than 50 projects, more than $700,000 of ad budgets managed, and 25+ specialists (targeting, SMM, video, analytics). Cutting clips from a podcast is in essence short-video production.
+We are a marketing agency in Tashkent: three years old, more than 200 projects, more than $700,000 of ad budgets managed, and 25+ specialists (targeting, SMM, video, analytics). Cutting clips from a podcast is in essence short-video production.
 
 We transcribed about 3,000 of our own ad videos and compared them on hook rate, hold rate and lead cost. Our rules for hooks and video length came out of that analysis. The practical rule for a reader: pick a clip by a metric, not by the feeling that you liked it. Cut 6–8 clips from an episode and measure the opening of each (the first seconds), and by the next episode you can see which opening works.
 

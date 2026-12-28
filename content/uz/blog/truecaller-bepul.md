@@ -69,7 +69,7 @@ Raqamni truecaller.com saytida ham qidirish mumkin, lekin kirish talab qilinishi
 
 ## Level Marketing tajribasi: bepul versiya biznesga yetadimi
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 50 dan ortiq loyiha qilganmiz. Sotuv bo‘limi uchun savol bitta: mijoz bizning raqamimizni qanday ko‘radi?
+Level Marketing — Toshkentdagi marketing agentligi, biz 200 dan ortiq loyiha qilganmiz. Sotuv bo‘limi uchun savol bitta: mijoz bizning raqamimizni qanday ko‘radi?
 
 Maslahat: bepul versiyani bitta shaxsiy raqamda sinab, ishchi raqamingizni qidiring. Natijada «spam» yoki begona taxallus chiqsa, Premium olish buni tuzatmaydi — bu boshqa ish: [Truecaller: spam belgisi](/blog/truecaller-biznes-uchun/). Bizda arizaga 30 daqiqa ichida javob berish mezon; mijoz raqamni tanisin uchun ariza tasdig‘ida qaysi raqamdan qo‘ng‘iroq qilinishini yozing. Sotuv telefonida nima o‘rnatilishini bir kishi belgilasin va har oy javob bermagan lidlar ulushini kuzating. Sotuv jarayonini tekshirish uchun [bepul auditga yoziling](/ariza/).
 

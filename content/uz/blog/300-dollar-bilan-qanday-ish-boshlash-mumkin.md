@@ -49,7 +49,7 @@ Bir buyurtma 350 000 so‘m, sarf (kimyo, latta, yo‘l) 70 000, qoladi 280 000.
 
 ## Level Marketing tajribasi: kichik byudjetdan boshlash
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Kichik boshlovchiga bizning raqamlardan bittasi foydali: Meta reklama kabinetlarimizda ta’lim yo‘nalishida lid-forma murojaati o‘rtacha $1,59 turadi, klinikalarda $0,49, mebelda $4,39. Bular o‘rtacha ko‘rsatkich va sotuv emas. 3,66 million so‘mlik kapitalda reklamaga 40–50 dollardan ko‘pini birdan sarflash tavakkal.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Kichik boshlovchiga bizning raqamlardan bittasi foydali: Meta reklama kabinetlarimizda ta’lim yo‘nalishida lid-forma murojaati o‘rtacha $1,59 turadi, klinikalarda $0,49, mebelda $4,39. Bular o‘rtacha ko‘rsatkich va sotuv emas. 3,66 million so‘mlik kapitalda reklamaga 40–50 dollardan ko‘pini birdan sarflash tavakkal.
 
 Maslahatimiz: avval tanishlar, mahalla guruhi va e’lon orqali birinchi besh buyurtmani oling, surat va fikr yig‘ing. Keyin kichik sinov reklamasini yoqing va har bir arizaga 30 daqiqada javob bering. Javob berilmagan ariza — tashlangan pul. Qaysi e’lon yoki tavsiyadan buyurtma kelganini yozing va keyingi haftada shu yo‘lni kuchaytiring. Rejangizni tekshirtirish uchun [bepul auditga yoziling](/ariza/).
 

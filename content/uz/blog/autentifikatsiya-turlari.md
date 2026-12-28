@@ -55,7 +55,7 @@ Davlat xizmatlarida ko‘pincha [OneID yagona identifikatsiya tizimi](https://id
 
 ## Level Marketing tajribasi: kirishlar ro‘yxati muhim
 
-Level Marketing — 25 dan ortiq mutaxassisga ega Toshkent marketing agentligi; biz 50 dan ortiq loyiha bilan ishlaganmiz va Meta kabinetlarida 700 000 dollardan ortiq reklama budjeti boshqarganmiz. Shuning uchun biznes egalariga kirish huquqini marketingning bir qismi deb qarashni maslahat beramiz.
+Level Marketing — 25 dan ortiq mutaxassisga ega Toshkent marketing agentligi; biz 200 dan ortiq loyiha bilan ishlaganmiz va Meta kabinetlarida 700 000 dollardan ortiq reklama budjeti boshqarganmiz. Shuning uchun biznes egalariga kirish huquqini marketingning bir qismi deb qarashni maslahat beramiz.
 
 Amaliy tavsiya: reklama kabineti, sahifa va CRM uchun har kim o‘z akkaunti bilan kirsin, umumiy login bo‘lmasin. Ikkinchi omilni yoqing va tiklash kodlarini rahbar saqlaydigan joyga yozib qo‘ying. Xodim yoki pudratchi ishini tugatsa, ruxsatni o‘sha kuni oling. Yangi odamga esa faqat vazifasiga yetarli huquq bering: kontent yozuvchiga to‘lov sozlamalari kerak emas.
 

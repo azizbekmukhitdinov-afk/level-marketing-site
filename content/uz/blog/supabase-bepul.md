@@ -71,7 +71,7 @@ Oxirgi band oddiy ko‘rinadi, lekin to‘xtash haqidagi xat eski pochtaga borsa
 
 ## Level Marketing tajribasi: ariza saqlanadigan joy
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 50 dan ortiq loyiha va 25 dan ko‘p mutaxassis. Landing yoki bot arizalari bepul bazaga yozilsa, ikki narsani tekshiring. Birinchi: baza uxlab qolsa, forma ishlamaydi, reklama puli esa ketaveradi. Ikkinchi: ariza menejerga xabar bo‘lib borsin, jadvalda jim yotmasin.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 200 dan ortiq loyiha va 25 dan ko‘p mutaxassis. Landing yoki bot arizalari bepul bazaga yozilsa, ikki narsani tekshiring. Birinchi: baza uxlab qolsa, forma ishlamaydi, reklama puli esa ketaveradi. Ikkinchi: ariza menejerga xabar bo‘lib borsin, jadvalda jim yotmasin.
 
 Biz arizaga 30 daqiqada javob berishni qoida qilganmiz. Kabinetlarimiz bo‘yicha ta’lim sohasida o‘rtacha lid narxi $1,59 (lid formali Meta reklamalari): shunday 100 ta ariza yo‘qolsa, taxminan $159 behuda ketadi. Bu reklama raqami, sotuv emas. Reklama yurayotgan loyiha uchun pullik rejani oldindan rejalashtiring. Ariza yo‘lingizni birga tekshirish uchun [bepul auditga yoziling](/ariza/).
 

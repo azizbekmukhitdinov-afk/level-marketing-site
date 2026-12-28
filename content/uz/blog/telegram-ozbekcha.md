@@ -73,7 +73,7 @@ Til almashgach, qo‘llanmalardagi inglizcha nomlarni topish qiyinlashadi. Teleg
 
 ## Level Marketing tajribasi: mijoz qaysi tilda o‘qiydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil va 50 dan ortiq loyiha. Interfeys tili shaxsiy tanlov, lekin biznes akkauntdagi matnlar tilini mijoz belgilaydi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil va 200 dan ortiq loyiha. Interfeys tili shaxsiy tanlov, lekin biznes akkauntdagi matnlar tilini mijoz belgilaydi.
 
 Maslahatimiz: salomlashuv va tezkor javoblarni ikki tilda tayyorlang, menejer esa mijoz yozgan tilda davom etsin. Telegram menyusini o‘zbekchaga o‘tkazish sizning avtomatik javoblaringizni tarjima qilmaydi, ularni qo‘lda yozish kerak. Bu matnlarni sozlash haqida [Telegram Business](/blog/telegram-business/) maqolasida o‘qing. Reklama va chat bir xil tilda bo‘lishini birga tekshirmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

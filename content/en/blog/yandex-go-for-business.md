@@ -87,7 +87,7 @@ Refusals of 10% waste delivery and ads: if one order in ten loses 25,000 + 20,00
 
 ## From Level Marketing's experience: delivery cost versus lead cost
 
-We are a marketing agency in Tashkent: three years in business, 30+ brands, more than 50 projects, and over $700,000 of ad budgets managed in Meta accounts. If you run a shop, count delivery and refusals next to lead cost.
+We are a marketing agency in Tashkent: three years in business, 30+ brands, more than 200 projects, and over $700,000 of ad budgets managed in Meta accounts. If you run a shop, count delivery and refusals next to lead cost.
 
 Across our ad accounts the average lead cost (lead-form ads) is $0.39 in electronics and tools stores and $4.39 in furniture and interior, a tenfold gap. The rule that follows: where a lead is cheap (electronics) the main loss is not in ads but in refused and delivered orders; where a lead is expensive (furniture) delivery is small next to the price of the goods and the lead itself is the main cost.
 

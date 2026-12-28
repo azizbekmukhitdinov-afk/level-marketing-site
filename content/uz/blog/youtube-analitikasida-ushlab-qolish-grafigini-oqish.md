@@ -42,7 +42,7 @@ Bir videodagi natija hali qonuniyat emas. Xuddi shu o‘zgarishni ikki-uch video
 
 ## Level Marketing tajribasi: grafik videoni tahrirlash qo‘llanmasi
 
-Level Marketing — Toshkentdagi marketing agentligi. 3 yil ichida 50 dan ortiq loyiha qildik, jamoada 25 dan ortiq mutaxassis. O‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz, hook va davomiylik qoidalarimiz shundan.
+Level Marketing — Toshkentdagi marketing agentligi. 3 yil ichida 200 dan ortiq loyiha qildik, jamoada 25 dan ortiq mutaxassis. O‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz, hook va davomiylik qoidalarimiz shundan.
 
 Amaliy maslahat: grafikni ochganda avval birinchi soniyalarga qarang, keyin birinchi katta tushish joyini toping va o‘sha lahzada nima aytilganini yozib oling. Bir nechta videoda bir xil narsa (uzun salomlashuv, logotip, takror) chiqsa, keyingi ssenariydan uni olib tashlang. Bir videoga qarab xulosa chiqarmang. Topilgan narsani qisqa qoida qilib yozib qo‘ying, masalan «narx o‘ninchi soniyagacha aytiladi», va keyingi uch videoda tekshiring. Qoida ishlamasa, ro‘yxatdan olib tashlang. Reklama videongiz qayerda tomoshabin yo‘qotayotganini birga ko‘rish uchun [bepul auditga yoziling](/ariza/). Natijani jamoa bilan birga muhokama qiling.
 

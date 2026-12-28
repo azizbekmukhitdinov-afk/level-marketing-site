@@ -61,7 +61,7 @@ On the Google Tasks API: the developer documentation (developers.google.com/task
 
 ## From Level Marketing's experience: a task without a due date loses the lead
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects and more than $700,000 of Meta ad budgets managed. One conclusion matters for any task list: ads bring enquiries, but an enquiry that did not become a task with a deadline turns into lost money.
+We are a marketing agency in Tashkent, three years old, with more than 200 projects and more than $700,000 of Meta ad budgets managed. One conclusion matters for any task list: ads bring enquiries, but an enquiry that did not become a task with a deadline turns into lost money.
 
 Our rule is simple: we reply to a lead within 30 minutes. You can set yourself the same standard: in Google Tasks create a separate task for every incoming enquiry and set the due time to "today + 30 minutes". A task without a due date is decoration.
 

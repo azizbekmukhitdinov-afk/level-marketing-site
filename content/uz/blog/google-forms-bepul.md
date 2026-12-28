@@ -60,7 +60,7 @@ Bepul onlayn so‘rovnoma uchun amaliy qoida: 5–7 savol, birinchisi oson, bitt
 
 ## Level Marketing tajribasi: bepul forma ham pul turadi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 50 dan ortiq loyihada ishlaganmiz. Forma tekin bo‘lsa ham, unga odam olib keladigan reklama tekin emas. Reklama kabinetlarimiz bo‘yicha Meta lid-forma arizasining o‘rtacha narxi klinika va tibbiyotda $0,49, ta’limda $1,59, mebel va interyerda $4,39. Bu reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 200 dan ortiq loyihada ishlaganmiz. Forma tekin bo‘lsa ham, unga odam olib keladigan reklama tekin emas. Reklama kabinetlarimiz bo‘yicha Meta lid-forma arizasining o‘rtacha narxi klinika va tibbiyotda $0,49, ta’limda $1,59, mebel va interyerda $4,39. Bu reklama raqamlari, sotuv emas.
 
 Shuning uchun maslahatimiz: formani reklamaga ulashdan oldin o‘zingiz to‘ldiring va har bir ortiqcha savolni olib tashlang. Yo‘qolgan bitta ariza reklama byudjetining bir qismidir. Arizaga biz 30 daqiqa ichida javob berishni me’yor qilganmiz: javoblar jadvalini kim va qachon tekshirishini oldindan belgilang. Reklamadan arizagacha yo‘lni tekshirtirmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

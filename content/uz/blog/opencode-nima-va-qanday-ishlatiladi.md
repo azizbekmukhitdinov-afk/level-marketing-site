@@ -58,7 +58,7 @@ O‘zbekistonda chiqarilgan bank kartasi bilan to‘lov o‘tishi haqida rasmiy 
 
 ## Level Marketing tajribasi: AI-agentga topshirishdan oldin vazifani aniqlash
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba va 25 dan ortiq mutaxassis. Jamoamizda reklama, SMM, video va analitika yo‘nalishlari bor, 50 dan ortiq loyiha bilan ishlaganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba va 25 dan ortiq mutaxassis. Jamoamizda reklama, SMM, video va analitika yo‘nalishlari bor, 200 dan ortiq loyiha bilan ishlaganmiz.
 
 Ishimiz olti bosqichda quriladi: avval brif va boshlang‘ich nuqta, keyin reja, kontent, ishga tushirish, optimallashtirish va hisobot. AI-agent bilan ham shu tartibni qo‘llashni maslahat beramiz: avval “hozir nima bor va nima bo‘lishi kerak” degan savolga yozma javob bering, so‘ng agentga bitta bosqichni topshiring. O‘z CRM tizimimizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan AI-yordamchi ishlaydi, shuning uchun AI chiqargan natijani odam nazoratisiz qabul qilmaslik zarurligini yaxshi tushunamiz.
 

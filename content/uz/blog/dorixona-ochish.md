@@ -49,7 +49,7 @@ Har bir kirim hujjati, saqlash jurnali va yaroqlilik muddati ro‘yxati tartibda
 
 ## Level Marketing tajribasi: dorixonani qonun doirasida tanitish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaydi, 30 dan ortiq brend va 50 dan ortiq loyiha. Tibbiyot va klinikalar yo‘nalishida 15 dan ortiq loyihamiz bor va reklama kabinetlarimiz bo‘yicha klinikalar uchun o‘rtacha lid narxi 0,49 dollar. Bu klinika lidlari raqami: dorixona uchun va’da emas, chunki dorilar reklamasi alohida qoidalarga ega.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaydi, 30 dan ortiq brend va 200 dan ortiq loyiha. Tibbiyot va klinikalar yo‘nalishida 15 dan ortiq loyihamiz bor va reklama kabinetlarimiz bo‘yicha klinikalar uchun o‘rtacha lid narxi 0,49 dollar. Bu klinika lidlari raqami: dorixona uchun va’da emas, chunki dorilar reklamasi alohida qoidalarga ega.
 
 Maslahatimiz: retseptli dori yoki «davolaydi» degan va’dani reklama qilmang; o‘rniga manzil, ish vaqti, qulaylik, parvarish tovarlari va sog‘liqqa oid umumiy foydali ma’lumotni ko‘rsating. Xaritada nuqtani to‘g‘ri saqlang, chunki odam dorixonani yaqinidan qidiradi. Savollarga 30 daqiqada javob bering, lekin dori tanlashni mutaxassisga qoldiring. Reklama matnini chiqarishdan oldin amaldagi qoidalarga solishtiring.
 

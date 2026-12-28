@@ -68,7 +68,7 @@ The template does four things: greets, answers, asks back (height and weight) an
 
 ## From Level Marketing's experience: what we take for a clothing store
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We have worked on more than 5 projects in clothing, kids' goods and jewellery. We do not quote a lead cost for this niche because our own reports hold too little data on it.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. We have worked on more than 5 projects in clothing, kids' goods and jewellery. We do not quote a lead cost for this niche because our own reports hold too little data on it.
 
 What we do have: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The practical rule for a clothing store is that the item itself and the benefit must appear in the first seconds, because a long introduction loses the viewer. That is why we produce Reels within 48 hours: the collection arrives, it is filmed the same day and published two days later.
 

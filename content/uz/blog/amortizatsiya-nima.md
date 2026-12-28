@@ -49,7 +49,7 @@ Oylik summa 2 000 000 so‘m. Pech oyiga 10 000 dona mahsulot pishirsa, har dona
 
 ## Level Marketing tajribasi: narx va reklama hisobida yashirin xarajat
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, 50 dan ortiq loyiha o‘tkazganmiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz; bunday joylarda pech, sovutkich va mebel xarajati katta o‘rin tutadi. Bu yo‘nalishlar uchun bizda ishonchli o‘rtacha lid narxi yo‘q, shuning uchun o‘z raqamlaringizga tayaning: bitta so‘rov qanchaga tushadi va bitta chekdan hamma xarajatdan keyin qancha qoladi.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, 200 dan ortiq loyiha o‘tkazganmiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz; bunday joylarda pech, sovutkich va mebel xarajati katta o‘rin tutadi. Bu yo‘nalishlar uchun bizda ishonchli o‘rtacha lid narxi yo‘q, shuning uchun o‘z raqamlaringizga tayaning: bitta so‘rov qanchaga tushadi va bitta chekdan hamma xarajatdan keyin qancha qoladi.
 
 Marketing nuqtai nazaridan bu muhim: aksiya narxini hisoblayotganda faqat xomashyoni olsangiz, chegirma foydani yeb qo‘yganini kech bilasiz. Bizning maslahatimiz — reklama taklifini tayyorlashdan oldin bitta mahsulot tannarxiga ijara, ish haqi va uskuna eskirishini ham qo‘shing, keyin qancha reklama puli ko‘tarilishini belgilang. Reklamani ishga tushirgach, lid narxi va sotuvni oyma-oy reja bilan solishtiring. Taklifingizni birga ko‘rib chiqishimizni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

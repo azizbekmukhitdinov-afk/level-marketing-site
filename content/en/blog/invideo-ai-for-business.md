@@ -81,7 +81,7 @@ For the hook, see [10 Reels hooks: how to hold attention in the first 3 seconds]
 
 ## From Level Marketing's experience: what makes short video work, whatever the tool
 
-We are a marketing agency in Tashkent, three years old, with 25+ specialists across targeting, SMM, video and analytics, and more than 50 projects behind us. When we make video for clients, our rule is that the editor matters less than the first seconds and the structure.
+We are a marketing agency in Tashkent, three years old, with 25+ specialists across targeting, SMM, video and analytics, and more than 200 projects behind us. When we make video for clients, our rule is that the editor matters less than the first seconds and the structure.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. That work is where our rules for hooks and video length come from. A tool that assembles clips fast does not replace a hook; it only lets you test more versions. So we recommend treating generated video as a draft factory: produce three hooks, publish, keep the one that holds attention.
 

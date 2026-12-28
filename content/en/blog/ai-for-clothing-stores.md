@@ -74,7 +74,7 @@ From such a table you can ask: "list models with sell-through under 20% and sugg
 
 ## From Level Marketing's experience: how AI and ads connect in clothing retail
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists (targeting, SMM, video, analytics), more than 30 brands trust us, and we have run over 50 projects and managed more than $700,000 in ad budgets. We also have 5+ projects in clothing, kids' goods and jewellery, but we do not quote an average lead cost for this niche: the data is too thin.
+Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists (targeting, SMM, video, analytics), more than 30 brands trust us, and we have run over 200 projects and managed more than $700,000 in ad budgets. We also have 5+ projects in clothing, kids' goods and jewellery, but we do not quote an average lead cost for this niche: the data is too thin.
 
 Three practical rules from that work:
 

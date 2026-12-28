@@ -50,7 +50,7 @@ Remarketingning eng foydali qismi — mijozning keyingi ehtiyoji qachon paydo bo
 
 ## Level Marketing tajribasi: arizadan keyingi qayta aloqa
 
-Toshkentdagi agentligimiz 3 yildan beri ishlaydi va 50 dan ortiq loyiha yuritgan. Reklamadan kelgan arizaga birinchi 30 daqiqa ichida javob berish qoidamiz; keyingi aloqalar esa remarketingning eng arzon qismi, chunki odam allaqachon raqamini bergan.
+Toshkentdagi agentligimiz 3 yildan beri ishlaydi va 200 dan ortiq loyiha yuritgan. Reklamadan kelgan arizaga birinchi 30 daqiqa ichida javob berish qoidamiz; keyingi aloqalar esa remarketingning eng arzon qismi, chunki odam allaqachon raqamini bergan.
 
 Meta lid-formalaridagi reklama kabinetlarimizda ariza narxi ta’limda o‘rtacha $1,59, mebel va interyerda $4,39, ko‘chmas mulk va qurilishda $2,02. Bunday narxda har bir javobsiz qolgan ariza sezilarli yo‘qotish. CRM’imizdagi AI yordamchi qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi. Sizda ham shunday eslatma tartibi bo‘lishini maslahat beramiz: kimga, qachon va nima deb qaytish yozilgan bo‘lsin. Zanjiringizni tekshirib berishimiz uchun [bepul auditga yoziling](/ariza/).
 

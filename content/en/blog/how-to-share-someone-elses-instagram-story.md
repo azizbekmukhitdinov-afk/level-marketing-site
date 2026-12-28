@@ -48,7 +48,7 @@ Stories with music can also hit track restrictions, and business accounts may ha
 
 ## From Level Marketing's experience: a repost supports the plan, it is not the plan
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists in targeting, SMM, video and analytics and over 50 projects behind us. We work in steps: brief, strategy, content, launch, optimisation and report.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists in targeting, SMM, video and analytics and over 200 projects behind us. We work in steps: brief, strategy, content, launch, optimisation and report.
 
 Our advice follows from that. Customer reposts do not replace a content plan. Give them a fixed «social proof» slot in the weekly grid and add one sentence to each: what the person bought and how to order the same thing. We produce Reels in 48 hours, and mixing your own videos with customer stories helps fill quiet days. We also aim to reply to a lead within 30 minutes. If someone sees a repost, writes to you and waits until evening, the effort is wasted.
 

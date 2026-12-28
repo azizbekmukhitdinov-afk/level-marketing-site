@@ -47,7 +47,7 @@ It works for a short period when demand exists and the product is good: end-of-s
 
 ## From Level Marketing's experience: a strong hook is not pressure
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects and over $700,000 of ad budgets managed. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, which is where our rules on openings and video length come from. The takeaway: your first line should stop the thumb, but not through fear or invented urgency. In education, across our ad accounts, the average lead costs $1.59, and a free first step such as a trial lesson or master class makes leads several times cheaper. That is the pull of a clear offer without force. Also reply to enquiries within 30 minutes; a fast answer beats a pile of calls. If you want your ads reviewed, [request a free audit](/en/request/).
+Level Marketing is a marketing agency in Tashkent with more than 200 projects and over $700,000 of ad budgets managed. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, which is where our rules on openings and video length come from. The takeaway: your first line should stop the thumb, but not through fear or invented urgency. In education, across our ad accounts, the average lead costs $1.59, and a free first step such as a trial lesson or master class makes leads several times cheaper. That is the pull of a clear offer without force. Also reply to enquiries within 30 minutes; a fast answer beats a pile of calls. If you want your ads reviewed, [request a free audit](/en/request/).
 
 ## What to use instead of pressure
 

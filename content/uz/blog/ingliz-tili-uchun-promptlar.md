@@ -63,7 +63,7 @@ Shablonlarda `[qavs]` ichini o‘zingiznikiga almashtiring. Ovozli suhbat uchun 
 
 ## Level Marketing tajribasi: ta’lim sohasida raqam nimani ko‘rsatadi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 50 dan ortiq loyiha, 25 dan ortiq mutaxassis, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Ta’lim sohasida (maktab, o‘quv markazi, kurs, trener) 25 dan ortiq loyiha bilan ishlaganmiz, shuning uchun ingliz tilini AI bilan o‘rganish tilni o‘rgatuvchi biznesga nima qilishini yaqindan ko‘ramiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 200 dan ortiq loyiha, 25 dan ortiq mutaxassis, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Ta’lim sohasida (maktab, o‘quv markazi, kurs, trener) 25 dan ortiq loyiha bilan ishlaganmiz, shuning uchun ingliz tilini AI bilan o‘rganish tilni o‘rgatuvchi biznesga nima qilishini yaqindan ko‘ramiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha: ta’lim sohasidagi lid shaklli reklamada bir lid taxminan $1,59 turadi; Toshkentda $1,27, viloyatlarda $2,13. Til maktablarida odatda $2–4 oralig‘i uchraydi. Tajribadan qoida: bepul birinchi qadam (sinov dars yoki master-klass) lid narxini bir necha baravar kamaytiradi. Til maktabi uchun xulosa: mijoz avval o‘qituvchi va metodni sinab ko‘rishi kerak, shundan keyin to‘laydi.
 

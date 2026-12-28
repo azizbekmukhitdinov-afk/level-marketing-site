@@ -70,7 +70,7 @@ Shartli misol: 4 guruh × 10 o‘quvchi = 40 ta uy vazifasi. Qog‘ozda yoki Tel
 
 ## Level Marketing tajribasi: o‘quv markazida qaytib keladigan o‘quvchini birinchi aloqa ushlaydi
 
-Ta’lim sohasida 25 dan ortiq loyihada ishlaganmiz: maktablar, o‘quv markazlari, kurslar va trenerlar. Umumiy portfelimizda 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ko‘p reklama byudjeti bor.
+Ta’lim sohasida 25 dan ortiq loyihada ishlaganmiz: maktablar, o‘quv markazlari, kurslar va trenerlar. Umumiy portfelimizda 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ko‘p reklama byudjeti bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha: ta’limda lid-forma lidi 1,59 dollar, Toshkentda 1,27 dollar, viloyatlarda 2,13 dollar; til maktablarida odatda 2–4 dollar. Kurslar bo‘yicha Toshkent auditoriyasi 1,58 dollar, butun mamlakat bo‘yicha esa 0,55 dollar chiqqan. Bu reklama raqamlari, sotuv emas.
 

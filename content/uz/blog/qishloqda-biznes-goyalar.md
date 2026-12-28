@@ -47,7 +47,7 @@ Hisobni uch narx bilan tekshiring: yaxshi, o‘rtacha va yomon. Narx bog‘iga 3
 
 ## Level Marketing tajribasi: viloyatdan mijoz topish
 
-Level Marketing — Toshkentda joylashgan agentlik, 3 yil ichida 50 dan ortiq loyihada qatnashganmiz. Reklama kabinetlarimiz bo‘yicha ishlab chiqarish va B2B sohasida bitta lid viloyatlarda $1,33, Toshkentda $2,18 turgan. Qurilish va ko‘chmas mulkda butun mamlakat bo‘yicha $1,29, viloyatlarda $2,75. Demak, «viloyatda hammasi arzon» degan qoida yo‘q: soha hal qiladi.
+Level Marketing — Toshkentda joylashgan agentlik, 3 yil ichida 200 dan ortiq loyihada qatnashganmiz. Reklama kabinetlarimiz bo‘yicha ishlab chiqarish va B2B sohasida bitta lid viloyatlarda $1,33, Toshkentda $2,18 turgan. Qurilish va ko‘chmas mulkda butun mamlakat bo‘yicha $1,29, viloyatlarda $2,75. Demak, «viloyatda hammasi arzon» degan qoida yo‘q: soha hal qiladi.
 
 Qishloqdagi tadbirkorga maslahatimiz: avval mahalliy bozor, oshxona, do‘kon va to‘yxonalar bilan to‘g‘ridan-to‘g‘ri kelishing, reklamani keyin qo‘shing. Ulgurji xaridor qidirsangiz, forma o‘rniga qo‘ng‘iroq tugmasi B2B uchun ko‘pincha yaxshi ishlaydi. Har bir xaridor qayerdan kelganini yozib boring, shunda bekorga ketadigan puldan qochasiz. Kelgan qo‘ng‘iroqqa o‘sha zahoti javob bering va narx, hajm, yetkazish kunini bitta xabarda yuboring. Reklamadan oldin [bepul audit](/ariza/) orqali hisobni tekshirish mumkin.
 

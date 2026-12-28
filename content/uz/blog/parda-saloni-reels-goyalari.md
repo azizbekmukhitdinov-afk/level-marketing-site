@@ -56,7 +56,7 @@ Hooklar haqida batafsil — [Reels uchun 10 ta hook: birinchi 3 soniyada e'tibor
 
 ## Level Marketing tajribasi: parda va uy mahsulotlari reklamasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini yuritganmiz. Mebel va uy mahsulotlari yo‘nalishida 20 dan ortiq loyiha qilganmiz. Pardalar bo‘yicha ma’lumot kam: reklama kabinetlarimizda taxminan 500 ta lid bor, shuning uchun bu raqamni qat’iy ko‘rsatkich emas, yo‘nalish sifatida oling.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini yuritganmiz. Mebel va uy mahsulotlari yo‘nalishida 20 dan ortiq loyiha qilganmiz. Pardalar bo‘yicha ma’lumot kam: reklama kabinetlarimizda taxminan 500 ta lid bor, shuning uchun bu raqamni qat’iy ko‘rsatkich emas, yo‘nalish sifatida oling.
 
 | Ko‘rsatkich | Qiymat |
 |---|---|

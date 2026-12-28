@@ -49,7 +49,7 @@ Bepul sozlash, linza tozalash va g‘ilof qo‘shib berish kabi mayda xizmatlar 
 
 ## Level Marketing tajribasi: ko‘rik va takroriy xarid orqali jalb qilish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 30 dan ortiq brend, 50 dan ortiq loyiha. Tibbiyot va klinikalar yo‘nalishida 15 dan ortiq loyihamiz bor; reklama kabinetlarimiz bo‘yicha klinikalarda o‘rtacha lid narxi 0,49 dollar. Bu optika uchun va’da emas — klinika lidlari boshqa mahsulot.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 30 dan ortiq brend, 200 dan ortiq loyiha. Tibbiyot va klinikalar yo‘nalishida 15 dan ortiq loyihamiz bor; reklama kabinetlarimiz bo‘yicha klinikalarda o‘rtacha lid narxi 0,49 dollar. Bu optika uchun va’da emas — klinika lidlari boshqa mahsulot.
 
 Maslahatimiz: faqat chegirmani emas, qulaylikni ko‘rsating — o‘lchash qanday o‘tishi, necha kunda tayyor bo‘lishi, sozlash bepulmi. Qisqa videoda gardishni turli yuz shaklida sinab ko‘rsating. Biz Reelsni 48 soat ichida tayyorlashga o‘rganganmiz. Savollarga 30 daqiqada javob bering. Tayyor buyurtma egasiga eslatma yuboring va bir yildan keyin ko‘rish tekshiruvini eslatish uchun roziligini oling.
 

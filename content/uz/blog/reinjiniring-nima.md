@@ -67,7 +67,7 @@ Bu yerda yutuq xodimlar tezroq ishlashidan emas, ma’lumot bir marta kiritilish
 
 ## Level Marketing tajribasi: arizadan javobgacha bo‘lgan zanjir
 
-Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassisimiz va 50 dan ortiq loyihamiz bor. O‘z ishimizni olti bosqichli jarayon asosida yuritamiz: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Har bosqichning aniq chiqishi borligi “kim nima qilyapti?” degan savolni kamaytiradi.
+Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassisimiz va 200 dan ortiq loyihamiz bor. O‘z ishimizni olti bosqichli jarayon asosida yuritamiz: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Har bosqichning aniq chiqishi borligi “kim nima qilyapti?” degan savolni kamaytiradi.
 
 Reklama ko‘paytirishdan oldin qayta qurishga arziydigan jarayon ko‘pincha bitta: ariza bilan ishlash. Bizda lidga 30 daqiqa ichida javob berish qoidasi bor, CRM’imizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan lidlarni eslatadi va sotuv suhbati sifatini tekshiradi.
 

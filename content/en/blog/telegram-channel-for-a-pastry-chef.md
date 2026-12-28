@@ -125,7 +125,7 @@ An announcement always states how many places are left, after which date orders 
 
 ## From Level Marketing's experience: working with food businesses in Telegram
 
-We have worked with more than 10 restaurant, food and hotel businesses. Level Marketing is a Tashkent agency: 3 years on the market, 30+ brands and more than 50 projects.
+We have worked with more than 10 restaurant, food and hotel businesses. Level Marketing is a Tashkent agency: 3 years on the market, 30+ brands and more than 200 projects.
 
 A pastry chef's Telegram channel has a simple job: on the first screen a person sees the cake, its weight and a final price. The pinned post and the catalogue do that. Our own work is built the same way, in six steps: brief, strategy, content, launch, optimisation, report. We present the report in person in the client's office every month.
 

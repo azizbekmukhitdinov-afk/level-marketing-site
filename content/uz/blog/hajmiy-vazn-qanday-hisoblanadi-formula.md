@@ -72,7 +72,7 @@ Javobni yozma oling va birinchi partiyada o‘zingiz tekshiring. Katalog raqami 
 
 ## Level Marketing tajribasi: narxga qadoq xarajatini kiriting
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yil, 30 dan ortiq brend ishonchi, 50 dan ortiq loyiha. Mebel va uy buyumlari bo‘yicha kabinetlarimizda o‘rtacha lid-forma arizasi $4,39, elektronika va asbob do‘konlarida $0,39. Bu ariza narxi, sotuv emas.
+Level Marketing Toshkentdagi marketing agentligi: 3 yil, 30 dan ortiq brend ishonchi, 200 dan ortiq loyiha. Mebel va uy buyumlari bo‘yicha kabinetlarimizda o‘rtacha lid-forma arizasi $4,39, elektronika va asbob do‘konlarida $0,39. Bu ariza narxi, sotuv emas.
 
 Hajmli tovar (yostiq, lampa, o‘yinchoq, mebel qismlari) sotuvchiga maslahatimiz: tannarxni bitta dona uchun hisoblaganda hajmiy vaznni ham qo‘shing. Aks holda arzon ko‘ringan tovar yo‘lda qimmatlashadi va reklama byudjetini oqlamaydi. Qadoqni kichraytirish imkonini yetkazib beruvchi bilan muhokama qiling. Arizalar kelganda menejer yetkazish narxini taxmin bilan emas, shu hisob bilan aytsin. Bizda arizaga 30 daqiqa ichida javob berishga e’tibor qaratiladi, javobda aniq raqam bo‘lsa, suhbat tezroq sotuvga o‘tadi.
 

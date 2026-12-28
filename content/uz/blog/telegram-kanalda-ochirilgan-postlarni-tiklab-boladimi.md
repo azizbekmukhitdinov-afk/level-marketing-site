@@ -61,7 +61,7 @@ Jurnal o‘chirishni qaysi admin qilganini ko‘rsatishi mumkin. Keraksiz kishil
 
 ## Level Marketing tajribasi: arxivni o‘zingizda saqlang
 
-Maslahat kimdan ekanini aytib o‘tamiz: Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassisimiz bor, 50 dan ortiq loyihada qatnashganmiz. Reels’larni 48 soatda ishlab chiqaramiz, reklama videolarimizdan 3 000 ga yaqinini matnga o‘girib tahlil qilganmiz.
+Maslahat kimdan ekanini aytib o‘tamiz: Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassisimiz bor, 200 dan ortiq loyihada qatnashganmiz. Reels’larni 48 soatda ishlab chiqaramiz, reklama videolarimizdan 3 000 ga yaqinini matnga o‘girib tahlil qilganmiz.
 
 Shundan kelib chiqib maslahatimiz: Telegram — ommaviy ko‘rsatish joyi, arxiv emas. Har bir post nashrdan oldin kontent rejada matni, fayli va havolasi bilan turishi kerak. Bir qator kifoya: sana, matn, fayl havolasi, narx, kim tasdiqlagan. Post o‘chsa, besh daqiqada qayta joylaysiz. Shu jadval hisobotda ham foydali: qaysi post ariza olib kelgani ko‘rinadi. Arizalarga 30 daqiqada javob berish tarafdorimiz, shuning uchun o‘chirilgan postdagi aloqa ma’lumotini ham tez tiklang.
 

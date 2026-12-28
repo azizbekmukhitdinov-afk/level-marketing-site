@@ -112,7 +112,7 @@ To compare against other products on the same criteria: [What is Kaspersky: smal
 
 ## From Level Marketing's experience: the ad account starts at an office computer
 
-Level Marketing in Tashkent has more than 25 specialists, covering targeting, SMM, video and analytics, and the agency is 3 years old. We have worked with more than 30 brands, delivered more than 50 projects and managed more than $700 000 of ad budgets in Meta accounts.
+Level Marketing in Tashkent has more than 25 specialists, covering targeting, SMM, video and analytics, and the agency is 3 years old. We have worked with more than 30 brands, delivered more than 200 projects and managed more than $700 000 of ad budgets in Meta accounts.
 
 The practical conclusion: the keys to ads and CRM sit on an office computer. When choosing an antivirus, consider these points:
 

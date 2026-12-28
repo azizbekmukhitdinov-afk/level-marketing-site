@@ -57,7 +57,7 @@ Raqamlar bank taklifi emas. Ular savolni to‘g‘ri qo‘yish uchun: oyiga qanc
 
 ## Level Marketing tajribasi: moliyaviy atamani odam tiliga o‘girish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha va 25 dan ortiq mutaxassis. Huquq, buxgalteriya va biznes xizmatlari yo‘nalishida ham beshdan ortiq kompaniya bilan ishlaganmiz. Islomiy moliya mahsuloti yangi bo‘lgani uchun maslahatimiz: reklamada atamadan emas, vaziyatdan boshlang. «Murobaha taklif qilamiz» o‘rniga «uskunani bank sotib oladi, siz uni bo‘lib to‘laysiz, ustama oldindan ma’lum» deyish tushunarliroq.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 200 dan ortiq loyiha va 25 dan ortiq mutaxassis. Huquq, buxgalteriya va biznes xizmatlari yo‘nalishida ham beshdan ortiq kompaniya bilan ishlaganmiz. Islomiy moliya mahsuloti yangi bo‘lgani uchun maslahatimiz: reklamada atamadan emas, vaziyatdan boshlang. «Murobaha taklif qilamiz» o‘rniga «uskunani bank sotib oladi, siz uni bo‘lib to‘laysiz, ustama oldindan ma’lum» deyish tushunarliroq.
 
 Diniy his-tuyg‘udan bosim vositasi sifatida foydalanmang va hali tasdiqlanmagan muvofiqlikni va’da qilmang. Har bir mahsulotga bitta sodda jadval qo‘ying: nima olasiz, qancha to‘laysiz, qachon mulk sizniki bo‘ladi. Menejerlar eng ko‘p beriladigan savollarga yozma javob tayyorlasin va arizaga 30 daqiqa ichida javob bersin. Reklama va sahifangizni birga ko‘rib chiqish uchun [bepul audit](/ariza/) so‘rang.
 

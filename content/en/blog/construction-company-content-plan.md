@@ -75,7 +75,7 @@ Spend each Sunday on the shooting schedule for the next week: which stage is fil
 
 ## From Level Marketing's experience: leads and content in a long sales cycle
 
-Level Marketing is a 3-year-old marketing agency in Tashkent. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, and we have managed 50+ projects and more than $700,000 of ad budgets in Meta accounts.
+Level Marketing is a 3-year-old marketing agency in Tashkent. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, and we have managed 200+ projects and more than $700,000 of ad budgets in Meta accounts.
 
 We have 10+ real estate and construction projects. Across our ad accounts the average cost of a lead-form lead in this field is about $2.02: $1.29 country-wide and $2.75 in the regions. These are ad numbers, not sales. The practical conclusion: in construction a lead can be cheap, but whether it becomes a client depends on content. If someone leaves a request, opens your page and sees weekly site news, the chance that they pick up your call is higher. So the plan and the ads work as a pair.
 

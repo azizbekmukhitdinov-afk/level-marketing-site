@@ -52,7 +52,7 @@ Ask three things: would someone who has not watched understand it, is it differe
 
 ## From Level Marketing's experience: plan sections before editing
 
-Level Marketing is a marketing agency in Tashkent with three years of work and more than 50 projects behind it. Our process has six steps, from the brief and starting point through strategy, content, launch and optimisation to the report.
+Level Marketing is a marketing agency in Tashkent with three years of work and more than 200 projects behind it. Our process has six steps, from the brief and starting point through strategy, content, launch and optimisation to the report.
 
 We advise marking chapters in the script rather than in the finished file. When each viewer question is its own block, the editor can add a title card between them and the description list takes a few minutes. Ask your sales staff for the questions callers repeat: they make natural chapter titles.
 

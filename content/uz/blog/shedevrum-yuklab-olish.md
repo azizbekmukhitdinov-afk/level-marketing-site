@@ -61,7 +61,7 @@ O‘chirish uchun ilova belgisini bosib turing va «O‘chirish»ni tanlang. iPh
 
 ## Level Marketing tajribasi: reklamada ishlatishdan oldin
 
-Level Marketing — Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Ilovani o‘rnatgan tadbirkorga birinchi maslahatimiz: bepul rejimda yaratilgan rasmni reklamaga qo‘ymang. Yandex savol-javobiga ko‘ra, bepul foydalanish notijorat maqsadlar uchun, tijoratda esa ruxsat yoki Pro obunasi shartlari kerak.
+Level Marketing — Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Ilovani o‘rnatgan tadbirkorga birinchi maslahatimiz: bepul rejimda yaratilgan rasmni reklamaga qo‘ymang. Yandex savol-javobiga ko‘ra, bepul foydalanish notijorat maqsadlar uchun, tijoratda esa ruxsat yoki Pro obunasi shartlari kerak.
 
 Ikkinchi qoida — oddiy amaliy tekshiruv: mahsulotning o‘zini neyrosetga «chizdirmang». Xaridor olgan narsa rasmdagidan farq qilsa, shikoyat keladi. AI tasvirini fon yoki g‘oya sifatida ishlating, tovarni esa haqiqiy suratda ko‘rsating.
 

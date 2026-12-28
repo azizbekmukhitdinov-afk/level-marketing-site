@@ -55,7 +55,7 @@ Ko‘pchilik kichik bizneslar — kafe, salon, o‘quv markazi — monopolistik 
 
 ## Level Marketing tajribasi: farqlash narxdan kuchliroq
 
-Level Marketing Toshkentda uch yildan beri ishlaydi va 50 dan ortiq loyihada qatnashgan. Amalda sof mukammal raqobat deyarli uchramaydi, lekin tovar bir xil ko‘rinsa, faqat narx bilan kurashishga to‘g‘ri keladi.
+Level Marketing Toshkentda uch yildan beri ishlaydi va 200 dan ortiq loyihada qatnashgan. Amalda sof mukammal raqobat deyarli uchramaydi, lekin tovar bir xil ko‘rinsa, faqat narx bilan kurashishga to‘g‘ri keladi.
 
 Kabinetlarimiz bo‘yicha til maktablarida ariza odatda 2–4 dollar turadi, bepul birinchi qadam — sinov darsi yoki master-klass — taklif qilinganda esa ariza bir necha baravar arzonlashadi. Bu reklama ko‘rsatkichi, sotuv emas. Amaliy maslahat: tovaringizga xaridor sezadigan farq qo‘shing: kafolat, tezlik, maslahat, o‘rnatish. Taklifingizni tekshirish uchun [bepul auditga yoziling](/ariza/). Taklifni bir-ikki haftalik sinovda tekshiring: avval mavjud e’lon, keyin kafolat yoki bepul maslahat qo‘shilgan variant. Qaysi biri ko‘proq xaridorga aylanganini yozib boring va faqat shu natijaga qarab qaror qiling.
 

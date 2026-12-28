@@ -81,7 +81,7 @@ For children's photos in ads you need written parental consent; frames without t
 
 ## From Level Marketing's experience: a portfolio, a fast reply and a clean report
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. A few practical rules follow from them.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. A few practical rules follow from them.
 
 The first is about creative. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The conclusion fits a photographer too: a person has to stop in the first seconds, so open the video with your best frame, not with preparation and a long introduction. For images the same applies: let the first slide of a carousel be your strongest work.
 

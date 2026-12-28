@@ -71,7 +71,7 @@ Shartli misol (illustrative): Standard tarif 30 dollar. Aytaylik, siz bir oyda 2
 
 ## Level Marketing tajribasi: AI ni reklama ishida qanday qo‘llaymiz
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqargan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqargan.
 
 Bizning amaliyotdan uchta xulosa, AI vizual vositalarini tanlayotgan egasi uchun.
 

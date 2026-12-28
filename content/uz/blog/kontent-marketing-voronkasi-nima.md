@@ -44,7 +44,7 @@ Tushum: 12 × 2 400 000 = 28 800 000 so‘m. Agar kontent va reklamaga 7 000 000
 
 ## Level Marketing tajribasi: voronkani kontentdan emas, «A nuqta»dan boshlash
 
-Level Marketing — Toshkentdagi agentlik. Biz 3 yillik ish davomida 50 dan ortiq loyiha qildik. Loyihada tartibimiz olti qadam: brif va boshlang‘ich nuqta, reja-fakt strategiyasi, kontent, ishga tushirish, optimallashtirish va yakuniy hisobot. Voronka uchun maslahatimiz: birinchi postdan oldin bugungi raqamlarni yozib oling, aks holda bir oydan keyin nima o‘zgarganini ayta olmaysiz.
+Level Marketing — Toshkentdagi agentlik. Biz 3 yillik ish davomida 200 dan ortiq loyiha qildik. Loyihada tartibimiz olti qadam: brif va boshlang‘ich nuqta, reja-fakt strategiyasi, kontent, ishga tushirish, optimallashtirish va yakuniy hisobot. Voronka uchun maslahatimiz: birinchi postdan oldin bugungi raqamlarni yozib oling, aks holda bir oydan keyin nima o‘zgarganini ayta olmaysiz.
 
 Ta’lim sohasida reklama kabinetlarimiz bo‘yicha lid shaklidagi bitta murojaat o‘rtacha 1,59 dollarga tushgan (25 dan ortiq loyiha). Bu yerda kuzatganimiz: bepul birinchi qadam — sinov darsi yoki master-klass — murojaatni bir necha baravar arzonlashtiradi. Demak, voronkaning «qaror» bosqichiga tekin, kichik va aniq qadam qo‘yib ko‘ring.
 

@@ -59,7 +59,7 @@ If your customers are in Tashkent and you talk to them in Uzbek, you probably do
 
 ## From Level Marketing's experience: a tourist and an exporter read differently from a customer in Tashkent
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects, trusted by 30+ brands. Among them are 5 tourism projects and 10+ in restaurants, food and hotels. A platform like Dzen matters most for such niches, when the customer comes from far away.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), more than 200 projects, trusted by 30+ brands. Among them are 5 tourism projects and 10+ in restaurants, food and hotels. A platform like Dzen matters most for such niches, when the customer comes from far away.
 
 A practical rule for these niches: a guest from afar needs to know the terms in advance, so the text should answer questions without pressure. What to put in an article for a guest from another city or country: the season, the price in a currency they understand, how to get there and one way to get in touch.
 

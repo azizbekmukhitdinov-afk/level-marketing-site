@@ -38,7 +38,7 @@ Family group members on Google AI Pro can use some AI benefits at no extra cost.
 
 ## From Level Marketing's experience: who it pays off for
 
-Level Marketing is a marketing agency in Tashkent with 25+ specialists and experience on more than 50 projects. We advise against assuming that everyone needs Pro.
+Level Marketing is a marketing agency in Tashkent with 25+ specialists and experience on more than 200 projects. We advise against assuming that everyone needs Pro.
 
 A month after subscribing, count how often you used Pro features and how much storage is taken. There is no point paying for what you do not use; you can move to a lower plan.
 

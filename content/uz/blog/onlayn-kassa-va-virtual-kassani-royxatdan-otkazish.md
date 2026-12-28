@@ -70,7 +70,7 @@ Bu yerda 12 oylik xizmat 1 200 000 so‘m, qurilma esa bir martalik. Virtual kas
 
 ## Level Marketing tajribasi: kassa va reklama hisoboti
 
-Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, portfelimizda 50 dan ortiq loyiha bor. Do‘kon reklamasini o‘lchashda eng ko‘p savol: e’londan kelgan odam nima sotib oldi. Maslahatimiz: kassadagi chek raqamiga mijoz kelgan manbani yozadigan oddiy ustun qo‘shing — sotuvchi «qayerdan eshitdingiz?» deb so‘rasin. Shunda lid narxi bilan sotuvni bir jadvalda ko‘rasiz. Savdo nuqtasi bilan ishlash namunasini [iComfort keysida](/blog/keys-icomfort/) ko‘rishingiz mumkin. O‘lchov rejasini birga tuzish uchun [bepul auditga](/ariza/) yozing.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, portfelimizda 200 dan ortiq loyiha bor. Do‘kon reklamasini o‘lchashda eng ko‘p savol: e’londan kelgan odam nima sotib oldi. Maslahatimiz: kassadagi chek raqamiga mijoz kelgan manbani yozadigan oddiy ustun qo‘shing — sotuvchi «qayerdan eshitdingiz?» deb so‘rasin. Shunda lid narxi bilan sotuvni bir jadvalda ko‘rasiz. Savdo nuqtasi bilan ishlash namunasini [iComfort keysida](/blog/keys-icomfort/) ko‘rishingiz mumkin. O‘lchov rejasini birga tuzish uchun [bepul auditga](/ariza/) yozing.
 
 Kassa va reklama ma’lumotini bitta joyda saqlash uchun murakkab dastur shart emas: oddiy jadval yetadi. Unda sana, chek raqami, summa va manba ustunlari bo‘lsin. Meta lid-formalari bo‘yicha raqamlarimiz sohaga qarab keskin farq qiladi, shuning uchun o‘z do‘koningiz ma’lumotini yig‘ib, qarorni shunga qarab qabul qiling.
 

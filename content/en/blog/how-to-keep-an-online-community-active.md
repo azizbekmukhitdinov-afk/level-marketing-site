@@ -54,7 +54,7 @@ Three survey questions are enough: what do you look for, what gets in the way, w
 
 ## From Level Marketing's experience: no question left hanging
 
-Level Marketing has worked in Tashkent for three years, with more than 25 specialists and over 50 projects. We work to a rule of replying to a lead within 30 minutes, and we present the monthly report in person at the client's office.
+Level Marketing has worked in Tashkent for three years, with more than 25 specialists and over 200 projects. We work to a rule of replying to a lead within 30 minutes, and we present the monthly report in person at the client's office.
 
 Our advice for communities: log questions in a sheet, mark who answered and bump those open after a day. Once a month send members a short note on what you changed because of their feedback; people who see that write again. An audience-building example is in [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/). If you need help turning the group towards sales, [request a free audit](/en/request/).
 

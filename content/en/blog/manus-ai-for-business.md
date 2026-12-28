@@ -68,7 +68,7 @@ Illustrative example: the agent gave 40 prices for 8 clinics. To check, you open
 
 ## From Level Marketing's experience: research and analysis with AI
 
-Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, more than 50 projects, more than $700,000 of ad budgets in Meta accounts. Our view of AI agents rests on our own analysis experience.
+Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, more than 200 projects, more than $700,000 of ad budgets in Meta accounts. Our view of AI agents rests on our own analysis experience.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The main lesson: AI quickly eats volume, but conclusions come from metrics and checking. An agent can read 100 pages; which figure matters is for you to decide. So we first write the question and the metrics (for example "lead cost, hook rate") and only then give the data, not the other way round.
 

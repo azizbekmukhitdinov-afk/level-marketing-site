@@ -87,7 +87,7 @@ The routine is the same for your own site and a client's. On speed and hosting: 
 
 ## From Level Marketing's experience: site access and ads
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, that has run ads in more than 50 projects. Ads often lead to the client's site or enquiry page, so control of hosting and the panel should stay with the owner: if the site does not open or the form is broken while the ad budget is being spent, money is lost every hour.
+Level Marketing is a marketing agency in Tashkent, 3 years old, that has run ads in more than 200 projects. Ads often lead to the client's site or enquiry page, so control of hosting and the panel should stay with the owner: if the site does not open or the form is broken while the ad budget is being spent, money is lost every hour.
 
 Practical advice: keep cPanel login details in a password manager, not in a file, and give whoever does a specific job a separate access (a separate user if the hoster allows it). Close the access when the work ends. It is the cheapest security measure and works in a team of 25 as well as in a small business with one owner.
 

@@ -103,7 +103,7 @@ Eng ko‘p uchraydigan xato — lidga buyurtmalarni JOIN qilganda takror qatorla
 
 ## Level Marketing tajribasi: CRM raqamlari va hisobot qoidalari
 
-Hisobotda raqam sotuvga yetganini ko‘rsatmasa, u reklama haqidagi hikoya bo‘lib qoladi. Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 50 dan ortiq loyiha bilan; Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Ma’lumotlar bazasidan hisobot olishda shu amaliy qoidalar bor.
+Hisobotda raqam sotuvga yetganini ko‘rsatmasa, u reklama haqidagi hikoya bo‘lib qoladi. Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 200 dan ortiq loyiha bilan; Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Ma’lumotlar bazasidan hisobot olishda shu amaliy qoidalar bor.
 
 Birinchisi: reklama raqami va sotuv raqami alohida narsa. Bizning o‘rtacha lid narxlarimiz Meta lid-forma reklamalari bo‘yicha ko‘rsatkichlar, sotuv emas. Shuning uchun SQL’da «lid» va «sotuv» ni alohida holat sifatida sanang va ikkalasini yonma-yon ko‘ring: manba bo‘yicha lidlar soni, uning ichida sotuvga yetganlari.
 

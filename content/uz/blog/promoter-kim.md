@@ -49,7 +49,7 @@ Smena foydasiz chiqsa ham, xaridor keyin qaytishi mumkin. Buni aksiyadan keyingi
 
 ## Level Marketing tajribasi: promo natijasini kuzatish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassisimiz va 50 dan ortiq loyihamiz bor. Biz asosan onlayn reklama bilan shug‘ullanamiz, lekin bir qoida ikkala joyga ham mos: har kontakt kimdandir keyin qayta ishlanishi kerak. Onlayn arizaga 30 daqiqa ichida javob berishni tavsiya qilamiz; promoter yig‘gan raqamlar bilan ham o‘sha kuni bog‘laning, ertaga qiziqish sovib qoladi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassisimiz va 200 dan ortiq loyihamiz bor. Biz asosan onlayn reklama bilan shug‘ullanamiz, lekin bir qoida ikkala joyga ham mos: har kontakt kimdandir keyin qayta ishlanishi kerak. Onlayn arizaga 30 daqiqa ichida javob berishni tavsiya qilamiz; promoter yig‘gan raqamlar bilan ham o‘sha kuni bog‘laning, ertaga qiziqish sovib qoladi.
 
 Hisobotda faqat tarqatilgan flayer soni emas, sinagan va sotib olgan odam soni bo‘lsin, aks holda keyingi aksiyani taqqoslab bo‘lmaydi. Elektronika va asboblar do‘konlari bo‘yicha reklama kabinetlarimizda o‘rtacha ariza narxi 0,39 dollar atrofida, bo‘lib to‘lash taklifi bo‘lsa, yanada arzon tushadi. Do‘koningizda promoter ishlayotgan bo‘lsa, xuddi shu aksiyani kichik reklama bilan birga sinang va ikki kanalni alohida promokod bilan o‘lchang. Qaysi biri foydaliroq ekanini [bepul auditda](/ariza/) birga hisoblaymiz.
 

@@ -66,7 +66,7 @@ We give no percentage for the fair because it depends on the programme. Test you
 
 ## From Level Marketing's experience: plan support and marketing together
 
-Level Marketing is a Tashkent marketing agency, three years old, with over 25 specialists, more than 30 brands trusting us and over 50 projects. We have more than ten projects in manufacturing and B2B.
+Level Marketing is a Tashkent marketing agency, three years old, with over 25 specialists, more than 30 brands trusting us and over 200 projects. We have more than ten projects in manufacturing and B2B.
 
 Our suggestion: while you wait for a fair or travel grant, prepare the catalogue, an English page and ad material. After the fair, answer contacts quickly, as with our 30-minute rule, or the stand is forgotten. Record every lead and assign an owner; we use an AI assistant in our CRM that reminds us of leads without a call. So that sales do not stop without a grant, budget marketing separately and compare each month which channel brought enquiries. Support money often arrives after the spending, so plan working capital around that gap. We can review the plan in a [free audit](/en/request/).
 

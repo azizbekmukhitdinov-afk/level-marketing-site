@@ -121,7 +121,7 @@ If a membership costs 450,000 soums, the first sale alone exceeds the ad spend. 
 
 ## From Level Marketing's experience: ad copy and the first step
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; we have managed more than $700,000 of Meta ad budgets. We have 25+ specialists (paid ads, SMM, video, analytics) and more than 50 projects.
+Level Marketing is a marketing agency in Tashkent, 3 years old; we have managed more than $700,000 of Meta ad budgets. We have 25+ specialists (paid ads, SMM, video, analytics) and more than 200 projects.
 
 We have no separate cost-per-lead table for fitness, so we won't invent a figure. There is a neighbouring niche, education: across our ad accounts (lead-form ads) the average cost per lead is $1.59, $1.27 in Tashkent and $2.13 in the regions. The practical rule from it: a free first step (a trial lesson, a master class) makes leads several times cheaper. In fitness that is a trial session or a guest day, which is why most of the 10 texts lean on it.
 

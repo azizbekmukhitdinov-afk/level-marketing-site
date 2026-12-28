@@ -62,7 +62,7 @@ Scrumda afzallik — jamoa ikki hafta davomida chalg‘imaydi; kamchiligi — ma
 
 ## Level Marketing tajribasi: muddat va limit nimani o‘zgartiradi
 
-Level Marketing Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis, 50 dan ko‘p loyiha, 700 000 dollardan oshiq boshqarilgan reklama byudjeti. Marketing ishida muddatlar qisqa: lidga 30 daqiqa ichida javob beramiz, Reels 48 soatda tayyorlanadi. Bunday ish oqimida ishni ikki haftalik sprintga kutdirib bo‘lmaydi — shuning uchun tezkor so‘rovlarda Kanban mantiqi qulay. Oylik strategiya va hisobot esa ritmga bog‘liq: har oy mijoz ofisida hisobotni shaxsan taqdim etamiz.
+Level Marketing Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis, 200 dan ko‘p loyiha, 700 000 dollardan oshiq boshqarilgan reklama byudjeti. Marketing ishida muddatlar qisqa: lidga 30 daqiqa ichida javob beramiz, Reels 48 soatda tayyorlanadi. Bunday ish oqimida ishni ikki haftalik sprintga kutdirib bo‘lmaydi — shuning uchun tezkor so‘rovlarda Kanban mantiqi qulay. Oylik strategiya va hisobot esa ritmga bog‘liq: har oy mijoz ofisida hisobotni shaxsan taqdim etamiz.
 
 Maslahat: barcha ishni bitta usulga majburlamang, tezkor va rejali vazifalarni ajrating. Kichik jamoa uchun Kanban doskasidan boshlash odatda osonroq, chunki rollarni o‘zgartirish shart emas.
 

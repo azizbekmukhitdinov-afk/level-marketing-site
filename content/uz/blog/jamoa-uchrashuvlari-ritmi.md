@@ -82,7 +82,7 @@ Rahbarga 8 tadan ortiq bevosita bo‘ysunuvchi bo‘lsa, 1:1 ni oyiga bir marta 
 
 ## Level Marketing tajribasi: marketing raqamlari uchrashuvga tayyor keladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Ishimizning muntazam nuqtasi bor: oylik hisobot mijozning ofisida shaxsan taqdim etiladi. Bu tashqi hamkor bilan uchrashuv ritmiga misol: sana oldindan ma’lum, raqamlar tayyor, savollar bir joyda.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Ishimizning muntazam nuqtasi bor: oylik hisobot mijozning ofisida shaxsan taqdim etiladi. Bu tashqi hamkor bilan uchrashuv ritmiga misol: sana oldindan ma’lum, raqamlar tayyor, savollar bir joyda.
 
 Ikki faktni uchrashuvlarga ko‘chirish mumkin. Birinchisi: lidga 30 daqiqada javob berish bizning standartimiz. Demak javobsiz lidlar oylik uchrashuvni kutmasligi kerak, ular kunlik stend-apda ko‘riladi. Ikkinchisi: 6 bosqichli ish jarayonimiz (nuqta A, strategiya, kontent, ishga tushirish, optimallashtirish, nuqta B) reja va faktni bir xil tilda muhokama qilishga yordam beradi.
 

@@ -47,7 +47,7 @@ Bitta ryukzak narxi 260 000 so‘m bo‘lsa, maqsadga yetish uchun 165 ta oldind
 
 ## Level Marketing tajribasi: pul yig‘ishdan oldin talabni tekshirish
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, portfelimizda 50 dan ortiq loyiha bor. Kraudfandingda eng katta xato — platformaga joylab, odamlar o‘zi keladi deb kutish. Bizning maslahatimiz: kampaniya ochilishidan oldin qiziqqanlar ro‘yxatini yig‘ing.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, portfelimizda 200 dan ortiq loyiha bor. Kraudfandingda eng katta xato — platformaga joylab, odamlar o‘zi keladi deb kutish. Bizning maslahatimiz: kampaniya ochilishidan oldin qiziqqanlar ro‘yxatini yig‘ing.
 
 Meta reklama kabinetlarimizdagi lid-formalar bo‘yicha birinchi qadam narxi nichaga juda bog‘liq: ta’lim yo‘nalishida o‘rtacha $1,59, mebel va interyerda $4,39 atrofida. Bular reklama ko‘rsatkichi, sotuv emas: ariza qoldirgan har bir odam pul to‘lamaydi. Shu sabab avval kichik byudjet bilan test qiling, nechta odam haqiqatan oldindan to‘lashga tayyorligini sanang va maqsad summani shunga qarab belgilang. Kelgan arizaga tez javob bering — biz o‘zimizda 30 daqiqalik me’yorga amal qilamiz. Qiziqqanlarni yig‘ish uchun [lid-magnit](/blog/lid-magnit/) ham ishlatish mumkin. Auditoriyangiz va reklama rejangizni [bepul auditda](/ariza/) birga ko‘rib chiqamiz.
 

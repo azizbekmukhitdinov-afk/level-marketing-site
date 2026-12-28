@@ -57,7 +57,7 @@ Barcha foydalanuvchilar uchun doimiy bepul sinov haqida rasmiy ma’lumot topmad
 
 ## Level Marketing tajribasi: sotuv raqami uchun nima muhim
 
-Level Marketing — Toshkentdagi agentlik, 3 yil ichida 50 dan ortiq loyiha. Menejer telefonida Getcontact turishi mumkin, lekin Premium sotib olish javob ulushini o‘z-o‘zidan oshirmaydi. Mijoz qo‘ng‘iroqni ko‘tarishiga ko‘proq tezlik va tanishtirish ta’sir qiladi.
+Level Marketing — Toshkentdagi agentlik, 3 yil ichida 200 dan ortiq loyiha. Menejer telefonida Getcontact turishi mumkin, lekin Premium sotib olish javob ulushini o‘z-o‘zidan oshirmaydi. Mijoz qo‘ng‘iroqni ko‘tarishiga ko‘proq tezlik va tanishtirish ta’sir qiladi.
 
 Maslahatimiz: ariza tushgach 30 daqiqa ichida qo‘ng‘iroq qiling va birinchi jumlada ismingiz, kompaniya va mijoz qoldirgan so‘rovni ayting. Bizning reklama kabinetlarimizda ta’lim sohasidagi bitta ariza o‘rtacha $1,59, ko‘chmas mulkda $2,02 turadi (sotuv emas, ariza narxi), shuning uchun har bir ko‘tarilmagan qo‘ng‘iroq hisobga kiradi. Qo‘ng‘iroq jarayonini tekshirib berishimiz uchun [bepul auditga ariza qoldiring](/ariza/).
 

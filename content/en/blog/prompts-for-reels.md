@@ -89,7 +89,7 @@ Thirty seconds, 5 shots: the picture changes about every 6 seconds. AI splits it
 
 ## From Level Marketing's experience: Reels and 48 hours
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and over $700,000 of ad budgets managed in Meta. The team has 25+ specialists: targeting, SMM, video and analytics.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects and over $700,000 of ad budgets managed in Meta. The team has 25+ specialists: targeting, SMM, video and analytics.
 
 We produce Reels in 48 hours, so the script stage has to be fast. Prompts speed up exactly that stage: the idea and the shot table take one day, while filming and editing stay human work.
 

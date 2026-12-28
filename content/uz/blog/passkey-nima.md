@@ -45,7 +45,7 @@ Telegram passkey yoqilgandan keyin ham akkaunt o‘zingiz boshqaradigan faol raq
 
 ## Level Marketing tajribasi: kim kira olishini tartibga solish
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Marketing ishida bir nechta odam reklama kabineti, sahifa va jadvallarga kiradi, shuning uchun «parolni chatga tashlab yuborish» eng xavfli odat.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Marketing ishida bir nechta odam reklama kabineti, sahifa va jadvallarga kiradi, shuning uchun «parolni chatga tashlab yuborish» eng xavfli odat.
 
 Maslahatimiz: avval ro‘yxat tuzing — Google, Telegram, reklama sahifasi egasi kim. Umumiy parol o‘rniga har xodimga o‘z akkaunti va roli berilsin, egalar akkauntida passkey yoqilsin. Xodim ketsa, rolini shu kuni oling. Kabinetingizdagi tartibni birga ko‘rib chiqishni istasangiz, [bepul auditga yoziling](/ariza/).
 

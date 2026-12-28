@@ -48,7 +48,7 @@ The rule works both ways. On **import** you prepay a supplier in China or Turkey
 
 ## From Level Marketing's experience: choose the client before the money
 
-Level Marketing has worked in Tashkent for 3 years and taken part in more than 50 projects. We have over 10 production and B2B projects: about $37,000 went into lead-form ads and brought about 20,000 leads, $1.89 on average.
+Level Marketing has worked in Tashkent for 3 years and taken part in more than 200 projects. We have over 10 production and B2B projects: about $37,000 went into lead-form ads and brought about 20,000 leads, $1.89 on average.
 
 Those are advertising figures, not export results, yet the principle holds: what matters is a checked enquiry, not sheer volume. We advise vetting a foreign buyer before signing, writing down the payment terms and deadline, and setting a reminder early. A wholesale supplier's story is in the [TEH case](/en/blog/case-teh-power-tools/). To review your client flow, [request a free audit](/en/request/).
 

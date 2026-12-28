@@ -66,7 +66,7 @@ Bitta ishtirokchili jamiyatda yig‘ilish o‘tkazilmaydi, qaror yakka yozma qab
 
 ## Level Marketing tajribasi: qarordan keyin reklama ham yangilanadi
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, 30 dan ortiq brend. Huquqiy, buxgalteriya va biznes xizmatlari sohasidagi 5 dan ortiq biznes bilan ishlaganmiz. Bizning ishimiz brif va A nuqtadan boshlanib, reja-fakt strategiyasi bo‘yicha davom etadi; oylik hisobot mijoz ofisida shaxsan topshiriladi.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, 30 dan ortiq brend. Huquqiy, buxgalteriya va biznes xizmatlari sohasidagi 5 dan ortiq biznes bilan ishlaganmiz. Bizning ishimiz brif va A nuqtadan boshlanib, reja-fakt strategiyasi bo‘yicha davom etadi; oylik hisobot mijoz ofisida shaxsan topshiriladi.
 
 Maslahatimiz: nom, manzil yoki rahbar o‘zgaradigan qaror qabul qilsangiz, reklama kabineti, sayt, xaritalar va shartnomalardagi ma’lumotni yangilash bandini qarorga qo‘shing va mas’ulni belgilang. Kanallaringizni tekshirishni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

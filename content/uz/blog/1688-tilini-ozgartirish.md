@@ -47,7 +47,7 @@ Umuman ochilmasa, [1688 ishlamayapti](/blog/1688-ishlamayapti/) maqolasidagi tek
 
 ## Level Marketing tajribasi: tarjima shartnoma emas
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yoshdamiz, 50 dan ortiq loyiha qilganmiz. Xitoydan olingan tovar keyin reklamaga chiqadi, va kartochkadagi noto‘g‘ri tarjima qilingan o‘lcham yoki material e’londagi va’daga aylanib ketadi.
+Level Marketing Toshkentdagi marketing agentligi: 3 yoshdamiz, 200 dan ortiq loyiha qilganmiz. Xitoydan olingan tovar keyin reklamaga chiqadi, va kartochkadagi noto‘g‘ri tarjima qilingan o‘lcham yoki material e’londagi va’daga aylanib ketadi.
 
 Shuning uchun sodda qoida maslahat beramiz: o‘lcham, material, rang, minimal partiya va muddatni raqam bilan alohida jadvalga yozing va sotuvchidan xitoycha qisqa javob bilan tasdiqlatib oling. Reklama matnini tarjimondan ko‘chirmang, tovarni qo‘lingizga olib, o‘zingiz yozing. Reklama kabinetlarimiz bo‘yicha mebel va interyerda lid-formadagi o‘rtacha lid narxi $4,39, elektronika do‘konlarida $0,39: bu murojaat narxi, sotuv emas. Tavsifi noto‘g‘ri tovar uchun to‘langan har bir murojaat behuda ketishi mumkin. Tovaringiz uchun reklama kerak bo‘lsa, [bepul auditga ariza qoldiring](/ariza/).
 

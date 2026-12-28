@@ -42,7 +42,7 @@ We found no reliable official figure for users in Uzbekistan, so do not assume y
 
 ## From Level Marketing's experience: choosing a channel
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects. Our process runs in six steps: brief, strategy, content, launch, optimisation and report. A new platform should pass the brief stage too: is your customer there, what is the goal and who runs it.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects. Our process runs in six steps: brief, strategy, content, launch, optimisation and report. A new platform should pass the brief stage too: is your customer there, what is the goal and who runs it.
 
 Give a new network a two-month test and write the "continue" criterion in advance, such as site visits and requests to talk. If you cannot keep up with replies in current channels, do not open another. To decide together where to put effort, [request a free audit](/en/request/).
 

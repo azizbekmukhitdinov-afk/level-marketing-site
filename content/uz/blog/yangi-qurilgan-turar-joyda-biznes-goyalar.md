@@ -66,7 +66,7 @@ Buyurtma 12 ta bo‘lsa: tushum 8 400 000, yordamchi haqi ish hajmiga qarab to�
 
 ## Level Marketing tajribasi: uy ko‘taradigan talab
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Meta reklama kabinetlarimizda mebel va interyer yo‘nalishida lid-forma murojaati o‘rtacha $4,39 turadi; interyer dizayni eng qimmati, tayyor mebel va matraslarda esa $0,2–3 oralig‘ida, Direct’ga xabar taxminan $1,2. Parda va uy to‘qimachiligida o‘rtacha $1,17, Toshkentda $0,81 (ma’lumot hajmi kichik).
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Meta reklama kabinetlarimizda mebel va interyer yo‘nalishida lid-forma murojaati o‘rtacha $4,39 turadi; interyer dizayni eng qimmati, tayyor mebel va matraslarda esa $0,2–3 oralig‘ida, Direct’ga xabar taxminan $1,2. Parda va uy to‘qimachiligida o‘rtacha $1,17, Toshkentda $0,81 (ma’lumot hajmi kichik).
 
 Xulosa oddiy: yangi uyda qimmat xizmatni sotsangiz, murojaat ham qimmatroq bo‘ladi, shuning uchun har bir arizani tez ishlash kerak. Maslahatimiz — reklamada majmua nomini va aniq xizmatni yozing, masalan «ta’mirdan keyin tozalash, falon majmua». Portfolio sifatida ruxsat olingan oldin-keyin suratlari ishlatilsin. Javobni 30 daqiqa ichida bering. Rejani tekshirish uchun [bepul auditga yoziling](/ariza/).
 

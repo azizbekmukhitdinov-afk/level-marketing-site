@@ -101,7 +101,7 @@ Bu bo‘limni hujjat suratidan kengroq ko‘rsangiz, [Fotostudiya marketingi: ij
 
 ## Level Marketing tajribasi: «10 daqiqada hujjat uchun foto» xizmatini sotish
 
-Foto studiya yoki nusxa markazi uchun hujjat suratidagi asosiy raqam — mijoz yozganidan keyin necha daqiqada javob olishi. Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor va 50 dan ortiq loyiha qilganmiz.
+Foto studiya yoki nusxa markazi uchun hujjat suratidagi asosiy raqam — mijoz yozganidan keyin necha daqiqada javob olishi. Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor va 200 dan ortiq loyiha qilganmiz.
 
 Biz arizaga javobni 30 daqiqa ichida berish qoidasi bilan ishlaymiz. Hujjat surati ko‘pincha shoshilinch xizmat: muddat yaqin kelganda odam kutishni yoqtirmaydi. Shu sababli «10 daqiqada hujjat uchun foto» kabi va’da faqat bitta shart bilan ishlaydi: va’da haqiqatga mos va javob tez bo‘lsa.
 

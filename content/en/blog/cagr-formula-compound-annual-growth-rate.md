@@ -67,7 +67,7 @@ RRI takes the number of periods, present value and future value ([Microsoft help
 
 ## From Level Marketing's experience: reading growth over periods
 
-Level Marketing is a 3-year-old marketing agency in Tashkent trusted by more than 30 brands, with over 50 projects. Judging advertising from one strong month is risky: a holiday season or a promotion can lift numbers for a while.
+Level Marketing is a 3-year-old marketing agency in Tashkent trusted by more than 30 brands, with over 200 projects. Judging advertising from one strong month is risky: a holiday season or a promotion can lift numbers for a while.
 
 We present the monthly report in person at the client's office, with plan next to actual. Our advice: follow long-term revenue growth with CAGR and advertising efficiency month by month through lead cost and the share of leads that buy; neither replaces the other. In our accounts the price differs between Tashkent and regional audiences, so record regions separately.
 

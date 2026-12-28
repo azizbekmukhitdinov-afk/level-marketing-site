@@ -76,7 +76,7 @@ One rule: write the list of positions yourself before drawing. AI will add roles
 
 ## From Level Marketing's experience: turning a process into a diagram
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists, over 50 projects and more than $700,000 of ad budgets managed. Three practical conclusions about diagrams.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists, over 200 projects and more than $700,000 of ad budgets managed. Three practical conclusions about diagrams.
 
 First, the main reason to draw a process in business is "so that no lead gets lost". Our rule is to reply to a lead within 30 minutes, and exactly that rule deserves its own rhombus on the chart: "did we reply?", and if not, who gets the reminder. A step without an owner on paper does not happen in real life.
 

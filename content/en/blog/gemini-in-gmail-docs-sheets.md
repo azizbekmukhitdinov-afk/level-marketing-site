@@ -66,7 +66,7 @@ Illustrative example: 3 managers handle 25 emails a day each and save 2 minutes 
 
 ## From Level Marketing's experience: AI helpers and reply speed
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, 50+ projects and more than $700,000 of ad budgets managed in Meta ad accounts. Those numbers are about advertising, not sales.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, 200+ projects and more than $700,000 of ad budgets managed in Meta ad accounts. Those numbers are about advertising, not sales.
 
 Our working rule is simple: answer a lead within 30 minutes. If you pay for ads and the enquiry waits for hours, the money is wasted. In email and chats AI helps exactly with speed: the panel gives a draft in a minute, and a person checks price and deadline before sending. We do not advise trusting AI with the whole email.
 

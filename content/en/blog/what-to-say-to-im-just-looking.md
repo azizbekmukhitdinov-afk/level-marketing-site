@@ -45,7 +45,7 @@ Ask one and wait. Three in a row feels like an interview. If the answer is short
 
 ## From Level Marketing's experience: browsers who come from ads
 
-Level Marketing is a marketing agency in Tashkent with 25+ specialists and more than 50 projects behind it. Our first tip for shop advertising: the person who writes "just asking" also cost money to reach. In our ad accounts, a Meta lead-form lead for electronics and tools stores averaged $0.39. In furniture and interiors the average was $4.39, so a careless reply there wastes far more.
+Level Marketing is a marketing agency in Tashkent with 25+ specialists and more than 200 projects behind it. Our first tip for shop advertising: the person who writes "just asking" also cost money to reach. In our ad accounts, a Meta lead-form lead for electronics and tools stores averaged $0.39. In furniture and interiors the average was $4.39, so a careless reply there wastes far more.
 
 Our advice: don't drop even a cheap enquiry. Make a 30-minute reply your standard, and in the first message send one concrete option with a photo along with your question. A shop example is in [iComfort case study: ads for an electronics store](/en/blog/case-icomfort/). If you want to see where your enquiries get lost, [request a free audit](/en/request/).
 

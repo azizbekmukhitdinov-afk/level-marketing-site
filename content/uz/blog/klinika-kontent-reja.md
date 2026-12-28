@@ -91,7 +91,7 @@ Dori va BFQ qoidalari alohida: [Dori va BFQ reklamasi](/blog/dori-bfq-reklamasi/
 
 ## Level Marketing tajribasi: klinika reklamasi va kontenti
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi. 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq byudjet bor.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi. 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq byudjet bor.
 
 Tibbiyot va klinikalar bo‘yicha portfelimizda 15 dan ortiq loyiha. Meta lid-forma reklamasi bo‘yicha reklama kabinetlarimizdagi o‘rtacha ko‘rsatkichlar:
 

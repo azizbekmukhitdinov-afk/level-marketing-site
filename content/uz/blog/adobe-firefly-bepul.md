@@ -61,7 +61,7 @@ Namuna prompt: `Product photo of a ceramic cup on a light wooden table, soft mor
 
 ## Level Marketing tajribasi: bepul limit bilan nimani sinash kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Oylik hisobotni mijozning ofisida shaxsan taqdim etamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Oylik hisobotni mijozning ofisida shaxsan taqdim etamiz.
 
 Shundan maslahat: kunlik bepul generatsiyani chiroyli rasmga emas, ikki xil reklama g‘oyasiga sarflang. Masalan, bittasida mahsulot yaqindan, ikkinchisida ishlatilayotgan holatda. Ikkalasini bir xil matn bilan kichik byudjetda sinab, ariza narxiga qarang. Mahsulot haqiqiysidan farq qilsa, rasmni reklamaga qo‘ymang. Har rasm yoniga prompt va sanani yozib boring: limit ertaga yangilanganda ishni noldan emas, eng yaxshi variantdan davom ettirasiz. Bepul rejada kunlik hajm kichik, shuning uchun dizayner yoki SMM xodimiga topshiriqni oldindan yozib bering: nima ko‘rsatiladi, qaysi taklif, qaysi format. Kreativlaringizni [bepul auditda](/ariza/) birga ko‘ramiz.
 

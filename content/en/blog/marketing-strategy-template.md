@@ -49,7 +49,7 @@ Give each month one main task and one sign of success.
 
 ## From Level Marketing's experience: a strategy is checked as plan against fact
 
-Level Marketing is a marketing agency in Tashkent that has been working for 3 years, with more than 50 projects and more than $700,000 of advertising budgets managed. We work in six steps: brief and starting point, strategy written as plan against actual, content, launch, optimisation, and a report on where the client ended up.
+Level Marketing is a marketing agency in Tashkent that has been working for 3 years, with more than 200 projects and more than $700,000 of advertising budgets managed. We work in six steps: brief and starting point, strategy written as plan against actual, content, launch, optimisation, and a report on where the client ended up.
 
 Borrowed benchmarks are a common weak spot in templates. Across our ad accounts, the average cost per lead-form lead is $0.49 for clinics and $4.39 for furniture and interiors, while education averages $1.59. A single "market average" would mislead at least two of those businesses. A free first step, such as a trial lesson, makes education leads noticeably cheaper. These are advertising numbers rather than sales, so we advise separate columns for who attended and who paid.
 

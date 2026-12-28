@@ -54,7 +54,7 @@ The key difference: a bill of lading belongs to sea transport and can control ti
 
 ## From Level Marketing's experience: clear answers sell in B2B
 
-Level Marketing is a marketing agency in Tashkent. We are 3 years old and have delivered more than 50 projects, including over 10 in production and B2B. Across our Meta ad accounts, lead-form campaigns in that group spent roughly $37,000 and brought about 20,000 leads, an average of $1.89 per lead. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent. We are 3 years old and have delivered more than 200 projects, including over 10 in production and B2B. Across our Meta ad accounts, lead-form campaigns in that group spent roughly $37,000 and brought about 20,000 leads, an average of $1.89 per lead. These are advertising figures, not sales.
 
 The practical point for importers and forwarders is simple. A business buyer often prefers calling to filling in a form, so test a call button next to the lead form. Then answer the questions clients will ask anyway: which documents are needed, how long the container takes and whose name goes on the bill of lading. A supplier with plain answers looks safer than one who writes "ask in DM". If you want to see where enquiries get lost, [request a free audit](/en/request/).
 

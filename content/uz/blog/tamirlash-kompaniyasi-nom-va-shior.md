@@ -79,7 +79,7 @@ Muhim: «№1», «eng yaxshi», «100 % kafolat» kabi iboralar isbot talab qil
 
 ## Level Marketing tajribasi: nom ham reklama qiladi
 
-Level Marketing 50 dan ortiq loyiha bilan ishlagan Toshkent agentligi, uning ortida 25 dan ortiq mutaxassisdan iborat jamoa turadi. Ta’mirlash bo‘yicha o‘z raqamimiz bo‘lmagani uchun nom haqidagi fikrni yaqin sohalar misolida asoslaymiz. Quyidagi o‘rtacha lid narxlari Meta lid-forma reklamalaridan olingan, ular reklama kabinetlarimiz ma’lumoti, sotuv emas.
+Level Marketing 200 dan ortiq loyiha bilan ishlagan Toshkent agentligi, uning ortida 25 dan ortiq mutaxassisdan iborat jamoa turadi. Ta’mirlash bo‘yicha o‘z raqamimiz bo‘lmagani uchun nom haqidagi fikrni yaqin sohalar misolida asoslaymiz. Quyidagi o‘rtacha lid narxlari Meta lid-forma reklamalaridan olingan, ular reklama kabinetlarimiz ma’lumoti, sotuv emas.
 
 | Soha | Bizdagi loyihalar | O‘rtacha lid narxi |
 |---|---|---|

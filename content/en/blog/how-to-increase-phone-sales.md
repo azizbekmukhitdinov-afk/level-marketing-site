@@ -43,7 +43,7 @@ In the first 20 seconds the customer should learn who is calling, why, and how l
 
 ## From Level Marketing's experience: fast replies and forgotten leads
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind it. Phone selling often starts right after an ad, so we work to a rule of replying to a lead within 30 minutes. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads that have not been called.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind it. Phone selling often starts right after an ad, so we work to a rule of replying to a lead within 30 minutes. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads that have not been called.
 
 The practical lesson is not to rely on a manager's memory. Every request should be visible in a system, with an owner and a deadline, and overdue ones should appear on a separate list. We advise the sales head to listen to at least five calls a week and fix one specific thing rather than everything at once. If you cannot tell where leads are lost between advertising and sales, [request a free audit](/en/request/).
 

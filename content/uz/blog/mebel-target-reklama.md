@@ -72,7 +72,7 @@ Qo‘ng‘iroq yoki izohga «kod so‘z» yozishni so‘ramang: forma yoki havol
 
 ## Level Marketing tajribasi: mebel reklamasi nega qimmat va bunga nima qilish kerak
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet. Mebel va interyer, uy buyumlari bo‘yicha 20 dan ortiq loyiha bilan ishlaganmiz.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet. Mebel va interyer, uy buyumlari bo‘yicha 20 dan ortiq loyiha bilan ishlaganmiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari):
 

@@ -69,7 +69,7 @@ Prompt 4 is the most useful: it makes AI a first reader rather than an author. F
 
 ## From Level Marketing's experience: facts instead of adjectives
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists (targeting, SMM, video, analytics) and more than 50 projects behind us. A reference letter, like a report, convinces with facts, so below are the rules that follow from how we work with reports.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists (targeting, SMM, video, analytics) and more than 200 projects behind us. A reference letter, like a report, convinces with facts, so below are the rules that follow from how we work with reports.
 
 Three of our practices sit close to a reference: a monthly report that we present in person in the client's office, specialists' bonuses that depend on the client renewing, and a rule to answer a lead within 30 minutes. All three share one logic: an assessment rests on a number and a date, not on the words "worked well".
 

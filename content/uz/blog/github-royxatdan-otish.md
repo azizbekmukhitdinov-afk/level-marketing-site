@@ -47,7 +47,7 @@ GitHub ayrim foydalanuvchilar uchun 2FA’ni [majburiy qiladi](https://docs.gith
 
 ## Level Marketing tajribasi: kod kimning nomida turishi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil ichida 50 dan ortiq loyiha. Kod yozish darsini bermaymiz, lekin reklama olib boradigan har qanday biznesga bitta maslahat beramiz: saytingiz va botingiz kodi qaysi akkauntda turganini biling.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil ichida 200 dan ortiq loyiha. Kod yozish darsini bermaymiz, lekin reklama olib boradigan har qanday biznesga bitta maslahat beramiz: saytingiz va botingiz kodi qaysi akkauntda turganini biling.
 
 Dasturchi hammasini shaxsiy profilida saqlasa, u ketganda arizalar keladigan sahifani o‘zgartirish qiyinlashadi. Shuning uchun egalik kompaniya pochtasiga ochilgan akkaunt yoki tashkilot (organization) nomida bo‘lsin, dasturchi esa a’zo sifatida qo‘shilsin. Reklamadan kelgan arizaga 30 daqiqada javob berishni maqsad qilgan bo‘lsangiz, forma ishlamay qolganda uni kim tuzata olishi oldindan ma’lum bo‘lishi kerak.
 

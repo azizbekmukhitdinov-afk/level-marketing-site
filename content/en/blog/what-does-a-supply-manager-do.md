@@ -65,7 +65,7 @@ You can begin as a warehouse assistant or a purchasing trainee. Pay depends on i
 
 ## From Level Marketing's experience: plan demand and supply together
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects behind it, including over 10 in B2B and manufacturing. Across our ad accounts the average lead-form cost in that field was about 1.89 US dollars (1.33 in the regions and 2.18 in Tashkent). This is an ad metric, not sales.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects behind it, including over 10 in B2B and manufacturing. Across our ad accounts the average lead-form cost in that field was about 1.89 US dollars (1.33 in the regions and 2.18 in Tashkent). This is an ad metric, not sales.
 
 The practical point for supply staff: talk to the warehouse and purchasing before a promotion or ad campaign starts. If demand rises and goods run out, the budget sends customers elsewhere. We advise adding stock on hand and lead time as a line in the advertising plan and checking it weekly. In B2B a call button often works better than a form, which is worth testing too.
 

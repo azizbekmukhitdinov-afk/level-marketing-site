@@ -57,7 +57,7 @@ Qoida: avval Free’da 3–5 vazifani sinab, sarfni yozib boring, keyin tarif ta
 
 ## Level Marketing tajribasi: agent vazifalarini qanday tekshiramiz
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $700 000 dan ortiq reklama byudjeti.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 200 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $700 000 dan ortiq reklama byudjeti.
 
 AI-agentlarga biz ham ishonamiz, lekin tekshiruvsiz emas. Mijoz ishimiz 6 qadamdan iborat: brif va «A nuqta», strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va «B nuqta». Genspark kabi vosita faqat 1-qadam (tadqiqot) va 3-qadam (qoralama) uchun ishlatilishi mumkin; strategiya va hisobotdagi raqamlarni reklama kabinetidan odam olib keladi.
 

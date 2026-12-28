@@ -95,7 +95,7 @@ Bu ro‘yxat 20 daqiqa oladi, lekin «havola bor, ariza yo‘q» holatining ko�
 
 ## Level Marketing tajribasi: bio havolasidan ariza oqimigacha
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz, 50 dan ortiq loyiha qilganmiz. Havola sahifasining o‘zi mijoz keltirmaydi, u faqat kelgan odamni yo‘qotmaydi. Shuning uchun biz bio sahifasini reklama va kontent bilan birga ko‘ramiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz, 200 dan ortiq loyiha qilganmiz. Havola sahifasining o‘zi mijoz keltirmaydi, u faqat kelgan odamni yo‘qotmaydi. Shuning uchun biz bio sahifasini reklama va kontent bilan birga ko‘ramiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha raqamlar (bu reklama raqamlari, sotuv emas): ta’lim sohasida lid formali reklamada bitta lid o‘rtacha $1,59 turadi, Toshkentda $1,27, viloyatlarda $2,13. Til o‘quv markazlarida odatda $2–4, bepul birinchi qadam (sinov dars) esa lidni bir necha baravar arzonlashtiradi. Xulosa: o‘quv markazi bio sahifasining bosh tugmasi aynan shu bepul qadam bo‘lsin.
 

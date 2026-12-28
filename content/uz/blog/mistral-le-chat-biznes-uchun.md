@@ -80,7 +80,7 @@ Rasmiy sahifalarda o‘zbek tili haqida aniq va’da topmadik. Shuning uchun “
 
 ## Level Marketing tajribasi: vositani sinov bilan tanlaymiz
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda. Biz 30+ brendga xizmat qilamiz, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz (Meta reklama kabinetlari).
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda. Biz 30+ brendga xizmat qilamiz, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz (Meta reklama kabinetlari).
 
 AI vositasi tanlashda bizda reklamadagi qoida ishlaydi: avval kichik test, keyin kengaytirish. Taxminan 3 000 ta o‘z reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz va xulosa chiqarishdan oldin raqamni asl kabinetdan tekshirganmiz. Xuddi shu usulni chat uchun ham qo‘llaymiz: bir xil 5 ta vazifa, bir xil baholash, qaror.
 

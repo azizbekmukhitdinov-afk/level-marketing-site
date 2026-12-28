@@ -49,7 +49,7 @@ With monthly fixed costs of 12,000,000 and a 30% average margin (illustrative) y
 
 ## From Level Marketing's experience: what brings readers in
 
-Level Marketing is a three-year-old Tashkent agency trusted by more than 30 brands, with over 50 projects completed. We have no separate figures for bookshops. In education, where we have run more than 25 projects, the average lead in our ad accounts costs $1.59 ($1.27 in Tashkent, $2.13 in the regions). That is not the price of selling a book, but it taught us that a free first step makes leads several times cheaper.
+Level Marketing is a three-year-old Tashkent agency trusted by more than 30 brands, with over 200 projects completed. We have no separate figures for bookshops. In education, where we have run more than 25 projects, the average lead in our ad accounts costs $1.59 ($1.27 in Tashkent, $2.13 in the regions). That is not the price of selling a book, but it taught us that a free first step makes leads several times cheaper.
 
 For a bookshop this suggests reading club meetings and author talks: people come first and buy afterwards. Keep a list in Telegram and film short clips about new titles. We can talk through your shop in a [free audit](/en/request/).
 

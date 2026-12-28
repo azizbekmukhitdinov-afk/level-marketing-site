@@ -46,7 +46,7 @@ You need not copy a question word for word; keep the meaning and phrase it natur
 
 ## From Level Marketing's experience: questions lead to the page
 
-Level Marketing is a marketing agency in Tashkent; more than 30 brands trust us and we have worked on over 50 projects. Across our ad accounts, the average lead cost in furniture and interiors is 4.39 dollars, interior design being the most expensive, while ready furniture and mattresses run from 0.2 to 3 dollars. Messages to direct cost about 1.2 dollars. These are ad figures.
+Level Marketing is a marketing agency in Tashkent; more than 30 brands trust us and we have worked on over 200 projects. Across our ad accounts, the average lead cost in furniture and interiors is 4.39 dollars, interior design being the most expensive, while ready furniture and mattresses run from 0.2 to 3 dollars. Messages to direct cost about 1.2 dollars. These are ad figures.
 
 Where leads are costly, answering questions in advance matters more: if people learn price, timing and materials on the page, their enquiry is sharper. Our advice: take the three most painful questions from the tree and answer them in the ad creative and at the top of the page. To check whether your page does that, [request a free audit](/en/request/).
 

@@ -48,7 +48,7 @@ The voice acts as the face of the brand. A new speaker and new music each time m
 
 ## From Level Marketing's experience: the opening seconds come first
 
-We are a marketing agency in Tashkent, three years old, and we have taken part in more than 50 projects. We transcribed around 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead. Video and audio are different formats, but one logic carries over: if the first sentence does not tell a person "this is about me", they stop paying attention.
+We are a marketing agency in Tashkent, three years old, and we have taken part in more than 200 projects. We transcribed around 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead. Video and audio are different formats, but one logic carries over: if the first sentence does not tell a person "this is about me", they stop paying attention.
 
 So before recording a spot we suggest writing three different openings: a question, a familiar situation and a concrete benefit. Test them as short social videos and move the winning line into the radio script. The result of a radio flight is hard to count directly, while a digital test costs less and answers sooner. If you are unsure which channel suits your business, we can look at your audience, area and enquiry handling in a [free audit](/en/request/).
 

@@ -68,7 +68,7 @@ Without a test there is no exact figure. Export ten seconds and multiply. Illust
 
 ## From Level Marketing's experience: put rendering in the schedule
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects. Our Reels are produced in 48 hours, so our advice is direct: do not leave export and checking to the last minutes.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects. Our Reels are produced in 48 hours, so our advice is direct: do not leave export and checking to the last minutes.
 
 A workable order is for the editor to send a low-quality draft for comments and render the final once, after changes are collected. Approvers should write all comments in one message, because three separate rounds from three people cost more time than the calculation itself. Do not launch an ad before watching the final file on a phone to the end. Adding a version number to the final file name also helps.
 

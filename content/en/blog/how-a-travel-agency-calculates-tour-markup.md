@@ -53,7 +53,7 @@ There is no single right percentage. Look at operator commission, market prices 
 
 ## From Level Marketing's experience: tourism enquiries
 
-Level Marketing is a Tashkent marketing agency with more than 50 projects over three years. We have worked with 5 tourism businesses and do not publish an average lead cost for the niche. A general tip: state destination, dates and a price range in the ad, and reply within 30 minutes, because clients often write to several agencies at once. Recording each lead source shows which channel covers your markup. A [free audit](/en/request/) reviews ads and the enquiry path together.
+Level Marketing is a Tashkent marketing agency with more than 200 projects over three years. We have worked with 5 tourism businesses and do not publish an average lead cost for the niche. A general tip: state destination, dates and a price range in the ad, and reply within 30 minutes, because clients often write to several agencies at once. Recording each lead source shows which channel covers your markup. A [free audit](/en/request/) reviews ads and the enquiry path together.
 
 Watch client conversations too. Our CRM has an AI assistant that checks sales call quality and flags leads with no call; a small agency can do the same with a simple sheet, as long as no request goes unanswered.
 

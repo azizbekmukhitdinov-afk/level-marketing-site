@@ -75,7 +75,7 @@ Qoida: yakka psixolog uchun konstruktor yetadi. Tilda’da AI imkoniyatlari haqi
 
 ## Level Marketing tajribasi: ekspert saytining vazifasi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq boshqarilgan byudjet. Ekspertlar va shaxsiy brendlar bilan 5 dan ortiq loyihada ishlaganmiz. Psixologlar bo‘yicha alohida lid narxi jadvalimiz yo‘q, shuning uchun bu yerda raqam keltirmaymiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq boshqarilgan byudjet. Ekspertlar va shaxsiy brendlar bilan 5 dan ortiq loyihada ishlaganmiz. Psixologlar bo‘yicha alohida lid narxi jadvalimiz yo‘q, shuning uchun bu yerda raqam keltirmaymiz.
 
 Tajribamizdan uch xulosa, sayt uchun:
 

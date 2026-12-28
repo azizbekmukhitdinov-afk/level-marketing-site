@@ -129,7 +129,7 @@ The ad is about 5.5% of the course price. Instalments raise the share who sign u
 
 ## From Level Marketing's experience: driving school and education ads
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. In education (schools, learning centres, courses, trainers) we have more than 25 projects.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. In education (schools, learning centres, courses, trainers) we have more than 25 projects.
 
 Figures from our ad accounts (lead-form ads, all periods up to November 2026):
 

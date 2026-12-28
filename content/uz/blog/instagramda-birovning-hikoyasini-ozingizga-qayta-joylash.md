@@ -48,7 +48,7 @@ Musiqali storisda ba’zan musiqa cheklovi ham uchraydi: biznes akkauntlarida ku
 
 ## Level Marketing tajribasi: begona storis — qayta nashr, kontent emas
 
-Maslahat kimdan ekanini aytib o‘tamiz: Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha bilan ishlaganmiz. SMM jarayonimizda kontent alohida bosqich: avval brief va reja, keyin ishlab chiqarish, ishga tushirish, optimallashtirish va hisobot.
+Maslahat kimdan ekanini aytib o‘tamiz: Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, 200 dan ortiq loyiha bilan ishlaganmiz. SMM jarayonimizda kontent alohida bosqich: avval brief va reja, keyin ishlab chiqarish, ishga tushirish, optimallashtirish va hisobot.
 
 Shundan kelib chiqib maslahatimiz: mijoz storisini qayta joylash — reja o‘rnini bosmaydigan qo‘shimcha. Uni haftalik rejaga «ijtimoiy isbot» qatori sifatida kiriting, har biriga bitta gap qo‘shing: mijoz nima oldi, qayerdan buyurtma berish mumkin. Reels’larni biz 48 soatda ishlab chiqaramiz, shuning uchun o‘z videongiz va mijoz storisi aralashmasi bo‘sh kunlarni qoplaydi. Arizalarga esa 30 daqiqa ichida javob berishga amal qilamiz: storisdan kelgan savolga kech javob berish butun ishni yo‘qqa chiqaradi.
 

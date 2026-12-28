@@ -149,7 +149,7 @@ Tekshiruv: rasm generatori o‘zbek harflarini (o‘, g‘, ’) ko‘pincha buz
 
 ## Level Marketing tajribasi: Stories va qisqa video bilan ishlash
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) va 30 dan ortiq brend bizga ishonadi. 50 dan ortiq loyihada Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) va 30 dan ortiq brend bizga ishonadi. 200 dan ortiq loyihada Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
 
 Stories uchun amaliy xulosalar:
 

@@ -49,7 +49,7 @@ Agar tartib qidiruvni 25 daqiqadan 10 daqiqaga tushirsa, oyiga qariyb 975 000 so
 
 ## Level Marketing tajribasi: lid ortidagi tartib
 
-Level Marketing Toshkentdagi 3 yillik marketing agentligi, portfelimizda 50 dan ortiq loyiha bor, ulardan 10 dan ko‘prog‘i B2B va ishlab chiqarish sohasida. Bu sohada reklama kabinetlarimiz bo‘yicha lid-forma orqali bitta lid o‘rtacha $1,89 turgan: viloyatlarda $1,33, Toshkentda $2,18. B2B da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi.
+Level Marketing Toshkentdagi 3 yillik marketing agentligi, portfelimizda 200 dan ortiq loyiha bor, ulardan 10 dan ko‘prog‘i B2B va ishlab chiqarish sohasida. Bu sohada reklama kabinetlarimiz bo‘yicha lid-forma orqali bitta lid o‘rtacha $1,89 turgan: viloyatlarda $1,33, Toshkentda $2,18. B2B da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi.
 
 Bundan ishlab chiqaruvchi uchun amaliy xulosa chiqadi: reklama qo‘ng‘iroq olib kelgan paytda sotuvchi narx ro‘yxati, qoldiq va namunani qidirib yurmasligi kerak. O‘zimizda lidga 30 daqiqa ichida javob berish qoidasi bor, shuning uchun mijozlarga ham sotuv stolida “bitta papka” tartibini maslahat beramiz: dolzarb narx, katalog, yetkazish shartlari va skript bir joyda tursin. Ulgurji savdo namunasini [elektr asboblari keysida](/blog/keys-teh-elektr-asboblar/) ko‘rishingiz mumkin. Reklama va arizalarni qabul qilish jarayonini tekshirtirmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

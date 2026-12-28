@@ -51,7 +51,7 @@ Whether you need automatic extinguishing and a fire alarm depends on the type of
 
 ## From Level Marketing's experience: check before you open
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 50 projects. Our portfolio includes more than 20 furniture and interior businesses and more than 10 in restaurants, food and hotels — all tied to a physical location.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 200 projects. Our portfolio includes more than 20 furniture and interior businesses and more than 10 in restaurants, food and hotels — all tied to a physical location.
 
 Advertising brings people to the door; what happens behind the door is up to you. Our advice is to walk through the premises with this checklist before announcing an opening offer. Opening day draws more people than usual, so keep gift stands, boxes and queue barriers out of the exit route. Clause 362 also requires organisers of mass sales events not to let visitor numbers exceed the design figure and to appoint responsible people.
 

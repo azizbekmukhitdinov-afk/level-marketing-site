@@ -71,7 +71,7 @@ Break-even = fixed costs ÷ (average order − variable cost per order). Here va
 
 ## From Level Marketing's experience: a test chooses the channel
 
-We are a marketing agency in Tashkent with more than 50 projects behind us. Across our ad accounts the average lead cost varies sharply by niche: about $0.49 in medicine, $1.59 in education and $4.39 in furniture and interior. That is the cost of an enquiry, not a sale, so confirm your ad budget with your own test.
+We are a marketing agency in Tashkent with more than 200 projects behind us. Across our ad accounts the average lead cost varies sharply by niche: about $0.49 in medicine, $1.59 in education and $4.39 in furniture and interior. That is the cost of an enquiry, not a sale, so confirm your ad budget with your own test.
 
 Our advice: write one main source and a test budget on the channel line, then after two weeks compare leads with those who paid. Reply speed matters too: our rule is to answer a lead within 30 minutes.
 

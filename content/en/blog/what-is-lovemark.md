@@ -53,7 +53,7 @@ The total is 1,000,000 soums, and the effect shows over months, not days.
 
 ## From Level Marketing's experience: measure the story too
 
-Level Marketing is a marketing agency in Tashkent; its founder Aziz Mukhitdinov has six years in marketing, the agency is three years old and has run more than 50 projects. We studied about 3,000 of our own ad videos, transcribing them and comparing hook rate, hold rate and lead cost; our rules on openings and length come from that.
+Level Marketing is a marketing agency in Tashkent; its founder Aziz Mukhitdinov has six years in marketing, the agency is three years old and has run more than 200 projects. We studied about 3,000 of our own ad videos, transcribing them and comparing hook rate, hold rate and lead cost; our rules on openings and length come from that.
 
 An emotional story, however well meant, can turn out long and dull. We advise testing it in short formats, checking what appears in the first seconds and watching which version is viewed to the end. A personality-led approach is shown on the [personal brand cases](/en/blog/case-personal-brand/) page. To look at your content together, [request a free audit](/en/request/).
 

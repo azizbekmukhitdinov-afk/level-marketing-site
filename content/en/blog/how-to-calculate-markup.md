@@ -51,7 +51,7 @@ You may round 89,700, but recheck the profit.
 
 ## From Level Marketing's experience: advertising is part of the price
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects in 3 years and over $700,000 of Meta ad budgets. Across our ad accounts, electronics and tool stores brought about 30,000 lead-form leads at an average of $0.39, and $0.16–0.47 with instalments, while furniture and home goods averaged $4.39. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects in 3 years and over $700,000 of Meta ad budgets. Across our ad accounts, electronics and tool stores brought about 30,000 lead-form leads at an average of $0.39, and $0.16–0.47 with instalments, while furniture and home goods averaged $4.39. These are advertising figures, not sales.
 
 The practical point: one product has cheap leads and another expensive ones, so a single markup cannot fit both. We advise calculating ad cost per sale (lead price ÷ conversion), showing it as a separate line after cost and checking that the margin can carry it. For instance (illustrative), a 20,000-soum lead with one in ten buying means 200,000 soums per sale. We can go through the calculation in a [free audit](/en/request/).
 

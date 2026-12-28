@@ -48,7 +48,7 @@ Hiding decimals through cell format leaves the value unchanged. Three cells of 0
 
 ## From Level Marketing's experience: precision in ad reports
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects behind it. In ad reporting, rounding changes conclusions, because a lead often costs less than a dollar.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects behind it. In ad reporting, rounding changes conclusions, because a lead often costs less than a dollar.
 
 In our ad accounts a lead-form lead averages 0.39 dollars for electronics and tool stores and 0.49 in medicine. Round to whole dollars and both become zero. We advise showing cost per lead with two decimals and total spend in whole dollars or thousands of soums.
 

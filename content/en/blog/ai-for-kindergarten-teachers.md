@@ -108,7 +108,7 @@ The difference is 160 minutes, about 2 hours 40 minutes a week, or roughly 10–
 
 ## From Level Marketing's experience: parents' trust and lead cost
 
-We are a marketing agency in Tashkent: 3 years of work, more than 50 projects and over $700,000 of ad budgets managed. In education (schools, learning centres, courses, trainers) we have more than 25 projects, so we know the parent-facing side well, including what applies to a kindergarten.
+We are a marketing agency in Tashkent: 3 years of work, more than 200 projects and over $700,000 of ad budgets managed. In education (schools, learning centres, courses, trainers) we have more than 25 projects, so we know the parent-facing side well, including what applies to a kindergarten.
 
 Across our Meta ad accounts (lead-form ads, averages for all periods to November 2026):
 

@@ -93,7 +93,7 @@ Tejash katta ko‘rinadi, lekin shart bor: tanlab tekshirishda xato topilsa, ham
 
 ## Level Marketing tajribasi: ofis ishini AI’ga topshirish qoidalari
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Ofis hisobotlari bizda ham har oy takrorlanadi: har oy mijozga hisobotni uning ofisida o‘zimiz taqdim etamiz, shuning uchun raqamlarni tekshirish bizda odatga aylangan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Ofis hisobotlari bizda ham har oy takrorlanadi: har oy mijozga hisobotni uning ofisida o‘zimiz taqdim etamiz, shuning uchun raqamlarni tekshirish bizda odatga aylangan.
 
 Shu tajribadan uchta qoida chiqardik, ular Cowork’ga ham to‘g‘ri keladi:
 

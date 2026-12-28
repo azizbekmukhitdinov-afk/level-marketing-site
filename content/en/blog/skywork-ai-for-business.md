@@ -77,7 +77,7 @@ Task: a first version of a proposal for a client. You paste your own prices, dea
 
 ## From Level Marketing's experience: checking an AI report against ad numbers
 
-We are a marketing agency in Tashkent, three years old, with more than 30 brands, more than 50 projects and more than $700,000 of ad budgets managed in Meta ad accounts. One rule follows from that: a number works only when its source is visible.
+We are a marketing agency in Tashkent, three years old, with more than 30 brands, more than 200 projects and more than $700,000 of ad budgets managed in Meta ad accounts. One rule follows from that: a number works only when its source is visible.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The lesson is plain: a measured number decides, a feeling does not. A market overview from an AI agent is the same: a polished slide proves nothing.
 

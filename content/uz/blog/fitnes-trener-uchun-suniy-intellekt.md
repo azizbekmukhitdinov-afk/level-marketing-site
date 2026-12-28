@@ -76,7 +76,7 @@ Tekshiruv: har safar narx va bo‘sh joylarni yangilang; «necha kilogramm yo‘
 
 ## Level Marketing tajribasi: ekspert va shaxsiy brend bilan ishlash
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 200 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet boshqarilgan.
 
 Yakka mutaxassislar — shifokor, yurist, trener kabi shaxsiy brendlar — bilan ishlagan 5 dan ortiq loyihamiz bor. Ularning umumiy qonuniyati: odam trenerning o‘ziga ishonadi, shuning uchun kontentda uning yuzi, ovozi va real mijoz tajribasi bo‘lishi kerak. AI bu yerda faqat ishni tezlashtiradi: g‘oya va qoralama beradi, lekin «men shunday ishlayman» degan qismni trenerning o‘zi yozadi. Matni to‘liq AI’dan chiqqan va shaxsiyati yo‘q post shaxsiy brendni zaiflashtiradi.
 

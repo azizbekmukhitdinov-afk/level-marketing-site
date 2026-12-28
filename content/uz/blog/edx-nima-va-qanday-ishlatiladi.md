@@ -52,7 +52,7 @@ Kursni reyting va nom bilan emas, natija bilan tanlang. Shartli misol: Toshkentd
 
 ## Level Marketing tajribasi: o‘qish darrov amaliyotga aylansin
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha hisobda ta’lim yo‘nalishida (maktab, o‘quv markazi, kurs va trenerlar) bitta lid taxminan 1,59 dollarga, Toshkentda 1,27, viloyatlarda 2,13 dollarga tushgan. Kurs yoki master-klass kabi bepul birinchi qadam lidni bir necha barobar arzonlashtiradi. Bu reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha hisobda ta’lim yo‘nalishida (maktab, o‘quv markazi, kurs va trenerlar) bitta lid taxminan 1,59 dollarga, Toshkentda 1,27, viloyatlarda 2,13 dollarga tushgan. Kurs yoki master-klass kabi bepul birinchi qadam lidni bir necha barobar arzonlashtiradi. Bu reklama raqamlari, sotuv emas.
 
 Agar siz o‘zingiz onlayn kurs ochmoqchi bo‘lsangiz, edX’dagi audit va sertifikat modelidan g‘oya olish mumkin: bepul kirish qismi qiziqishni yig‘adi, pullik qism esa natija va hujjatni beradi. Avval 20–30 kishilik sinov guruhi bilan sinang, keyin byudjetni oshiring. Shunday tajriba uchun [Onlayn kurslar keysi: Telegram'da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/) keysini ko‘ring va kursingiz reklamasi bo‘yicha [bepul auditga yoziling](/ariza/).
 

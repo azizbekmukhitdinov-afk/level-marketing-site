@@ -65,7 +65,7 @@ Ish chatiga ko‘chirishning minimal tartibi:
 
 ## Level Marketing tajribasi: uchrashuvdan keyin nima qoladi
 
-Mijoz bilan har oyda hisobotni ofisda yuzma-yuz taqdim etish biz uchun qoida, shuning uchun uchrashuv natijasi qog‘ozdagi aniq qarorga aylanishi kerakligini yaxshi bilamiz. Level Marketing — Toshkentdagi marketing agentligi, 3 yil ishlaymiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha.
+Mijoz bilan har oyda hisobotni ofisda yuzma-yuz taqdim etish biz uchun qoida, shuning uchun uchrashuv natijasi qog‘ozdagi aniq qarorga aylanishi kerakligini yaxshi bilamiz. Level Marketing — Toshkentdagi marketing agentligi, 3 yil ishlaymiz, 25 dan ortiq mutaxassis va 200 dan ortiq loyiha.
 
 Uchrashuv va chatlar bo‘yicha amaliy qoidalar:
 

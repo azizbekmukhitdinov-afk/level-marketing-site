@@ -69,7 +69,7 @@ Rasm modeli yozuvni buzgani uchun matn har doim muharrirda qo‘shiladi:
 
 ## Level Marketing tajribasi: muqova va video e’tibori
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Muqova videoning birinchi “hook”i, shuning uchun bizning video tajribamiz o‘rinli.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Muqova videoning birinchi “hook”i, shuning uchun bizning video tajribamiz o‘rinli.
 
 Biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz: hook va video uzunligi bo‘yicha qoidalarimiz shu ishdan chiqqan. Bu tadqiqotdan kelib chiqib, siz uchun uch amaliy qoida:
 

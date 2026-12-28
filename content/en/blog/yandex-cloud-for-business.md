@@ -58,7 +58,7 @@ Figures such as "$50 and 60 days" seen on third-party sites are not listed on th
 
 ## From Level Marketing's experience: infrastructure costs less than ads, downtime costs more
 
-We are a marketing agency in Tashkent: three years, more than 50 projects, more than $700,000 of ad budgets in Meta accounts. One number useful to anyone choosing a cloud: across our ad accounts a lead-form lead in B2B and production costs $1.89 on average (about 20,000 leads, all periods up to November 2026). It is an ad number, not sales.
+We are a marketing agency in Tashkent: three years, more than 200 projects, more than $700,000 of ad budgets in Meta accounts. One number useful to anyone choosing a cloud: across our ad accounts a lead-form lead in B2B and production costs $1.89 on average (about 20,000 leads, all periods up to November 2026). It is an ad number, not sales.
 
 The rule that follows: the monthly sum for the server that runs your site or bot is usually much smaller than your ad budget. What is expensive is when the server is down or the form is broken while ads keep spending. So the first question when choosing a server is not "what is cheapest" but "who finds out, and how fast, when the form or the call button stops working".
 

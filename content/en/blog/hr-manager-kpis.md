@@ -46,7 +46,7 @@ People often leave because of a manager, pay or schedule. Do not place all turno
 
 ## From Level Marketing's experience: rewarding results
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects. In our team a specialist's bonus depends on the client renewing, so results count, not only volume of work. Carry that idea into HR: measure how many hires stay and perform, not how many were signed.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects. In our team a specialist's bonus depends on the client renewing, so results count, not only volume of work. Carry that idea into HR: measure how many hires stay and perform, not how many were signed.
 
 Another tip is to reply to candidates fast. We answer ad leads within 30 minutes, and a day's wait after a vacancy response is often too long. If you need job ads or an employer brand, [request a free audit](/en/request/).
 

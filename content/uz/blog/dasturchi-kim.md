@@ -73,7 +73,7 @@ Quyidagi shablonni jamoaga bering:
 Shunday xabar bilan xato tezroq topiladi.
 
 ## Level Marketing tajribasi: reklama arizasi dasturga tushsin
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, jamoada 25 dan ortiq mutaxassis bor, 50 dan ko‘p loyihada ishlaganmiz. O‘z CRM tizimimizda qo‘ng‘iroq sifatini tekshiradigan va qo‘ng‘iroqsiz lidlarni eslatadigan AI yordamchi ishlaydi. Shundan kelib chiqqan maslahat: dasturchiga topshiriq yozganda «ariza kelganda nima bo‘ladi» degan yo‘lni to‘liq chizing — kim xabar oladi, necha daqiqada javob beradi, holat qayerda yoziladi. Biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz. Reklamadan kelgan ariza tizimingizga to‘g‘ri tushayotganini tekshirishni istasangiz, [bepul auditga yoziling](/ariza/).
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, jamoada 25 dan ortiq mutaxassis bor, 200 dan ko‘p loyihada ishlaganmiz. O‘z CRM tizimimizda qo‘ng‘iroq sifatini tekshiradigan va qo‘ng‘iroqsiz lidlarni eslatadigan AI yordamchi ishlaydi. Shundan kelib chiqqan maslahat: dasturchiga topshiriq yozganda «ariza kelganda nima bo‘ladi» degan yo‘lni to‘liq chizing — kim xabar oladi, necha daqiqada javob beradi, holat qayerda yoziladi. Biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz. Reklamadan kelgan ariza tizimingizga to‘g‘ri tushayotganini tekshirishni istasangiz, [bepul auditga yoziling](/ariza/).
 
 Arizalar turli joyga tushsa, ularning bir qismi javobsiz qolishi mumkin, shuning uchun bitta umumiy joyni oldindan belgilang. Bu oldindan kelishilmasa, dastur to‘g‘ri ishlasa ham arizalar yo‘qoladi.
 

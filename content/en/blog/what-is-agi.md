@@ -55,7 +55,7 @@ Test a tool in Uzbek and Russian, on your own documents and your own customer qu
 
 ## From Level Marketing's experience: plan the task, not the future
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects. We believe big AI promises should not distract from daily work, and we advise the same to you.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects. We believe big AI promises should not distract from daily work, and we advise the same to you.
 
 A practical example: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. That work needs no AGI, only clean data and a precise question. The AI assistant in our CRM, which checks the quality of sales calls, also does a narrow but useful job.
 

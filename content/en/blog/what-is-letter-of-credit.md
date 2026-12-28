@@ -52,7 +52,7 @@ Take real figures from your bank's tariff sheet and build them into your price.
 
 ## From Level Marketing's experience: winning the B2B buyer before payment
 
-Level Marketing is a Tashkent agency: three years old, more than 25 specialists, over 50 projects, including more than 10 in B2B and manufacturing. A letter of credit matters in large, slow deals, and before that you need the buyer to get in touch.
+Level Marketing is a Tashkent agency: three years old, more than 25 specialists, over 200 projects, including more than 10 in B2B and manufacturing. A letter of credit matters in large, slow deals, and before that you need the buyer to get in touch.
 
 Across our ad accounts (lead-form ads) the average B2B lead cost $1.89: $1.33 in the regions and $2.18 in Tashkent. For B2B a call button often works better than a form. Our advice is to send payment options with the price, such as advance, letter of credit and guarantee, so the buyer can decide faster. Our [TEH case](/en/blog/case-teh-power-tools/) shows how a wholesaler moved into online sales.
 

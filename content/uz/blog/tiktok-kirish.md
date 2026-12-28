@@ -54,7 +54,7 @@ Agar akkaunt boshqa hisob (masalan, Google) orqali ochilgan bo‘lsa, parol o‘
 
 ## Level Marketing tajribasi: auditoriya qayerda, shu yerda turing
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. O‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘tkazib, hook rate, hold rate va lid narxini solishtirganmiz, shuning uchun vertikal videoga jiddiy qaraymiz.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. O‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘tkazib, hook rate, hold rate va lid narxini solishtirganmiz, shuning uchun vertikal videoga jiddiy qaraymiz.
 
 Mahalliy biznes uchun qoidamiz oddiy: cheklangan platformani yagona kanal qilib qo‘ymang. Bir marta suratga olingan vertikal rolikni Instagram Reels va YouTube Shorts’ga ham joylang, har birida boshqa birinchi jumlani sinab ko‘ring. Chet el auditoriyasi uchun TikTok yuritsangiz, akkaunt egasi kim, parol va tiklash emaili kimda ekanini hujjatlashtiring: xodim ketganda eng ko‘p yo‘qoladigan narsa shu kirish huquqi.
 

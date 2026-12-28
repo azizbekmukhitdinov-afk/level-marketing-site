@@ -64,7 +64,7 @@ Dasturchi ko‘pincha «tushunmadim, qanday bo‘lishi kerak» deb qayta so‘ra
 
 ## Level Marketing tajribasi: chiroyli maket emas, ariza keltiradigan sahifa
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 30+ brend, 50+ loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Maket va landing mavzusida biz sahifaning reklamadan keyingi qismini doim kuzatamiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 30+ brend, 200+ loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Maket va landing mavzusida biz sahifaning reklamadan keyingi qismini doim kuzatamiz.
 
 Tajribamizdan 3 qoida:
 

@@ -44,7 +44,7 @@ At pick-up and return record mileage, fuel level, body damage with photos, spare
 
 ## From Level Marketing's experience: advertising a rental service
 
-Level Marketing is a marketing agency in Tashkent with 3 years, more than 25 specialists and over 50 projects; we have studied about 3,000 of our own ad videos. In services like rental the customer first wants the terms and the price.
+Level Marketing is a marketing agency in Tashkent with 3 years, more than 25 specialists and over 200 projects; we have studied about 3,000 of our own ad videos. In services like rental the customer first wants the terms and the price.
 
 We advise showing the main terms in ads and on your site: deposit, term, who pays fuel and fines. Answer a lead within 30 minutes, and keep the answer consistent with the contract, or the customer will be unhappy later. To have your rental marketing reviewed, [request a free audit](/en/request/).
 

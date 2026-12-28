@@ -36,7 +36,7 @@ Illustrative example: a learning centre keeps enquiries in Google Sheets with co
 
 ## From Level Marketing's experience: the sheet should expose unanswered leads
 
-We are a three-year-old Tashkent agency; founder Aziz Mukhitdinov has six years in marketing. Our experience rests on more than 50 projects and over $700,000 of ad budgets in Meta accounts.
+We are a three-year-old Tashkent agency; founder Aziz Mukhitdinov has six years in marketing. Our experience rests on more than 200 projects and over $700,000 of ad budgets in Meta accounts.
 
 Across our ad accounts an average lead-form lead costs about $1.59 in education and $4.39 in furniture and interiors. These are advertising figures, not sales. So the sheet should hold reply time as well as the lead: our rule is to answer within 30 minutes. Filter rows with an empty "next step" every day. To have your reporting and advertising checked, [request a free audit](/en/request/).
 

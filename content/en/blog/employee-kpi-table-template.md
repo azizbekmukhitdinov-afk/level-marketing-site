@@ -51,7 +51,7 @@ For other roles see [KPIs for employees: admin, social media, warehouse and serv
 
 ## From Level Marketing's experience: outcome and ownership
 
-Level Marketing is a marketing agency in Tashkent: 3 years, more than 30 brands and over 50 projects. In our team a specialist's bonus depends on the client renewing. That suggests something for your table: an employee's KPIs should include the end result for the customer, not only the volume of tasks done.
+Level Marketing is a marketing agency in Tashkent: 3 years, more than 30 brands and over 200 projects. In our team a specialist's bonus depends on the client renewing. That suggests something for your table: an employee's KPIs should include the end result for the customer, not only the volume of tasks done.
 
 Our second tip is to review the sheet together. We present the monthly report in person at the client's office, putting plan beside fact, and a face-to-face review in your team reduces disagreement too. For help choosing measures for a marketing team, [request a free audit](/en/request/).
 

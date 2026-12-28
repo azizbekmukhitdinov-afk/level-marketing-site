@@ -78,7 +78,7 @@ Oxirgi qatorga e’tibor bering: chaqiriq — ariza havolasi yoki forma, «izohg
 
 ## Level Marketing tajribasi: storyboard va reklama video
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) va 50 dan ortiq loyiha. Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) va 200 dan ortiq loyiha. Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
 
 Video bo‘yicha bizdan chiqqan qoidalar: o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook ko‘rsatkichi, ushlab turish ko‘rsatkichi va lid narxini solishtirganmiz. Shu yerdan xulosa: storyboardni chiroyli qilish kerak emas, birinchi sekundlarni va chaqiriqni qat’iy yozish kerak. LTX Studio kabi vosita sizga shu skeletni tez ko‘rishga yordam beradi, lekin hook sifatini mashina emas, siz hal qilasiz.
 

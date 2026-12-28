@@ -52,7 +52,7 @@ Quyidagi tartib bitta mahsulot uchun taxminan bir soat oladi.
 Beshinchi qadam eng ko‘p tashlab ketiladi, ko‘pchilik esa chiroyli klipga qarab «ishladi» deb hisoblaydi. Aslida faqat o‘sha bir xil taklifdagi A/B natija nima ishlayotganini ko‘rsatadi.
 ## Level Marketing tajribasi: AI-kadr va hold rate
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis, 200 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet.
 
 O‘z reklama videolarimizdan taxminan 3 000 tasini matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik. Amaliy qoida: tomoshabin birinchi soniyalarda to‘xtab qolishi uchun kadrda aniq mahsulot va aniq harakat bo‘lishi kerak. Shuning uchun AI-klipni «chiroyli fon» sifatida emas, hook uchun ishlating: mahsulot aylanib turadi, bug‘ chiqadi, qadoq ochiladi — keyin jonli odam yoki real kadrga o‘ting.
 

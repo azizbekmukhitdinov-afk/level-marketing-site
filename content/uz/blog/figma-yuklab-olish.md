@@ -53,7 +53,7 @@ Desktop ilovada shrift o‘rnatgich ichiga qo‘shilgan, shuning uchun kompyuter
 
 ## Level Marketing tajribasi: maket qayerda tasdiqlanadi
 
-Level Marketing — Toshkentdagi marketing agentligi, jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Dizayn bilan ishlaydigan mijozga biz bitta amaliy tartibni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentligi, jamoada 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Dizayn bilan ishlaydigan mijozga biz bitta amaliy tartibni maslahat beramiz.
 
 Maket uchun bitta umumiy fayl bo‘lsin va izohlar shu faylda yozilsin: Telegram’da skrinshot yuborish bilan tuzatishlar yo‘qolib ketadi. Telefonda esa rahbar maketni ko‘rib izoh qoldirsin, tahrirni kompyuterdagi dizaynerga qoldiring. Reklama kreativini tasdiqlashda birinchi ekranni kichik telefon o‘lchamida ko‘ring: matn o‘qilmasa, katta ekrandagi chiroyli maket foyda bermaydi. Kim yakuniy tasdiqlaydi va bir tur tuzatish qancha vaqt oladi — oldindan yozib qo‘ying. Reklama kreativlaringizni tekshirtirmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 

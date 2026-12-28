@@ -84,7 +84,7 @@ Batafsil: [Suno AI biznes uchun: reklama musiqasi, litsenziya va xavflar](/blog/
 
 ## Level Marketing tajribasi: musiqani qanday tanlash va sinash
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet. Reels’ni 48 soat ichida tayyorlaymiz va o‘z reklama videolarimizdan taxminan 3 000 tasini transkriptga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet. Reels’ni 48 soat ichida tayyorlaymiz va o‘z reklama videolarimizdan taxminan 3 000 tasini transkriptga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz.
 
 Shu tajribadan musiqa bo‘yicha amaliy maslahat:
 

@@ -61,7 +61,7 @@ Subtract returns and write a rule for unpaid sales.
 
 ## From Level Marketing's experience: incentives and results
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects. Our own incentive is tied to results: specialists' bonus depends on the client renewing. Our CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 200 projects. Our own incentive is tied to results: specialists' bonus depends on the client renewing. Our CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call.
 
 Listen to a few calls each month and check the bonus terms do not push sellers to pressure customers, which a revenue-only incentive can do.
 

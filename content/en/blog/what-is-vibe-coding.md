@@ -43,7 +43,7 @@ Check the maths by hand: width 3 m, fabric 90,000 so‘m per metre, sewing 150,0
 
 ## From Level Marketing's experience: speed is real, responsibility is yours
 
-We are a marketing agency in Tashkent: three years in business, trusted by more than 30 brands, with more than 50 projects. A page or a calculator is not the goal for us. It is one link in the path of a lead, and someone has to answer after it arrives. Our own limit is 30 minutes.
+We are a marketing agency in Tashkent: three years in business, trusted by more than 30 brands, with more than 200 projects. A page or a calculator is not the goal for us. It is one link in the path of a lead, and someone has to answer after it arrives. Our own limit is 30 minutes.
 
 So we advise testing first where your request button sends people's data. Submit a test request and see with your own eyes that it reaches Telegram or your CRM.
 

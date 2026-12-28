@@ -62,7 +62,7 @@ The result is a loss of 2,400,000 soums, so the price must exceed 2.61 dollars a
 
 ## From Level Marketing's experience: show yourself to the buyer
 
-Level Marketing has worked from Tashkent for three years; the team is over 25 people and has delivered more than 50 projects, over ten of them for manufacturers and B2B firms. Across our Meta accounts an enquiry in that segment averaged 1.89 dollars: 2.18 in Tashkent against 1.33 in the regions.
+Level Marketing has worked from Tashkent for three years; the team is over 25 people and has delivered more than 200 projects, over ten of them for manufacturers and B2B firms. Across our Meta accounts an enquiry in that segment averaged 1.89 dollars: 2.18 in Tashkent against 1.33 in the regions.
 
 These are domestic figures, so do not apply them abroad. Our suggestion to an exporter: a foreign buyer looks first for proof of reliability, meaning an English page, photos of the batch, a laboratory result and a clear minimum volume. Answer enquiries quickly; we hold ourselves to 30 minutes per lead. Before advertising, we can map the sales path in a [free audit](/en/request/). On marketing see [Fruit and vegetable export marketing: finding foreign buyers](/en/blog/fruit-vegetable-export-marketing/).
 

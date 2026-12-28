@@ -73,7 +73,7 @@ Before: "Our company has been on the market for years and offers a wide range of
 
 ## From Level Marketing's experience: write in the customer's words
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects, and our founder has six years in marketing.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects, and our founder has six years in marketing.
 
 We draw our rules from our own material: we transcribed about 3,000 of our ad videos and compared hook rate, hold rate and lead cost. We suggest the same attitude for a bot: start from phrases customers actually type, not internal jargon.
 

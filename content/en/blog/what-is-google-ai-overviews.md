@@ -49,7 +49,7 @@ Yes. Snippet controls also apply to AI answers: nosnippet, data-nosnippet and ma
 
 ## From Level Marketing's experience: search is one channel, enquiries are the goal
 
-Level Marketing has worked in Tashkent for three years, run more than 50 projects and managed over $700,000 of ad budgets in Meta accounts. Our advice from that experience: do not make search your only hope. A visitor needs a clear next step, such as a form, a phone number or Telegram.
+Level Marketing has worked in Tashkent for three years, run more than 200 projects and managed over $700,000 of ad budgets in Meta accounts. Our advice from that experience: do not make search your only hope. A visitor needs a clear next step, such as a form, a phone number or Telegram.
 
 If an AI answer settles the question, fewer people may visit, but those who do can be readier. So track enquiries alongside traffic and record their source, and answer each within 30 minutes. We can review your site and ads in a [free audit](/en/request/).
 

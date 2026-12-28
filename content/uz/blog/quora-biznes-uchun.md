@@ -60,7 +60,7 @@ Quora qoidalari va hisob cheklovlari o‘zgarib turadi, shuning uchun yuborishda
 
 ## Level Marketing tajribasi: xorijga yo‘naltirilgan sahifa nimani hal qilishi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 25+ mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqargan. Quora javobi o‘quvchini sizning saytingizga olib kelishi mumkin, lekin keyingi qadam ishlamasa, trafik bo‘sh ketadi. Shu qismda tajribamiz yordam beradi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 25+ mutaxassis (targetolog, SMM, video, analitika), 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqargan. Quora javobi o‘quvchini sizning saytingizga olib kelishi mumkin, lekin keyingi qadam ishlamasa, trafik bo‘sh ketadi. Shu qismda tajribamiz yordam beradi.
 
 B2B va ishlab chiqarish bo‘yicha 10 dan ortiq loyihamiz bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha arizalar narxi (lead-forma reklamasi):
 

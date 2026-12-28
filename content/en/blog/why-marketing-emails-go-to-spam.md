@@ -57,7 +57,7 @@ If the test lands in spam, first check the SPF and DKIM results in the message h
 
 ## From Level Marketing's experience: record the starting point
 
-Level Marketing is a Tashkent marketing agency with 3 years of work, more than 25 specialists and over 50 projects. Our projects open with a brief and a starting point, and the strategy records plan against actual. For email that means writing down before the first send how many addresses you have, where they came from and when you last wrote.
+Level Marketing is a Tashkent marketing agency with 3 years of work, more than 25 specialists and over 200 projects. Our projects open with a brief and a starting point, and the strategy records plan against actual. For email that means writing down before the first send how many addresses you have, where they came from and when you last wrote.
 
 If those answers are vague, technical setup will not rescue the campaign. For a small business email is often a supporting channel, so check with data where customers really reply. We can review your channels in a [free audit](/en/request/).
 

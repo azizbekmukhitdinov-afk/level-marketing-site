@@ -111,7 +111,7 @@ The general order: [checking a brand name before launch: a 10-point check](/en/b
 
 ## From Level Marketing's experience: how a name works in ads and in the profile
 
-Level Marketing is a marketing agency in Tashkent: three years in business, a team of 25+ specialists, more than 50 projects.
+Level Marketing is a marketing agency in Tashkent: three years in business, a team of 25+ specialists, more than 200 projects.
 
 In furniture and home goods we have 20+ projects, and requests that came as direct messages (DM) cost about $1.2 on average. Curtains and home textiles are a smaller sample: roughly $600 of lead-form spend and about 500 leads, which is $1.17 per lead on average across our ad accounts and $0.81 in Tashkent. Treat it as a reference point, not a promise.
 

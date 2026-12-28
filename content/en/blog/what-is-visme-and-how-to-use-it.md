@@ -74,7 +74,7 @@ Ask only for what you need in a form: name, phone and one question. The longer i
 
 ## From Level Marketing's experience: a report does not start with design
 
-We are a marketing agency in Tashkent with more than 50 projects and over USD 600,000 of ad budgets managed in Meta ad accounts. Our process has six steps: the plan is written down at the strategy stage, and at the end the actual result sits next to it. We present the monthly report in person at the client's office.
+We are a marketing agency in Tashkent with more than 200 projects and over USD 600,000 of ad budgets managed in Meta ad accounts. Our process has six steps: the plan is written down at the strategy stage, and at the end the actual result sits next to it. We present the monthly report in person at the client's office.
 
 Our advice follows from that. Before decorating a page in Visme, write short answers to three questions: what was planned, what happened and what changes next month. A handsome slide cannot replace those answers. If you want to see where your advertising money leaks, [ask for a free audit](/en/request/).
 

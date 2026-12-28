@@ -96,7 +96,7 @@ Texts and images with children require parents' consent: see [photo and video co
 
 ## From Level Marketing's experience: how texts get tested
 
-Level Marketing is an agency in Tashkent with 25+ specialists (target, SMM, video, analytics), more than 50 projects and over $700 000 of ad budgets in Meta accounts. We do not give a cost per lead or conversion figure for photo studios: there is no reliable data for this niche, and carrying a neighbouring niche's number over would be wrong.
+Level Marketing is an agency in Tashkent with 25+ specialists (target, SMM, video, analytics), more than 200 projects and over $700 000 of ad budgets in Meta accounts. We do not give a cost per lead or conversion figure for photo studios: there is no reliable data for this niche, and carrying a neighbouring niche's number over would be wrong.
 
 A practical takeaway from our work is that an ad video and its text win or lose in the first seconds. We transcribed about 3 000 of our own ad videos and compared hook rate and hold rate with lead cost. That is why the first line of a text is an offer or the customer's question, not an introduction.
 

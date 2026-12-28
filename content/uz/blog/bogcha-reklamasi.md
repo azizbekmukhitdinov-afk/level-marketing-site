@@ -83,7 +83,7 @@ Bog‘cha uchun eng yaxshi birinchi qadam — ota-onani joyning o‘ziga olib ke
 
 ## Level Marketing tajribasi: bog‘cha va ta’lim reklamasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Bog‘cha ta’lim sohasiga eng yaqin nisha, shu sababli bu yerda ta’lim raqamlarini keltiramiz: o‘quv markazlari, maktablar, kurslar bo‘yicha 25 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Bog‘cha ta’lim sohasiga eng yaqin nisha, shu sababli bu yerda ta’lim raqamlarini keltiramiz: o‘quv markazlari, maktablar, kurslar bo‘yicha 25 dan ortiq loyihamiz bor.
 
 Lid-forma reklamalari bo‘yicha reklama kabinetlarimizdagi o‘rtacha ko‘rsatkichlar:
 

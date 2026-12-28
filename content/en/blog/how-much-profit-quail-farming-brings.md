@@ -59,7 +59,7 @@ Poultry are among the animals protected under the [Law on Veterinary Medicine](h
 
 ## From Level Marketing's experience: who buys the eggs
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects and over 30 brands as clients. We have no average lead cost for farm produce, so we give none. The closest group is production and B2B, where a lead across our ad accounts averages 1.89 dollars and 1.33 in the regions. That is the price of an enquiry, not of a sale. For a farm, note each calling shop's daily volume, payment term and next visit date at once, or even a cheap enquiry is wasted.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects and over 30 brands as clients. We have no average lead cost for farm produce, so we give none. The closest group is production and B2B, where a lead across our ad accounts averages 1.89 dollars and 1.33 in the regions. That is the price of an enquiry, not of a sale. For a farm, note each calling shop's daily volume, payment term and next visit date at once, or even a cheap enquiry is wasted.
 
 Quail eggs are a low-ticket repeat item, so advertising to each household would be expensive. We advise agreeing regular deliveries with shops, market sellers and health food stores first, and pointing ads at finding such partners. We can review the plan at a [free audit](/en/request/).
 

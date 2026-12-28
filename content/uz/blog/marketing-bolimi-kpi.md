@@ -45,7 +45,7 @@ Jami: 94,5 ball. Narx kabi «kam bo‘lsa yaxshi» ko‘rsatkichda bajarilish te
 
 ## Level Marketing tajribasi: hisobot va natija bog‘lanishi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyihada va 700 000 dollardan oshiq reklama byudjeti bilan ishlaganmiz. Bizda hisobot har oy mijoz ofisida taqdim etiladi, mutaxassislarning bonusi esa mijoz shartnomani uzaytirishiga bog‘liq.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyihada va 700 000 dollardan oshiq reklama byudjeti bilan ishlaganmiz. Bizda hisobot har oy mijoz ofisida taqdim etiladi, mutaxassislarning bonusi esa mijoz shartnomani uzaytirishiga bog‘liq.
 
 Ichki bo‘lim uchun undan olinadigan fikr: KPI bo‘limning o‘ziga qulay raqam emas, buyurtmachi (ya’ni biznes egasi) uchun muhim natija bo‘lsin. Yana bir odatimiz — arizaga 30 daqiqa ichida javob berish. Buni marketing va sotuvning umumiy ko‘rsatkichi qilib qo‘yishni maslahat beramiz, chunki kech javob reklama pulini yo‘qotadi.
 

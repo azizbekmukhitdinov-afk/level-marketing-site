@@ -103,7 +103,7 @@ At 40,000 soums per hour, manual work costs about 267,000 soums and the AI route
 
 ## From Level Marketing's experience: memes and measuring content
 
-Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. A meme is content too, so the advertising rule applies: measure first, scale second.
+Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, more than 200 projects and more than $700,000 of ad budgets managed in Meta accounts. A meme is content too, so the advertising rule applies: measure first, scale second.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. A practical conclusion carries over to memes: the first second or the first line decides everything, so put the caption in the upper part of the picture and make it readable at a glance.
 

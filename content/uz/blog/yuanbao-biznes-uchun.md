@@ -72,7 +72,7 @@ Xabarni yuborishdan oldin xitoy tilini biladigan odamga yoki boshqa tarjimon vos
 
 ## Level Marketing tajribasi: import qilgan tovarni qanday sotishga tayyorlash
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqargan. Import qiladigan biznes uchun tovarni topish — ishning yarmi, uni sotish qolgan yarmi. Tilni tushunish xarajatni kamaytiradi, lekin lid keltirmaydi.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqargan. Import qiladigan biznes uchun tovarni topish — ishning yarmi, uni sotish qolgan yarmi. Tilni tushunish xarajatni kamaytiradi, lekin lid keltirmaydi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (lead-form reklamalar, 2026-yil noyabrgacha; bu reklama raqamlari, sotuv emas):
 

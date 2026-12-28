@@ -74,7 +74,7 @@ That is about 124 words, roughly 55-60 seconds at a calm pace. Check two things:
 
 ## From Level Marketing's experience: the first seconds of an explainer
 
-Level Marketing is a marketing agency in Tashkent: 3 years in the market, 25+ specialists (targeting, SMM, video, analytics), 50+ projects and 30+ brands. We have managed more than $700,000 of ad budgets.
+Level Marketing is a marketing agency in Tashkent: 3 years in the market, 25+ specialists (targeting, SMM, video, analytics), 200+ projects and 30+ brands. We have managed more than $700,000 of ad budgets.
 
 Our basis for talking about scripts is our own ad videos: we transcribed about 3,000 of them and compared hook rate, hold rate and lead cost. Our rules on hooks and video length come from that analysis. The practical conclusion for you: in an explainer too the first seconds decide everything, so write the "Problem" part of the formula above as precisely as possible and do not open with the company's history.
 

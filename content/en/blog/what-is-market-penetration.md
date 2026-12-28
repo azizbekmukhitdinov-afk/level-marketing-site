@@ -59,7 +59,7 @@ Calculation: 15,000,000 ÷ 14,000 ≈ 1,072 and 15,000,000 ÷ 7,000 ≈ 2,143. A
 
 ## From Level Marketing's experience: measuring a cheap entry in ads
 
-Level Marketing is a Tashkent agency with more than 25 specialists and more than 50 projects, and over $700,000 of Meta ad budget managed. In most niches an audience limited to Tashkent costs more than a nationwide one: courses $1.58 against $0.55, a tools store $0.68 against $0.45. Medicine is the exception.
+Level Marketing is a Tashkent agency with more than 25 specialists and more than 200 projects, and over $700,000 of Meta ad budget managed. In most niches an audience limited to Tashkent costs more than a nationwide one: courses $1.58 against $0.55, a tools store $0.68 against $0.45. Medicine is the exception.
 
 That matters for entry: decide beforehand in which area you want share, or the budget scatters. We advise advertising the entry price while separately counting the share of second purchases, because someone who came only for cheapness may not return. We can draw up the plan at a [free audit](/en/request/).
 

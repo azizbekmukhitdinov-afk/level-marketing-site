@@ -83,7 +83,7 @@ Bir xil byudjet turli bizneslarda butunlay boshqa natija beradi. Asosiy omillar:
 
 ## Level Marketing tajribasi: hisobni byudjetdan emas, ariza yo‘lidan boshlaymiz
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz va 50 dan ortiq loyihada qatnashganmiz. Byudjetni hisoblashda to‘rt narsaga qarashni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz va 200 dan ortiq loyihada qatnashganmiz. Byudjetni hisoblashda to‘rt narsaga qarashni maslahat beramiz.
 
 - **Geografiya.** Ko‘p sohada faqat Toshkent auditoriyasi butun mamlakatdan qimmatroq: asbob do‘konida $0,68 va $0,45, kurslarda $1,58 va $0,55. Tibbiyot istisno. Yetkazib bera olsangiz, viloyatni ham sinab ko‘ring.
 - **Birinchi qadam.** Ta’limda bepul sinov darsi yoki master-klass taklifi arizani bir necha barobar arzonlashtiradi. Ya’ni byudjetni oshirishdan oldin taklifni o‘zgartirish arzonroq.

@@ -118,7 +118,7 @@ The Pro plan includes 3,000 credits, so the volume fits (prices as of December 2
 
 ## From Level Marketing's experience: video rules from numbers
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts.
 
 We take our video rules from measurement, not guesswork. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead. So we start not with the name of a generator but with the first second and the offer: whether AI or a phone made the clip, we measure it by the same numbers.
 

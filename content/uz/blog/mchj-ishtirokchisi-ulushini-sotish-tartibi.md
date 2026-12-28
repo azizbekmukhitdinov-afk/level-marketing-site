@@ -53,7 +53,7 @@ Jamiyat ustav fondi 200 000 000 so‘m, sotuvchi ulushi 30%, ya’ni nominal qiy
 
 ## Level Marketing tajribasi: ulush bilan birga aktivlar ham o‘tadi
 
-Level Marketing — Toshkentdagi marketing agentlik, 50 dan ortiq loyihada ishlaganmiz. Ulush sotib olayotgan xaridorga marketing tomonidan shuni maslahat beramiz: balans va qarzdan tashqari, mijoz qayerdan kelayotganini ham ko‘ring.
+Level Marketing — Toshkentdagi marketing agentlik, 200 dan ortiq loyihada ishlaganmiz. Ulush sotib olayotgan xaridorga marketing tomonidan shuni maslahat beramiz: balans va qarzdan tashqari, mijoz qayerdan kelayotganini ham ko‘ring.
 
 Tekshiruv ro‘yxatiga reklama kabineti egaligi, sahifalar, domen, CRMdagi mijozlar bazasi va oxirgi oylar arizalari narxini qo‘shing. Masalan, bizning kabinetlarda B2B va ishlab chiqarishda bitta ariza o‘rtacha 1,89 dollar, qurilish va ko‘chmas mulkda 2,02 dollar bo‘lgan; sizning raqamingiz keskin boshqacha bo‘lsa, sababini so‘rang. Bular sotuv emas, ariza narxi. Sotib olinayotgan kompaniyaning marketingini [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

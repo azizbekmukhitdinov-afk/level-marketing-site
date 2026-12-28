@@ -62,7 +62,7 @@ Time saving alone does not cover the fee here, but fewer cash errors and faster 
 
 ## From Level Marketing's experience: use matters more than installs
 
-Level Marketing is a marketing agency in Tashkent: three years old, more than 50 projects and over 25 specialists. When advertising a digital service we advise not to look only at install numbers. The real measures are sign-up, first payment and second visit.
+Level Marketing is a marketing agency in Tashkent: three years old, more than 200 projects and over 25 specialists. When advertising a digital service we advise not to look only at install numbers. The real measures are sign-up, first payment and second visit.
 
 In our lead-form accounts the cost of an enquiry varies sharply by niche: $1.59 on average in education and $4.39 in furniture. For a fintech product find your own figure with a small test budget. Reply within 30 minutes. To go through your funnel, [ask for a free audit](/en/request/). With digital services people do not trust an ad at once, so answer questions about security, fees and support right on the page, and registration will not stop halfway. Sales and support staff hear those questions every day, so collect them there.
 

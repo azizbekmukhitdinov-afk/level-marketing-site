@@ -44,7 +44,7 @@ Count the cost of returns too: if five orders a month come back over shade and e
 
 ## From Level Marketing's experience: colour should not get in the way of selling
 
-Level Marketing is a marketing agency in Tashkent, three years old, trusted by more than 30 brands. Our portfolio holds over 50 projects in education, medicine, furniture, retail and other fields, and “the right colour” means something different in each: wood tone in furniture, clean white in a clinic, the true fabric shade in clothing.
+Level Marketing is a marketing agency in Tashkent, three years old, trusted by more than 30 brands. Our portfolio holds over 200 projects in education, medicine, furniture, retail and other fields, and “the right colour” means something different in each: wood tone in furniture, clean white in a clinic, the true fabric shade in clothing.
 
 We work in six steps: brief, strategy, content, launch, optimisation and report. When the colour style is agreed at the brief and strategy stage, there is less rework in the edit. Our advice is simple: pick two or three reference frames the client likes and give them to the editor as the target. That is far more precise than “make it look nice”. If you want us to look at your content together with your advertising, [book a free audit](/en/request/).
 

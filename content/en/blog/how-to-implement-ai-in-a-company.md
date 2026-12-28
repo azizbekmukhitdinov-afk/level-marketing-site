@@ -54,7 +54,7 @@ Do not take on two departments at once. Choose first the one whose data is in or
 
 ## From Level Marketing's experience: AI inside an existing process
 
-Level Marketing has worked in Tashkent for three years and delivered more than 50 projects. Our work runs in six stages: brief, strategy, content, launch, optimisation and report. Our own CRM also includes an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. AI is therefore not a separate project but part of a process that already works.
+Level Marketing has worked in Tashkent for three years and delivered more than 200 projects. Our work runs in six stages: brief, strategy, content, launch, optimisation and report. Our own CRM also includes an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. AI is therefore not a separate project but part of a process that already works.
 
 Hence our advice: put the process in order on paper first, then add AI. If enquiries are scattered across phones and chats, the smartest model will not gather them. To find your starting point, [request a free audit](/en/request/).
 

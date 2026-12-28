@@ -119,7 +119,7 @@ Their own articles: [Flaticon explained: free icons, attribution and Premium](/e
 
 ## From Level Marketing's experience: visual consistency in ad creatives
 
-Level Marketing is a marketing agency in Tashkent. We are 3 years old, our founder has 6 years in marketing, we have 25+ specialists and 30+ brands, and we have run 50+ projects.
+Level Marketing is a marketing agency in Tashkent. We are 3 years old, our founder has 6 years in marketing, we have 25+ specialists and 30+ brands, and we have run 200+ projects.
 
 Ready-made icons and illustrations speed up creative work, but they must be tied to the ad properly. Our practice points to a few rules:
 

@@ -70,7 +70,7 @@ Funksiyalarni ikki guruhga ajrating: ishga tushirishda shart bo‘lganlar va key
 
 ## Level Marketing tajribasi: sayt arizani kutib oladigan joy
 
-Level Marketing — Toshkentdagi marketing agentligi: jamoamizda 25 dan ortiq mutaxassis bor, biz uch yildan beri ishlaymiz va 50 dan ortiq loyiha bilan shug‘ullanganmiz. Ish jarayonimiz brifdan va boshlang‘ich nuqtani yozib olishdan boshlanadi, keyin strategiyada reja bilan fakt solishtiriladi. Sayt topshirig‘ida ham shu tartib foydali: avval bugun nechta ariza kelayotganini va qayerdan kelayotganini yozing, keyin saytdan nima kutayotganingizni belgilang.
+Level Marketing — Toshkentdagi marketing agentligi: jamoamizda 25 dan ortiq mutaxassis bor, biz uch yildan beri ishlaymiz va 200 dan ortiq loyiha bilan shug‘ullanganmiz. Ish jarayonimiz brifdan va boshlang‘ich nuqtani yozib olishdan boshlanadi, keyin strategiyada reja bilan fakt solishtiriladi. Sayt topshirig‘ida ham shu tartib foydali: avval bugun nechta ariza kelayotganini va qayerdan kelayotganini yozing, keyin saytdan nima kutayotganingizni belgilang.
 
 O‘zimizda arizaga 30 daqiqa ichida javob berish qoidasi bor. Shuning uchun maslahatimiz: topshiriqqa “forma ishlaydi” deb emas, “ariza kimning telefoniga, necha soniyada va qaysi belgi bilan tushadi” deb yozing. Javobsiz qolgan ariza saytga ketgan pulni ham behuda qiladi. Topshiriqda bu yo‘lni chizib qo‘ying: forma, xabar, mas’ul xodim va CRM’dagi holat. Loyihangizni boshlashdan oldin [bepul audit so‘rashingiz](/ariza/) mumkin, shunda mijozlar hozir qayerda yo‘qolayotgani ko‘rinadi.
 

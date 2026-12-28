@@ -47,7 +47,7 @@ The regulation covers local contracts; foreign trade contracts follow a differen
 
 ## From Level Marketing's experience: a plan B for outside risks
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects. We do not handle force majeure certificates, but we advise taking into account in marketing that outside events can change a plan.
+We are a marketing agency in Tashkent, three years old, with more than 200 projects. We do not handle force majeure certificates, but we advise taking into account in marketing that outside events can change a plan.
 
 Our advice: write in advance how to pause campaigns, move budget and inform customers. Do not rely on a single channel, so enquiries can arrive another way. In our six-step process, the optimisation stage exists to respond to changes like these.
 

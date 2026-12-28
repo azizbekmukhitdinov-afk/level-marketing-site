@@ -63,7 +63,7 @@ Interest takes 10,000,000 soums, enquiries 3,000,000 and follow-up content 1,000
 
 ## From Level Marketing's experience: a first step for people who are not ready
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind it. Across our ad accounts the average lead-form lead in education costs $1.59: $1.27 in Tashkent and $2.13 in the regions. The same figures show that a free first step, such as a trial lesson or a master class, makes leads several times cheaper.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind it. Across our ad accounts the average lead-form lead in education costs $1.59: $1.27 in Tashkent and $2.13 in the regions. The same figures show that a free first step, such as a trial lesson or a master class, makes leads several times cheaper.
 
 That is a useful hint for demand generation. Someone who does not plan to pay yet finds it easier to accept a small, safe action. For an air conditioner shop this could be a free measuring visit or a capacity calculation for the room. Our advice is to test that step on its own first and then show the main offer to those who took it. These are advertising enquiries, not sales. To see together where people drop off, [request a free audit](/en/request/).
 

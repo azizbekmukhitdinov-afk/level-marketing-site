@@ -108,7 +108,7 @@ Natijani o‘zingiz o‘qib chiqing: tarkib, muddat va sertifikat kabi faktlarni
 
 ## Level Marketing tajribasi: brend materiallari bitta uslubda
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz, asoschimiz marketingda 6 yildan beri. Jamoamizda 25 dan ortiq mutaxassis bor, 30 dan ortiq brend ishonadi, 50 dan ortiq loyihada ishlaganmiz.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz, asoschimiz marketingda 6 yildan beri. Jamoamizda 25 dan ortiq mutaxassis bor, 30 dan ortiq brend ishonadi, 200 dan ortiq loyihada ishlaganmiz.
 
 Dasturdan qat’i nazar, brend materiallari bir uslubda bo‘lsa, reklama ham yaxshi o‘qiladi. Amaliy maslahat:
 

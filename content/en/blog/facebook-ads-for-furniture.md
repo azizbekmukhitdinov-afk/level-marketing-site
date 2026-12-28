@@ -72,7 +72,7 @@ Do not ask people to "write a code word in the comments": a form or a link is en
 
 ## From Level Marketing's experience: why furniture ads cost more and what to do about it
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We have worked on more than 20 projects in furniture, interior and home goods.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. We have worked on more than 20 projects in furniture, interior and home goods.
 
 Averages across our ad accounts (lead-form ads):
 

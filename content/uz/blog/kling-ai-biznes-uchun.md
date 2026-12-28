@@ -60,7 +60,7 @@ Muhim narsa — oylik limit. Klip 60 kredit bo‘lsa, Standard’dagi 660 kredit
 
 ## Level Marketing tajribasi: AI video va reklama natijasi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30+ brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Reels’ni 48 soatda tayyorlaymiz, lidga 30 daqiqa ichida javob beramiz, oylik hisobotni mijoz ofisida shaxsan taqdim etamiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30+ brend, 200 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Reels’ni 48 soatda tayyorlaymiz, lidga 30 daqiqa ichida javob beramiz, oylik hisobotni mijoz ofisida shaxsan taqdim etamiz.
 
 Reklama videolari bo‘yicha qoidalarimiz o‘z tahlilimizdan chiqqan: biz 3 000 ga yaqin o‘z reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik. Shu tajribadan bitta amaliy qoida: AI-klip videoning o‘zi emas, **materiali**. Birinchi 3 soniyadagi hook va taklifni inson yozadi, Kling esa tayyor mahsulot suratini harakatga keltiradi. Klipni reklamaga qo‘yishdan oldin kichik byudjetda sinab, hook va hold ko‘rsatkichiga qarab qaror qiling: tomoshabin birinchi soniyalarda ketsa, chiroyli tasvir qutqarmaydi, oxirigacha ushlasa, klipni kengaytirish mumkin. Quyidagi raqamlar — reklama natijasi, sotuv emas: lid hali bitim degani emas, video sifatini har doim sotuv bo‘limi murojaatlarni qanday qayta ishlashi bilan birga baholaymiz.
 

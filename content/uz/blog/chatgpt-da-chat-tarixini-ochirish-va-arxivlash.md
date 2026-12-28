@@ -48,7 +48,7 @@ Agar ichida kerakli matnlar bo‘lsa, avval nusxa oling: [ChatGPT dan ma’lumot
 
 ## Level Marketing tajribasi: ish suhbatlarini tartibda saqlash
 
-Level Marketing Toshkentdagi marketing agentligi: jamoada 25 dan ortiq mutaxassis bor, 50 dan ortiq loyihada ishlaganmiz. Loyiha ko‘p bo‘lganda bir mijozning narxi yoki taklifi boshqa suhbatga aralashib ketishi oson, shuning uchun AI bilan ishlaydigan har bir jamoaga oddiy tartibni maslahat beramiz.
+Level Marketing Toshkentdagi marketing agentligi: jamoada 25 dan ortiq mutaxassis bor, 200 dan ortiq loyihada ishlaganmiz. Loyiha ko‘p bo‘lganda bir mijozning narxi yoki taklifi boshqa suhbatga aralashib ketishi oson, shuning uchun AI bilan ishlaydigan har bir jamoaga oddiy tartibni maslahat beramiz.
 
 Har loyiha uchun chat nomini «mijoz — vazifa — oy» ko‘rinishida yozing. Tugagan ishni o‘chirmang, arxivlang: oylik hisobot vaqtida qaysi matn qanday yozilganini topish kerak bo‘ladi. Biz hisobotni mijozning ofisida shaxsan taqdim etamiz, bunday uchrashuvda eski reja va natijani yonma-yon ko‘rsata olish muhim. Ichida telefon raqami yoki mijoz bazasi bo‘lgan suhbatni esa vazifa bitgach o‘chiring.
 

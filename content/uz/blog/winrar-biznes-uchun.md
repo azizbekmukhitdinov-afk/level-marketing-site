@@ -89,7 +89,7 @@ Rasm, PDF va video allaqachon siqilgan, shuning uchun arxiv ularning hajmini sez
 
 ## Level Marketing tajribasi: fayl almashish va mijozga javob tezligi
 
-Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yil; 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Fayl yuborish kichik mavzu, lekin sotuv tezligiga ta’sir qiladi: bizning qoidamiz — lidga 30 daqiqa ichida javob berish. Narx ro‘yxati va portfolio so‘rov kelganda qidirib topilsa, bu 30 daqiqa behuda ketadi.
+Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yil; 200 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Fayl yuborish kichik mavzu, lekin sotuv tezligiga ta’sir qiladi: bizning qoidamiz — lidga 30 daqiqa ichida javob berish. Narx ro‘yxati va portfolio so‘rov kelganda qidirib topilsa, bu 30 daqiqa behuda ketadi.
 
 Amaliy maslahatlar:
 

@@ -58,7 +58,7 @@ Ask the supplier before ordering for outer dimensions, units per carton, gross w
 
 ## From Level Marketing's experience: packing belongs in unit cost
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, trusted by more than 30 brands, with over 50 projects. In furniture and home goods our accounts show an average lead-form enquiry of $4.39, in electronics and tool shops $0.39. That is the price of an enquiry, not a sale.
+Level Marketing is a marketing agency in Tashkent: 3 years old, trusted by more than 30 brands, with over 200 projects. In furniture and home goods our accounts show an average lead-form enquiry of $4.39, in electronics and tool shops $0.39. That is the price of an enquiry, not a sale.
 
 We advise sellers of bulky goods such as pillows, lamps, toys or furniture parts to include volumetric weight in unit cost. Otherwise a cheap-looking item gets expensive on the way and does not repay advertising. Discuss a smaller carton with the supplier. An electronics shop example is the [iComfort case](/en/blog/case-icomfort/). We can review unit cost and ad plan in a [free audit](/en/request/).
 

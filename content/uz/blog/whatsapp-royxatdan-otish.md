@@ -55,7 +55,7 @@ Ba’zi telefonlarda **Continue with Meta Account** tugmasi chiqishi mumkin: bu 
 
 ## Level Marketing tajribasi: biznes uchun raqamni oldindan tanlang
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha. Reklama messenjerga olib kelgan mijoz javob kutadi, shuning uchun bizda arizaga 30 daqiqa ichida javob berish tartibi bor.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend ishonadi, 200 dan ortiq loyiha. Reklama messenjerga olib kelgan mijoz javob kutadi, shuning uchun bizda arizaga 30 daqiqa ichida javob berish tartibi bor.
 
 Maslahat: kompaniya WhatsApp’ini xodimning shaxsiy SIM kartasiga ochmang. Kompaniyaga tegishli raqam oling, pochtani korporativ manzilga bog‘lang va kim javob berishini belgilang. Xodim ketsa, mijozlar yozishmasi raqam bilan qoladi. Shu raqamni reklamaga qo‘yishdan oldin sinov xabari yuborib, javob kimga tushishini tekshiring. Ko‘p odam javob beradigan bo‘lsa, [WhatsApp Business](/blog/whatsapp-business/) variantini ko‘rib chiqing.
 

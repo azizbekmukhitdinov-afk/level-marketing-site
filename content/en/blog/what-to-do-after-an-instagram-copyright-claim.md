@@ -49,7 +49,7 @@ Meta’s [intellectual property policy](https://transparency.meta.com/features/a
 
 ## From Level Marketing's experience: record your sources
 
-Speaking from our own work: Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects. Our work runs in steps: brief, strategy, content, launch, optimisation and report.
+Speaking from our own work: Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 200 projects. Our work runs in steps: brief, strategy, content, launch, optimisation and report.
 
 For the content step we advise noting the source next to every file: who filmed it, where the music came from and where the permission is kept. Five columns are enough: file, author, licence, date, where used. A claim then takes minutes to answer. Your own footage is the safest source: we produce Reels in 48 hours, so there is less need to borrow a finished video.
 

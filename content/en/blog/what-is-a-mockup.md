@@ -61,7 +61,7 @@ Illustrative example. A producer is choosing between two labels. Both go on a bo
 
 ## From Level Marketing's experience: approve before production
 
-Level Marketing is a three-year-old marketing agency in Tashkent trusted by more than 30 brands, with over 50 projects and more than 25 specialists. We work in stages: brief, strategy, content, launch, optimisation and report.
+Level Marketing is a three-year-old marketing agency in Tashkent trusted by more than 30 brands, with over 200 projects and more than 25 specialists. We work in stages: brief, strategy, content, launch, optimisation and report.
 
 Our advice: approve a mockup before ordering expensive items or banners and keep the approval in writing. It reduces arguments of the "I imagined it differently" kind. In furniture and home goods, lead-form leads across our ad accounts averaged about $4.39. Where looks influence the decision to enquire, test a visualisation next to a real photo. If a mockup appears in an ad, the product must really look like it. Keep the written approval together with the image.
 

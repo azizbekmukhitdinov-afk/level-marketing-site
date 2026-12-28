@@ -51,7 +51,7 @@ O‘rnatish tartibi [Excel yuklab olish](/blog/excel-yuklab-olish/) maqolasida.
 
 ## Level Marketing tajribasi: litsenziyadan oldin vazifa
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyiha bilan ishlaganmiz. Kichik biznesga maslahatimiz: avval jadvalda kim va nima qilishini sanang, keyin pul to‘lang.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyiha bilan ishlaganmiz. Kichik biznesga maslahatimiz: avval jadvalda kim va nima qilishini sanang, keyin pul to‘lang.
 
 Faqat reklamadan kelgan arizalarni yozadigan ikki menejerga brauzerdagi bepul jadval yetadi. Pullik versiya buxgalterga, katta hisobotlar va internetsiz ishlaydigan odamga kerak. Jamoada besh kishi bo‘lsa, beshalasiga bir xil tarif olish shart emas.
 

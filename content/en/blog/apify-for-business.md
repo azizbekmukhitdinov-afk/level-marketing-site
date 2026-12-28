@@ -70,7 +70,7 @@ We transcribed about 3,000 of our own ad videos and compared hook rate, hold rat
 
 So before scraping, answer one question: which decision will this table change? If you collect competitor prices, the decision is a price, a promotion or an offer.
 
-We have worked for 3 years; 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta ad accounts. Average lead cost across our ad accounts (lead-form ads, to November 2026) differs strongly by niche:
+We have worked for 3 years; 25+ specialists, more than 200 projects and over $700,000 of ad budgets in Meta ad accounts. Average lead cost across our ad accounts (lead-form ads, to November 2026) differs strongly by niche:
 
 | Niche | Average lead cost |
 |---|---|

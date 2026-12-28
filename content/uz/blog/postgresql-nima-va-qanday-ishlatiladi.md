@@ -66,7 +66,7 @@ Jadval kattalashganda qidiruv sekinlashishi mumkin. Ko‘p qidiriladigan ustunga
 
 ## Level Marketing tajribasi: mijoz ma’lumoti tartibsiz bo‘lsa
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yil ichida 50 dan ortiq loyiha qildik va o‘z CRM tizimimizdan foydalanamiz. Undagi AI-yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi. Shunday tekshiruvlar tartibli bazasiz mumkin emas.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yil ichida 200 dan ortiq loyiha qildik va o‘z CRM tizimimizdan foydalanamiz. Undagi AI-yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi. Shunday tekshiruvlar tartibli bazasiz mumkin emas.
 
 Maslahat: texnologiyani tanlashdan oldin qaysi maydonlar majburiy ekanini yozing — telefon, manba, sana, holat, mas’ul. Reklamadan kelgan lidda manba yozilmasa, qaysi reklama ishlaganini bilmaysiz. B2B va ishlab chiqarishda reklama kabinetlarimizda lid narxi taxminan $1,89 bo‘lgan, hududlarda $1,33, Toshkentda $2,18 — bunday taqqoslash uchun bazada hudud maydoni bo‘lishi shart. Ma’lumot yig‘ish jarayoningizni ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

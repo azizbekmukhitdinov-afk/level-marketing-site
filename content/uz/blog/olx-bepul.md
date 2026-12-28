@@ -62,7 +62,7 @@ E’lonni muddatidan oldin o‘chirsangiz, joy darhol bo‘shamaydi: nashr sanas
 
 ## Level Marketing tajribasi: bepul taklif va javob tezligi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha kuzatuvga ko‘ra ta’lim sohasida bepul birinchi qadam (sinov darsi yoki master-klass) ariza narxini bir necha barobar tushiradi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 200 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha kuzatuvga ko‘ra ta’lim sohasida bepul birinchi qadam (sinov darsi yoki master-klass) ariza narxini bir necha barobar tushiradi.
 
 OLX’da ham o‘xshash mantiq: biznes uchun «bepul o‘lchov» yoki «bepul maslahat» taklifi qo‘ng‘iroq olib kelishi mumkin, lekin unga javob berishga odam bo‘lsin. Biz lidlarga 30 daqiqa ichida javob beramiz; bepul narsa uchun ham o‘nlab xabar keladi, birinchi javob berganlar oladi. Biznes e’lonlari uchun [OLX.uz biznes uchun](/blog/olx-uz-biznes-uchun/) maqolasini ko‘ring, sotuvni tekshirish uchun [bepul auditga ariza qoldiring](/ariza/).
 

@@ -52,7 +52,7 @@ Tahlil uchun kerak bo‘lgan narsa — sabab va vaqt — saqlandi, shaxsni ko‘
 
 ## Level Marketing tajribasi: tahlilga agregat yetadi
 
-Level Marketing Toshkentdagi marketing agentligi; 3 yilda 50 dan ortiq loyiha qildik va Meta reklama kabinetlari orqali 700 000 dollardan ortiq byudjet boshqardik. Reklama tahlilida shaxsiy ma’lumot deyarli kerak bo‘lmaydi: savolga javob beradigan narsa — sarf, lidlar soni, lid narxi va bosqichlar.
+Level Marketing Toshkentdagi marketing agentligi; 3 yilda 200 dan ortiq loyiha qildik va Meta reklama kabinetlari orqali 700 000 dollardan ortiq byudjet boshqardik. Reklama tahlilida shaxsiy ma’lumot deyarli kerak bo‘lmaydi: savolga javob beradigan narsa — sarf, lidlar soni, lid narxi va bosqichlar.
 
 Masalan, kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda forma lidining o‘rtacha narxi $1,89, viloyatlarda $1,33, Toshkentda $2,18. Bunday xulosa uchun bitta ham ism yoki telefon kerak emas. Maslahatimiz: AI’ga CRM eksportini emas, hudud va manba bo‘yicha yig‘ilgan jadvalni bering. Lidlar hisobotini qanday tuzishni ko‘rib chiqmoqchi bo‘lsangiz, [bepul audit so‘rang](/ariza/).
 

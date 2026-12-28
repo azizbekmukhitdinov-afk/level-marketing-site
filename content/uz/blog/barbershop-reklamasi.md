@@ -56,7 +56,7 @@ Reklamadan keyin profil bo‘sh turmasligi uchun [barbershop kontent-rejasi](/bl
 
 ## Level Marketing tajribasi: salon reklamasida nimani o‘lchaymiz
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Barbershoplar bo‘yicha alohida CPL raqamini keltirmaymiz: bu nishada ma’lumotimiz yetarli emas, o‘ylab topilgan raqam esa foydasiz.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Barbershoplar bo‘yicha alohida CPL raqamini keltirmaymiz: bu nishada ma’lumotimiz yetarli emas, o‘ylab topilgan raqam esa foydasiz.
 
 Lekin xizmat biznesi uchun umumiy qoidalarimiz bor, ularni barbershop uchun shunday qo‘llaymiz:
 

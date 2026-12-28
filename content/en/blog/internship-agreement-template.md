@@ -44,7 +44,7 @@ Article 374 requires the parties' names, the specific qualification, the duty to
 
 ## From Level Marketing's experience: give an intern a concrete task
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects in 3 years. We produce Reels in 48 hours and have studied about 3,000 of our own ad videos. Give a marketing newcomer tasks with a clear deadline and a measurable result too.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 200 projects in 3 years. We produce Reels in 48 hours and have studied about 3,000 of our own ad videos. Give a marketing newcomer tasks with a clear deadline and a measurable result too.
 
 We advise giving an intern one complete task from week one, such as a video script or a lead table, and reviewing it weekly with the supervisor. Grant access to the customer base only after a confidentiality undertaking and with limited rights. For an outside view of your marketing, [request a free audit](/en/request/).
 

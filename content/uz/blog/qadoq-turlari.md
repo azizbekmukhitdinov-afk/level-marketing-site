@@ -51,7 +51,7 @@ Peshtaxtada raqobat bo‘lsa, [Peshtaxta uchun qadoq dizayni: 3 soniya testi va 
 
 ## Level Marketing tajribasi: qadoq reklamada qanday ko‘rsatiladi
 
-Level Marketing — 3 yillik Toshkent agentligi; 50 dan ortiq loyihada ishlaganmiz va o‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, qaysisi ko‘rilishni ushlab qolishini va lid narxini solishtirganmiz. Videoga oid qoidalarimiz shu tahlildan chiqadi.
+Level Marketing — 3 yillik Toshkent agentligi; 200 dan ortiq loyihada ishlaganmiz va o‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, qaysisi ko‘rilishni ushlab qolishini va lid narxini solishtirganmiz. Videoga oid qoidalarimiz shu tahlildan chiqadi.
 
 Qadoq uchun maslahatimiz: mahsulotni reklamadan oldin telefon ekranida sinab ko‘ring. Qutini qo‘lda ochish, ichidagisini ko‘rsatish va yorliqni yaqindan olish — bu uchta kadr alohida suratga olinsa, bir xil mahsulot uchun bir nechta kreativ variant yig‘iladi. Qaysi variant yaxshi ishlashini taxmin bilan emas, reklama natijasi bilan aniqlang: bir vaqtda ikki-uch videoni kichik byudjetda ishga tushiring va ariza narxini solishtiring. Yaltiroq plyonka yoki qorong‘i quti kadrda yozuvni yo‘qotishi mumkin, buni chop etishdan oldin namuna bilan tekshirish arzon.
 

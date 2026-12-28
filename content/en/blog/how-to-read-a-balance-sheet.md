@@ -53,7 +53,7 @@ Equal amounts can differ in quality. Receivables from last week's sales are norm
 
 ## From Level Marketing's experience: ad plans follow the balance sheet
 
-Level Marketing is a three-year-old Tashkent agency with more than 50 projects, presenting monthly reports in person. Our work starts with a brief that records point A.
+Level Marketing is a three-year-old Tashkent agency with more than 200 projects, presenting monthly reports in person. Our work starts with a brief that records point A.
 
 From that comes our advice on budgets: if inventory is swollen, aim campaigns first at goods already in stock rather than new purchases. In our accounts the average lead for furniture and interiors costs about $4.39, but a lead is not a sale, so calculate from lead to deal and check it against cash.
 

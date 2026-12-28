@@ -51,7 +51,7 @@ In Uzbekistan a franchise is a "complex business licence". The contract must be 
 
 ## From Level Marketing's experience: local advertising is your own job
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects and over 30 brands that trust us. We have worked with 10+ restaurant, food and hotel businesses. We have no reliable average lead cost for this niche, so we quote none, and we advise you not to accept a seller's promise of "what a customer will cost you" without proof.
+Level Marketing is a marketing agency in Tashkent with more than 200 projects and over 30 brands that trust us. We have worked with 10+ restaurant, food and hotel businesses. We have no reliable average lead cost for this niche, so we quote none, and we advise you not to accept a seller's promise of "what a customer will cost you" without proof.
 
 A practical tip: before choosing, look at the advertising terms separately. Ask what the fund fee pays for, how much local promotion you must fund yourself and who receives the reports. Set aside a budget for the opening month and record which channel each order came from. Our own process has six steps: brief, strategy, content, launch, optimisation and report. We offer a free audit for your outlet — [send a request](/en/request/).
 

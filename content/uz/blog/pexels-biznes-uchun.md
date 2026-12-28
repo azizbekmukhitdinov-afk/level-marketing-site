@@ -66,7 +66,7 @@ Jadval huquqiy maslahat emas; shubhali holatda litsenziya matni va yuristga muro
 
 ## Level Marketing tajribasi: stok rasm va o‘z kadr
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 50 dan ortiq loyiha. Reels’ni 48 soat ichida tayyorlaymiz, shuning uchun stok va o‘z kadr o‘rtasidagi tanlov ishimizda doim bor.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 200 dan ortiq loyiha. Reels’ni 48 soat ichida tayyorlaymiz, shuning uchun stok va o‘z kadr o‘rtasidagi tanlov ishimizda doim bor.
 
 Taxminan 3 000 ta o‘z reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz; hook va video uzunligi qoidalarimiz shundan chiqqan. Stok bo‘yicha maslahatimiz: videoning birinchi soniyalariga o‘zingizning real odamingiz va real joyingizni qo‘ying, stok kadrni esa yordamchi rejaga qoldiring.
 

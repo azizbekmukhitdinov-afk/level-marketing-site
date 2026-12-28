@@ -47,7 +47,7 @@ Qabul punkti uchun ko‘p qavatli uylar, talabalar turar joyi va bozor yaqinidag
 
 ## Level Marketing tajribasi: tashkilot mijozini qanday topish
 
-Level Marketing — Toshkentdagi agentlik; 3 yil ichida 50 dan ortiq loyihada ishladik va 700 000 dollardan ortiq reklama byudjetini boshqardik. Reklama kabinetlarimizda B2B va ishlab chiqarish nishalari bo‘yicha o‘rtacha lid narxi 1,89 dollar, hududlarda 1,33, Toshkentda 2,18 dollar. Bu reklama raqamlari, sotuv emas. Kir yuvish sexi uchun undan chiqadigan xulosa oddiy: mehmonxona yoki klinikaga sotishda bitta forma yetmaydi, qo‘ng‘iroq va shaxsiy tashrif ham kerak. Biz B2B yo‘nalishda ko‘pincha formadan ko‘ra qo‘ng‘iroq tugmasi yaxshiroq ishlashini ko‘ramiz.
+Level Marketing — Toshkentdagi agentlik; 3 yil ichida 200 dan ortiq loyihada ishladik va 700 000 dollardan ortiq reklama byudjetini boshqardik. Reklama kabinetlarimizda B2B va ishlab chiqarish nishalari bo‘yicha o‘rtacha lid narxi 1,89 dollar, hududlarda 1,33, Toshkentda 2,18 dollar. Bu reklama raqamlari, sotuv emas. Kir yuvish sexi uchun undan chiqadigan xulosa oddiy: mehmonxona yoki klinikaga sotishda bitta forma yetmaydi, qo‘ng‘iroq va shaxsiy tashrif ham kerak. Biz B2B yo‘nalishda ko‘pincha formadan ko‘ra qo‘ng‘iroq tugmasi yaxshiroq ishlashini ko‘ramiz.
 
 Shuning uchun maslahatimiz: 20 ta yaqin tashkilot ro‘yxatini tuzing, sinov partiyasini taklif qiling va har bir suhbatni natijasi bilan yozib boring. Aholi uchun esa alohida reklama bering, ikkala auditoriyani bitta e’longa aralashtirmang. Taklifingizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

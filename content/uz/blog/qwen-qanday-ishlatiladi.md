@@ -114,7 +114,7 @@ Kurs, qonun yoki raqobatchi narxi kabi tez o‘zgaradigan savolda qidiruvni yoqi
 
 ## Level Marketing tajribasi: AI javobini ishga qanday aylantiramiz
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor va 50 dan ortiq loyiha amalga oshirilgan. Har qanday AI, jumladan Qwen bilan ishlaganda ham bizning maslahatimiz bitta: natijani kim tekshirishini oldindan belgilang.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor va 200 dan ortiq loyiha amalga oshirilgan. Har qanday AI, jumladan Qwen bilan ishlaganda ham bizning maslahatimiz bitta: natijani kim tekshirishini oldindan belgilang.
 
 Agentlikdagi ish 6 bosqichdan iborat: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Shu mantiqni Qwen’ga ham qo‘llash qulay. Avval A nuqtani yozing: hozir bitta e’lon yoki javobga necha daqiqa ketadi va nechta xato chiqadi. Keyin Qwen’ni faqat bitta bosqichga, masalan kontent qoralamasiga ulang. Ikki haftadan so‘ng vaqt va xatolarni qayta o‘lchang.
 

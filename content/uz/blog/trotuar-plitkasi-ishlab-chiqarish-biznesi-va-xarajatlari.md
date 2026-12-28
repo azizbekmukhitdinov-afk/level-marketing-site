@@ -71,7 +71,7 @@ Beton mahsulotlari Vazirlar Mahkamasining [43-son qarori](https://lex.uz/uz/docs
 
 ## Level Marketing tajribasi: plitkani buyurtmaga aylantirish
 
-Level Marketing — Toshkentdagi marketing agentligi; 50 dan ortiq loyiha qilganmiz, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Portfelimizda ishlab chiqarish va B2B bo‘yicha 10 dan ortiq loyiha bor, ko‘chmas mulk va qurilishda ham shuncha. Reklama kabinetlarimiz bo‘yicha B2B lidining o‘rtacha narxi 1,89 dollar, qurilish va ko‘chmas mulkda 2,02 dollar.
+Level Marketing — Toshkentdagi marketing agentligi; 200 dan ortiq loyiha qilganmiz, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Portfelimizda ishlab chiqarish va B2B bo‘yicha 10 dan ortiq loyiha bor, ko‘chmas mulk va qurilishda ham shuncha. Reklama kabinetlarimiz bo‘yicha B2B lidining o‘rtacha narxi 1,89 dollar, qurilish va ko‘chmas mulkda 2,02 dollar.
 
 Plitka uchun amaliy maslahatimiz: katalog rasmi emas, yotqizilgan haqiqiy hovlini suratga oling va videoda qalinlikni ko‘rsating. E’londa 1 m² narxi, rang, yetkazib berish va yotqizish bor-yo‘qligini yozing. Javobni kechiktirmang: hovli qilayotgan odam bir vaqtda bir necha joydan so‘raydi. Biz arizaga 30 daqiqada javob berishga harakat qilamiz va sizga ham shuni tavsiya qilamiz. Reklama rejasini [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

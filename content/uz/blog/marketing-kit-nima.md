@@ -57,7 +57,7 @@ Shartli misol, Toshkentdagi kichik sex:
 
 ## Level Marketing tajribasi: dalil — kit’ning eng kuchli sahifasi
 
-Level Marketing Toshkentda 3 yildan beri ishlayotgan marketing agentligi: bizga 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha bajarilgan va ishimizni bepul auditdan boshlash mumkin. Ochiq keyslarimizdan biri — ulgurji asboblar savdosi bo‘yicha [TEH keysi](/blog/keys-teh-elektr-asboblar/).
+Level Marketing Toshkentda 3 yildan beri ishlayotgan marketing agentligi: bizga 30 dan ortiq brend ishonadi, 200 dan ortiq loyiha bajarilgan va ishimizni bepul auditdan boshlash mumkin. Ochiq keyslarimizdan biri — ulgurji asboblar savdosi bo‘yicha [TEH keysi](/blog/keys-teh-elektr-asboblar/).
 
 Undan kelib chiqadigan maslahat shuki, «biz sifatli ishlaymiz» degan sahifani tekshirsa bo‘ladigan dalil bilan almashtiring: jarayon surati, raqami ko‘rsatilgan sertifikat, mijoz roziligi bilan yozilgan sharh. Reklama kabinetlarimiz tajribasida B2B uchun qo‘ng‘iroq tugmasi ko‘pincha formadan yaxshiroq ishlaydi, shuning uchun kit oxirida telefon ham, yozish havolasi ham tursin. Hujjatingizni va reklamangizni ko‘rib berishimiz uchun [bepul auditga yoziling](/ariza/).
 

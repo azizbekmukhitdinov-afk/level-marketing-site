@@ -64,7 +64,7 @@ How a Tashkent agency's services are structured: [advertising agency in Tashkent
 
 ## From Level Marketing's experience: how to read lead cost outside Tashkent
 
-Level Marketing is a marketing agency in Tashkent. We are 3 years old, have 25+ specialists (paid ads, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. The numbers below are averages across our ad accounts, for lead-form ads only; they are ad figures, not sales. The "regions" column is a general average for the regions, not a separate number for Andijan.
+Level Marketing is a marketing agency in Tashkent. We are 3 years old, have 25+ specialists (paid ads, SMM, video, analytics), more than 200 projects and over $700,000 of ad budgets managed in Meta accounts. The numbers below are averages across our ad accounts, for lead-form ads only; they are ad figures, not sales. The "regions" column is a general average for the regions, not a separate number for Andijan.
 
 | Direction | Tashkent | Regions |
 |---|---|---|

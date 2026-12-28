@@ -39,7 +39,7 @@ The last sentence matters: it pushes the model to clarify instead of guessing. I
 
 ## From Level Marketing's experience: AI as a habit
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects behind it. We studied about 3,000 of our own ad videos: we transcribed them and compared hook rate, hold rate and lead cost, and that is where our rules for opening seconds and video length come from. Our own CRM also has an AI assistant that checks the quality of sales calls.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 200 projects behind it. We studied about 3,000 of our own ad videos: we transcribed them and compared hook rate, hold rate and lead cost, and that is where our rules for opening seconds and video length come from. Our own CRM also has an AI assistant that checks the quality of sales calls.
 
 Our advice to beginners is not to study AI separately from work but to connect it to data you already have. With customer chats, call recordings or ad numbers at hand, you can ask for an analysis of a specific case rather than generic tips. If you want help deciding where AI fits your team, [request a free audit](/en/request/).
 

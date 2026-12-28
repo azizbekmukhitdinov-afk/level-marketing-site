@@ -84,7 +84,7 @@ Many generators have a limited free plan, but terms change quickly. A free optio
 
 ## From Level Marketing's experience: a tattoo studio and an artist's brand
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), trusted by 30+ brands, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), trusted by 30+ brands, more than 200 projects and over $700,000 of ad budgets managed in Meta accounts.
 
 For a tattoo studio, our work with experts is the closest match: we have 5+ personal brand and expert projects. The practical rule for you: a client chooses an artist by trust, not by a sketch. So keep AI-prepared ideas in the internal process, and show the public the artist's real work, style and workflow. How an expert brand is built is shown in [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/).
 

@@ -56,7 +56,7 @@ Microsoft uses the name for several products with separate settings: the taskbar
 
 ## From Level Marketing's experience: write the rule down
 
-Level Marketing is a marketing agency in Tashkent whose founder, Aziz Mukhitdinov, has spent six years in marketing. The agency is three years old and has run more than 50 projects. Whenever a new assistant appears on a work computer, we advise answering three questions: which tasks need it, which data it must not see, and who checks its output. The answers differ for an accountant, a designer and a sales manager.
+Level Marketing is a marketing agency in Tashkent whose founder, Aziz Mukhitdinov, has spent six years in marketing. The agency is three years old and has run more than 200 projects. Whenever a new assistant appears on a work computer, we advise answering three questions: which tasks need it, which data it must not see, and who checks its output. The answers differ for an accountant, a designer and a sales manager.
 
 Start with the machines that hold customer lists and advertising reports. Where there is no clear task, switch the assistant off and note it in writing, so nobody forgets to reapply the setting after a system update.
 

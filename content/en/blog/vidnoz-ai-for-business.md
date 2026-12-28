@@ -58,7 +58,7 @@ How to check: upload your own 20-second clip (the free plan allows up to 1 minut
 
 ## From Level Marketing's experience: avatar or live expert
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics) and more than 50 projects. In Meta ad accounts we have managed over $700,000 of budgets and studied about 3,000 of our own video ads.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics) and more than 200 projects. In Meta ad accounts we have managed over $700,000 of budgets and studied about 3,000 of our own video ads.
 
 The conclusions apply to avatars too. First: in an ad video the first seconds decide. We compared videos by hook rate and hold rate, so our advice is that an avatar should not open slowly with "hello, today I will tell you about...". Show the offer in the first sentence.
 

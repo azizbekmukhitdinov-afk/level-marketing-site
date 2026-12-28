@@ -93,7 +93,7 @@ A slogan adds one promise to the name. The examples are in English for a cosmeti
 
 ## From Level Marketing's experience: how a name behaves in ads
 
-Level Marketing is a marketing agency in Tashkent: more than 25 specialists, more than 50 projects, more than $700 000 of ad budgets in Meta accounts. We do not publish a separate lead cost for cosmetics stores, so there are no numbers here, only general observations.
+Level Marketing is a marketing agency in Tashkent: more than 25 specialists, more than 200 projects, more than $700 000 of ad budgets in Meta accounts. We do not publish a separate lead cost for cosmetics stores, so there are no numbers here, only general observations.
 
 - **We studied our own ad videos.** About 3 000 of our own videos were transcribed and compared on hook rate, hold rate and lead cost. The practical conclusion: at the start of a video the viewer should hear a benefit or an offer, while a long name and explanations lose attention. So a short name that is clear on one hearing is better.
 - **Test a name by voice.** We produce Reels in 48 hours; a complicated name eats explanation time in every video. Read it aloud as an announcer would.

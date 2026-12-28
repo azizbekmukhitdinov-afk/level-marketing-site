@@ -67,7 +67,7 @@ The official caption page has no language list; it only says "multiple languages
 
 ## From Level Marketing's experience: AI and video in ads
 
-Level Marketing is a marketing agency in Tashkent, 3 years old. We work with 30+ brands, have delivered more than 50 projects and managed over $700,000 of ad budgets across Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent, 3 years old. We work with 30+ brands, have delivered more than 200 projects and managed over $700,000 of ad budgets across Meta ad accounts.
 
 Our video rules come from measurement, not guesses: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. That analysis taught us how to use AI: it speeds up editing, but a person finds the idea of the first seconds. We produce Reels in 48 hours and usually check captions by hand.
 

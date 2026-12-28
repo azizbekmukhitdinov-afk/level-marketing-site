@@ -154,7 +154,7 @@ Kundalikni nazorat vositasi deb emas, suhbat uchun sabab deb ishlating: baho pas
 
 ## Level Marketing tajribasi: ota-ona javob kutadigan joyda tezlik muhim
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: hamkorlarimiz orasida 30 dan ortiq brend bor, loyihalar soni ellikdan oshgan. Ta’lim yo‘nalishida portfelimizda 25 dan ortiq loyiha bor: maktablar, o‘quv markazlari, kurslar. Meta reklama kabinetlarimiz bo‘yicha ta’limda lid narxi o‘rtacha $1,59, Toshkentda $1,27, viloyatlarda $2,13. Bu reklama raqamlari, maktab daromadi yoki qabul soni emas.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: hamkorlarimiz orasida 30 dan ortiq brend bor, loyihalar soni ikki yuzdan oshgan. Ta’lim yo‘nalishida portfelimizda 25 dan ortiq loyiha bor: maktablar, o‘quv markazlari, kurslar. Meta reklama kabinetlarimiz bo‘yicha ta’limda lid narxi o‘rtacha $1,59, Toshkentda $1,27, viloyatlarda $2,13. Bu reklama raqamlari, maktab daromadi yoki qabul soni emas.
 
 | Holat | Bizning tavsiyamiz |
 |---|---|

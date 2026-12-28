@@ -104,7 +104,7 @@ Codex bir xil xatoni ikki marta qilsa, shu faylga bitta qator qo‘shing.
 
 ## Level Marketing tajribasi: agentga berishdan oldin natijani o‘lchash
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Bizning ishimizda bir martalik kod emas, takrorlanadigan jarayonlar ko‘p: reklama hisoboti, lidlar ro‘yxati, Reels tayyorlash muddati (48 soat), arizaga 30 daqiqada javob berish. Shuning uchun AI vosita haqida birinchi savolimiz: «natijani kim va qanday tekshiradi?»
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha. Bizning ishimizda bir martalik kod emas, takrorlanadigan jarayonlar ko‘p: reklama hisoboti, lidlar ro‘yxati, Reels tayyorlash muddati (48 soat), arizaga 30 daqiqada javob berish. Shuning uchun AI vosita haqida birinchi savolimiz: «natijani kim va qanday tekshiradi?»
 
 Bizda shunga o‘xshash ikki misol bor. O‘z CRM tizimimizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi, qaror esa odamda qoladi. Ikkinchisi: taxminan 3 000 ta o‘z reklama videomizni matnga aylantirib, hook rate, hold rate va lid narxi bo‘yicha solishtirdik. Mashina katta hajmni ko‘taradi, lekin xulosani odam tekshiradi.
 

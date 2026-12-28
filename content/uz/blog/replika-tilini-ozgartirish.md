@@ -72,7 +72,7 @@ Yozma chatda til ishlagani ovozli qo‘ng‘iroqda ham shunday bo‘lishini angl
 
 ## Level Marketing tajribasi: sinovni o‘z matningizda qiling
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz. O‘zbekistonda mijozlar bitta xabarda o‘zbek va rus so‘zlarini aralashtirib yozadi, lotin va kirill ham almashib turadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 200 dan ortiq loyiha qilganmiz. O‘zbekistonda mijozlar bitta xabarda o‘zbek va rus so‘zlarini aralashtirib yozadi, lotin va kirill ham almashib turadi.
 
 Shuning uchun biznesga har qanday AI-suhbatdoshni tanlashda maslahatimiz: reklama sahifasidagi tillar ro‘yxatiga emas, o‘zingizning o‘nta haqiqiy savolingizga qarang (mijoz ma’lumotlarini olib tashlab). Narx, manzil va muddat to‘g‘ri aytilganini tekshiring. Xato javoblarni yozib boring: tanlov taassurot bilan emas, shu ro‘yxat bilan qilinadi. Replika shaxsiy muloqot uchun yaratilgan, sotuv boti emas. Mijozlarga javob berish jarayonini tartibga solmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 

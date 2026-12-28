@@ -43,7 +43,7 @@ By views B is cheapest, but by leads C wins: a lead costs 40,000 soum, against 7
 
 ## From Level Marketing's experience: building a Telegram audience
 
-Level Marketing is a Tashkent marketing agency with more than 50 projects and over 25 specialists. Our work on a Telegram audience for online courses is described in an [open case](/en/blog/case-online-courses-telegram-audience/); read the figures there.
+Level Marketing is a Tashkent marketing agency with more than 200 projects and over 25 specialists. Our work on a Telegram audience for online courses is described in an [open case](/en/blog/case-online-courses-telegram-audience/); read the figures there.
 
 Our practical advice for Telegram ads is to decide in advance where a click lands. If it lands in a channel, pin a welcome post; if in a bot, have the first message ready. Otherwise even a cheap click is wasted. Use a separate link for each channel and record sales, because a view is not a purchase. Answer questions within 30 minutes.
 

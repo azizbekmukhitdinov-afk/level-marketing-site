@@ -84,7 +84,7 @@ Qaysi ko‘rsatkichlarni sanash kerakligi [kontent KPI](/blog/kontent-kpi/) maqo
 
 ## Level Marketing tajribasi: reja emas, o‘lchov ishlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 30 dan ortiq brend, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 30 dan ortiq brend, 200 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan.
 
 Kontent-rejani chiroyli mavzulardan emas, natijadan boshlab tuzishni maslahat beramiz. O‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik. Shu tahlil bizning hook va video uzunligi haqidagi qoidalarimizning asosi; ularni 11–15-promptlardagi video g‘oyalarni tanlashda ham qo‘llang.
 

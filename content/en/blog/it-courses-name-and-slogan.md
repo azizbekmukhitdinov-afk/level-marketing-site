@@ -64,7 +64,7 @@ Write every name in Latin letters for Instagram, Telegram and the domain. For ex
 
 ## From Level Marketing's experience: how a name behaves in ads and enquiries
 
-We are a marketing agency in Tashkent with 25+ specialists. Over three years we have run more than 50 projects, 25+ of them in education, and managed over $700,000 of ad budgets in Meta accounts.
+We are a marketing agency in Tashkent with 25+ specialists. Over three years we have run more than 200 projects, 25+ of them in education, and managed over $700,000 of ad budgets in Meta accounts.
 
 The numbers below are averages from our own Meta accounts (lead-form ads, all periods to November 2026):
 

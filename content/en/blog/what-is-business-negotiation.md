@@ -57,7 +57,7 @@ Illustrative example: an order of 50,000,000 soums with 20% profit, or 10,000,00
 
 ## From Level Marketing's experience: write expectations down first
 
-Level Marketing is a three-year-old agency in Tashkent with more than 50 projects, trusted by over 30 brands. We present the monthly report in person at the client’s office, and our specialists’ bonus depends on the client renewing. That makes us think about agreements that can be kept, not about winning.
+Level Marketing is a three-year-old agency in Tashkent with more than 200 projects, trusted by over 30 brands. We present the monthly report in person at the client’s office, and our specialists’ bonus depends on the client renewing. That makes us think about agreements that can be kept, not about winning.
 
 Our advice when negotiating with an agency or supplier: write the result, deadline, way of checking and exit terms in advance. A spoken “we will do it well” is understood two ways later. If you want to discuss advertising terms, [request a free audit](/en/request/).
 

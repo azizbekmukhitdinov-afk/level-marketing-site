@@ -73,7 +73,7 @@ Yangi xodim uchun bej yoki ichki kartaga surat kerak. Telefon suratini fonsiz, b
 
 ## Level Marketing tajribasi: saytdagi inson yuzi nega lid narxiga ta’sir qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yoshda, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyihada Meta reklamasiga $700 000 dan ortiq byudjet boshqarilgan. Bizda ishlash tartibi 6 qadamdan iborat: brif va A nuqtasi, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqtasi. Kontent bosqichida mahsulot yoki jamoa fotosi odatda eng arzon va eng tez o‘zgartiriladigan narsa.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yoshda, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend bizga ishonadi, 200 dan ortiq loyihada Meta reklamasiga $700 000 dan ortiq byudjet boshqarilgan. Bizda ishlash tartibi 6 qadamdan iborat: brif va A nuqtasi, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqtasi. Kontent bosqichida mahsulot yoki jamoa fotosi odatda eng arzon va eng tez o‘zgartiriladigan narsa.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (bu reklama ko‘rsatkichlari, sotuv emas):
 

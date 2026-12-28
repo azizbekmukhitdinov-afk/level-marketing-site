@@ -50,7 +50,7 @@ Reklama ichida ROI emas, [ROMI](/blog/romi-hisoblash/) va [ROAS](/blog/roas-nima
 
 ## Level Marketing tajribasi: reklamada ROI ni qanday boshlash kerak
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yil ichida 50 dan ortiq loyiha qilganmiz. Reklamada ROI hisobi ko‘pincha lid narxida to‘xtab qoladi, chunki sotuv ma’lumoti CRM ga kiritilmaydi. Shuning uchun avval zanjirni to‘ldirishni maslahat beramiz: sarf → lid → uchrashuv → sotuv → marja.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yil ichida 200 dan ortiq loyiha qilganmiz. Reklamada ROI hisobi ko‘pincha lid narxida to‘xtab qoladi, chunki sotuv ma’lumoti CRM ga kiritilmaydi. Shuning uchun avval zanjirni to‘ldirishni maslahat beramiz: sarf → lid → uchrashuv → sotuv → marja.
 
 Kabinetlarimiz bo‘yicha o‘rtacha lid narxi mebel va interyerda 4,39 dollar, elektronika do‘konlarida 0,39 dollar. Bu ikki raqam reklama ko‘rsatkichi, sotuv emas: arzon lid avtomatik ravishda yuqori ROI bermaydi. Qaysi nisha bo‘lmasin, lidlarga 30 daqiqa ichida javob berish qoidasi bizda standart; javob kechiksa, hisobdagi foyda ham kichrayadi.
 

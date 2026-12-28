@@ -35,7 +35,7 @@ In Advantage+ audience the age, interests and lists you give often act as sugges
 
 ## From Level Marketing's experience: region and niche differ
 
-Level Marketing is a marketing agency in Tashkent, 3 years old with more than 50 projects. In our Meta lead-form accounts a Tashkent-only audience cost more than country-wide in most niches: a tools shop $0.68 against $0.45, courses $1.58 against $0.55. Medicine is the exception with almost no difference. Treat them as ad metrics rather than sales results.
+Level Marketing is a marketing agency in Tashkent, 3 years old with more than 200 projects. In our Meta lead-form accounts a Tashkent-only audience cost more than country-wide in most niches: a tools shop $0.68 against $0.45, courses $1.58 against $0.55. Medicine is the exception with almost no difference. Treat them as ad metrics rather than sales results.
 
 Put leads from each group into the CRM with their source. We present the report in person at the client office and show plan and actual side by side; if you build the same table monthly, you will see sooner which audience brings money.
 

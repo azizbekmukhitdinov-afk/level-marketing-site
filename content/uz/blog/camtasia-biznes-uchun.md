@@ -72,7 +72,7 @@ Bu shartli misol, tadqiqot emas. Faraz qiling, rahbar har bir yangi xodimga CRM�
 
 ## Level Marketing tajribasi: standart videoda ko‘rinib tursin
 
-Level Marketing — Toshkentdagi marketing agentligi, biz uch yoshdamiz, 25+ mutaxassis (target, SMM, video, analitika) va 50 dan ortiq loyiha bilan ishlaymiz. Camtasia’da tugmalar bo‘ylab ekskursiya emas, balki ekranda o‘z ish standartingiz ko‘rinadigan video yozishga arziydi.
+Level Marketing — Toshkentdagi marketing agentligi, biz uch yoshdamiz, 25+ mutaxassis (target, SMM, video, analitika) va 200 dan ortiq loyiha bilan ishlaymiz. Camtasia’da tugmalar bo‘ylab ekskursiya emas, balki ekranda o‘z ish standartingiz ko‘rinadigan video yozishga arziydi.
 
 Bizning CRM’imizda AI yordamchi bor: u sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan arizalar haqida jamoaga eslatadi. Sizning CRM’ingizda shunga o‘xshash eslatmalar bo‘lsa, menejer ularga qanday javob berishini yozib oling: arizani ochadi, qo‘ng‘iroq qiladi, natijani qayd etadi. Yangi xodim ekranni emas, odatni o‘rganadi.
 

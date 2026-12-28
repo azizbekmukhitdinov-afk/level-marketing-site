@@ -64,7 +64,7 @@ Toshkentdagi mebel do‘koni uchun shartli misol: SMM xodimining profili cheklan
 
 ## Level Marketing tajribasi: bitta profilga tayanmang
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yil ichida 50 dan ortiq loyiha qildik, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Jamoada 25 dan ortiq mutaxassis ishlaydi.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yil ichida 200 dan ortiq loyiha qildik, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Jamoada 25 dan ortiq mutaxassis ishlaydi.
 
 Shu tajribadan kelib chiqib maslahatimiz: reklama ishga tushishidan oldin zaxira admin, ikki bosqichli tasdiqlash va sahifa egaligi masalasini hal qiling. Lidlarni faqat Facebook ichida saqlamang — ariza kelishi bilan telefon raqami o‘z bazangizga tushsin. Ariza kelganda 30 daqiqa ichida javob berish qoidasiga tayanamiz: mijoz ma’lumoti o‘zingizda bo‘lsa, platformadagi vaqtinchalik cheklov aloqani uzib qo‘ymaydi.
 

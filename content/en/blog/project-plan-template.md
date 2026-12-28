@@ -57,7 +57,7 @@ Total 126,000,000 UZS; a 10% reserve of 12,600,000 brings it to 138,600,000 UZS.
 
 ## From Level Marketing's experience: a marketing project in six steps
 
-Level Marketing is a marketing agency in Tashkent that has worked for 3 years and delivered more than 50 projects. Our process has six steps: brief and starting point, strategy with plan versus actual, content, launch, optimisation, then report and end point. Any project plan should also record the starting state, or there is nothing to compare with at the end.
+Level Marketing is a marketing agency in Tashkent that has worked for 3 years and delivered more than 200 projects. Our process has six steps: brief and starting point, strategy with plan versus actual, content, launch, optimisation, then report and end point. Any project plan should also record the starting state, or there is nothing to compare with at the end.
 
 In an opening project do not leave marketing to the last day; schedule time for ad videos. We produce Reels in 48 hours, but the premises and people for filming must be ready, so put that dependency in the plan. Name one owner who answers enquiries within 30 minutes.
 

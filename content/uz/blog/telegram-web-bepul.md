@@ -56,7 +56,7 @@ Hech narsa. Web — sayt, unga APK yoki EXE kerak emas. Kompyuterda doim alohida
 
 ## Level Marketing tajribasi: bepul brauzer versiyasi savdoda
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha bilan ishlaganmiz. Kichik biznesga aytadigan maslahatimiz: yangi vosita sotib olishdan oldin bor narsa bilan bir hafta ishlab ko‘ring. Telegram Web menejerga katta ekran va klaviaturada tez javob berish imkonini beradi, buning uchun pul to‘lanmaydi.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyiha bilan ishlaganmiz. Kichik biznesga aytadigan maslahatimiz: yangi vosita sotib olishdan oldin bor narsa bilan bir hafta ishlab ko‘ring. Telegram Web menejerga katta ekran va klaviaturada tez javob berish imkonini beradi, buning uchun pul to‘lanmaydi.
 
 Bizning jamoamizda arizaga 30 daqiqa ichida javob berish qoidasi bor. O‘zingizda ham aniq muddat qo‘ying va haftada bir marta kechikkan chatlarni sanang. Menejer brauzerda ishlasa, ikki bosqichli parolni yoqing va ketgan xodimning seansini Sozlamalar → Qurilmalar ro‘yxatidan yoping. Akkauntni shaxsiy raqamga emas, firma raqamiga oching. Arizalar qayerda qolib ketayotganini birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

@@ -56,7 +56,7 @@ Kasr sonni yuqoriga yaxlitlang, chunki operator har doim ham bir xil tezlikda is
 
 ## Level Marketing tajribasi: buyurtma oqimi va quvvat
 
-Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz, 50 dan ortiq loyiha bilan shug‘ullanganmiz. Portfelimizda B2B va ishlab chiqarish yo‘nalishidan 10 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha bu yo‘nalishda o‘rtacha lid narxi 1,89 dollar, hududlarda 1,33, Toshkentda 2,18 dollar. Bu murojaat narxi, sotuv emas. Kiyim va bolalar mollari yo‘nalishida esa 5 dan ortiq loyihada tajribamiz bor, ammo raqam keltirmaymiz.
+Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz, 200 dan ortiq loyiha bilan shug‘ullanganmiz. Portfelimizda B2B va ishlab chiqarish yo‘nalishidan 10 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha bu yo‘nalishda o‘rtacha lid narxi 1,89 dollar, hududlarda 1,33, Toshkentda 2,18 dollar. Bu murojaat narxi, sotuv emas. Kiyim va bolalar mollari yo‘nalishida esa 5 dan ortiq loyihada tajribamiz bor, ammo raqam keltirmaymiz.
 
 Amaliy xulosa: ulgurji buyurtma olmoqchi bo‘lsangiz, B2B uchun ariza formasidan ko‘ra qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Mashina sotib olishdan oldin bir necha ehtimoliy xaridordan partiya hajmi va muddatini so‘rang: quvvat shunga qarab tanlanadi. Buyurtma qidirishda yordam kerak bo‘lsa, [bepul auditga yoziling](/ariza/). Har bir murojaatda kutilayotgan partiya, mato turi va topshirish sanasini bir jadvalga yozing. Bir necha haftadan keyin qaysi buyum ko‘p so‘ralayotgani ko‘rinadi va mashina xaridi taxminga emas, shu ro‘yxatga tayanadi. Savolga javobni kechiktirmang: umumiy qoidamiz 30 daqiqa.
 

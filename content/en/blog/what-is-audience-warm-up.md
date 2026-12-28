@@ -49,7 +49,7 @@ The Stories days work best as short narratives; see [What is story-based selling
 
 ## From Level Marketing's experience: a free first step lowers lead cost
 
-Level Marketing is a three-year-old agency in Tashkent with more than 50 projects. Across our ad accounts, education (25+ projects) averaged $1.59 per lead-form lead: $1.27 in Tashkent and $2.13 in the regions, while language schools usually land at $2–4. These are advertising figures, not sales.
+Level Marketing is a three-year-old agency in Tashkent with more than 200 projects. Across our ad accounts, education (25+ projects) averaged $1.59 per lead-form lead: $1.27 in Tashkent and $2.13 in the regions, while language schools usually land at $2–4. These are advertising figures, not sales.
 
 In our practice, a free first step such as a trial lesson or master class makes leads several times cheaper. That is why we advise opening a warm-up with a low-barrier action instead of "buy now". For building a course audience, see [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/).
 

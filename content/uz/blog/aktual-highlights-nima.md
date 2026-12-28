@@ -60,7 +60,7 @@ Narxni so‘mda va tushunarli paketlarda bering. Shartli misol, o‘quv markazi:
 
 ## Level Marketing tajribasi: profil — reklamaning davomi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend bizga ishonadi, 50 dan ko‘p loyiha qilganmiz. Ishni olti bosqichda olib boramiz: brief, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. Profil shu zanjirning muhim bo‘g‘ini: reklamadan kirgan odam birinchi navbatda bio va aktualga qaraydi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend bizga ishonadi, 200 dan ko‘p loyiha qilganmiz. Ishni olti bosqichda olib boramiz: brief, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. Profil shu zanjirning muhim bo‘g‘ini: reklamadan kirgan odam birinchi navbatda bio va aktualga qaraydi.
 
 Meta lid-formali kabinetlarimizda ariza narxi sohaga qarab farq qiladi: klinikalarda o‘rtacha $0,49, ta’limda $1,59, mebel va interyerda $4,39. Bu ariza narxi, sotuv emas. Har bir arizaga pul to‘langani uchun profil savollarga javobsiz qolmasligi kerak.
 

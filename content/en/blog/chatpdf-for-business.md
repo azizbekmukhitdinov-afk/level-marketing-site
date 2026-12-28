@@ -56,7 +56,7 @@ Illustrative example: a 60-page supply contract. A specialist reading it careful
 
 ## From Level Marketing's experience: AI reads, a person decides
 
-Level Marketing is a marketing agency in Tashkent, three years old, trusted by 30+ brands, with more than 50 projects. Our practical rule for working with documents is simple: AI speeds things up, a person makes the decision. The same principle shows in our own work: the AI assistant in our CRM checks the quality of sales calls and reminds the team about leads with no call, while the conversation with the client and the agreement stay with a person.
+Level Marketing is a marketing agency in Tashkent, three years old, trusted by 30+ brands, with more than 200 projects. Our practical rule for working with documents is simple: AI speeds things up, a person makes the decision. The same principle shows in our own work: the AI assistant in our CRM checks the quality of sales calls and reminds the team about leads with no call, while the conversation with the client and the agreement stay with a person.
 
 It applies to documents too: with ChatPDF you can quickly find the deadline, who is liable and how the result is measured in a contract. But you must open the original page yourself for every number and date.
 

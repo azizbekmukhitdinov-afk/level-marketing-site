@@ -91,7 +91,7 @@ Step-by-step account setup: [How to set up Instagram ads: a step-by-step guide](
 
 ## From Level Marketing's experience: the first second before the trial session
 
-Level Marketing is a marketing agency in Tashkent, three years on the market. 30+ brands trust us, we have delivered more than 50 projects and managed more than $700,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, three years on the market. 30+ brands trust us, we have delivered more than 200 projects and managed more than $700,000 of ad budgets in Meta accounts.
 
 Four rules for a trainer's ads; some of them rest on how we work ourselves.
 

@@ -38,7 +38,7 @@ Uch holat bor: **Testing** (ma’lumot belgilanadi, o‘chirilmaydi), **Active**
 
 ## Level Marketing tajribasi: hisobotdagi raqam toza bo‘lsin
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyihada qatnashganmiz. Oylik hisobotni mijozning ofisida shaxsan taqdim etamiz va rejani haqiqat bilan solishtiramiz.
+Level Marketing — Toshkentdagi marketing agentligi, 200 dan ortiq loyihada qatnashganmiz. Oylik hisobotni mijozning ofisida shaxsan taqdim etamiz va rejani haqiqat bilan solishtiramiz.
 
 Bunday suhbatda eng foydali narsa — raqam qayerdan kelganini tushuntira olish. Maslahatimiz: filtr yoqilgan sanani hisobotga yozing, o‘zingiz va pudratchilar sinov arizasini qachon yuborganini belgilang. Shunda «konversiya nega o‘zgardi?» degan savolga javob bor. Sinov arizalarini CRM yoki jadvalda «test» deb belgilang va sotuv hisobidan chiqaring. O‘lchov tizimingizni ko‘rib chiqish uchun [bepul audit](/ariza/) so‘rang.
 

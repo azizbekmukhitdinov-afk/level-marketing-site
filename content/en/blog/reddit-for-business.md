@@ -117,7 +117,7 @@ One day of reading is not enough for a reliable result: repeat the research 2–
 
 ## From Level Marketing's experience: testing a foreign idea in the local market
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 50 projects and over $700,000 of ad budgets managed. An opinion from a forum is a hypothesis, not a decision, and it should be checked in your own market with numbers.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 200 projects and over $700,000 of ad budgets managed. An opinion from a forum is a hypothesis, not a decision, and it should be checked in your own market with numbers.
 
 Which numbers can you lean on? Across our ad accounts (Meta lead-form ads, up to November 2026) the average cost of a lead in B2B and production is $1.89. In the regions it is $1.33, in Tashkent $2.18. So a conclusion like "buyers want this", found on Reddit, will cost different amounts depending on the geography of the audience. For B2B a call button often works better than a form, so test both in a pilot campaign.
 

@@ -62,7 +62,7 @@ It is safer to assume repairs and furniture do not reduce the tax; check deducti
 
 ## From Level Marketing's experience: finding tenants
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects and over 30 brands. Our marketing advice to anyone advertising rentals or property: state price, area, address and payment terms in the listing, which cuts irrelevant enquiries.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 200 projects and over 30 brands. Our marketing advice to anyone advertising rentals or property: state price, area, address and payment terms in the listing, which cuts irrelevant enquiries.
 
 In our ad accounts a real estate lead averaged USD 2.02; that is a lead, not a signed contract. Tashkent audiences usually cost more than the country as a whole. Reply to leads quickly and record where they came from. If you are letting an office or retail space, we can review your ad plan in a [free audit](/en/request/).
 

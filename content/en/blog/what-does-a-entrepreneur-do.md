@@ -54,7 +54,7 @@ Month one: 15 to 20 talks with potential customers and trial orders. Month two: 
 
 ## From Level Marketing's experience: testing the first channel
 
-Level Marketing has worked in Tashkent for three years, more than 30 brands trust us and we have delivered over 50 projects. Average lead cost in our ad accounts varies sharply by niche: 0.39 dollars in electronics and tools stores, 4.39 in furniture and interiors and 1.59 in education.
+Level Marketing has worked in Tashkent for three years, more than 30 brands trust us and we have delivered over 200 projects. Average lead cost in our ad accounts varies sharply by niche: 0.39 dollars in electronics and tools stores, 4.39 in furniture and interiors and 1.59 in education.
 
 Our advice to a new founder: do not inflate the budget at once. Pick one offer, one audience and one reply routine, answer a lead within 30 minutes and note the result of each call. In our accounts a Tashkent-only audience costs more than country-wide in most niches, medicine being the exception. A lead is not a sale, so follow results to payment. We can help choose a first channel in a [free audit](/en/request/). We look at your offer, audience and reply routine before any budget is spent.
 

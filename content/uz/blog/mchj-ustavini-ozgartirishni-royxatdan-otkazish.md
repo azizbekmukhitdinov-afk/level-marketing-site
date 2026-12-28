@@ -48,7 +48,7 @@ Kompaniya 1-martda nomini o‘zgartirishga qaror qildi. 30 kunlik muddat 31-mart
 
 ## Level Marketing tajribasi: o‘zgarish mijozga ham ko‘rinsin
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 30 dan ortiq brend. Huquqiy, buxgalteriya va biznes xizmatlari sohasidagi 5 dan ortiq biznes bilan ishlaganmiz. Jarayonimiz brif va A nuqtadan boshlanadi, strategiya reja-fakt ko‘rinishida tuziladi va oylik hisobot shaxsan topshiriladi.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis, 200 dan ortiq loyiha va 30 dan ortiq brend. Huquqiy, buxgalteriya va biznes xizmatlari sohasidagi 5 dan ortiq biznes bilan ishlaganmiz. Jarayonimiz brif va A nuqtadan boshlanadi, strategiya reja-fakt ko‘rinishida tuziladi va oylik hisobot shaxsan topshiriladi.
 
 Nom o‘zgarsa, faqat ustav emas, sayt, xaritalar, lid-forma matni, reklama sahifasi va shartnomalar ham yangilansin. Buni reja qatorlari sifatida yozing va mas’ulni belgilang. Kanallaringizni tekshirish uchun [bepul auditga ariza qoldiring](/ariza/).
 

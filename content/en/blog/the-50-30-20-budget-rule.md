@@ -49,7 +49,7 @@ Some locale settings use semicolons instead of commas. For a ready column layout
 
 ## From Level Marketing's experience: keep business money separate
 
-Level Marketing is a marketing agency in Tashkent. We are 3 years old, with more than 25 specialists, over 50 projects and more than $700,000 of ad budgets managed. From that side we have one piece of advice for business owners: advertising money should not sit in any of the three household categories. It is a business cost and deserves its own plan.
+Level Marketing is a marketing agency in Tashkent. We are 3 years old, with more than 25 specialists, over 200 projects and more than $700,000 of ad budgets managed. From that side we have one piece of advice for business owners: advertising money should not sit in any of the three household categories. It is a business cost and deserves its own plan.
 
 An ad budget is easier to set from the cost of a lead than from a feeling. Across our ad accounts, the average lead-form lead costs $1.59 in education, $4.39 in furniture and interior, and $1.89 in B2B and production. These are advertising figures, not sales. A learning centre that wants 200 leads can see in advance that it needs roughly $318, instead of borrowing it "for now" from family savings.
 
